@@ -8,6 +8,8 @@ relevant source comparison and scope. No result here is a proof of
 P versus NP, the general Hales–Jewett theorem, or any of the other
 general conjectures mentioned inside partial results.
 
+* **Packomania:** [30 independently checkable candidate improvements](packomania/) across two packing benchmarks, submitted for external review.
+
 * **Independent replay of the known quaternary density Hales–Jewett value** 183, published by O’Bryant in 2015.
   Explicit 73-point blocking set and reproducible, independently replayed
   SAT exclusion of 72 blockers: [evidence](density-hales-jewett/).
