@@ -1,0 +1,36 @@
+primes 78497 base 35 groups 74072
+progress 2500 entries 41888
+progress 5000 entries 36922
+progress 7500 entries 33102
+progress 10000 entries 33592
+progress 12500 entries 33967
+progress 15000 entries 33341
+progress 17500 entries 32724
+progress 20000 entries 32176
+progress 22500 entries 31665
+progress 25000 entries 30945
+histogram sha256 faeb38402213e6d89d06a3fbc962f2192c0498075571697ab6530becd37fc046
+histogram moments 0,1,2 validated
+progress 27500 entries 29944
+progress 30000 entries 29310
+progress 32500 entries 28940
+progress 35000 entries 26432
+progress 37500 entries 24558
+progress 40000 entries 19728
+progress 42500 entries 21928
+progress 45000 entries 19548
+progress 47500 entries 11568
+progress 50000 entries 10532
+progress 52500 entries 11227
+progress 55000 entries 12933
+progress 57500 entries 11226
+progress 60000 entries 11235
+progress 62500 entries 9749
+progress 65000 entries 9582
+progress 67500 entries 9477
+progress 70000 entries 9389
+progress 72500 entries 9272
+discarded_mass_units 1761906542
+upper exact 0.48935513004928224377728651232547723552058178947314
+omitted weight units 1761906542 primes 78497 atoms 9253
+improvement 0.0000010271375867562227134876745227644794182105268643154
