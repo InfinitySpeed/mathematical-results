@@ -1,6 +1,6 @@
 # How to verify a result
 
-[Repository home](../README.md) · [Result catalogue](index.md) · [En français](fr.md)
+[Repository home](../README.md) · [Result catalogue](index.md)
 
 1. Read the result’s statement and cited comparator. Match the **instance, rules, units and direction of improvement** before comparing numbers.
 2. Open the linked certificate: coordinates, routes, schedule, proof or archive. Follow its dossier for dependencies and pinned input files.
@@ -21,7 +21,7 @@ Expected output: **30 witnesses checked; 2261 containment checks and 90534 pairw
 
 ## Other replay instructions
 
-- [Covering and scheduling archives](../RESULTS-14-VERIFIED.md#certificats-reproductibles): the table links to the archives; [SHA-256 digests](../RESULTS-14-SHA256.txt) identify the exact files. Unpack the selected archive and follow its included notes.
+- [Covering and scheduling archives](../RESULTS-14-VERIFIED.md#reproducible-certificates): the table links to the archives; [SHA-256 digests](../RESULTS-14-SHA256.txt) identify the exact files. Unpack the selected archive and follow its included notes.
 - [CVRPLib witness](../cvrplib-xtw-n280/README.md): the verifier needs the original XTW-n280 instance from CVRPLib and the repository’s solution file.
 - [Quadratic assignment](../quadratic-assignment/THREE-BRANCH-PROOF.md#replay): follow the three-case certificate’s pinned inputs and replay steps. The number certified is a **lower bound**, not the cost of a new feasible solution.
 - [Heilbronn geometry proof](../heilbronn/heilbronn36.md): read the area-partition argument and its cited finite bounds; no optimizer output substitutes for the proof.

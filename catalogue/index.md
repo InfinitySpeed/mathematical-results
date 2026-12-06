@@ -1,6 +1,6 @@
 # Result catalogue
 
-[Repository home](../README.md) · [En français](fr.md) · [Verification guide](verification.md)
+[Repository home](../README.md) · [Verification guide](verification.md)
 
 The comparisons below are to the references identified in the linked dossiers. Results at different sizes are different **instances**, not different problems. An older version of the same result is not counted again. Reports of submissions are not claims of external acceptance.
 
@@ -20,14 +20,14 @@ The comparisons below are to the references identified in the linked dossiers. R
 | [ORTEC2022](../ortec2022-vrptw/README.md) · [13 comparisons](../RECORDS-20.md#results) | Thirteen routing entries across the ORTEC cases and one explicitly identified curated variant. For example, the curated case **198,614 → 197,058**. | Feasible routes; compare only within the same instance and cost definition. |
 | [CVRPLib XTW-n280](../cvrplib-xtw-n280/README.md) | Archived witness: **42,967 → 42,966**, both with 17 routes. | This is the score of the file in this repository, not a claim about the live [CVRPLib history](https://galgos.inf.puc-rio.br/cvrplib/en/bounds/774). |
 | [Poryos Lyon](../poryos2026-lyon/README.md) and [San Francisco](../poryos2026-san-francisco/README.md) | Lyon **256,769.316 → 256,760.567 m**; San Francisco **1,201,661.182 → 1,201,363.051 m**. | Feasible routes at the same fleet size. The benchmark uses straight-line distances, not driving distances. |
-| [Preemptive job shop, SWV08–10](../RESULTS-14-VERIFIED.md#ordonnancement-préemptif--3-instances) | SWV08 **1,751 → 1,716**; SWV09 **1,655 → 1,639**; SWV10 **1,743 → 1,714**. | Feasible schedules checked against the instance constraints; sent to the corresponding author, with no benchmark acceptance asserted. |
+| [Preemptive job shop, SWV08–10](../RESULTS-14-VERIFIED.md#preemptive-job-shop-scheduling) | SWV08 **1,751 → 1,716**; SWV09 **1,655 → 1,639**; SWV10 **1,743 → 1,714**. | Feasible schedules checked against the instance constraints; sent to the corresponding author, with no benchmark acceptance asserted. |
 | [Quadratic assignment, tai256c](../quadratic-assignment/THREE-BRANCH-PROOF.md) | Certified lower bound **44,706,334 → 44,738,918**. The cited feasible upper bound is **44,759,294**, leaving **20,376** between them. | Exact bound for a minimization problem; this does not find the optimum. |
 
 ## Designs, codes and testing
 
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
-| [Eleven covering designs](../RESULTS-14-VERIFIED.md#couverture-combinatoire--11-instances) | Eleven block-count comparisons; example: C(89,21,6), **47,017 → 42,606** (−9.38%). | Each construction covers every required subset. The dossier does not claim registration or optimality. |
+| [Eleven covering designs](../RESULTS-14-VERIFIED.md#covering-designs) | Eleven block-count comparisons; example: C(89,21,6), **47,017 → 42,606** (−9.38%). | Each construction covers every required subset. The dossier does not claim registration or optimality. |
 | [Covering design C(46,10,3)](../covering-designs/c46-k10-t3-174.md) | **177** in the cited public comparison; **175** in the earlier repository version; **174** in the current certificate. | A 174-block upper bound, not an exact minimum. |
 | [Covering code K₉(8,5)](../covering-code/k9-8-5-113.md) | **117 → 113** codewords, compared with the previous certificate in this repository. | Exhaustive coverage check for length-eight words on a nine-symbol alphabet. |
 | [Binary covering array](https://github.com/chrispbsmolen/ca-tools/pull/177) | **1,088 rows** for strength 8 on 16 binary columns. | A witness submitted upstream; use the PR for its current status. |
@@ -59,8 +59,8 @@ The comparisons below are to the references identified in the linked dossiers. R
 | [Collatz cycle shapes](../collatz-cycle-shapes/NOTE.md) | Six shape exclusions at **169** local minima; one shape also excluded at **170**. | Extends specified cases of the cited computational method. It does not rule out all cycles with those counts. |
 | [Goldbach method barriers](../goldbach-method-barriers/manuscript.md) | Two limits on specified one-prime tests, identified as **TH-8002** and **TH-8004** in the cited roadmap. | Mathematical arguments about those tests, not a proof or refutation of Goldbach and not a Lean submission. |
 
-## Detailed dated tables
+## Detailed comparisons and certificates
 
-- [20-instance comparison table](../RECORDS-20.md): routing, covering, group testing and quadratic assignment.
-- [14-result comparison table and archive checksums](../RESULTS-14-VERIFIED.md): covering designs and job-shop scheduling.
+- [Optimization and combinatorics comparisons](../RECORDS-20.md): routing, covering, group testing and quadratic assignment.
+- [Covering and scheduling comparisons and checksums](../RESULTS-14-VERIFIED.md): covering designs and job-shop scheduling.
 - [30 Packomania scores and exact certificates](../packomania/README.md): unequal sphere and circle packing.

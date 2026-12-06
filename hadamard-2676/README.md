@@ -1,6 +1,6 @@
 # Rigidity and block-lift obstructions at Hadamard order 2676
 
-**Research note, 6 December 2026.** The existence of a real Hadamard matrix of order 2676 remains open in the sources checked. This note proves restrictions on particular symmetries and constructions; it neither proves nor disproves the classical Hadamard conjecture at that order. The elementary proofs are independent of any numerics. The finite rank calculation in §4 is exact and reproducible by the accompanying checker.
+The existence of a real Hadamard matrix of order 2676 remains open in the sources checked. This note proves restrictions on particular symmetries and constructions; it neither proves nor disproves the classical Hadamard conjecture at that order. The elementary proofs are independent of any numerics. The finite rank calculation in §4 is exact and reproducible by the accompanying checker.
 
 ## 1. Context and notation
 

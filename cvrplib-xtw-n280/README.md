@@ -1,6 +1,6 @@
 # CVRPLib XTW-n280: 17 routes, total 42,966
 
-A one-unit improvement over the best-known solution downloaded from the official CVRPLib on 2026-12-06 (17 routes, 42,967). No claim of optimality. The exact current baseline was fetched twice and the SHA-256 matched.
+A one-unit improvement over the archived CVRPLib comparison solution (17 routes, 42,967). No claim of optimality. The comparison file is identified by its SHA-256 digest below.
 
 - Instance: https://galgos.inf.puc-rio.br/cvrplib/en/download/instance/774
 - Official latest best-known solution: https://galgos.inf.puc-rio.br/cvrplib/en/download/bks/774

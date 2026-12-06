@@ -1,10 +1,10 @@
-# Twenty verified improvements — 6 December 2026
+# Optimization and combinatorics: benchmark comparisons
 
-Twenty distinct benchmark instances or mathematical bounds were improved and publicly documented. This is **not** a list of twenty solved conjectures or twenty results accepted by external curators. Sixteen entries concern vehicle routing. Smaller is better for costs, block counts and code sizes; larger is better for certified lower bounds. Each dossier identifies the checked public comparator and supplies a certificate or proof.
+The table documents results for twenty benchmark instances or mathematical bounds, including sixteen vehicle-routing instances. Each listed result has a checked comparison and linked evidence. Smaller is better for costs, block counts and code sizes; larger is better for certified lower bounds. Each dossier identifies the checked public comparator and supplies a certificate or proof.
 
 [Browse by topic](catalogue/index.md) · [Verification guide](catalogue/verification.md)
 
-Each comparison uses the instance and cost definition in its linked dossier. This table is a dated snapshot, not a live leaderboard.
+Each comparison uses the instance and cost definition in its linked dossier. Reported comparisons are fixed to the references identified in the dossiers; this is not a live leaderboard.
 
 ## Results
 

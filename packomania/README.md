@@ -1,6 +1,6 @@
 # Packomania: 30 verified candidate improvements
 
-28 packings of unequal spheres in a sphere (SSPN) and 2 packings of unequal circles in a circle (CCIN). These are 30 instances of two benchmark families, not proofs of optimality. Each improves on the public comparator used in the dossier. The same ZIP was submitted to the maintainer on 6 December 2026; no acceptance or official ranking update is claimed here.
+28 packings of unequal spheres in a sphere (SSPN) and 2 packings of unequal circles in a circle (CCIN). These are 30 instances of two benchmark families, not proofs of optimality. Each improves on the public comparator used in the dossier. The same ZIP was submitted to the maintainer; no acceptance or official ranking update is claimed here.
 
 - [Complete archive](packomania-30-reconstruction.zip): all 30 coordinate files plus baselines, scores and verifier.
 - [Scores](scores.csv), [exact verifier](verify.py), [SHA-256](SHA256SUMS).

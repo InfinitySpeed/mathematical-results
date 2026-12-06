@@ -1,6 +1,6 @@
 # Four improved ORTEC2022 VRPTW MonoCost solutions
 
-These are four improvements on separate published instances of the asymmetric vehicle-routing problem with time windows. The comparison uses the latest public ORTEC2022 repository HEAD checked on 6 December 2026, `204a9b7cb73e84825f03ccb304b45a74967c9092`. This is a public construction deposit, not an optimality claim or an upstream leaderboard acceptance.
+These are four improvements on separate published instances of the asymmetric vehicle-routing problem with time windows. The comparison uses the public ORTEC2022 comparison pinned at commit `204a9b7cb73e84825f03ccb304b45a74967c9092`. This is a public construction deposit, not an optimality claim or an upstream leaderboard acceptance.
 
 | Instance and pinned previous solution | Published baseline | New cost | Routes, unchanged |
 |---|---:|---:|---:|

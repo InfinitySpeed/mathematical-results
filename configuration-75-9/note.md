@@ -1,6 +1,6 @@
 # Only a cyclic 3-lift can realize the open symmetric configuration 75_9
 
-**Research note, 6 December 2026.** A symmetric configuration of 75 points and 75 lines, each of degree 9, would have an incidence matrix with all row and column sums 9 and all distinct row or column intersections at most one. Existence remains open. This note refines the eight unresolved point/line leave profiles in [Tripodo 2026, §4.2](https://hexagonmath.org/pdf/2611.01132v1) to the single profile **3^25**. Any realization would be a cyclic 3-lift of one of the thirty-eight asymmetric symmetric \((25,9,3)\) designs. We do not exclude those 38 lifts.
+A symmetric configuration of 75 points and 75 lines, each of degree 9, would have an incidence matrix with all row and column sums 9 and all distinct row or column intersections at most one. Existence remains open. This note refines the eight unresolved point/line leave profiles in [Tripodo 2026, §4.2](https://hexagonmath.org/pdf/2611.01132v1) to the single profile **3^25**. Any realization would be a cyclic 3-lift of one of the thirty-eight asymmetric symmetric \((25,9,3)\) designs. We do not exclude those 38 lifts.
 
 ## Necessary conditions and reproducible census
 
