@@ -1,49 +1,28 @@
-# Reproducible mathematical results — 6 December 2026
+# Computational mathematics: results and certificates
 
-This repository is a public evidence deposit for independently checkable
-mathematical proofs, bounds and constructions. It does not announce
-acceptance, publication in a journal, or priority over unpublished work.
-Research and verification were AI-assisted. Each directory provides the
-relevant source comparison and scope. No result here is a proof of
-P versus NP, the general Hales–Jewett theorem, or any of the other
-general conjectures mentioned inside partial results.
+[Lire en français](catalogue/fr.md) · [Browse all results](catalogue/index.md) · [How to verify a result](catalogue/verification.md)
 
-* **Packomania:** [30 independently checkable candidate improvements](packomania/) across two packing benchmarks, submitted for external review.
+This repository contains explicit constructions, exact bounds, proofs and independent checks of earlier results. Each entry says **what was measured, what it is compared with, and what the evidence establishes**. Research and verification were AI-assisted.
 
-* **Independent replay of the known quaternary density Hales–Jewett value** 183, published by O’Bryant in 2015.
-  Explicit 73-point blocking set and reproducible, independently replayed
-  SAT exclusion of 72 blockers: [evidence](density-hales-jewett/).
-* **Quadratic assignment:** a rationally certified lower bound of
-  44,706,334 on QAPLIB tai256c, not an optimal assignment:
-  [evidence](quadratic-assignment/).
-* **Truncated multiplication:** field-sensitive tensor rank lower
-  bounds and an exact related five-input GF(4) rank:
-  [evidence](polynomial-rank/).
-* **Group testing:** two exact finite lower bounds, improving the
-  cited asymptotic comparison: [evidence](group-testing/).
-* **Social Golfer:** explicit schedules for 45 and 66 players, without
-  claiming optimality: [evidence](social-golfer/).
-* **Graphs:** quantitative results on cubic domination, dichromatic
-  witnesses, Bilu–Linial and Szeged–Wiener equality:
-  [cubic domination](cubic-domination/), [dichromatic graphs](dichromatic/),
-  [Bilu–Linial](bilu-linial/), [Szeged–Wiener](szeged-equality/).
-* **Geometry:** [Heilbronn upper bound](heilbronn/),
-  [isosceles-free lattice set](no-isosceles/),
-  [100 additional OEIS A348469 values](lattice-squares/).
-* **Codes:** [117-word covering code](covering-code/) and
-  [reduction of 75_9 to 38 candidate quotient designs](configuration-75-9/).
-* **Autocorrelation:** [a small certified bound tightening](autocorrelation/)
-  with complete credit to its predecessor and a pinned replay.
-* **Collatz:** [six excluded shapes with 169 local minima](collatz-cycle-shapes/), building on rStation paper 247. One shape is also excluded at 170 minima; other shapes remain open.
-* **Euclidean graph colouring:** [exact bounds in dimensions ten and eleven](euclidean-10-colouring/): 21,609 and 144,060 colours, respectively. The lattice seeds are due to Ivanov and Glushkova.
-* **Hadwiger, exact t=7 case:** [restrictions on degree-seven vertices](hadwiger-degree-seven/), with 126 reproducible graph minor checks. The case itself remains open.
-* **Hadamard order 2676:** [rigidity and exclusions of specified constructions](hadamard-2676/), with exact rank checks. General existence remains open.
-* **Arithmetic circuits on grids:** [a fixed-grid hard-core projection and multilinearization lower bound](arithmetic-hard-core-grid/). This is not a Boolean P versus NP result.
-* **Goldbach methods:** [two exact limitations of one-prime Hecke tests](goldbach-method-barriers/), not a proof or refutation of Goldbach and not a Lean submission.
-* **Romanoff:** [a smaller upper-density bound](romanoff-density/) using the pinned Salavatov histogram and Giraudin’s method.
-* **Covering array:** separately [submitted to the specialist repository](https://github.com/chrispbsmolen/ca-tools/pull/177).
+## Find a result
 
-The relevant established bounds and assumptions are cited locally.
-An upper or lower bound is not an optimum unless both directions have
-been proved. To report an error or stronger earlier result, cite the
-exact statement and its proof.
+| Topic | What is here | Where to start |
+|---|---|---|
+| Geometry and packing | Circle and sphere packings, a bound for Heilbronn’s triangle problem, and exact lattice constructions | [Geometry](catalogue/index.md#geometry-and-packing) |
+| Routing and scheduling | Feasible vehicle routes and preemptive job-shop schedules | [Routing and scheduling](catalogue/index.md#routing-and-scheduling) |
+| Combinatorial designs and codes | Covering designs, covering codes, covering arrays, group tests and Social Golfer schedules | [Designs and codes](catalogue/index.md#designs-codes-and-testing) |
+| Graphs and discrete structures | Graph-colouring certificates, explicit examples and partial structural results | [Graphs and discrete structures](catalogue/index.md#graphs-and-discrete-structures) |
+| Algebra, analysis and number theory | Rank bounds, arithmetic circuits, autocorrelation, Romanoff, and restricted Collatz and Goldbach results | [Algebra, analysis and number theory](catalogue/index.md#algebra-analysis-and-number-theory) |
+
+## Examples of comparisons
+
+| Result | Reference → documented value | Evidence |
+|---|---|---|
+| Packomania, 98 spheres | Largest radius **0.292236180175 → 0.292729709588218**; **+0.5075%** relative occupied volume | [Coordinates, all 30 scores and exact verifier](packomania/) |
+| Job shop, SWV08 | Completion time **1,751 → 1,716** (lower is better) | [Benchmark comparison and three schedules](RESULTS-14-VERIFIED.md#ordonnancement-préemptif--3-instances) |
+| Covering design C(46,10,3) | **177 → 174** blocks against the cited public comparison (lower is better) | [Construction and exact check](covering-designs/c46-k10-t3-174.md) |
+| Quadratic assignment, tai256c | Certified lower bound **44,706,334 → 44,738,918**; known feasible cost in the dossier **44,759,294** | [Three-case proof and replay instructions](quadratic-assignment/THREE-BRANCH-PROOF.md) |
+
+A **feasible construction** establishes one attainable value. A **bound** rules out values on one side. Neither is an optimum unless the two sides meet. A **submission** is distinct from acceptance or a live leaderboard entry. Comparisons are against the reference in each dossier, not a claim about unpublished results or today’s ranking.
+
+The [20-result comparison table](RECORDS-20.md) and [14-result evidence bundle](RESULTS-14-VERIFIED.md) are dated snapshots. When several notes concern the same instance, the [catalogue](catalogue/index.md) links to the strongest version documented in this repository. Evidence paths remain unchanged.

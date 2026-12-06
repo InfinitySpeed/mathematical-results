@@ -2,19 +2,9 @@
 
 Twenty distinct benchmark instances or mathematical bounds were improved and publicly documented. This is **not** a list of twenty solved conjectures or twenty results accepted by external curators. Sixteen entries concern vehicle routing. Smaller is better for costs, block counts and code sizes; larger is better for certified lower bounds. Each dossier identifies the checked public comparator and supplies a certificate or proof.
 
-## Scoring (out of 10)
+[Browse by topic](catalogue/index.md) · [Verification guide](catalogue/verification.md)
 
-Ratings are judgment calls for prioritization, not measurements. **Recognition** considers published research, standard benchmark use and current work by independent teams; **difficulty** considers problem complexity, strength of existing results, and what must be verified; **CPU feasibility** considers available seeds and the cost of obtaining and checking a certificate. An individual instance can be far less famous than its problem family.
-
-| Family | Recognition of family | Recognition of benchmark or result | Difficulty | CPU feasibility |
-|---|---:|---:|---:|---:|
-| ORTEC2022 vehicle routing with time windows | 9 | 6 | 9 | 6 |
-| CVRPLib XTW vehicle routing with time windows | 9 | 9 | 9 | 6 |
-| Poryos2026 capacitated vehicle routing | 9 | 6 | 8–9 | 7 |
-| QAPLIB tai256c | 9 | 9 | 10 | 6 |
-| Nonadaptive group testing, disjunct matrices | 8 | 8 | 9 | 8 |
-| Hamming-space covering codes | 8 | 5 | 8 | 8 |
-| Covering designs | 8 | 4 | 8 | 9 |
+Each comparison uses the instance and cost definition in its linked dossier. This table is a dated snapshot, not a live leaderboard.
 
 ## Results
 

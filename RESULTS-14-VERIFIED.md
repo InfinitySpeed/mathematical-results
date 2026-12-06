@@ -1,12 +1,14 @@
 # 14 améliorations vérifiées, 6 décembre 2026
 *6 décembre 2026. Publication des résultats et certificats. Les valeurs améliorent les meilleures références publiques comparables retrouvées au 6 décembre, mais ne constituent ni des preuves d’optimalité ni des homologations par les registres.*
 
+[Catalogue par thème](catalogue/index.md) · [Guide en français](catalogue/fr.md)
+
 ## Certificats reproductibles
 
 - Couverture : [2 certificats](COVERINGS-01.zip), [6 certificats](COVERINGS-02.zip), [3 certificats](COVERINGS-03.zip).
 - Ordonnancement : [3 certificats](PREEMPTIVE-JOBSHOP.zip).
 
-Les archives contiennent les constructions, les sources et les vérificateurs. Aucun résultat de ce lot n’a été soumis aux classements externes.
+Les archives contiennent les constructions, les sources et les vérificateurs. Les trois résultats d’ordonnancement ont été envoyés à l’autrice correspondante du benchmark le 6 décembre 2026 ; aucune inscription au classement n’est attestée ici. Les 11 plans de couverture sont documentés dans ce dépôt, sans inscription revendiquée au Covering Repository.
 
 ## Couverture combinatoire : 11 instances
 On veut le moins de groupes possible pour que chaque petit ensemble soit entièrement inclus dans au moins un groupe. Les constructions explicites, composées de plus petits plans, sont vérifiables.

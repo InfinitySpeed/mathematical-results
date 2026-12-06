@@ -1,0 +1,66 @@
+# Result catalogue
+
+[Repository home](../README.md) · [En français](fr.md) · [Verification guide](verification.md)
+
+The comparisons below are to the references identified in the linked dossiers. Results at different sizes are different **instances**, not different problems. An older version of the same result is not counted again. Reports of submissions are not claims of external acceptance.
+
+## Geometry and packing
+
+| Dossier | Comparison or exact statement | What it establishes |
+|---|---|---|
+| [Packomania](../packomania/README.md) · [all 30 scores](../packomania/scores.csv) | 28 sphere instances and 2 circle instances. Relative occupancy: 98 spheres **+0.5075%** in volume; 114 circles **+0.1248%** and 103 circles **+0.0778%** in area. | Feasible coordinates checked with exact integers. Archive sent to Packomania; acceptance not established here. |
+| [Heilbronn, 36 points](../heilbronn/heilbronn36.md) | Upper bound **0.02 → 0.013737**, compared with the cited Leaps in Bounds entry. | Bounds the smallest triangle area that can be guaranteed by a 36-point arrangement in a square. Not an optimum or a result about the 3D version. |
+| [No isosceles triples in a grid](../no-isosceles/note.md) | **36 → 38** points on a 22-by-22 grid, versus the cited table. | Explicit lower bound checked on all 8,436 triples, including the dossier’s collinearity condition. |
+| [Squares in lattice disk cuts](../lattice-squares/note.md) | Replays OEIS A348469 through n=100 and computes n=101–200; endpoints **905** and **3,587**. | Extension of the sequence under its lattice-disk definition, not an unrestricted planar maximum. |
+
+## Routing and scheduling
+
+| Dossier | Comparison or exact statement | What it establishes |
+|---|---|---|
+| [ORTEC2022](../ortec2022-vrptw/README.md) · [13 comparisons](../RECORDS-20.md#results) | Thirteen routing entries across the ORTEC cases and one explicitly identified curated variant. For example, the curated case **198,614 → 197,058**. | Feasible routes; compare only within the same instance and cost definition. |
+| [CVRPLib XTW-n280](../cvrplib-xtw-n280/README.md) | Archived witness: **42,967 → 42,966**, both with 17 routes. | This is the score of the file in this repository, not a claim about the live [CVRPLib history](https://galgos.inf.puc-rio.br/cvrplib/en/bounds/774). |
+| [Poryos Lyon](../poryos2026-lyon/README.md) and [San Francisco](../poryos2026-san-francisco/README.md) | Lyon **256,769.316 → 256,760.567 m**; San Francisco **1,201,661.182 → 1,201,363.051 m**. | Feasible routes at the same fleet size. The benchmark uses straight-line distances, not driving distances. |
+| [Preemptive job shop, SWV08–10](../RESULTS-14-VERIFIED.md#ordonnancement-préemptif--3-instances) | SWV08 **1,751 → 1,716**; SWV09 **1,655 → 1,639**; SWV10 **1,743 → 1,714**. | Feasible schedules checked against the instance constraints; sent to the corresponding author, with no benchmark acceptance asserted. |
+| [Quadratic assignment, tai256c](../quadratic-assignment/THREE-BRANCH-PROOF.md) | Certified lower bound **44,706,334 → 44,738,918**. The cited feasible upper bound is **44,759,294**, leaving **20,376** between them. | Exact bound for a minimization problem; this does not find the optimum. |
+
+## Designs, codes and testing
+
+| Dossier | Comparison or exact statement | What it establishes |
+|---|---|---|
+| [Eleven covering designs](../RESULTS-14-VERIFIED.md#couverture-combinatoire--11-instances) | Eleven block-count comparisons; example: C(89,21,6), **47,017 → 42,606** (−9.38%). | Each construction covers every required subset. The dossier does not claim registration or optimality. |
+| [Covering design C(46,10,3)](../covering-designs/c46-k10-t3-174.md) | **177** in the cited public comparison; **175** in the earlier repository version; **174** in the current certificate. | A 174-block upper bound, not an exact minimum. |
+| [Covering code K₉(8,5)](../covering-code/k9-8-5-113.md) | **117 → 113** codewords, compared with the previous certificate in this repository. | Exhaustive coverage check for length-eight words on a nine-symbol alphabet. |
+| [Binary covering array](https://github.com/chrispbsmolen/ca-tools/pull/177) | **1,088 rows** for strength 8 on 16 binary columns. | A witness submitted upstream; use the PR for its current status. |
+| [Group testing](../group-testing/bound-92873.md) | Leading coefficient **0.92865 → 0.92873** in the documented lower-bound refinements, with explicit linear terms. | A finite lower bound in the specified nontrivial disjunct-matrix setting, not a general optimal test count. |
+| [Social Golfer](../social-golfer/note.md) | **9 → 10** rounds for 45 players; **11 → 12** for 66, versus the cited table. | Explicit schedules with no repeated pair; both exact optima remain unsettled in the dossier. |
+| [Symmetric configuration 75₉](../configuration-75-9/README.md) | Eight unresolved profiles in the cited work reduce to one; **38** candidate base designs remain. | Necessary conditions only. Existence is not settled. |
+| [Density Hales–Jewett](../density-hales-jewett/note.md) | Exact replay of the previously published **183** for the four-symbol, four-dimensional case. | Independent verification, **not** a new value or a general theorem. |
+
+## Graphs and discrete structures
+
+| Dossier | Comparison or exact statement | What it establishes |
+|---|---|---|
+| [Euclidean graph colouring](../euclidean-10-colouring/README.md) | Dimension 10: **45,619 → 21,609** colours. Dimension 11: **177,147 → 144,060**. | Certifies upper bounds using numerical seeds credited to Ivanov and Glushkova; no optimum claimed. |
+| [Cubic domination](../cubic-domination/theorem.md) | Family on **60k** vertices with induced-cycle vertex count **36k** and domination number **37k**. | Exact values for the constructed family and a linearly growing separation. |
+| [Dichromatic graphs](../dichromatic/digraph-note.md) | Explicit witness with **92 vertices and 314 arcs** and dichromatic number 3 in the specified class. | Checker verifies graph constraints and the colouring result. No minimum order is claimed. |
+| [Bilu–Linial signings](../bilu-linial/bilu-linial.md) | Explicit order bounds in all degrees **d ≥ 3**; cubic example about **16.7% smaller** than the cited explicit construction. | Quantitative improvement to a known refutation, not the original refutation. |
+| [Szeged–Wiener equality](../szeged-equality/equality.md) | Two equality families for **n ≥ 11** in the stated clique-size regime. | Partial classification for clique number at least n−3, not the unrestricted classification. |
+| [Hadwiger, degree-seven restriction](../hadwiger-degree-seven/degree7_restriction.md) | Structural restrictions on degree-seven neighbours in the hypothetical critical t=7 case. | Partial result supported by the linked proof and 126 finite minor checks; the case remains open. |
+
+## Algebra, analysis and number theory
+
+| Dossier | Comparison or exact statement | What it establishes |
+|---|---|---|
+| [Truncated multiplication](../polynomial-rank/truncated-rank.md) · [five inputs over GF(4)](../polynomial-rank/gf4-rank-note.md) | Field-sensitive lower bounds; exact one-step rank **15** in the specified GF(4) case. | Results about the stated rank model, not unrestricted multiplication circuits. |
+| [Hadamard order 2676](../hadamard-2676/README.md) | Rigidity and block-lift restrictions for specified constructions. | Does not prove or disprove existence at order 2676. |
+| [Arithmetic circuits on grids](../arithmetic-hard-core-grid/grid-hard-core.md) | VNP-completeness under polynomial projections for the stated weighted model and a lower-bound transfer using a cited premise. | Exact arithmetic circuit statements, not Boolean P versus NP. |
+| [Autocorrelation](../autocorrelation/note.md) | Upper bound **0.410767175 → 0.410767156858**, compared with the cited certificate. | A small rigorous tightening that builds on Sonny’s work; the constant is not determined. |
+| [Romanoff density](../romanoff-density/README.md) | Upper bound **0.489356157186869 → 0.489355130049283** using the cited histogram and method. | An upper bound on the limit superior, not a proof that a density limit exists. |
+| [Collatz cycle shapes](../collatz-cycle-shapes/NOTE.md) | Six shape exclusions at **169** local minima; one shape also excluded at **170**. | Extends specified cases of the cited computational method. It does not rule out all cycles with those counts. |
+| [Goldbach method barriers](../goldbach-method-barriers/manuscript.md) | Two limits on specified one-prime tests, identified as **TH-8002** and **TH-8004** in the cited roadmap. | Mathematical arguments about those tests, not a proof or refutation of Goldbach and not a Lean submission. |
+
+## Detailed dated tables
+
+- [20-instance comparison table](../RECORDS-20.md): routing, covering, group testing and quadratic assignment.
+- [14-result comparison table and archive checksums](../RESULTS-14-VERIFIED.md): covering designs and job-shop scheduling.
+- [30 Packomania scores and exact certificates](../packomania/README.md): unequal sphere and circle packing.
