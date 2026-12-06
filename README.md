@@ -1,2 +1,40 @@
-# mathematical-results-2026-12-06
-Reproducible mathematical bounds, witnesses, and proofs for independent checking.
+# Reproducible mathematical results — 6 December 2026
+
+This repository is a public evidence deposit for independently checkable
+mathematical proofs, bounds and constructions. It does not announce
+acceptance, publication in a journal, or priority over unpublished work.
+Research and verification were AI-assisted. Each directory provides the
+relevant source comparison and scope. No result here is a proof of
+P versus NP, the general Hales–Jewett theorem, or any of the other
+general conjectures mentioned inside partial results.
+
+* **Exact quaternary density Hales–Jewett, dimension four:** 183.
+  Explicit 73-point blocking set and reproducible, independently replayed
+  SAT exclusion of 72 blockers: [evidence](density-hales-jewett/).
+* **Quadratic assignment:** a rationally certified lower bound of
+  44,706,334 on QAPLIB tai256c, not an optimal assignment:
+  [evidence](quadratic-assignment/).
+* **Truncated multiplication:** field-sensitive tensor rank lower
+  bounds and an exact related five-input GF(4) rank:
+  [evidence](polynomial-rank/).
+* **Group testing:** two exact finite lower bounds, improving the
+  cited asymptotic comparison: [evidence](group-testing/).
+* **Social Golfer:** explicit schedules for 45 and 66 players, without
+  claiming optimality: [evidence](social-golfer/).
+* **Graphs:** quantitative results on cubic domination, dichromatic
+  witnesses, Bilu–Linial and Szeged–Wiener equality:
+  [cubic domination](cubic-domination/), [dichromatic graphs](dichromatic/),
+  [Bilu–Linial](bilu-linial/), [Szeged–Wiener](szeged-equality/).
+* **Geometry:** [Heilbronn upper bound](heilbronn/),
+  [isosceles-free lattice set](no-isosceles/),
+  [100 additional OEIS A348469 values](lattice-squares/).
+* **Codes:** [117-word covering code](covering-code/) and
+  [necessary conditions for 75_9](configuration-75-9/).
+* **Autocorrelation:** [a small certified bound tightening](autocorrelation/)
+  with complete credit to its predecessor and a pinned replay.
+* **Covering array:** separately [submitted to the specialist repository](https://github.com/chrispbsmolen/ca-tools/pull/177).
+
+The relevant established bounds and assumptions are cited locally.
+An upper or lower bound is not an optimum unless both directions have
+been proved. To report an error or stronger earlier result, cite the
+exact statement and its proof.
