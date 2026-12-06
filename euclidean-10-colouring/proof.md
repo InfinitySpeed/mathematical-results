@@ -57,3 +57,7 @@ There are 330 such \(k\), including 240 in \(B\times\{0\}\). The checker verifie
 
 The verifier uses Python integers and Fractions for every conclusion; NumPy and SciPy only propose witnesses. Floating mistakes cause rejection, not acceptance. Run `OPENBLAS_NUM_THREADS=1 python hn10_verify.py` with assertions enabled.
 
+
+### Independent integer-only certificate replay
+
+Alternatively run `python3 hn10_independent.py` next to `hn10_certificate.json`. This checker uses only the Python standard library: it enumerates the horizontal lattice through Eisenstein/tetracode identities, verifies the even unimodular E8 normalisation, checks every deep-hole representative and independently exhausts all short kernel vectors. Both implementations agree exactly; `hn10-independent.log` records the independent replay.
