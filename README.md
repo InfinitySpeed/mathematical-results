@@ -32,6 +32,8 @@ general conjectures mentioned inside partial results.
   [necessary conditions for 75_9](configuration-75-9/).
 * **Autocorrelation:** [a small certified bound tightening](autocorrelation/)
   with complete credit to its predecessor and a pinned replay.
+* **Collatz:** [six excluded shapes with 169 local minima](collatz-cycle-shapes/), building on rStation paper 247. Other shapes remain open.
+* **Euclidean graph colouring:** [a 28,812-colour certificate in dimension ten](euclidean-10-colouring/) for the numerical lattice of Ivanov and Glushkova.
 * **Covering array:** separately [submitted to the specialist repository](https://github.com/chrispbsmolen/ca-tools/pull/177).
 
 The relevant established bounds and assumptions are cited locally.

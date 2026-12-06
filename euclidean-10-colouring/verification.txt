@@ -1,0 +1,4 @@
+Deep-hole cosets: 135 maximum exact witness distance squared: 557210819813/500000000000
+Total nonzero same-color window: 330
+Checked all kernel vectors: 330 minimum certified separation squared: 75808977665745781561451833898770558321/10883543624196703704980042125000000000 6.965468259547783
+PASS: chi(R^10) <= 28812
