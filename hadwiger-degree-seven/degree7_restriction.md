@@ -89,7 +89,7 @@ using d+1≤5(d−7) for d≥9. Hence 2|E(G)|=7n+D≥36n/5. In fact equality is 
 
 ## Baseline and novelty check
 
-The December papers [KS26,E26] exclude K7-minus-an-edge, not K7. Earlier Dvořák–Norin–Rahman [DNR26, §7] studies degree-seven vertices of contraction-critical graphs with that stronger forbidden-minor hypothesis and obtains a density reduction. Kawarabayashi–Toft [KT05] controls degree-seven neighbourhoods when both K7 and K4,4 minors are excluded. Rolek–Song–Thomas [RST22] instead considers the different 8-contraction-critical case, including a bound on the number of degree-eight vertices. A search of these primary sources and for the exact degree-seven adjacent-pair statement found no previous statement of the classification above under the single K7-minor exclusion. We do not claim a literature-wide priority guarantee or resolution of Hadwiger t=7.
+The December papers [KS26,E26] exclude K7-minus-an-edge, not K7. Earlier Dvořák–Norin–Rahman [DNR26, §7] studies degree-seven vertices of contraction-critical graphs with that stronger forbidden-minor hypothesis and obtains a density reduction. Kawarabayashi–Toft [KT05] controls degree-seven neighbourhoods when both K7 and K4,4 minors are excluded. Rolek–Song–Thomas [RST22] instead considers the different 8-contraction-critical case, including a bound on the number of degree-eight vertices. Classical results of Mayer and Stiebitz–Toft already ensure higher-degree vertices in a non-complete contraction-critical graph and rule out an induced diamond on four minimum-degree vertices; see the references summarized in [Graph Coloring Problems, Problem 6.1][JT95]. We do not claim that non-regularity or the diamond exclusion is new. A search of these sources and for the exact degree-seven adjacent-pair statement found no previous statement of the classification above under the single K7-minor exclusion. We do not claim a literature-wide priority guarantee or resolution of Hadwiger t=7.
 
 [general]: https://github.com/openai/math/tree/main/preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026
 [formal]: https://laxarchive.org/lax-793645/index.html
@@ -101,4 +101,5 @@ The December papers [KS26,E26] exclude K7-minus-an-edge, not K7. Earlier Dvořá
 [RST22]: https://arxiv.org/html/2208.07335
 [FMW13]: https://www.combinatorics.org/v20i2p64
 [MS24]: https://arxiv.org/abs/2209.00594
+[JT95]: https://doi.org/10.1002/9781118032497.ch6
 [KT05]: https://doi.org/10.1007/s00493-005-0019-1

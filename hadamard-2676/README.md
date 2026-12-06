@@ -87,6 +87,19 @@ Indeed the total equal-color pair count must be even at nonzero shifts and odd a
 \]
 This follows by expanding the sign product as \(1-2(s_o+s_{o'})+4s_os_{o'}\); parity-feasible supports have even \(N_d\). It is exactly the affine linear condition for the total autocorrelation to vanish modulo 4. The second checker constructs examples by inverse trace Fourier transform and reports rank 37 for each of 2,000 deterministic samples (not a universal rank claim). Exact integer autocorrelation, beyond these congruences, remains a nonlinear constraint.
 
+
+## 6. An order-five fixed-point bound and exclusion of group-developed core designs
+
+**Theorem 5.** Every paired signed permutation automorphism of order 5 of a real Hadamard matrix of order 2676 has the same number \(f\) of fixed coordinate positions on each side, with \(f\equiv6\pmod{10}\) and \(f\ge16\). In particular a normalized \((2675,1337,668)\) Hadamard core design cannot admit a semiregular order-five automorphism, and it cannot be group-developed as a difference-set development.
+
+The norm-valuation step below is the standard cyclotomic self-conjugacy method (compare Turyn [7]); the application is to the determinant of an automorphism Fourier block rather than only to a scalar difference-set character sum.
+
+**Proof.** The odd-order sign-removal argument of Theorem 2 makes the action an ordinary paired permutation, and invertibility gives equal fixed counts and equal numbers \(c\) of moving cycles of size 5. On the nontrivial \(\zeta_5\) Fourier mode across these moving cycles, the induced matrix \(Q\) has entries in \(\mathbb Z[\zeta_5]\): the entries are sums of the signs in one cyclic block against powers of \(\zeta_5\). Both domain and codomain use cycle-character vectors with normalization \(1/\sqrt5\), and fixed coordinates have no contribution in this mode. Hence \(QQ^*=2676I_c\), so for \(\alpha=\det Q\) we have \(\alpha\bar\alpha=2676^c\). The prime 3 is inert in \(\mathbb Q(\zeta_5)\), since 3 has multiplicative order 4 modulo 5. Equivalently, \(\Phi_5\) is irreducible modulo 3 by the Frobenius orbit of a primitive fifth root. Complex conjugation preserves the unique unramified prime above 3. Its valuation now gives \(2v_3(\alpha)=c\), because \(v_3(2676)=1\). Thus \(c\) is even and \(f=2676-5c\equiv6\pmod{10}\).
+
+If \(f=6\), take two distinct fixed rows. Their dot product on the moving columns is divisible by 5 (each row is constant on each of those column cycles). Their dot product on the six fixed columns is consequently divisible by 5, even, and in \([-6,6]\), hence zero. The six fixed rows restricted to the six fixed columns would constitute \(H(6)\), impossible. Therefore \(f\ge16\).
+
+A permutation automorphism of a normalized Hadamard core design lifts to a paired permutation of the normalized Hadamard fixing the distinguished border row and column. Semiregularity of the core would give \(f=1\), excluded. A group-developed symmetric design of size 2675 admits a regular group of automorphisms of order 2675; since \(5\mid2675\), Cauchy's theorem would give such a semiregular automorphism. ∎
+
 ## References
 
 [1] R. Egan, I. S. Kotsireas, R. London and P. Ó Catháin, [Recent progress in the construction of Hadamard matrices](https://arxiv.org/abs/2610.27175), 2026.
@@ -100,4 +113,6 @@ This follows by expanding the sign product as \(1-2(s_o+s_{o'})+4s_os_{o'}\); pa
 [5] L. Alpöge, P. Voinov, S. Reynolds-Haertle and Claude, [Hadamard matrices of orders 668, 716, 892, …](https://hexagonmath.org/pdf/2611.00637v1), §5.1 and Table A1.
 
 [6] J. Cooper and J. Wallis, [A construction for Hadamard arrays](https://doi.org/10.1017/S0004972700044962).
+
+[7] R. J. Turyn, [Character sums and difference sets](https://msp.org/pjm/1965/15-1/pjm-v15-n1-p32-s.pdf), Pacific J. Math. 15 (1965), 319–346.
 
