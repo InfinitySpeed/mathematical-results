@@ -34,6 +34,7 @@ general conjectures mentioned inside partial results.
   with complete credit to its predecessor and a pinned replay.
 * **Collatz:** [six excluded shapes with 169 local minima](collatz-cycle-shapes/), building on rStation paper 247. Other shapes remain open.
 * **Euclidean graph colouring:** [a 28,812-colour certificate in dimension ten](euclidean-10-colouring/) for the numerical lattice of Ivanov and Glushkova.
+* **Hadwiger, exact t=7 case:** [restrictions on degree-seven vertices](hadwiger-degree-seven/), with 126 reproducible graph minor checks. The case itself remains open.
 * **Covering array:** separately [submitted to the specialist repository](https://github.com/chrispbsmolen/ca-tools/pull/177).
 
 The relevant established bounds and assumptions are cited locally.
