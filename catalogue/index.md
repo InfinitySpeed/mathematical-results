@@ -21,7 +21,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 | [CVRPLib XTW-n280](../cvrplib-xtw-n280/README.md) | Archived witness: **42,967 → 42,966**, both with 17 routes. | This is the score of the file in this repository, not a claim about the live [CVRPLib history](https://galgos.inf.puc-rio.br/cvrplib/en/bounds/774). |
 | [Poryos Lyon](../poryos2026-lyon/README.md) and [San Francisco](../poryos2026-san-francisco/README.md) | Lyon **256,769.316 → 256,760.567 m**; San Francisco **1,201,661.182 → 1,201,363.051 m**. | Feasible routes at the same fleet size. The benchmark uses straight-line distances, not driving distances. |
 | [Preemptive job shop, SWV08–10](../RESULTS-14-VERIFIED.md#preemptive-job-shop-scheduling) | SWV08 **1,751 → 1,716**; SWV09 **1,655 → 1,639**; SWV10 **1,743 → 1,714**. | Feasible schedules checked against the instance constraints; sent to the corresponding author, with no benchmark acceptance asserted. |
-| [Quadratic assignment, tai256c](../quadratic-assignment/THREE-BRANCH-PROOF.md) | Certified lower bound **44,706,334 → 44,738,918**. The cited feasible upper bound is **44,759,294**, leaving **20,376** between them. | Exact bound for a minimization problem; this does not find the optimum. |
+| [Quadratic assignment, tai256c](../quadratic-assignment/TAI256C-RESULTS.md) | Certified lower bound **44,738,918 → 44,749,290**. The cited feasible upper bound is **44,759,294**, leaving **10,004** between them. | Exact lower bound; no new feasible permutation or proof of optimality. |
 
 ## Designs, codes and testing
 
