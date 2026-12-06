@@ -36,6 +36,8 @@ general conjectures mentioned inside partial results.
 * **Euclidean graph colouring:** [a 28,812-colour certificate in dimension ten](euclidean-10-colouring/) for the numerical lattice of Ivanov and Glushkova.
 * **Hadwiger, exact t=7 case:** [restrictions on degree-seven vertices](hadwiger-degree-seven/), with 126 reproducible graph minor checks. The case itself remains open.
 * **Hadamard order 2676:** [rigidity and exclusions of specified constructions](hadamard-2676/), with exact rank checks. General existence remains open.
+* **Arithmetic circuits on grids:** [a fixed-grid hard-core projection and multilinearization lower bound](arithmetic-hard-core-grid/). This is not a Boolean P versus NP result.
+* **Goldbach methods:** [two exact limitations of one-prime Hecke tests](goldbach-method-barriers/), not a proof or refutation of Goldbach and not a Lean submission.
 * **Covering array:** separately [submitted to the specialist repository](https://github.com/chrispbsmolen/ca-tools/pull/177).
 
 The relevant established bounds and assumptions are cited locally.
