@@ -1,4 +1,6 @@
-# A strict small-instance upper bound for the density Hales–Jewett problem
+# A reproducible certificate for the known density Hales–Jewett value 183
+
+**Prior result and scope.** Kevin O’Bryant already reported c_(4,4)=183 in the [Journal of Integer Sequences, 18 (2015), Article 15.7.7, p. 7](https://www.maths.tcd.ie/EMIS/journals/JIS/VOL18/OBryant/obr3.pdf#page=7). This is an independent reproducible check of that known numerical value, not a new value or record. The following retains preliminary derivations as context for the checked certificate below.
 
 A subset of the four-dimensional grid [4]^4 with no combinatorial
 line contains at most 188 points. This study concerns **density**,
@@ -119,5 +121,4 @@ The checker reported VERIFIED in 154.252 seconds for a
 1,559-variable, 4,776-clause formula. The trace is approximately
 296 MiB, so the main dossier includes the generator and checksums
 rather than the full replay trace. Status 20 from CaDiCaL is UNSAT.
-No exact published value for this specific density case was located;
-ordinary Hales–Jewett coloring bounds are for a different question.
+The exact value agrees with O’Bryant’s 2015 report above. Ordinary Hales–Jewett coloring bounds concern a different question.

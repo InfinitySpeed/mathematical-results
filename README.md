@@ -8,7 +8,7 @@ relevant source comparison and scope. No result here is a proof of
 P versus NP, the general Hales–Jewett theorem, or any of the other
 general conjectures mentioned inside partial results.
 
-* **Exact quaternary density Hales–Jewett, dimension four:** 183.
+* **Independent replay of the known quaternary density Hales–Jewett value** 183, published by O’Bryant in 2015.
   Explicit 73-point blocking set and reproducible, independently replayed
   SAT exclusion of 72 blockers: [evidence](density-hales-jewett/).
 * **Quadratic assignment:** a rationally certified lower bound of
