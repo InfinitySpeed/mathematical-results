@@ -29,11 +29,11 @@ general conjectures mentioned inside partial results.
   [isosceles-free lattice set](no-isosceles/),
   [100 additional OEIS A348469 values](lattice-squares/).
 * **Codes:** [117-word covering code](covering-code/) and
-  [necessary conditions for 75_9](configuration-75-9/).
+  [reduction of 75_9 to 38 candidate quotient designs](configuration-75-9/).
 * **Autocorrelation:** [a small certified bound tightening](autocorrelation/)
   with complete credit to its predecessor and a pinned replay.
-* **Collatz:** [six excluded shapes with 169 local minima](collatz-cycle-shapes/), building on rStation paper 247. Other shapes remain open.
-* **Euclidean graph colouring:** [a 28,812-colour certificate in dimension ten](euclidean-10-colouring/) for the numerical lattice of Ivanov and Glushkova.
+* **Collatz:** [six excluded shapes with 169 local minima](collatz-cycle-shapes/), building on rStation paper 247. One shape is also excluded at 170 minima; other shapes remain open.
+* **Euclidean graph colouring:** [exact bounds in dimensions ten and eleven](euclidean-10-colouring/): 21,609 and 144,060 colours, respectively. The lattice seeds are due to Ivanov and Glushkova.
 * **Hadwiger, exact t=7 case:** [restrictions on degree-seven vertices](hadwiger-degree-seven/), with 126 reproducible graph minor checks. The case itself remains open.
 * **Hadamard order 2676:** [rigidity and exclusions of specified constructions](hadamard-2676/), with exact rank checks. General existence remains open.
 * **Arithmetic circuits on grids:** [a fixed-grid hard-core projection and multilinearization lower bound](arithmetic-hard-core-grid/). This is not a Boolean P versus NP result.

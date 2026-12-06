@@ -1,0 +1,4 @@
+Deep holes: all 2160 representatives covered; 135 distinct cosets.
+Max squared witness distance: 1101079398581/1000000000000
+Separations: all 360 kernel points checked; min squared lower bound 1633333566666675/233333366666668
+PASS: chi(R^10) <= 21609 given the covering proof.

@@ -1,12 +1,6 @@
-# Two remaining leave profiles for a hypothetical symmetric configuration 75_9
+# Only a cyclic 3-lift can realize the open symmetric configuration 75_9
 
-A symmetric configuration of 75 points and 75 lines, each of degree 9,
-would have one incidence matrix A with row and column sums 9 and all
-distinct row or column intersections at most one. Existence remains
-open. We show that its point and line leave cycles must have profile
-one of **3^25 or 5^15**, instead of the eight unresolved profiles
-in [Tripodo 2026, §4.2](https://hexagonmath.org/pdf/2611.01132v1).
-Each remaining case would have a semiregular automorphism of prime order 3 or 5, respectively. Neither remaining case is excluded here.
+**Research note, 6 December 2026.** A symmetric configuration of 75 points and 75 lines, each of degree 9, would have an incidence matrix with all row and column sums 9 and all distinct row or column intersections at most one. Existence remains open. This note refines the eight unresolved point/line leave profiles in [Tripodo 2026, §4.2](https://hexagonmath.org/pdf/2611.01132v1) to the single profile **3^25**. Any realization would be a cyclic 3-lift of one of the thirty-eight asymmetric symmetric \((25,9,3)\) designs. We do not exclude those 38 lifts.
 
 ## Necessary conditions and reproducible census
 
@@ -138,7 +132,7 @@ columns has a common row (support at least six of eight in the transpose),
 so all these signs agree. Transposing gives the analogous short-column
 sign. Reverse the short coordinates if necessary, then shift the attached
 long coordinates independently so that all mixed maps are identity
-modulo 3. In the two surviving pure profiles simultaneous rotation
+modulo 3. In the two pure profiles still being considered, simultaneous rotation
 in all row and column cycles is an order-3 or order-5 automorphism.
 
 It remains to exclude the mixed profile, with eight long row/column
@@ -186,10 +180,55 @@ the first moments. Unit pivots over Z/9 produce in every case an
 equation with all coefficients divisible by 3 but right-hand side
 not divisible by 3. This excludes 3+9^8.
 
-## Reproduction and limits
+## Excluding the pure profile 5^15
 
-Run 'python3 profiles.py', 'python3 hasse.py' and
-'python3 check_5_35_35.py', and 'python3 mixed_profile.py' without disabling assertions.
-The census is of necessary conditions, not of realizable
-incidence matrices. It excludes six of the eight unresolved profiles from the prior list. The conclusion
-leaves the existence question open.
+In the circulant orientation established above, the block margin matrix \(W\) has exactly one double and seven singleton blocks per row and per column: the diagonal moments are \(\sum w=9\), \(\sum w^2=11\). Permute the double blocks to the diagonal and write \(W=2I+B\), with \(B\) binary with zeros on the diagonal. The off-diagonal moment is 5, so \(WW^\top=W^\top W=6I+5J\). For the binary rows we consequently have
+\[
+d(B_i,B_j)=4+4(B_{ij}+B_{ji}),\quad i\ne j.
+\]
+Append a leading 1 to every row of \(B\). The resulting length-16 weight-eight rows have mutual orthogonality over \(\mathbb F_2\), and their distances are divisible by 4, so their span is doubly even and self-orthogonal. It has dimension 8: \(|\det W|=9\cdot6^7\), hence reduction of \(W\) (and thus \(B\)) modulo 2 has rank at least \(15-7=8\) by Smith normal form. It follows that the length-16 code is self-dual. The [classification of Type II codes at length 16](https://doi.org/10.1016/j.ffa.2013.09.002) gives \(d_{16}^{+}\) and \(E_8\oplus E_8\).
+
+### The d16+ margins
+
+Use eight fixed coordinate pairs \((a_i,b_i)\), with \(a_0\) the appended coordinate. A weight-eight row is either type I (four whole pairs) or type II (one coordinate in each pair with the code's parity condition). The row indexed by \(b_0\) must be type II because the diagonal is zero. Name its seven other selected coordinates \(a_j\) for \(j=1,\ldots,7\). The column \(b_0\) counts exactly the type I rows, since a type I row contains the whole pair containing \(a_0\), whereas a type II row cannot contain \(b_0\). Thus there are seven type I rows. A type I and type II row have distance 8, so the distance condition forces a type I index to be omitted by row \(b_0\), which has zero in column \(b_0\), whereas the type I row has a one in that column. The type I indices are therefore the seven \(b_j\), \(j\ge1\).
+
+Write \(M_{jk}=1\) if type I row \(b_j\) contains the pair \((a_k,b_k)\), \(k\ge1\). This matrix has zero diagonal and row sums 3. The cross-type distance condition forces \(B_{a_j,b_k}=1-M_{kj}\) and therefore \(B_{a_j,a_k}=M_{kj}\). The column sums of \(B\) at \(b_k\) give column sums 3 for \(M\). The type I/Type I distance conditions imply
+\[
+(MM^\top)_{jk}=2-(M_{jk}+M_{kj}) \quad(j\ne k).
+\]
+Thus \(I+M\) has weight 4 and constant off-diagonal row intersections 2; its complement is a symmetric \((7,3,1)\) design, the unique Fano plane. Once the point coordinates are fixed, the only choices are assignments of its seven lines to the seven indices so that the assigned line avoids its point (since \(\operatorname{diag}(M)=0\)). The checker enumerates all permutations, yielding 144 matrices. It checks all required distances and margins explicitly.
+
+### The E8+E8 margins
+
+Write the two coordinate components as copies of \(\operatorname{AG}(3,2)\); the appended coordinate is the zero in the first copy. The weight-four words in \(E_8\) are the affine planes. A weight-eight row containing this coordinate comprises either the whole first copy or two affine planes, one from each copy. Column counts on the seven nonzero coordinates of the first copy force exactly one whole-first-copy row: the total is \(7\cdot7=49\), whereas fifteen partial rows would give \(15\cdot3=45\) and replacing one adds four. Its index belongs to the second copy; call that index zero. Comparison with this row (distance 8) forces a row indexed by the first copy to omit that second zero, and every other row indexed by the second copy to include it.
+
+On the first seven coordinates, every partial row therefore contains a Fano line; it avoids its index if that index is there. On the second copy, a row of the first copy contains a complement of a Fano line among its seven nonzero coordinates; a partial row of the second copy contains its zero and a Fano line avoiding its index. These are precisely the finite options used in the checker. The stabilizer of a nonzero coordinate in \(\mathrm{GL}_3(2)\) acts transitively on lines avoiding that coordinate; independently, the general linear group is transitive on all Fano lines. We may therefore choose the first option of the first row in both copies without loss. Forward-checking all pairs for the exact distance relation and all columns for their required sums gives 384 matrices. The min/max column-sum pruning is necessary, not a heuristic.
+
+### Phase contradiction
+
+In a length-5 block row, only the double block contributes any nonzero within-cycle differences; the necessary difference pattern is exactly \(\{\pm2\}\), because displacements \(\pm1\) are the leave. Thus every diagonal block has support a translate of \(\{-1,1\}\). For each nonempty block let \(t_{ij}\in\mathbb F_5\) be its center (for a singleton it is the position). Between any two block rows, the translate differences must partition \(\mathbb Z_5\), once each. Their first moments imply
+\[
+\sum_k W_{ik}W_{jk}(t_{ik}-t_{jk})=0\quad\bmod 5 ,
+\]
+since all centered base shapes sum to zero. Transposition gives the corresponding constraints for every column pair.
+
+Translations of individual cyclic row and column coordinates first put the 15 diagonal centers at zero. The remaining gauge shifts act as \(t_{ij}\mapsto t_{ij}+s_i-s_j\) up to choice of shift sign. The support graph on these paired diagonal labels is connected because the block rows share columns. Choose a spanning tree and set its 14 centers to zero. The checker uses the 105 remaining symbol positions (all singleton centers before tree equations) and includes those 14 tree equations. It calculates exact rank 105 for all 144 and all 384 normalized margins. Hence every center is zero in this gauge. Any between-block-row intersection then uses only displacements \(0,\pm1\), because the double block appears only on the diagonal and the two rows are distinct. Displacements \(\pm2\) must also occur, a contradiction. This excludes \(5^{15}\).
+
+## The remaining profile 3^25: exclude all published non-asymmetric quotients
+
+For \(3^{25}\) every nonempty block has weight one (the within-cycle moment is zero), and the quotient support is a symmetric \((25,9,3)\) design: each quotient row and column has weight 9 and any two distinct rows or columns share exactly three positions. A realizing incidence matrix is therefore a cyclic 3-lift, whose unknown singleton positions \(t_{ij}\) are phases in \(\mathbb F_3\) on the quotient support. For each distinct row pair the three corresponding phase differences must be all three residues, so their sum is zero in \(\mathbb F_3\). Transpose for the analogous column-pair equations. Translation of row and column phase coordinates allows all 49 edges of a spanning tree of the connected 50-vertex support graph to be gauged to zero.
+
+[Denniston's classification](https://www.sciencedirect.com/science/article/pii/S0304020808732584) gives 78 quotient designs. [Spence's public incidence data](https://www.maths.gla.ac.uk/~es/symmdes/25-9-3) lists all 40 having nontrivial automorphism group and explicitly identifies the remaining 38 as asymmetric. The checker verifies each published incidence matrix and obtains rank 225 for each after gauge, leaving only the all-zero solution. The all-zero solution does not produce distinct differences, so none of these forty quotients can lift. No data or claim is made for the 38 asymmetric quotients, and existence of \(75_9\) remains open.
+
+## Reproduction
+
+The first four certificates are plain Python 3; run without disabling assertions:
+- `python3 profiles.py`
+- `python3 hasse.py`
+- `python3 check_5_35_35.py`
+- `python3 mixed_profile.py`
+
+The new two rank checkers use NumPy solely for bounded exact integer arithmetic:
+- `python3 check_5_15.py` prints ranks 105 for 144 and 384 candidates.
+- Save the [public incidence data](https://www.maths.gla.ac.uk/~es/symmdes/25-9-3) locally, then run `python3 check_spence_25.py downloaded-file`. It reports rank 225 for all 40 published matrices. The downloaded data is not redistributed here.
+

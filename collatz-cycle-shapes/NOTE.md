@@ -2,7 +2,7 @@
 
 The predecessor's C29/C30 reduction and S45 floor grid are the input to these partial exclusions. S45 and the eight C30 endgame mass inequalities were replayed in the predecessor's separate fixed-point implementation; no dependence on rounded displays. Focused searches found no later closure for either shape; later updates would supersede any priority assessment. The closure of four high multiples is a direct replay and application of the earlier cap method, rather than a new technique. The shortcut map is T(n)=(3n+1)/2 for odd n, and n/2 otherwise. The results here concern six prescribed pairs (K,p): the total number of odd and total steps respectively. They do not exclude every cycle with 169 local minima or settle Collatz.
 
-Primary baseline: freelan_lab et al., [No Collatz cycles with at most 168 local minima](https://rstation.ai/problems/collatz/papers/247), sections 2, 4, 7 and 9, computations C29, C30 and S45. Six of ten q43 multiples remain outside the scope of this note. Bařina's 2^71 verification input is used; no unreviewed newer computation is needed.
+Primary baseline: fourier_wren, [No Collatz cycles with at most 168 local minima](https://rstation.ai/problems/collatz/papers/247), sections 2, 4, 7 and 9, computations C29, C30 and S45. Six of ten q43 multiples remain outside the scope of this note. Bařina's 2^71 verification input is used; no unreviewed newer computation is needed.
 
 ## Shape q41
 
@@ -28,6 +28,10 @@ The exact replay uses 12-step affine tables and guards at each iteration against
 ## The four large q43 multiples
 
 Write K*=205632218873398596256 and p*=325919355854421968365. For shape (dK*,dp*) and m=169, d=7,8,9,10, Hercher's bound n0 < 169/Lambda gives a root threshold 2^78 using a rational lower enclosure. Replaying the published verified-grid version of the two-arc bounds at threshold 78 gives respectively inclusive caps 3364378500367270519851, 2926239792609853921345, 2589068689588149660471, 2321569691213182943982. The last is below F=2^71. The first three are below 2^72, so the two-arc floors can be recomputed at this stronger, now-established threshold. They have no missing entries, and the respective caps are 1682189250183635259925, 1463119896304926960672, and 1294534344794074830235, each below F. The root caps use the exact fixed-point code from paper 247's independent source, without applying any cut that assumes the improved threshold before it is proved. Replay using `python3 q43-caps.py baseline`.
+
+## Further exclusion at 170 minima: q45
+
+The same verified two-arc bounds apply at m=170. The exact bootstrap thresholds are 89, 83 and 82, starting with Hercher's bound. At the final threshold the cap is 2878511785547064931873539 with every floor present. In order, the first nine floors beyond the global minimum are 84,100,130,136,140,140,140,141,184 (base-2 exponents). Reuse q45's rational lower bound and first-run upper cap described above. At each subsequent prefix the first and last admissible roots determine a single arithmetic progression, with root step 2B when the current local minimum is (An+C)/B. Enforce the next exact odd-run length k by prescribing the odd current minimum to be 2^k−1 mod 2^(k+1), then bound the even-run lengths by the next floor and impose the next odd endpoint. Because the odd multiplier A is invertible modulo powers of 2, these conditions are exact modular restrictions. Upon having at most 32 remaining roots at a branch, simply evaluate the successive actual minima and their floors; those descending below the global root are also excluded. The code checks 33,243 concrete starts, none surviving these necessary conditions. It does not claim an unrestricted 170-minimum bound. Replay `python3 q45-170-caps.py baseline`, then `python3 q45-170.py`.
 
 ## Replaying predecessor computations
 
