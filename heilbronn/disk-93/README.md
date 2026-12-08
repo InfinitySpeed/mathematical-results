@@ -25,3 +25,11 @@ python verify_cert.py cert_disk_93.json baseline/*.json
 ```
 
 The candidate was found by starting from a public 97-point configuration, deleting four points, and refining the remaining points with sequential linear programming. The exact certificate, not the numerical search, establishes the bound. This is a feasible lower bound for one size and one domain, not an optimality claim.
+
+## Stronger witness from the 94-point construction
+
+Deleting point 37 (zero-based) from the [94-point construction](../disk-94/README.md) yields a [93-point subset certificate](subset-of-94.json) with normalized minimum area **at least 0.00067873058**. This supersedes the first 93-point witness above. The exact minimum at radius one is 426459002826962373929322317957 / 200000000000000000000000000000000, attained at (41, 53, 69) in the subset's indexing.
+
+```sh
+python verify_cert.py subset-of-94.json
+```

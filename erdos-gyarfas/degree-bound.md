@@ -1,56 +1,78 @@
 # A maximum-degree bound for graphs without 4- or 8-cycles
 
-**Theorem.** Let G be a finite simple graph on n vertices with minimum degree at least 3. If G has neither a simple 4-cycle nor a simple 8-cycle, then
+**Theorem.** A finite simple graph on n vertices with minimum degree at least 3 and without simple cycles of lengths 4 or 8 satisfies
 
-    Δ(G) ≤ floor(4(n−1)/9).
+    5d + c/2 ≤ 2(n−1)
 
-In particular this is a necessary condition on every Erdős–Gyárfás counterexample, not just a minimal counterexample. It does not settle the conjecture. The elementary baseline Δ≤floor((n−1)/2) is recorded at https://github.com/mcolsen/erdos-gyarfas . Preliminary searches found no prior statement of the improved numerical bound; specialist literature review remains advisable. Ducoffe and Dumitru's https://arxiv.org/abs/2609.28594 bounds the number of degree-three vertices and the edges of a minimal counterexample, not the maximum degree above.
+for every vertex of degree d, where c counts the vertices at distance at least three from that vertex, including unreachable vertices. In particular, Δ(G) ≤ floor(2(n−1)/5).
 
-**Proof.** Fix any vertex v of degree d. Write A=N(v), B for the vertices at distance exactly two from v, C=V(G) minus {v}∪A∪B. Let H=G[B∪C]. Since a 4-cycle is absent, G[A] is a matching plus isolated vertices: a path p-q-r in A would give v-p-q-r-v. Every x∈B has exactly one neighbor in A, its parent p(x), since two neighbors would give a 4-cycle via v. Every a∈A has at least one child in B, since it is adjacent to v and at most one other vertex of A and has degree at least 3.
+In particular, at order 41 this excludes maximum degrees 17 through 20, which the elementary bound Δ≤floor((n−1)/2) permits. The theorem is a structural restriction, not a proof of the Erdős–Gyárfás conjecture or an increase of the verified order.
 
-Let s1=|B|−d≥0 and c=|C|. A good vertex is a vertex of B whose parent has exactly one child; write Q for the set of good vertices, D=(B minus Q)∪C. Any parent of a good x has a partner r(x) in the matching G[A]; otherwise its degree would only be 2. Call distinct good vertices x,y mates when p(x) and p(y) are partners. Each good vertex has at most one mate, since its partner has at most one good child. At most s1 vertices of A have two or more children, so |Q|≥d−s1 and |D|≤2s1+c.
+## Proof
 
-Here are three short cycle rules:
-1. In H, a simple two-edge path from good x to good y forces x,y to be mates. If not, the path x-p(x)-r(x)-v-r(y)-p(y)-y is six edges, with all four A vertices distinct (the parent pairs are disjoint), and its interior is disjoint from H. The two paths give a simple 8-cycle.
-2. Likewise a simple three-edge path in H from good x to good y forces mates; otherwise close it using the five-edge path x-p(x)-r(x)-v-p(y)-y.
-3. Two mates are not adjacent: an H edge x-y would give the simple 4-cycle x-y-p(y)-p(x)-x.
+Fix a vertex v of degree d. Write A=N(v), let B be the vertices at distance two, put C=V(G) minus ({v}∪A∪B), and write H=G[B∪C]. The graph G[A] is a matching plus isolated vertices: a two-edge path within A would close through v to give a 4-cycle. Every vertex x in B has exactly one neighbor p(x) in A, its parent, because two would give a 4-cycle via v. Every vertex of A has at least one child in B, since its neighbors outside B consist only of v and possibly its matching partner.
 
-By rule 1, any H vertex has at most two neighbors in Q (any two have to be mates). The graph G[Q] contains no triangle by rules 1 and 3 and contains no simple three-edge path: the first endpoint would be forced to have two mates, one at distance two and one at distance three along that path. Consequently its components are isolated vertices, isolated edges, or paths on three vertices.
+A vertex of B is **good** if its parent has only one child. Write Q for the set of good vertices, D=(B minus Q)∪C, s=|B|−d, and c=|C|. At most s parents have two or more children, so
 
-Let X be the good vertices in the nontrivial components, Y=Q minus X, and S the vertices of D with a neighbor in X. Each w∈S has exactly one good neighbor. In fact if w sees x∈X and some other good y, rule 1 makes x and y mates. Select a good neighbor z of x, which is not y by rule 3. Rule 2 on z-x-w-y forces z to be another mate of y, a contradiction.
+    |Q|≥d−s,      |D|≤2s+c.                     (1)
 
-Each leaf of a nontrivial component of G[Q] has at least one neighbor in D: it has at least two neighbors in H (its sole neighbor in A was its parent and it is not adjacent to v), and only one neighbor in Q. The contacts for the two leaves of each component and for different components must be distinct, since a vertex of S sees exactly one good vertex. Every component has two leaves and at most three vertices, giving |X|≤3|S|/2.
+The parent p(x) of a good x has a partner r(x) in G[A]; otherwise p(x) would have degree only two. Say good vertices x,y are mates if p(y)=r(x). This is a partial matching on Q.
 
-Each isolated good vertex in Y has at least two neighbors in D, none in S by the preceding rule. Each vertex of D minus S sees at most two good vertices, so counting incidences gives |Y|≤|D minus S|. Summing, |Q|≤3|D|/2. With the earlier bounds this gives
+### Short-path rules
 
-    d ≤ s1+|Q| ≤ 4s1+(3/2)c ≤ 4(s1+c).
-    s1+c = n−1−2d.
+All paths below are simple, not necessarily induced. Their internal paths through A and v are disjoint from H.
 
-Thus 9d≤4(n−1) for every v. ∎
+1. If x,y∈B have distinct, matched parents that are not partnered to one another, they cannot be endpoints of a two-edge H path. The path from x to y through p(x), its partner, v, the partner of p(y), and p(y) is six edges; the four A vertices are distinct, so the two paths form an 8-cycle. In particular a two-edge H path with good endpoints forces them to be mates.
+2. A three-edge H path from a good x to y∈B forces p(y)=r(x). Since x is its parent's only child, p(y)≠p(x); if p(y)≠r(x), close via x–p(x)–r(x)–v–p(y)–y to obtain an 8-cycle.
+3. No four-edge H path starts at a good vertex x and ends in B: its endpoints' parents are distinct (p(x) has only one child), so closing through their parents and v gives an 8-cycle.
+4. Good mates cannot be adjacent in H: the edge between them and the matching edge between their parents give a 4-cycle.
 
-**Conditional search interpretation.** At n=41 the elementary cap is 20 and the new cap is 17. This rules out degrees 18–20 in any 41-vertex counterexample, but does not rule out an entire order or imply a new best lower bound on the order.
+### Good components and their contacts
 
-**Stronger conditional inequality.** The proof actually yields 9d+(5/2)c≤4(n−1), where c counts vertices at distance ≥3 from v (including vertices in other components). This stronger form can be encoded when BFS layers are explicit.
+By rule 1, every vertex of H has at most two good neighbors, as any two must be mates. By rules 1 and 4, G[Q] is triangle-free. It has no three-edge path on good vertices, since by rules 1 and 2 its first endpoint would have two mates. Hence its components are isolated vertices, edges, or paths on three vertices.
 
-## Stronger bound: `12d+c≤5(n−1)`
+Let Y be the isolated good vertices, X=Q minus Y, S the set of vertices in D with a neighbor in X, E the number of vertices in two-vertex components of G[Q], and R the number of three-vertex components of G[Q]. Each vertex u∈S has exactly one good neighbor: if it sees x∈X and some other good y, then x,y are mates by rule 1. Take a good neighbor z of x, distinct from y by rule 4. Rule 2 on z–x–u–y makes z also a mate of y, a contradiction.
 
-Here c=|C| is the number of vertices at distance at least three, with the same definitions as above. In particular `Δ(G)≤floor(5(n−1)/12)`. At order 41 this is Δ≤16 instead of the elementary Δ≤20. The weaker bound above is retained as a checkpoint.
+Each vertex of B has degree at least two in H, having just one neighbor in A and none at v. Therefore each leaf of a nontrivial component of G[Q] has a neighbor in D, called a contact. Distinct leaves have distinct contacts because each contact belongs to S and sees only one good vertex; choose one per leaf. A three-vertex component y–a–x has mates y,x as leaves. Any contact u of x must lie in C, because otherwise the path y–a–x–u would force p(u)=r(y)=p(x), whose unique child is x. The analogous statement holds for y. Thus
 
-The same three-edge rule extends to a path in H from a good vertex y to a vertex z∈B not necessarily good: it forces p(z)=r(y). Indeed p(z)≠p(y) because p(y) has only one child. If p(z)≠r(y), the five-edge path via p(y),r(y),v,p(z) closes the 8-cycle. In addition, any four-edge simple H path from a good y to another vertex z∈B is impossible (their distinct parents give a four-edge closing path via v).
+    |S|≥E+2R=|X|−R,
 
-Let R be the number of three-vertex path components of G[Q], and E the number of vertices in its two-vertex components. A leaf x of a three-vertex path y-t-x cannot have a contact w∈D∩B, because y-t-x-w is a three-edge path and forces p(w)=r(y)=p(x), whose unique child is x. Both leaves must therefore have contacts in C. Choose one contact per leaf; for all X leaves these are distinct because every contact sees exactly one good vertex. Thus |S|≥E+2R=|X|−R. Also there are 2R distinct chosen contacts in C, so 2R≤c.
+and the contacts of those three-vertex components occupy 2R distinct vertices of C.
 
-Among the E vertices y in edge components, at most s1 have a partner r(y) which is a parent with more than one child, because the partner map is injective and there are at most s1 such parents. For each remaining y∈X_edge, r(y) has a unique child (a good mate of y), since every A vertex has at least one child. Let x be the other vertex of y's edge, and take a D contact u of x. If u∈C, choose u as a witness. If u∈B, choose an H-neighbor z≠x of u, possible since every B vertex has at least two neighbors in H. This z cannot be good because u sees exactly one good vertex. If z∈B, then y-x-u-z would force p(z)=r(y), whose only child is good, an impossibility. Thus take z∈C as the witness.
+Let Z be the vertices of D minus S with two neighbors in Y. For w∈Z, its two neighbors y1,y2 are mates. Each yi has another neighbor z in D minus S, since yi has degree at least two in H. This z must be in C: otherwise the three-edge path from the other mate through w, yi, z would force p(z)=p(yi), whose unique child is yi. No y belongs to two of the pairs associated with Z: its mate would be the same, yielding a 4-cycle on the two contacts and the two mates. Thus these pairs give 2|Z| distinct incidences from Y to C. In particular, if at most M vertices of C have any Y-neighbor, then |Z|≤M (each supports at most two such incidences). Counting the at least two incidences per vertex of Y gives
 
-All these witnesses are distinct, and disjoint from the chosen C contacts of the three-vertex path components. Direct-contact witnesses (the first kind) are distinguished because each is in S and sees its unique leaf x. If two indirect witnesses shared z∈C via u,u'∈B, x-u-z-u'-x' would be a four-edge H path between distinct good vertices (u,u' are distinct contacts), impossible. If an indirect witness z is also a direct-contact witness or a chosen three-vertex component contact for some distinct leaf x', then x-u-z-x' is a three-edge H path, so x,x' are mates. If x' is in the same component as x, it is the other vertex of x's edge, contradicting nonadjacency of mates. Otherwise take a good neighbor y' of x' in its own component, and x-u-z-x'-y' is a forbidden four-edge H path. This proves E≤s1+c−2R.
+    2|Y|≤|D|−|S|+M.                            (2)
 
-Finally let Z be the vertices of D minus S with two neighbors in Y. For w∈Z, its neighbors y1,y2 are mates. For each yi choose another H-neighbor z, which must be in D minus S because yi∈Y. In fact z∈C: otherwise the three-edge H path from the other mate through w, yi, z would force p(z)=p(yi), whose unique child is yi. No y belongs to two of these pairs (its mate would be the same and the two contacts and two mates would form a 4-cycle). Thus the witnesses give 2|Z| distinct incidences from Y to C. Each C vertex sees at most two good vertices, so |Z|≤c. The degree bound on D minus S together with the lower degree bound on Y now yields 2|Y|≤|D|−|S|+c.
+### Capacity of C for two-vertex components
 
-Combining,
-    2|Q| = 2|X|+2|Y|
-          ≤ |D|+c+|X|+R
-          = |D|+c+E+4R
-          ≤ (2s1+c)+c+(s1+c−2R)+4R
-          ≤ 3s1+4c.
+For each good x in a two-vertex component x–y, choose one witness t∈C via a short path, as follows. If x has a neighbor in C, choose it (type 1). Otherwise choose a contact u∈B minus Q for x. If u has a neighbor in C, choose it (type 2, with path x–u–t). Otherwise u has in H a neighbor z≠x, which is not good because u∈S and sees just x in Q. Rule 2 on y–x–u–z gives p(z)=r(y).
 
-Consequently `2d≤2s1+2|Q|≤5s1+4c=5(n−1−2d)−c`. Rearranging gives the asserted `12d+c≤5(n−1)`. No minimality assumption is used. ∎
+The edge x–z is impossible: rule 2 on y–x–z–u would give p(u)=r(y)=p(z), and the vertices p(u),u,x,z would form a 4-cycle. Now z must have a neighbor in C. If not, it would have an H-neighbor w≠u in B. We just excluded w=x, and w=y would force adjacent good x,y to be mates by rule 2 on x–u–z–y. Any other w∈B yields the forbidden path y–x–u–z–w by rule 3. Thus choose t∈C adjacent to z (type 3, with path x–u–z–t).
+
+The witnesses have the following capacity properties.
+
+* There is at most one short witness (type 1 or 2) at each t. Two type 1 witnesses contradict the unique good neighbor of the contact. Two type 2 witnesses from x,x' via their distinct contacts u,u' give the path x–u–t–u'–x', forbidden by rule 3. If types 1 and 2 coincide at t, with good endpoints x' and x, then x–u–t–x' forces x,x' to be mates. If in the same component, they are adjacent, impossible by rule 4; otherwise extend to a good neighbor of x' in its own component, violating rule 3. These same arguments forbid coincidence of a short witness and one of the chosen contacts of a three-vertex component.
+
+* In a type 3 witness, the predecessor z of t is in B minus Q, with parent r(y), where y is the unique good neighbor of x in its component. This predecessor is not in S: it cannot see x as shown above; another X neighbor x' would make x–u–z–x' a path forcing x,x' to be mates. They cannot be in the same component (the two vertices there are adjacent), and otherwise extending to a good neighbor of x' gives the forbidden four-edge path.
+
+* Two type 3 witnesses at the same t must have the same predecessor. If distinct predecessors had the same parent they would form a 4-cycle via t and that parent. If their parents were distinct, both are matched and rule 1 on z–t–z' would make the parents partners. But then p(z')=p(y), whose sole child is the good y, whereas z'∈B minus Q. Thus the predecessor, and hence y (uniquely determined by r(y)=p(z)), is fixed at t. Its unique neighbor x in the two-vertex component is then also fixed. There is at most one type 3 witness at any t.
+
+* No type 3 witness can coincide with a chosen C contact of a three-vertex component. If x' is that contact's good leaf, the path x'–t–z would force p(x') and p(z) to be partners by rule 1 (the parents are different as x' has a parent with a unique child and z is not good). This would give p(x')=p(y), and hence x'=y, impossible since they belong to different components.
+
+Let L be the number of distinct witnesses for the E good vertices in two-vertex components. These properties give E≤2L and L+2R≤c. Furthermore none of the L+2R reserved C vertices has any neighbor in Y. For type 1 and chosen direct contacts this is the unique good neighbor property of S. For types 2 and 3, extending by an edge to a Y vertex would give, respectively, a forbidden four-edge path from x's good neighbor y (prepend y–x) or a forbidden four-edge path from x into B. In both extensions all vertices of the path are distinct since the last vertex is in Y and the internal B vertices are in D. Thus in (2) we may use M=c−L−2R.
+
+### Finish
+
+By (1)–(2) and |S|≥|X|−R,
+
+    2|Q|≤|D|+c−L−2R+|X|+R
+         =|D|+c+E+2R−L
+         ≤|D|+c+L+2R
+         ≤|D|+2c
+         ≤2s+3c.
+
+Hence d≤s+|Q|≤2s+3c/2. Since s+c=n−1−2d, rearrangement gives 5d+c/2≤2(n−1) for every vertex v, as claimed. ∎
+
+## Context
+
+The elementary C4-free neighborhood bound Δ≤floor((n−1)/2) is recorded in the [Olsen research repository](https://github.com/mcolsen/erdos-gyarfas). [Carr](https://arxiv.org/abs/2508.19302) proves the existence of a 4- or 8-cycle under the different hypothesis that the global diameter is two. [Ducoffe and Dumitru](https://arxiv.org/abs/2609.28594) give edge and cubic-vertex bounds on minimal Erdős–Gyárfás counterexamples. [Garcia](https://arxiv.org/abs/2609.04686) report exhaustive results for the smallest order without 4- and 8-cycles. A preliminary search found no earlier statement of this maximum-degree bound; this is not a claim of independent peer review or exhaustive priority verification.

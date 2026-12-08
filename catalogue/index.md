@@ -1,6 +1,6 @@
 # Result catalogue
 
-[Repository home](../README.md) · [Verification guide](verification.md)
+[Repository home](../README.md) · [Verification guide](verification.md) · [Public comparisons](public-comparisons.md)
 
 The comparisons below are to the references identified in the linked dossiers. Results at different sizes are different **instances**, not different problems. An older version of the same result is not counted again. Reports of submissions are not claims of external acceptance.
 
@@ -9,7 +9,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
 | [Planar unit distances at 27–30 points](../unit-distance/finite-27-to-30.md) | Upper bounds **85/91/97/103 → 84/89/95/101**. | Finite deductions using the cited computer-assisted upper bound at 24 points. Not an asymptotic result. |
-| [Heilbronn, 93 points in a disk](../heilbronn/disk-93/README.md) | Minimum triangle area **0.0006721550792 → ≥0.00067749125**, in a disk of area 1. | Explicit lower bound checked on all 129,766 triples, not an optimum. |
+| [Heilbronn, 93 points](../heilbronn/disk-93/README.md) and [94 points](../heilbronn/disk-94/README.md) in a disk | Both give minimum triangle area **≥0.00067873058**, against public values **0.0006721550792** and **0.0006759423998** at the two sizes. | Explicit feasible lower bounds in a disk of area 1, not optima. |
 | [Packomania](../packomania/README.md) · [all 30 scores](../packomania/scores.csv) | 28 sphere instances and 2 circle instances. Relative occupancy: 98 spheres **+0.5075%** in volume; 114 circles **+0.1248%** and 103 circles **+0.0778%** in area. | Feasible coordinates checked with exact integers. Archive sent to Packomania; acceptance not established here. |
 | [Heilbronn, 36 points](../heilbronn/heilbronn36.md) | Upper bound **0.02 → 0.013737**, compared with the cited Leaps in Bounds entry. | Bounds the smallest triangle area that can be guaranteed by a 36-point arrangement in a square. Not an optimum or a result about the 3D version. |
 | [No isosceles triples in a grid](../no-isosceles/note.md) | **36 → 38** points on a 22-by-22 grid, versus the cited table. | Explicit lower bound checked on all 8,436 triples, including the dossier’s collinearity condition. |
@@ -43,7 +43,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
-| [Erdős–Gyárfás: maximum degree](../erdos-gyarfas/degree-bound.md) | Leading degree cap **1/2 → 5/12** of the other vertices for graphs of minimum degree at least 3 without 4- or 8-cycles. | Analytic necessary condition on a counterexample; does not settle the conjecture. |
+| [Erdős–Gyárfás: degree and edge limits](../erdos-gyarfas/degree-bound.md) · [edge bound and code](../erdos-gyarfas/density/README.md) | Degree cap **1/2 → 2/5** of the other vertices; smallest counterexample edge cap **2n−2 → 2n−10**. | Analytic degree proof and two exhaustive edge-bound implementations; neither settles the conjecture. |
 | [Euclidean graph colouring](../euclidean-10-colouring/README.md) | Dimension 10: **45,619 → 21,609** colours. Dimension 11: **177,147 → 144,060**. | Certifies upper bounds using numerical seeds credited to Ivanov and Glushkova; no optimum claimed. |
 | [Cubic domination](../cubic-domination/theorem.md) | Family on **60k** vertices with induced-cycle vertex count **36k** and domination number **37k**. | Exact values for the constructed family and a linearly growing separation. |
 | [Dichromatic graphs](../dichromatic/digraph-note.md) | Explicit witness with **92 vertices and 314 arcs** and dichromatic number 3 in the specified class. | Checker verifies graph constraints and the colouring result. No minimum order is claimed. |
