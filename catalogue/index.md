@@ -8,6 +8,8 @@ The comparisons below are to the references identified in the linked dossiers. R
 
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
+| [Planar unit distances at 27–30 points](../unit-distance/finite-27-to-30.md) | Upper bounds **85/91/97/103 → 84/89/95/101**. | Finite deductions using the cited computer-assisted upper bound at 24 points. Not an asymptotic result. |
+| [Heilbronn, 93 points in a disk](../heilbronn/disk-93/README.md) | Minimum triangle area **0.0006721550792 → ≥0.00067749125**, in a disk of area 1. | Explicit lower bound checked on all 129,766 triples, not an optimum. |
 | [Packomania](../packomania/README.md) · [all 30 scores](../packomania/scores.csv) | 28 sphere instances and 2 circle instances. Relative occupancy: 98 spheres **+0.5075%** in volume; 114 circles **+0.1248%** and 103 circles **+0.0778%** in area. | Feasible coordinates checked with exact integers. Archive sent to Packomania; acceptance not established here. |
 | [Heilbronn, 36 points](../heilbronn/heilbronn36.md) | Upper bound **0.02 → 0.013737**, compared with the cited Leaps in Bounds entry. | Bounds the smallest triangle area that can be guaranteed by a 36-point arrangement in a square. Not an optimum or a result about the 3D version. |
 | [No isosceles triples in a grid](../no-isosceles/note.md) | **36 → 38** points on a 22-by-22 grid, versus the cited table. | Explicit lower bound checked on all 8,436 triples, including the dossier’s collinearity condition. |
@@ -27,6 +29,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
+| [Zarankiewicz 21 × 24](../zarankiewicz/21x24/README.md) | Lower bound **210 → 212** ones with no all-ones 3 × 3 submatrix. | Exact construction; the cited upper bound is 216. |
 | [Eleven covering designs](../RESULTS-14-VERIFIED.md#covering-designs) | Eleven block-count comparisons; example: C(89,21,6), **47,017 → 42,606** (−9.38%). | Each construction covers every required subset. The dossier does not claim registration or optimality. |
 | [Covering design C(46,10,3)](../covering-designs/c46-k10-t3-174.md) | **177** in the cited public comparison; **175** in the earlier repository version; **174** in the current certificate. | A 174-block upper bound, not an exact minimum. |
 | [Covering code K₉(8,5)](../covering-code/k9-8-5-113.md) | **117 → 113** codewords, compared with the previous certificate in this repository. | Exhaustive coverage check for length-eight words on a nine-symbol alphabet. |
@@ -40,6 +43,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
+| [Erdős–Gyárfás: maximum degree](../erdos-gyarfas/degree-bound.md) | Leading degree cap **1/2 → 5/12** of the other vertices for graphs of minimum degree at least 3 without 4- or 8-cycles. | Analytic necessary condition on a counterexample; does not settle the conjecture. |
 | [Euclidean graph colouring](../euclidean-10-colouring/README.md) | Dimension 10: **45,619 → 21,609** colours. Dimension 11: **177,147 → 144,060**. | Certifies upper bounds using numerical seeds credited to Ivanov and Glushkova; no optimum claimed. |
 | [Cubic domination](../cubic-domination/theorem.md) | Family on **60k** vertices with induced-cycle vertex count **36k** and domination number **37k**. | Exact values for the constructed family and a linearly growing separation. |
 | [Dichromatic graphs](../dichromatic/digraph-note.md) | Explicit witness with **92 vertices and 314 arcs** and dichromatic number 3 in the specified class. | Checker verifies graph constraints and the colouring result. No minimum order is claimed. |
