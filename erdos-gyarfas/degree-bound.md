@@ -2,11 +2,11 @@
 
 **Theorem.** A finite simple graph on n vertices with minimum degree at least 3 and without simple cycles of lengths 4 or 8 satisfies
 
-    5d + c/2 ≤ 2(n−1)
+    Δ(G) ≤ floor(15(n−1)/38).
 
-for every vertex of degree d, where c counts the vertices at distance at least three from that vertex, including unreachable vertices. In particular, Δ(G) ≤ floor(2(n−1)/5).
+At order 41 this excludes maximum degrees 16 through 20, which the elementary bound Δ≤floor((n−1)/2) permits. The theorem is a structural restriction, not a proof of the Erdős–Gyárfás conjecture or an increase of the verified order.
 
-In particular, at order 41 this excludes maximum degrees 17 through 20, which the elementary bound Δ≤floor((n−1)/2) permits. The theorem is a structural restriction, not a proof of the Erdős–Gyárfás conjecture or an increase of the verified order.
+See the [refinement to 9/23](degree-refinement.md), which uses the definitions and lemmas below.
 
 ## Proof
 
@@ -73,6 +73,30 @@ By (1)–(2) and |S|≥|X|−R,
 
 Hence d≤s+|Q|≤2s+3c/2. Since s+c=n−1−2d, rearrangement gives 5d+c/2≤2(n−1) for every vertex v, as claimed. ∎
 
+## Improvement to 15/38
+
+Use the same notation. A *petal* is a triangle of H contained in B with a good vertex x as its center. Its two other vertices are bad, because in any triangle with two good vertices the two-edge path would make them mates, contrary to rule 4 on their edge.
+
+Choose one petal per good vertex that belongs to a petal. Different chosen petals cannot share both terminals (their two centers and two shared terminals give a 4-cycle). They cannot share just one terminal either, because the path between the centers through the other two terminals and the shared terminal would be a four-edge path forbidden by rule 3. Therefore all their terminals are distinct.
+
+No bad parent a∈A can be the parent of two chosen petal terminals. Two terminals of a single petal have a common good center, so sharing a parent would give a 4-cycle. For terminals in two distinct petals, let b and b' be the parents of the other terminals in their respective petals; each differs from a by the preceding observation. If b=b', use the paths of length two through the good centers joining the two terminals within each petal. Along with the two edges through a and the two edges through b this gives a simple 8-cycle. If b≠b', use the direct edge between the terminals in each petal to obtain a six-edge path from b to b' through a, which closes through v to give a simple 8-cycle. Thus the number of good vertices with a petal is at most half the number of bad parents, hence at most s/2.
+
+We claim that the number of good vertices **without** a petal is at most 3c. First, each such x has H-distance at most four to C. Otherwise choose a three-edge simple path x–u–z–w in B by starting at x and extending without backtracking (the vertices of B each have at least two neighbors in H). Returning to x at the third edge is impossible since x has no petal. Rule 2 gives p(w)=r(x). Take a neighbor of w other than z: its being x would give a 4-cycle, and its being u would give the second length-three path x–u–w–z, with p(z)=p(w)=r(x), yielding the 4-cycle u–z–p(z)–w–u. Any other B neighbor gives a four-edge path from x into B, forbidden by rule 3. Thus there must be a C neighbor, a contradiction. This proves the claimed distance bound, including if C is empty.
+
+For each good vertex without a petal, choose one shortest H path to C, calling its endpoint t its witness. Each internal vertex of such a path is in B. For fixed t∈C we prove it is chosen by at most three starts. In each path the length is its start's distance to **all of C**, not merely its distance to t.
+
+* **A length-three path x–u–z–t is present.** Then z is t's only B-neighbor. Indeed another such neighbor z' gives the simple 8-cycle v–p(x)–x–u–z–t–z'–p(z')–v. Here z' differs from u and x because the path from x to C was shortest; p(z') differs from p(x) because x is its parent's only child. All length-three starts at t therefore pass through z. Distinct second vertices u,u' would give a forbidden four-edge path x–u–z–u'–x' between their good starts (the start of any length-three path to C cannot be either second vertex, which is distance two from C). Thus the second vertex u is fixed and there are at most two such starts, because u has at most two good neighbors. If z is good, there is at most one length-three start, since each is its mate by the two-edge path to z; then there is at most one length-one start (z). If z is not good there is no length-one start. In either case there is at most one length-two start: any such x' must use the intermediate vertex z; if x'≠u, then x–u–z–x' forces x' to mate x. If u is itself another valid length-two start, u and x' would be mates as two good neighbors of z, which would give x' two mates. If u is not a valid start, the uniqueness of x's mate alone proves the same cap. Finally no length-four start can share t: its predecessor is z, so by rule 2 the parent of z is the matching partner of the length-four start's parent. In particular p(z) is matched. Rule 1 on x–u–z makes p(z)=r(x), since p(x) has only one child and z differs from x. Injectivity of the A matching thus makes the putative length-four start equal x, which chose a shorter path. Hence the total is at most three.
+
+* **A length-four path x–u–z–w–t is present and no length-three path is present.** Its predecessor w has p(w)=r(x) by rule 2. Two distinct predecessors w,w' of length-four paths at t cannot have the same parent (that would give a 4-cycle). If they have different parents then both parents are matched and rule 1 on w–t–w' forces them to be partners. It would follow that p(w')=p(x), so w'=x, impossible because x has distance four to C. Hence the predecessor and the length-four start (by injectivity of A matching) are unique at t. A length-one start x' at t must be w: if distinct, the two-edge path x'–t–w and rule 1 force x'=x (their parents cannot already agree as x' is an only child). A length-two start x' must use intermediate vertex w: if its intermediate vertex u' differs from w, the three-edge path x'–u'–t–w is simple (x'≠w because they have different distances to C) and by rule 2 forces x'=x. But the only good neighbor of w that could be a length-two start through w is z: a good neighbor outside x,u,z would extend the path x–u–z–w to a forbidden four-edge path into B, while x or u as a neighbor would shorten x's distance to C. Therefore the total is at most three.
+
+* **Only lengths one and two occur.** There are at most two length-one starts at t since it has at most two good neighbors. All length-two paths at t share the same intermediate vertex u: otherwise a simple four-edge path between their good starts violates rule 3. There are thus at most two length-two starts (both would be good neighbors of u). If both types had two starts each, take either length-two start x and choose a length-one start x' distinct from u. The path x–u–t–x' makes x' the mate of x, but the other length-two start is already the mate of x by their two-edge path through u. This is impossible; so the total is at most three.
+
+We have established the claimed witness capacity. It follows that
+
+    |Q|≤s/2+3c,  hence d≤(3/2)s+3c.
+
+The first proof above gave d≤2s+(3/2)c. Take one quarter of the new upper bound plus three quarters of the old one; both coefficients become 15/8. Thus d≤(15/8)(s+c)=(15/8)(n−1−2d), or 38d≤15(n−1), as claimed. ∎
+
 ## Context
 
-The elementary C4-free neighborhood bound Δ≤floor((n−1)/2) is recorded in the [Olsen research repository](https://github.com/mcolsen/erdos-gyarfas). [Carr](https://arxiv.org/abs/2508.19302) proves the existence of a 4- or 8-cycle under the different hypothesis that the global diameter is two. [Ducoffe and Dumitru](https://arxiv.org/abs/2609.28594) give edge and cubic-vertex bounds on minimal Erdős–Gyárfás counterexamples. [Garcia](https://arxiv.org/abs/2609.04686) report exhaustive results for the smallest order without 4- and 8-cycles. A preliminary search found no earlier statement of this maximum-degree bound; this is not a claim of independent peer review or exhaustive priority verification.
+The elementary C4-free neighborhood bound Δ≤floor((n−1)/2) is recorded in the [Olsen research repository](https://github.com/mcolsen/erdos-gyarfas). [Carr](https://arxiv.org/abs/2508.19302) proves the existence of a 4- or 8-cycle under the different hypothesis that the global diameter is two. [Ducoffe and Dumitru](https://arxiv.org/abs/2609.28594) give edge and cubic-vertex bounds on minimal Erdős–Gyárfás counterexamples. [Daniel Garcia](https://arxiv.org/abs/2609.04686) reports exhaustive results for the smallest order without 4- and 8-cycles. A preliminary search found no earlier statement of this maximum-degree bound; this is not a claim of independent peer review or exhaustive priority verification.
