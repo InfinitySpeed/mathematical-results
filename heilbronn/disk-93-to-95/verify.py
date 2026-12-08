@@ -7,7 +7,7 @@ here = Path(__file__).resolve().parent
 sys.path.insert(0, str(here.parent / "disk-94"))
 import verify_cert as old
 
-for n, b in ((93, "0.00068068765"), (94, "0.00067885914"), (95, "0.00067838803")):
+for n, b in ((93, "0.00068068765"), (94, "0.00067885914"), (95, "0.00067838803"), (96, "0.00067656520"), (97, "0.00067601871"), (98, "0.00067567370")):
     d = json.loads((here / f"cert_circle_{n}.json").read_text())
     q = d["denominator"]
     pts = list(map(tuple, d["points"]))
