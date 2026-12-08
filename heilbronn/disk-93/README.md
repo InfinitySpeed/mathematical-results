@@ -33,3 +33,11 @@ Deleting point 37 (zero-based) from the [94-point construction](../disk-94/READM
 ```sh
 python verify_cert.py subset-of-94.json
 ```
+
+## Refitted 93-point construction
+
+Reoptimizing the 93-point subset gives a [new exact certificate](cert_refitted_93.json) with smallest triangle area **at least 0.00068017784** after normalization. This improves the public 93-point entry by about **1.19%**, the best public deletion-only reference by about **0.63%**, and the exact best subset of the new 94-point construction by about **0.21%**. All 129,766 triples were checked. The exact minimum at radius one is 21368417364662662579716278757 / 10000000000000000000000000000000, attained at (34, 46, 57), zero-based.
+
+```sh
+python verify_cert.py cert_refitted_93.json
+```

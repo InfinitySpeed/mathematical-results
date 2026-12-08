@@ -53,7 +53,8 @@ def verify(cert_file,bases):
  print('N:',len(pts),'triples:',len(pts)*(len(pts)-1)*(len(pts)-2)//6)
  print('Exact area at radius one:',raw,'attained at',ijk)
  print('Rigorous normalized lower bound: ',float(raw/pi_u))
- assert raw/pi_u>Fraction('0.00067749125')
+ claimed = '0.00068017784' if cert_file.endswith('cert_refitted_93.json') else ('0.00067873058' if cert_file.endswith('subset-of-94.json') else '0.00067749125')
+ assert raw/pi_u>Fraction(claimed)
  for f in bases:
   assert not has_strictly_better_subset(f,len(pts),raw)
   print('No subset of published configuration meets or exceeds the candidate:',f)
