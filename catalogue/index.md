@@ -75,6 +75,8 @@ The comparisons below are to the references identified in the linked dossiers. R
 
 ### Structural constraints (not numerical record improvements)
 
+- [Ramsey R(3,10): scoped order-five exclusions and Kamaro certificates](../ramsey/r310-kamaro/). The 40–41 interval is unchanged.
+
 - [Ramsey \(R(4,6)\): large-prime symmetries](../ramsey/r46-large-prime-symmetry/README.md). Prime orders at least 7 are excluded on hypothetical witnesses with 36–39 vertices; the interval 36–40 is unchanged.
 
 | [Ramsey R(4,6): order-five fixed vertices](../ramsey/r46-order-five-fixed/README.md) | At orders 36/37/38/39, at most **6/7/8/9** fixed vertices for any order-five automorphism. | Two exact finite checks support the three-pentagon lemma; the 36–40 interval is unchanged. |
