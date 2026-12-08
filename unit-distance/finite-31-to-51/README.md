@@ -1,5 +1,7 @@
 # Finite planar unit-distance bounds through 51 points
 
+**Updated comparison:** this note compares with deletion and the global common-neighbor count only. The [finite crossing and sampling table](../finite-exact-sampling/README.md) explicitly includes the published Proposition 12 and newer crossing inequalities, and supersedes some endpoints, including 40, 50 and 51.
+
 Let u(n) be the largest number of unit distances among n distinct planar
 points. Starting from the [published computer-assisted bound u(24) ≤ 68](https://artwaste.land/strata/the-sixty-ninth-distance/)
 and [our previous argument through 30 points](../finite-27-to-30.md),
