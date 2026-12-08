@@ -1,5 +1,7 @@
 # The 5/13 maximum-degree bound
 
+Superseded by [the 3/8 maximum-degree bound](degree-refinement-3-over-8.md).
+
 For any finite simple graph on n vertices with minimum degree at least 3 and
 no simple cycles of length 4 or 8,
 
