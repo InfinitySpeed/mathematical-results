@@ -44,7 +44,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
-| [Erdős–Gyárfás: degree and edge limits](../erdos-gyarfas/degree-bound.md) · [edge bound and code](../erdos-gyarfas/density/README.md) | Degree cap **1/2 → 9/23** of the other vertices; smallest counterexample edge cap **2n−2 → 2n−10**. | Analytic degree proof and two exhaustive edge-bound implementations; neither settles the conjecture. |
+| [Erdős–Gyárfás: degree and edge limits](../erdos-gyarfas/degree-refinement-5-over-13.md) · [edge bound and code](../erdos-gyarfas/density/README.md) | Degree cap **1/2 → 5/13** of the other vertices; smallest counterexample edge cap **2n−2 → 2n−10**. | Analytic degree proof and two exhaustive edge-bound implementations; neither settles the conjecture. |
 | [Euclidean graph colouring](../euclidean-10-colouring/README.md) | Dimension 10: **45,619 → 21,609** colours. Dimension 11: **177,147 → 144,060**. | Certifies upper bounds using numerical seeds credited to Ivanov and Glushkova; no optimum claimed. |
 | [Cubic domination](../cubic-domination/theorem.md) | Family on **60k** vertices with induced-cycle vertex count **36k** and domination number **37k**. | Exact values for the constructed family and a linearly growing separation. |
 | [Dichromatic graphs](../dichromatic/digraph-note.md) | Explicit witness with **92 vertices and 314 arcs** and dichromatic number 3 in the specified class. | Checker verifies graph constraints and the colouring result. No minimum order is claimed. |

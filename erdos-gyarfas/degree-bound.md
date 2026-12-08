@@ -6,7 +6,7 @@
 
 At order 41 this excludes maximum degrees 16 through 20, which the elementary bound Δ≤floor((n−1)/2) permits. The theorem is a structural restriction, not a proof of the Erdős–Gyárfás conjecture or an increase of the verified order.
 
-See the [refinement to 9/23](degree-refinement.md), which uses the definitions and lemmas below.
+See the [refinement to 9/23](degree-refinement.md) and the [stronger 5/13 bound](degree-refinement-5-over-13.md), which use the definitions and lemmas below.
 
 ## Proof
 
