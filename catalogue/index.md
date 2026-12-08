@@ -70,3 +70,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 - [Optimization and combinatorics comparisons](../RECORDS-20.md): routing, covering, group testing and quadratic assignment.
 - [Covering and scheduling comparisons and checksums](../RESULTS-14-VERIFIED.md): covering designs and job-shop scheduling.
 - [30 Packomania scores and exact certificates](../packomania/README.md): unequal sphere and circle packing.
+
+### Structural constraints (not numerical record improvements)
+
+- [Ramsey \(R(4,6)\): large-prime symmetries](../ramsey/r46-large-prime-symmetry/README.md). Prime orders at least 7 are excluded on hypothetical witnesses with 36–39 vertices; the interval 36–40 is unchanged.
