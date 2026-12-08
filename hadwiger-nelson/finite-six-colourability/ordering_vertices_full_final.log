@@ -1,0 +1,5 @@
+parameters 51390631720984538700000000/72501012402816135730383793356529
+order 10705 {'order': 10705, 'proved': True, 'edge_ceiling': 400873, 'examined': 15985, 'largest_upper_1e18': 999999985865997279} {'order': 10705, 'passed': True, 'examined': 11797, 'edge_ceiling': 400873}
+order 10706 {'order': 10706, 'proved': True, 'edge_ceiling': 400924, 'examined': 28967, 'largest_upper_1e18': 999999981676816385} {'order': 10706, 'passed': True, 'examined': 21473, 'edge_ceiling': 400924}
+order 10707 {'order': 10707, 'proved': False, 'examined': 36274, 'unresolved': [399162, 173, 22], 'upper': 1000000111685238482} {'order': 10707, 'passed': False, 'examined': 22206, 'witness': [399268, 183, 2]}
+order 10708 {'order': 10708, 'proved': False, 'examined': 23643, 'unresolved': [399775, 168, 90], 'upper': 1000000255390730330} {'order': 10708, 'passed': False, 'examined': 24492, 'witness': [399755, 176, 71]}

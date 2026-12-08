@@ -50,7 +50,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 | [Dichromatic graphs](../dichromatic/digraph-note.md) | Explicit witness with **92 vertices and 314 arcs** and dichromatic number 3 in the specified class. | Checker verifies graph constraints and the colouring result. No minimum order is claimed. |
 | [Bilu–Linial signings](../bilu-linial/bilu-linial.md) | Explicit order bounds in all degrees **d ≥ 3**; cubic example about **16.7% smaller** than the cited explicit construction. | Quantitative improvement to a known refutation, not the original refutation. |
 | [Szeged–Wiener equality](../szeged-equality/equality.md) | Two equality families for **n ≥ 11** in the stated clique-size regime. | Partial classification for clique number at least n−3, not the unrestricted classification. |
-| [Hadwiger, degree-seven restriction](../hadwiger-degree-seven/degree7_restriction.md) | Structural restrictions on degree-seven neighbours in the hypothetical critical t=7 case. | Partial result supported by the linked proof and 126 finite minor checks; the case remains open. |
+| [Hadwiger–Nelson: finite six-colourability](../hadwiger-nelson/finite-six-colourability/README.md) | Six colours suffice up to **245,592 edges** or **10,700 vertices**. With stronger structural inputs from a preprint, the vertex threshold is **10,706**. | Finite guarantees only; exact replay and dependencies included. |
 
 ## Algebra, analysis and number theory
 
