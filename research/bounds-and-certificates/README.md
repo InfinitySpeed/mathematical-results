@@ -2,6 +2,8 @@
 
 The archive covers nine problem families: eight research advances and one valid construction retained for reproducibility but withdrawn as an improvement. A comparison is against the cited public reference, not a claim of independent acceptance, current leaderboard rank, or an exact value unless both bounds meet. The calculations and proofs were AI-assisted. No third-party submission is implied by listing the work here.
 
+**Follow-up:** [Independent checks, corrections, and stronger bounds](audit/README.md).
+
 | Family | Reference → documented result | Evidence and scope |
 |---|---|---|
 | Zarankiewicz numbers, excluding an all-ones 3×3 | Five square upper bounds at sizes 25–29: **283/302/320/341/362 → 258/277/298/319/340** | [Proof](proofs/zarankiewicz.md) · [input pin and verifier](certificates/Zarankiewicz25-29-Degree-Obstructions.zip). Uses existing exact small-base enumerations; the new obstructions do not close the five values. [Catalogue](https://leapsinbounds.org/constants/zarankiewicz-25-3/). |
