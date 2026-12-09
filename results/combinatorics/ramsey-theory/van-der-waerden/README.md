@@ -1,6 +1,7 @@
 # Van der Waerden numbers
 
-Explicit colourings provide lower bounds; these are not exact values.
+Explicit colourings give lower bounds, not exact values.
 
-- [Maintainer’s verified certificate PR](https://github.com/daniel-munro/leaps-in-bounds/pull/315)
-- [Catalogue comparison](../../../../catalogue/index.md#algebra-analysis-and-number-theory)
+- [W(9,4) ≥ 31,590](https://leapsinbounds.org/constants/van-der-waerden-9-4/), with a checked construction credited to InfinitySpeed. This supersedes 31,448.
+- [W(7,4) ≥ 10,866](https://leapsinbounds.org/constants/van-der-waerden-7-4/), with a checked construction credited to InfinitySpeed.
+- [Earlier verified submissions](https://github.com/daniel-munro/leaps-in-bounds/pull/315).

@@ -1,6 +1,8 @@
-# CVRPLib XTW-n280: 17 routes, total 42,966
+# CVRPLib XTW-n280: official result and historical witness
 
-A one-unit improvement over the archived CVRPLib comparison solution (17 routes, 42,967). No claim of optimality. The comparison file is identified by its SHA-256 digest below.
+[CVRPLib lists **42,839 with 17 routes** as the best-known solution](https://galgos.inf.puc-rio.br/cvrplib/en/bounds/774), credited to Thibault Gagnaire--Peguet. No optimality claim is made.
+
+The local `XTW-n280.sol` file is the earlier **42,966** witness, one unit below its pinned **42,967** comparator. The checksums and replay instructions below apply only to that historical file, not to the 42,839 route.
 
 - Instance: https://galgos.inf.puc-rio.br/cvrplib/en/download/instance/774
 - Official latest best-known solution: https://galgos.inf.puc-rio.br/cvrplib/en/download/bks/774
@@ -12,4 +14,4 @@ A one-unit improvement over the archived CVRPLib comparison solution (17 routes,
 
 Warm-started PyVRP 0.14.1 ILS, CPU, seed 933, 7-second budget, fleet capped at 17. To check the saved certificate independently, run `python verify.py XTW-n280.vrp XTW-n280.sol` with the original instance downloaded from the link above. The checker uses integer square roots and tests coverage, capacity, customer-service start windows, depot return, and total rounded arc distance. The candidate was also checked in PyVRP's internal model.
 
-This is a public certificate deposit, not yet an official leaderboard entry or acceptance. Research and verification were AI-assisted.
+The archived 42,966 file is kept for reproducibility; the official entry is the separate 42,839 result linked above. Research and verification were AI-assisted.

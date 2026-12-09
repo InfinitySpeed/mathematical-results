@@ -19,7 +19,7 @@ Each comparison uses the instance and cost definition in its linked dossier. Rep
 | 7 | ORTEC e260d9dc | 231,793 → 231,753 | [Routes](results/optimization/routing/ortec2022-vrptw/ADDENDUM.md) |
 | 8 | ORTEC effcce2d | 122,825 → 122,738 | [Routes](results/optimization/routing/ortec2022-vrptw/ADDENDUM.md) |
 | 9 | Covering code K₉(8,5) | 117 → 113 words | [All words checked](results/combinatorics/codes-and-testing/covering-code/k9-8-5-113.md) |
-| 10 | CVRPLib XTW-n280 | 42,967 → 42,966 (17 routes) | [Exact routes](cvrplib-xtw-n280/) |
+| 10 | CVRPLib XTW-n280 | 42,967 → **42,839** (17 routes) | [CVRPLib history](https://galgos.inf.puc-rio.br/cvrplib/en/bounds/774) · [earlier witness, 42,966](cvrplib-xtw-n280/) |
 | 11 | ORTEC 2e2ef021, curated MAMUT variant | 198,614 → 197,058 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH3.md) |
 | 12 | ORTEC fd32ebe8 | 127,913 → 127,844 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH3.md) |
 | 13 | QAPLIB tai256c | 44,706,334 → 44,738,918 lower bound | [Exact three-branch proof](results/optimization/assignment/quadratic-assignment/THREE-BRANCH-PROOF.md) |
