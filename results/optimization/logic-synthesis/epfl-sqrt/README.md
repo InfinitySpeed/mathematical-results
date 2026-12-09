@@ -1,6 +1,6 @@
 # EPFL 128-bit integer square root (LUT-6)
 
-**Size-track submission: 2,044 LUT-6, 1,971 logic levels, 12,037 LUT input pins.**
+**Size-track submission: 2,044 LUT-6, 1,971 logic levels, 12,037 LUT input pins.** [EPFL pull request #112](https://github.com/lsils/benchmarks/pull/112) is open; not yet accepted.
 
 | Circuit | LUT-6 | Logic levels | LUT input pins |
 |---|---:|---:|---:|
