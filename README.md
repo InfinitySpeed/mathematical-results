@@ -1,6 +1,6 @@
 # Computational mathematics: results and certificates
 
-[Browse all results](catalogue/index.md) · [Public comparisons](catalogue/public-comparisons.md) · [How to verify a result](catalogue/verification.md)
+[Browse all results](catalogue/index.md) · [Public comparisons](catalogue/public-comparisons.md) · [How to verify a result](catalogue/verification.md) · [New bounds and exact values](research/bounds-and-certificates/)
 
 This repository contains explicit constructions, exact bounds, proofs and independent checks of earlier results. Each entry says **what was measured, what it is compared with, and what the evidence establishes**. Research and verification were AI-assisted.
 
