@@ -11,7 +11,7 @@ Suppose a 259-one order-25 square exists. Every row and column has degree at lea
 
 [Leaps in Bounds](https://leapsinbounds.org/constants/zarankiewicz-25-3/) lists the checked lower bound 250 and Lean-verified upper bound 283 on 9 December 2026. Already, direct averaging of Davies' premises gives 259 independently of this proof; the novel degree obstruction in this note removes one more unit, not 25 new units beyond that directly derived reference. Therefore the proposed enclosure is 250–258, not an exact value. Further averaging propagates the same result to other sizes and should not be counted separately.
 
-Davies' sources: [23 by 24](https://github.com/jasondavies/zarankiewicz-numbers/blob/main/z23x24-k33/README.md) and [24 by 24](https://github.com/jasondavies/zarankiewicz-numbers/blob/main/z24-k33/README.md).
+Davies' sources: [23 by 24](https://github.com/jasondavies/zarankiewicz-numbers/blob/7c38abbb38916daac5fc681665ef39b7759e0b0e/z23x24-k33/README.md) and [24 by 24](https://github.com/jasondavies/zarankiewicz-numbers/blob/main/z24-k33/README.md).
 
 ## A second degree obstruction, at order 26
 
