@@ -1,8 +1,8 @@
 # Heilbronn triangle problem: 94 points in a disk
 
-**Current best:** See the [newer checked configurations for 93–95 points](../disk-93-to-95/README.md).
+**Current best:** See the [newer checked configurations for 93–95 points](../../results/geometry/discrete-geometry/heilbronn/disk-93-to-95/README.md).
 
-The [public 94-point construction](https://math.tejstead.com/heilbronn/circle/94/) gives a smallest triangle area of about **0.0006759423998** in a disk of area 1. The [new certified construction](cert_disk_94.json) gives **at least 0.00067873058**, an improvement of about **0.412%**. The checker also compares it to every 94-point subset of the supplied public 94- to 100-point configurations.
+The [public 94-point construction](https://math.tejstead.com/heilbronn/circle/94/) gives a smallest triangle area of about **0.0006759423998** in a disk of area 1. The [new certified construction](../../results/geometry/discrete-geometry/heilbronn/disk-94/cert_disk_94.json) gives **at least 0.00067873058**, an improvement of about **0.412%**. The checker also compares it to every 94-point subset of the supplied public 94- to 100-point configurations.
 
 The exact minimum area in a disk of radius one is
 

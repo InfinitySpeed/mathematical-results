@@ -10,24 +10,24 @@ Each comparison uses the instance and cost definition in its linked dossier. Rep
 
 | # | Instance / scope | Comparator → new value | Evidence |
 |---:|---|---|---|
-| 1 | Covering design C(46,10,3) | 177 → 174 blocks | [Exact cover](covering-designs/c46-k10-t3-174.md) |
-| 2 | ORTEC 86f2c4bf | 241,552 → 241,544 | [Routes](ortec2022-vrptw/README.md) |
-| 3 | ORTEC c7de4e2f | 191,528 → 191,503 | [Routes](ortec2022-vrptw/README.md) |
-| 4 | ORTEC 4154709c | 260,855 → 260,845 | [Routes](ortec2022-vrptw/README.md) |
-| 5 | ORTEC 067d6ec2 | 174,405 → 174,384 | [Routes](ortec2022-vrptw/README.md) |
-| 6 | ORTEC 9d100d94 | 238,064 → 238,052 | [Routes](ortec2022-vrptw/ADDENDUM.md) |
-| 7 | ORTEC e260d9dc | 231,793 → 231,753 | [Routes](ortec2022-vrptw/ADDENDUM.md) |
-| 8 | ORTEC effcce2d | 122,825 → 122,738 | [Routes](ortec2022-vrptw/ADDENDUM.md) |
-| 9 | Covering code K₉(8,5) | 117 → 113 words | [All words checked](covering-code/k9-8-5-113.md) |
+| 1 | Covering design C(46,10,3) | 177 → 174 blocks | [Exact cover](results/combinatorics/designs/covering-designs/c46-k10-t3-174.md) |
+| 2 | ORTEC 86f2c4bf | 241,552 → 241,544 | [Routes](results/optimization/routing/ortec2022-vrptw/README.md) |
+| 3 | ORTEC c7de4e2f | 191,528 → 191,503 | [Routes](results/optimization/routing/ortec2022-vrptw/README.md) |
+| 4 | ORTEC 4154709c | 260,855 → 260,845 | [Routes](results/optimization/routing/ortec2022-vrptw/README.md) |
+| 5 | ORTEC 067d6ec2 | 174,405 → 174,384 | [Routes](results/optimization/routing/ortec2022-vrptw/README.md) |
+| 6 | ORTEC 9d100d94 | 238,064 → 238,052 | [Routes](results/optimization/routing/ortec2022-vrptw/ADDENDUM.md) |
+| 7 | ORTEC e260d9dc | 231,793 → 231,753 | [Routes](results/optimization/routing/ortec2022-vrptw/ADDENDUM.md) |
+| 8 | ORTEC effcce2d | 122,825 → 122,738 | [Routes](results/optimization/routing/ortec2022-vrptw/ADDENDUM.md) |
+| 9 | Covering code K₉(8,5) | 117 → 113 words | [All words checked](results/combinatorics/codes-and-testing/covering-code/k9-8-5-113.md) |
 | 10 | CVRPLib XTW-n280 | 42,967 → 42,966 (17 routes) | [Exact routes](cvrplib-xtw-n280/) |
-| 11 | ORTEC 2e2ef021, curated MAMUT variant | 198,614 → 197,058 | [Routes](ortec2022-vrptw/BATCH3.md) |
-| 12 | ORTEC fd32ebe8 | 127,913 → 127,844 | [Routes](ortec2022-vrptw/BATCH3.md) |
-| 13 | QAPLIB tai256c | 44,706,334 → 44,738,918 lower bound | [Exact three-branch proof](quadratic-assignment/THREE-BRANCH-PROOF.md) |
-| 14 | Number of tests for nontrivial d-disjunct matrices | 0.92865 → 0.92873 leading coefficient (plus explicit linear terms) | [Proof for all positive integers d](group-testing/bound-92873.md) |
-| 15 | ORTEC c0f56186 | 263,488 → 263,410 | [Routes](ortec2022-vrptw/BATCH4.md) |
-| 16 | ORTEC d86faab0 | 165,117 → 165,102 | [Routes](ortec2022-vrptw/BATCH4.md) |
-| 17 | ORTEC d0d70aec | 152,289 → 151,831 | [Routes](ortec2022-vrptw/BATCH5.md) |
-| 18 | ORTEC db776df3 | 227,668 → 227,654 | [Routes](ortec2022-vrptw/BATCH6.md) |
+| 11 | ORTEC 2e2ef021, curated MAMUT variant | 198,614 → 197,058 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH3.md) |
+| 12 | ORTEC fd32ebe8 | 127,913 → 127,844 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH3.md) |
+| 13 | QAPLIB tai256c | 44,706,334 → 44,738,918 lower bound | [Exact three-branch proof](results/optimization/assignment/quadratic-assignment/THREE-BRANCH-PROOF.md) |
+| 14 | Number of tests for nontrivial d-disjunct matrices | 0.92865 → 0.92873 leading coefficient (plus explicit linear terms) | [Proof for all positive integers d](results/combinatorics/codes-and-testing/group-testing/bound-92873.md) |
+| 15 | ORTEC c0f56186 | 263,488 → 263,410 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH4.md) |
+| 16 | ORTEC d86faab0 | 165,117 → 165,102 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH4.md) |
+| 17 | ORTEC d0d70aec | 152,289 → 151,831 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH5.md) |
+| 18 | ORTEC db776df3 | 227,668 → 227,654 | [Routes](results/optimization/routing/ortec2022-vrptw/BATCH6.md) |
 | 19 | Poryos2026 Lyon, 500 customers | 256,769.316 → 256,760.567 m (35 routes) | [Routes](poryos2026-lyon/) |
 | 20 | Poryos2026 San Francisco, 1,000 customers | 1,201,661.182 → 1,201,363.051 m (76 routes) | [Routes](poryos2026-san-francisco/) |
 

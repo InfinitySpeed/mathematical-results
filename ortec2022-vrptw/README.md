@@ -9,7 +9,7 @@ These are four improvements on separate published instances of the asymmetric ve
 | [ORTEC-VRPTW-ASYM-4154709c-d1-n375-k24](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/blob/204a9b7cb73e84825f03ccb304b45a74967c9092/VRPTW/final/n=300/ORTEC-VRPTW-ASYM-4154709c-d1-n375-k24.bks.MonoCost.json) | 260855 | 260845 | 20 |
 | [ORTEC-VRPTW-ASYM-067d6ec2-d1-n364-k22](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/blob/204a9b7cb73e84825f03ccb304b45a74967c9092/VRPTW/final/n=300/ORTEC-VRPTW-ASYM-067d6ec2-d1-n364-k22.bks.MonoCost.json) | 174405 | 174384 | 19 |
 
-[Candidate routes and original instance paths](routes.json). No third-party instance matrices are republished in this deposit. The [MAMUT benchmark description](https://mamut-routing.univ-ubs.fr/docs/benchmarks/families/vrptw/ortec2022/) describes the dataset and its licence.
+[Candidate routes and original instance paths](../results/optimization/routing/ortec2022-vrptw/routes.json). No third-party instance matrices are republished in this deposit. The [MAMUT benchmark description](https://mamut-routing.univ-ubs.fr/docs/benchmarks/families/vrptw/ortec2022/) describes the dataset and its licence.
 
 Method: PyVRP 0.14.1 iterated local search warm-started from the published incumbent, CPU, seed 592, search budget 7 seconds per instance. The optional mixed-integer recombination of route pools did not further reduce these four reported costs. Research and verification were AI-assisted.
 

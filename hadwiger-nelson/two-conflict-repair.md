@@ -33,6 +33,6 @@ Taking expectations in the improved repair bound and summing the star bounds giv
 \le m\left(p_E-\frac{2\beta_E}{3}\right).
 \]
 
-The coefficient is the exact rational \(6107720340967/1500000000000000000\). Its product with 245,590 is strictly less than 1. Hence no such counterexample exists. The [arithmetic checker](verify_repair_arithmetic.py) checks the exact endpoint and baseline, but the case analysis above is the mathematical proof. It makes no claim to a new Lean formalization.
+The coefficient is the exact rational \(6107720340967/1500000000000000000\). Its product with 245,590 is strictly less than 1. Hence no such counterexample exists. The [arithmetic checker](../results/geometry/discrete-geometry/hadwiger-nelson/verify_repair_arithmetic.py) checks the exact endpoint and baseline, but the case analysis above is the mathematical proof. It makes no claim to a new Lean formalization.
 
 The same proof allows replacement of the coefficient \(p_V-\beta_V/2\) by \(p_V-2\beta_V/3\) in the published partial-wave point-count certificate. A new point bound requires separate exact re-evaluation of that certificate.

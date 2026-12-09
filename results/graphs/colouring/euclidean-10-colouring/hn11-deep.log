@@ -1,0 +1,16 @@
+progress 0/75 nodes=170457 max=21435
+progress 5/75 nodes=637424 max=25861
+progress 10/75 nodes=707405 max=25861
+progress 15/75 nodes=736160 max=25861
+progress 20/75 nodes=746021 max=25861
+progress 25/75 nodes=751850 max=25861
+progress 30/75 nodes=756477 max=25861
+progress 35/75 nodes=759046 max=25861
+progress 40/75 nodes=760225 max=25861
+progress 45/75 nodes=760924 max=25861
+progress 50/75 nodes=761673 max=25861
+progress 55/75 nodes=762348 max=25861
+progress 60/75 nodes=763023 max=25861
+progress 65/75 nodes=763698 max=25861
+progress 70/75 nodes=764373 max=25861
+END fail=0 nodes=764913 max=25861 at z=1 h=82 depth=31

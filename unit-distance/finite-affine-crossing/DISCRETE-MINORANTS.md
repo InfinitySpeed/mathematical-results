@@ -1,7 +1,7 @@
 # Integer crossing-count refinements at nine intermediate orders
 
 These deductions use the five published affine inputs already used in
-[the exact-sampling calculation](../finite-exact-sampling/README.md).
+[the exact-sampling calculation](../../results/geometry/discrete-geometry/unit-distance/finite-exact-sampling/README.md).
 They do not require the stronger structural claims of Uyar's preprint.
 The new upper bounds improve that prior verified calculation by one edge
 at each of the following orders:

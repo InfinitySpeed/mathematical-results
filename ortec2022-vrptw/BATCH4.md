@@ -9,8 +9,8 @@ The published incumbent was a warm start for PyVRP 0.14.1 at seed 592, four seco
 | ORTEC-VRPTW-ASYM-c0f56186-d1-n499-k31 | 263488 | **263410** | 78 | 25 | [instance](https://raw.githubusercontent.com/ANR-MAMUT/MAMUT-routing-Ortec2022/204a9b7cb73e84825f03ccb304b45a74967c9092/VRPTW/public/n=400/ORTEC-VRPTW-ASYM-c0f56186-d1-n499-k31.vrp.json), [incumbent](https://raw.githubusercontent.com/ANR-MAMUT/MAMUT-routing-Ortec2022/204a9b7cb73e84825f03ccb304b45a74967c9092/VRPTW/public/n=400/ORTEC-VRPTW-ASYM-c0f56186-d1-n499-k31.bks.MonoCost.json) |
 | ORTEC-VRPTW-ASYM-d86faab0-d1-n281-k17 | 165117 | **165102** | 15 | 15 | [instance](https://raw.githubusercontent.com/ANR-MAMUT/MAMUT-routing-Ortec2022/204a9b7cb73e84825f03ccb304b45a74967c9092/VRPTW/final/n=200/ORTEC-VRPTW-ASYM-d86faab0-d1-n281-k17.vrp.json), [incumbent](https://raw.githubusercontent.com/ANR-MAMUT/MAMUT-routing-Ortec2022/204a9b7cb73e84825f03ccb304b45a74967c9092/VRPTW/final/n=200/ORTEC-VRPTW-ASYM-d86faab0-d1-n281-k17.bks.MonoCost.json) |
 
-[Exact route certificates](routes-batch4.json). AI-assisted results; public deposit, not yet integrated by the benchmark curator.
+[Exact route certificates](../results/optimization/routing/ortec2022-vrptw/routes-batch4.json). AI-assisted results; public deposit, not yet integrated by the benchmark curator.
 
 ## Replay
 
-The independent exact integer verifier in the [main dossier](README.md) applies unchanged after replacing the file name `routes.json` with `routes-batch4.json`. The output checks both the exact baseline and the exact candidate.
+The independent exact integer verifier in the [main dossier](../results/optimization/routing/ortec2022-vrptw/README.md) applies unchanged after replacing the file name `routes.json` with `routes-batch4.json`. The output checks both the exact baseline and the exact candidate.

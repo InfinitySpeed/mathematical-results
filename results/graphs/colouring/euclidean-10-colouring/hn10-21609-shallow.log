@@ -1,0 +1,6 @@
+progress 0/5 nodes=13093500 max=168221
+progress 1/5 nodes=19333232 max=168221
+progress 2/5 nodes=25524832 max=168221
+progress 3/5 nodes=26925552 max=168221
+progress 4/5 nodes=28262670 max=168221
+END fail=0 nodes=28262670 max=168221 at z=0 h=1095 depth=38

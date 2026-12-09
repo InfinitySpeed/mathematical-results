@@ -12,6 +12,6 @@ The minimum of the three exact bounds proves the unconditional result. Both of t
 
 ## Replay
 
-Extract the [certificate archive](tai256c-branch-proof-v2.zip), SHA-256 `832b5b36dc85686d40c758db4766e8f59804d3ab2b50abf3400f6502b2955d22`. It contains no third-party benchmark files. Place the instance and solution referenced in the [previous proof](BRANCH-PROOF.md) into that directory as `tai256c.dat` and `tai256c.sln`. Then run `sh replay.sh` after installing NumPy and SciPy. It verifies the public feasible solution, then all three branch duals without invoking a numerical optimizer.
+Extract the [certificate archive](../results/optimization/assignment/quadratic-assignment/tai256c-branch-proof-v2.zip), SHA-256 `832b5b36dc85686d40c758db4766e8f59804d3ab2b50abf3400f6502b2955d22`. It contains no third-party benchmark files. Place the instance and solution referenced in the [previous proof](../results/optimization/assignment/quadratic-assignment/BRANCH-PROOF.md) into that directory as `tai256c.dat` and `tai256c.sln`. Then run `sh replay.sh` after installing NumPy and SciPy. It verifies the public feasible solution, then all three branch duals without invoking a numerical optimizer.
 
 Research and verification were AI-assisted. This is a new lower bound on the same instance and does not claim independent catalogue acceptance.

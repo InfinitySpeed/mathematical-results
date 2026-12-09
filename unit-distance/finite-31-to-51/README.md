@@ -1,10 +1,10 @@
 # Finite planar unit-distance bounds through 51 points
 
-**Updated comparison:** this note compares with deletion and the global common-neighbor count only. The [finite crossing and sampling table](../finite-exact-sampling/README.md) explicitly includes the published Proposition 12 and newer crossing inequalities, and supersedes some endpoints, including 40, 50 and 51.
+**Updated comparison:** this note compares with deletion and the global common-neighbor count only. The [finite crossing and sampling table](../../results/geometry/discrete-geometry/unit-distance/finite-exact-sampling/README.md) explicitly includes the published Proposition 12 and newer crossing inequalities, and supersedes some endpoints, including 40, 50 and 51.
 
 Let u(n) be the largest number of unit distances among n distinct planar
 points. Starting from the [published computer-assisted bound u(24) ≤ 68](https://artwaste.land/strata/the-sixty-ninth-distance/)
-and [our previous argument through 30 points](../finite-27-to-30.md),
+and [our previous argument through 30 points](../../results/geometry/discrete-geometry/unit-distance/finite-27-to-30.md),
 repeated undirected degree and common-neighbor counts give for example
 u(33) ≤ 120, u(40) ≤ 170, u(50) ≤ 257, and u(51) ≤ 266.
 These statements inherit that cited 24-point premise; no new replay of
@@ -54,5 +54,5 @@ is impossible. Stop at the first unexcluded m and use it as U(n).
 The retained m need not be feasible. This procedure is induction,
 not an assumption that all smaller bounds are attained.
 
-Examples and all 21 endpoints are in [the replay](replay.txt). Recompute
+Examples and all 21 endpoints are in [the replay](../../results/geometry/discrete-geometry/unit-distance/finite-31-to-51/replay.txt). Recompute
 with `python3 bounds.py`.

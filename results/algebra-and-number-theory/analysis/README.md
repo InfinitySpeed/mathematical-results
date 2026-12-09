@@ -1,0 +1,3 @@
+# Analysis
+
+- [Autocorrelation inequality](autocorrelation/)

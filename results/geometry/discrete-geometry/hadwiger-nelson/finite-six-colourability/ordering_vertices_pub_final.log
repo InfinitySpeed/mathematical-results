@@ -1,0 +1,3 @@
+parameters 51390631720984538700000000/72501012402816135730383793356529
+order 10700 {'order': 10700, 'proved': True, 'edge_ceiling': 401688, 'examined': 29189, 'largest_upper_1e18': 999999994284745502} {'order': 10700, 'passed': True, 'examined': 21759, 'edge_ceiling': 401688}
+order 10701 {'order': 10701, 'proved': False, 'examined': 37908, 'unresolved': [399928, 189, 6], 'upper': 1000000173317555205} {'order': 10701, 'passed': False, 'examined': 28071, 'witness': [399942, 187, 10]}

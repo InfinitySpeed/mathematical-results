@@ -37,4 +37,4 @@ If any three vertices in \(L\) span two or more edges, deleting them leaves at l
 
 Two more single-vertex deletions give \(u(29)\le\lfloor29\cdot89/27\rfloor=95\) and \(u(30)\le\lfloor30\cdot95/28\rfloor=101\). These are consequences of the same proof, not distinct method claims.
 
-See the [extension to 31–51 points](finite-31-to-51/README.md).
+See the [extension to 31–51 points](../results/geometry/discrete-geometry/unit-distance/finite-31-to-51/README.md).

@@ -2,8 +2,8 @@
 
 28 packings of unequal spheres in a sphere (SSPN) and 2 packings of unequal circles in a circle (CCIN). These are 30 instances of two benchmark families, not proofs of optimality. Each improves on the public comparator used in the dossier. The same ZIP was submitted to the maintainer; no acceptance or official ranking update is claimed here.
 
-- [Complete archive](packomania-30-reconstruction.zip): all 30 coordinate files plus baselines, scores and verifier.
-- [Scores](scores.csv), [exact verifier](verify.py), [SHA-256](SHA256SUMS).
+- [Complete archive](../results/geometry/packing/packomania/packomania-30-reconstruction.zip): all 30 coordinate files plus baselines, scores and verifier.
+- [Scores](../results/geometry/packing/packomania/scores.csv), [exact verifier](../results/geometry/packing/packomania/verify.py), [SHA-256](../results/geometry/packing/packomania/SHA256SUMS).
 
 Highlights: SSPN98 +0.5075% in volume fraction; CCIN114 +0.1248% in area fraction; CCIN103 +0.0778% in area fraction. Percentages are relative to the published comparators, not percentage-point changes in occupancy.
 
