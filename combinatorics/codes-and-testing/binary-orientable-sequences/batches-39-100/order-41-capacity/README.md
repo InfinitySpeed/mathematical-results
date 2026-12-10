@@ -1,8 +1,8 @@
 # Order 41: physical-class capacity certificate
 
-The certified upper bound is **1,099,490,708,310**, six bits below the
+The first capacity certificate gives **1,099,490,708,310**, six bits below the
 matching-only upper bound. The best checked witness remains
-**1,099,490,708,169**, leaving a gap of 141. This is not an exact optimum.
+**1,099,490,708,169**, leaving a gap of 141 for that first certificate. This is not an exact optimum.
 
 The existing matching dual bounds the number of omitted classes below by
 19,870,884. In any actual omitted-class decomposition its slack identity
@@ -51,4 +51,27 @@ g++ -O3 -std=c++17 -fopenmp verify-shared.cpp -o check-shared
 OMP_NUM_THREADS=3 ./check-matching matching/upper.dual matching/marks.txt 41
 OMP_NUM_THREADS=3 ./check-capacity matching/upper.dual matching/marks.txt 41 triples.txt
 OMP_NUM_THREADS=3 ./check-shared matching/upper.dual matching/marks.txt 41 triples.txt
+~~~
+
+## Stronger bound by explicitly enforcing six physical classes
+
+The current certified upper bound is **1,099,490,708,292** (24 below the
+unmarked matching bound). The six contested reversal classes identified
+above can be enforced exactly, rather than charged indirectly. Remove
+each marked class from the routes and introduce its two signed endpoints
+as extra terminals. If a marked class is used, split the physical path
+there. If it is not used, match its two new terminals with the private
+length-minus-one edge. The sum of lengths plus the number of marked
+classes is then exactly the original omission count (apart from
+nonnegative unmarked closed trails). Every actual omission pattern still
+induces a feasible matching. The dual for this refined relaxation
+certifies at least 19,870,908 omissions.
+
+The sparse patch changes the integer node potentials; all 22 odd-set
+terms are unchanged. Reconstruct the certificate and independently
+check all relevant route inequalities:
+
+~~~sh
+python3 reconstruct-marked-dual.py matching/upper.dual marked-dual.patch > marked.dual
+OMP_NUM_THREADS=3 ./check-matching marked.dual marked-classes.txt 41
 ~~~
