@@ -74,7 +74,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 40 | 549,745,353,730 | 549,745,353,730 | [Exact, upper and attaining witness](../order-40/). |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
-| 43 | 4,398,002,544,288 | 4,398,002,549,292 | [Twice-checked exact-order-42 lift](Order-43-lift-from-exact-42.zip) and [converged matching upper certificate](Order-43-converged-upper.zip); width 5,004. |
+| 43 | 4,398,002,547,068 | 4,398,002,549,292 | [Twice-checked residual repair](Order-43-residual-repair-replay.zip), 2,780 bits above the [initial lift](Order-43-lift-from-exact-42.zip), and [converged matching upper certificate](Order-43-converged-upper.zip); width 2,224. |
 | 44 | 8,796,044,784,802 | 8,796,048,632,447 | Checked construction and [verified dual ascent](Order-44-dual-ascent-upper.zip); width 3,847,645. |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Checked construction and [verified dual ascent](Order-45-dual-ascent-upper.zip); width 7,695,553. |
 | 46 | 35,184,271,424,346 | 35,184,279,790,296 | Checked even necklace construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 8,365,950. |
