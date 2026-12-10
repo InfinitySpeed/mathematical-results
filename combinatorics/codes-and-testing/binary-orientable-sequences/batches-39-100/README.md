@@ -77,11 +77,11 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | [Exact: attaining witness and independently checked integer upper certificate](../order-43/). |
 | 44 | 8,796,044,784,802 | 8,796,048,623,052 | Checked construction and [verified dual ascent](Order-44-saturated-dual-upper.zip); width 3,838,250. |
 | 45 | 17,592,089,569,604 | 17,592,097,245,797 | Checked construction and [verified saturated signed-route dual ascent](Order-45-saturated-dual-upper.zip); width 7,676,193. |
-| 46 | 35,184,271,424,346 | 35,184,276,999,210 | Checked even necklace construction and [verified balanced-component certificate](Order-46-balanced-component-upper.zip); width 5,574,864. |
-| 47 | 70,368,542,848,692 | 70,368,553,997,365 | Constructive XOR lift of the checked order-46 sequence and [verified balanced-component certificate](Order-47-balanced-component-upper.zip); width 11,148,673. |
-| 48 | 140,737,278,637,258 | 140,737,289,778,457 | [Checked even-necklace construction](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified balanced-component certificate](Order-48-balanced-component-upper.zip); width 11,141,199. |
-| 49 | 281,474,557,274,516 | 281,474,579,548,425 | [Constructive XOR lift of the checked order-48 sequence](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified balanced-component certificate](Order-49-balanced-component-upper.zip); width 22,273,909. |
-| 50 | 562,948,695,233,400 | 562,949,539,480,700 | Published analytical construction and [verified balanced-component certificate](Order-50-balanced-component-upper.zip); width 844,247,300. |
+| 46 | 35,184,271,424,346 | 35,184,276,994,980 | Checked even necklace construction and [verified odd-overlap certificate](Orders-46-50-odd-overlap-upper.zip); width 5,570,634. |
+| 47 | 70,368,542,848,692 | 70,368,553,989,335 | Constructive XOR lift of the checked order-46 sequence and [verified odd-overlap certificate](Orders-46-50-odd-overlap-upper.zip); width 11,140,643. |
+| 48 | 140,737,278,637,258 | 140,737,289,770,754 | [Checked even-necklace construction](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified odd-overlap certificate](Orders-46-50-odd-overlap-upper.zip); width 11,133,496. |
+| 49 | 281,474,557,274,516 | 281,474,579,533,007 | [Constructive XOR lift of the checked order-48 sequence](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified odd-overlap certificate](Orders-46-50-odd-overlap-upper.zip); width 22,258,491. |
+| 50 | 562,949,517,209,514 | 562,949,539,464,556 | [Checked even-necklace construction](Order-50-even-necklace-lower.zip) and [verified upper-bound certificate](Orders-46-50-odd-overlap-upper.zip); width 22,255,042. |
 
 The original matching engine supports orders up through 43. The new
 order 43–45 archives use an endpoint-distance bound and include the generator
