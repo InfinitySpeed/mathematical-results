@@ -73,7 +73,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 39 | 274,867,975,284 | 274,867,975,284 | [Exact, upper and attaining witness](../order-39/). |
 | 40 | 549,745,353,730 | 549,745,353,730 | [Exact, upper and attaining witness](../order-40/). |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
-| 42 | 2,199,001,272,144 | 2,199,001,272,145 | [Twice-checked witness and replay](Order-42-gap-1-replay.zip); [531-marked matching upper certificate](Order-42-531-marked-upper.zip); width 1. |
+| 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
 | 43 | 4,398,000,368,748 | 4,398,005,126,321 | Checked construction and [independently verified parity certificate](Order-43-parity-upper-certificate.zip); 782,325 below the symbolic upper; width 4,757,573. |
 | 44 | 8,796,044,784,802 | 8,796,049,539,962 | Checked construction and [independently verified parity certificate](Order-44-parity-upper-certificate.zip); 783,850 below the symbolic upper; width 4,755,160. |
 | 45 | 17,592,089,569,604 | 17,592,099,084,152 | Checked construction and [independently verified parity certificate](Order-45-parity-upper-certificate.zip); 1,563,472 below the symbolic upper; width 9,514,548. |
@@ -126,7 +126,7 @@ checks. The reserve-enabled generator implements the same construction
 as `even-necklace.cpp` but avoids reallocating its large vectors.
 
 
-The order-42 unmarked matching calculation converged and its dual was independently checked. It lowers the earlier dual checkpoint by 48 bits. The relaxation can reuse physical classes, so this is not yet a proof of attainment.
+The historical unmarked order-42 matching certificate improved the earlier upper by 48 bits but did not prove attainment. The exact result above supersedes it and the subsequent marked-class intervals.
 
 Orders 45 and 46 also passed numerical witness checks. To replay 45, run
 the order-44 generator and pipe the omitted classes through lift-even

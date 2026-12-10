@@ -42,6 +42,7 @@ A binary orientable sequence is a circular binary word whose windows of a specif
 | 39 | **274,867,975,284** | [Exact result and replayable proof](order-39/). |
 | 40 | **549,745,353,730** | [Exact result and replayable proof](order-40/). |
 | 41 | **1,099,490,708,194** | [Exact result and replayable proof](order-41/). |
+| 42 | **2,199,001,272,144** | [Exact result and replayable proof](order-42/). |
 
 The earlier public construction lengths for orders 21–31 are from [van den Berg, Table 1](https://doi.org/10.5281/zenodo.24717490). That table does not list orders 32 and above. The exact results in this repository have reproducible computer-assisted proofs. No peer review or external acceptance is claimed here.
 
