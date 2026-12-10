@@ -2,7 +2,7 @@
 
 This construction retains 1,099,490,708,188 reversal classes, 19 more
 than the preceding verified witness. It omits 19,871,012 classes.
-The maximum is still open; this is a lower bound.
+This was an intermediate lower bound; see the exact order-41 result in ../../order-41/
 
 Run the existing Order-41-relaxed-repair-replay.zip first and supply its
 printed working directory to bash replay.sh. The new search uses a
