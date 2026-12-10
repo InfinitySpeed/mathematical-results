@@ -1,0 +1,1 @@
+Independent symbolic evaluation agrees at h=2..50; explicit enumeration also agrees through h=14

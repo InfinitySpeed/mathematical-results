@@ -48,6 +48,10 @@ The solver starts without a supplied witness or a list of marked classes. It fir
 
 The [fast upper-bound engine](upper-bound-engine/) includes the source, paired benchmarks, and the independent checker. It does not replace the per-order proof archives.
 
+## Batches beyond order 38
+
+See the [orders 39–100 batch ledger](batches-39-100/) for rigorous intervals and numerical updates. An interval is not an exact result.
+
 ## Archived independent checks
 
 - [Order-18 proof](../../../../research/bounds-and-certificates/audit/orientable/ORDER-18.md) · [order-18 replay ZIP](../../../../research/bounds-and-certificates/audit/Orientable-order-18-proof.zip)
