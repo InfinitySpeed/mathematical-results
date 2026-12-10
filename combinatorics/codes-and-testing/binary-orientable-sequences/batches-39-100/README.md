@@ -76,7 +76,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 42 | 2,199,000,184,374 | 2,199,001,272,260 | Width 1,087,886; checked construction and [independently verified upper checkpoint](Order-42-upper-certificate.zip). |
 | 43 | 4,398,000,368,748 | 4,398,005,126,321 | Checked construction and [independently verified parity certificate](Order-43-parity-upper-certificate.zip); 782,325 below the symbolic upper; width 4,757,573. |
 | 44 | 8,796,044,784,802 | 8,796,049,539,962 | Checked construction and [independently verified parity certificate](Order-44-parity-upper-certificate.zip); 783,850 below the symbolic upper; width 4,755,160. |
-| 45 | 17,592,089,569,604 | 17,592,099,863,447 | Checked construction and [independently verified odd-component certificate](Order-45-odd-component-upper-certificate.zip); 784,177 below the symbolic upper; width 10,293,843. |
+| 45 | 17,592,089,569,604 | 17,592,099,084,152 | Checked construction and [independently verified parity certificate](Order-45-parity-upper-certificate.zip); 1,563,472 below the symbolic upper; width 9,514,548. |
 | 46 | 35,184,271,424,346 | 35,184,282,499,417 | Checked even necklace construction; symbolic upper. |
 
 The original matching engine supports orders up through 43. The new
