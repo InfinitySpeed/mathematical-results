@@ -78,7 +78,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 44 | 8,796,044,784,802 | 8,796,048,632,447 | Checked construction and [verified dual ascent](Order-44-dual-ascent-upper.zip); width 3,847,645. |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Checked construction and [verified dual ascent](Order-45-dual-ascent-upper.zip); width 7,695,553. |
 | 46 | 35,184,271,424,346 | 35,184,279,126,671 | Checked even necklace construction and [verified extended-overlap certificate](Order-46-extended-overlap-upper.zip); width 7,702,325. |
-| 47 | 70,368,542,848,692 | 70,368,559,585,332 | Constructive XOR lift of the checked order-46 sequence and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 16,736,640. |
+| 47 | 70,368,542,848,692 | 70,368,558,256,950 | Constructive XOR lift of the checked order-46 sequence and [verified extended-overlap certificate](Order-47-extended-overlap-upper.zip); width 15,408,258. |
 | 48 | 140,736,884,455,818 | 140,737,295,369,403 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 410,913,585. |
 | 49 | 281,474,154,627,414 | 281,474,590,745,342 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 436,117,928. |
 | 50 | 562,948,695,233,400 | 562,949,550,675,987 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 855,442,587. |
