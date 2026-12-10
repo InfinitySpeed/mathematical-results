@@ -1,5 +1,8 @@
 
 #include <bits/stdc++.h>
+#ifdef _OPENMP
+#include <omp.h>
+#endif
 #ifdef NDEBUG
 #error The independent verifier requires active assertions.
 #endif
@@ -61,22 +64,32 @@ int main(int argc,char**argv){
  int extra;assert(!(f>>extra)&&f.eof());
  auto mate=[](U v){return rv(v,m);};
  auto state=[](Terminal t){return 2*min(t.v,rv(t.v,m))+t.s;};
+ vector<U> dest(N),states(N);
+ for(int i=0;i<N;++i){dest[i]=mate(T[i].v);states[i]=state(T[i]);}
+ long long pmin=*min_element(P.begin(),P.end());
  long long checked=0,pathchecks=0;
  for(int i=TN;i<N;i+=2){
     long long lhs=1LL*P[i]+P[i+1];
     for(int k:member[i])if(binary_search(member[i+1].begin(),member[i+1].end(),k))lhs+=Z[k];
-    assert(lhs>=1LL*SF*(K+S));
+    assert(lhs>=1LL*SF*(1LL*K+S));
  }
+ #ifdef _OPENMP
+ const int threads=min(5,omp_get_max_threads());
+ #pragma omp parallel for schedule(dynamic,1) num_threads(threads) reduction(+:checked,pathchecks)
+ #endif
  for(int d=0;d<=L;++d){
-   vector<pair<U,int>> Q;
-   for(int j=0;j<N;++j)Q.push_back({(d>=m?0:mate(T[j].v)>>d),j});
+   const long long ceiling=1LL*SF*(K-S*d);
+   if(2*pmin>=ceiling)continue;
+   vector<pair<U,int>> Q;Q.reserve(N);
+   for(int j=0;j<N;++j)if(P[j]+pmin<ceiling)Q.push_back({(d>=m?0:dest[j]>>d),j});
    sort(Q.begin(),Q.end(),[&](auto a,auto b){return a.first!=b.first?a.first<b.first:P[a.second]<P[b.second];});
    U pMask=d>=m?0:(1ULL<<(m-d))-1; uint64_t lo=(1ULL<<d)-1;
    for(int i=0;i<N;++i){
+     if(P[i]+pmin>=ceiling)continue;
      U k=T[i].v&pMask;
      for(auto q=lower_bound(Q.begin(),Q.end(),make_pair(k,0),[](auto u,auto v){return u.first<v.first;});q!=Q.end()&&q->first==k;++q){
        int j=q->second;
-       long long gap=1LL*SF*(K-S*d)-P[i]-P[j];
+       long long gap=ceiling-P[i]-P[j];
        if(gap<=0)break;if(i>=j)continue;++checked;
        for(size_t a=0,b=0;a<member[i].size()&&b<member[j].size();){
          if(member[i][a]<member[j][b])++a;else if(member[i][a]>member[j][b])++b;
@@ -85,8 +98,8 @@ int main(int argc,char**argv){
        if(gap<=0)continue;
        assert(d<L); // arbitrary overlength route at 29 and price 0 must satisfy every pair
        for(unsigned p=0;p<(d<=m?1u:1u<<(d-m));++p){
-       uint64_t add=((uint64_t)p<<m)|(mate(T[j].v)&lo);
-       U a=T[i].v,st=state(T[i]),target=state(T[j])^1;
+       uint64_t add=((uint64_t)p<<m)|(dest[j]&lo);
+       U a=T[i].v,st=states[i],target=states[j]^1;
        bool valid=true;long long c=0;U W[64];
        for(int bit=d-1;bit>=0;--bit){
          U w=(a<<1)|((add>>bit)&1),r=rv(w,n);
@@ -96,7 +109,7 @@ int main(int argc,char**argv){
          W[bit]=min(w,r);if(auto it=price.find(W[bit]);it!=price.end())c+=it->second;
          a=w&(V-1);st=v;
        }
-       if(valid&&st==target){sort(W,W+d);if(adjacent_find(W,W+d)!=W+d)continue;++pathchecks;assert(gap<=SF*c);}
+       if(valid&&st==target){sort(W,W+d);if(adjacent_find(W,W+d)!=W+d)continue;++pathchecks;assert(gap<=1LL*SF*c);}
        }
      }
    }

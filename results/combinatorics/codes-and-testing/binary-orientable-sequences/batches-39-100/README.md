@@ -72,7 +72,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 |---:|---:|---:|---|
 | 39 | 274,867,975,284 | 274,867,975,284 | [Exact, upper and attaining witness](../order-39/). |
 | 40 | 549,745,353,710 | 549,745,353,730 | Width 20; upper certificate and connected lower witness in split archive below. |
-| 41 | 1,099,490,707,420 | 1,099,492,374,312 | Checked lift of the improved order-40 witness; symbolic upper. |
+| 41 | 1,099,490,707,420 | 1,099,490,708,316 | Width 896; checked lift of the order-40 witness and [matching upper certificate](Order-41-upper-certificate.zip). |
 | 42 | 2,199,000,184,374 | 2,199,002,954,323 | Checked even necklace construction; symbolic upper. |
 | 43 | 4,398,000,368,748 | 4,398,005,908,646 | Checked lift of the order-42 necklace construction; symbolic upper. |
 

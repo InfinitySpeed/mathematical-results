@@ -7,7 +7,7 @@ solve: solve.cpp
 baseline: baseline.cpp
 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
 verify: verify.cpp
-	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) -fopenmp $< -o $@
 .PHONY: all
 proof-guided: force expand repair
 force: force.cpp
@@ -17,3 +17,6 @@ expand: expand.cpp
 repair: repair.cpp
 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
 .PHONY: proof-guided
+
+solve-compact: solve-compact.cpp
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) -fopenmp $< -o $@
