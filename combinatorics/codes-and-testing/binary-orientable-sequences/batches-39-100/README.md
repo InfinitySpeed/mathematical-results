@@ -109,8 +109,9 @@ on standard input. The first failing untiled run is not used as evidence.
 
 The lower witness uses the even necklace construction independently
 checked on the actual order-44 omission set. The streaming verifier
-reports zero detached retained classes; the upper bound remains symbolic.
-No exact result or publication priority is asserted.
+reports zero detached retained classes. The numerical upper certificate is
+listed separately above; it does not meet the witness. No exact result or
+publication priority is asserted.
 
 ```sh
 g++ -O3 -std=c++17 even-necklace-reserve.cpp -o even-necklace
@@ -139,4 +140,4 @@ merge-enabled generator keeps the two sorted sets separate and merges on
 output. Build even-necklace-merge.cpp and run even-necklace-merge 46,
 then check-witness-streaming 46 01 8. See lower45.log and lower46.log for
 the resulting signed-balance and connectivity checks. The upper bounds
-for those orders remain symbolic.
+are numerical at order 45 and symbolic at order 46; see the table above.
