@@ -75,7 +75,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | [Exact: attaining witness and independently checked integer upper certificate](../order-43/). |
-| 44 | 8,796,044,784,802 | 8,796,048,632,447 | Checked construction and [verified dual ascent](Order-44-dual-ascent-upper.zip); width 3,847,645. |
+| 44 | 8,796,044,784,802 | 8,796,048,623,052 | Checked construction and [verified dual ascent](Order-44-saturated-dual-upper.zip); width 3,838,250. |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Checked construction and [verified dual ascent](Order-45-dual-ascent-upper.zip); width 7,695,553. |
 | 46 | 35,184,271,424,346 | 35,184,279,126,671 | Checked even necklace construction and [verified extended-overlap certificate](Order-46-extended-overlap-upper.zip); width 7,702,325. |
 | 47 | 70,368,542,848,692 | 70,368,558,256,950 | Constructive XOR lift of the checked order-46 sequence and [verified extended-overlap certificate](Order-47-extended-overlap-upper.zip); width 15,408,258. |
