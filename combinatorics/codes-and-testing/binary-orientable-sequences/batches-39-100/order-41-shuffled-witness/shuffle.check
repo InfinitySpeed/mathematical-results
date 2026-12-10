@@ -1,0 +1,20 @@
+Omissions balance checked with 2097150 defect ports.
+phase intervals 10721973 -> 5249270
+phase intervals 10459813 -> 5309235
+phase intervals 9415958 -> 4782273
+phase intervals 10197698 -> 4699895
+phase intervals 10197654 -> 4701906
+phase intervals 9415959 -> 4776998
+phase intervals 10459775 -> 5260641
+phase intervals 10721851 -> 5315631
+phase intervals 10459775 -> 5260789
+phase intervals 10721852 -> 5315368
+phase intervals 10197656 -> 4702540
+phase intervals 9415959 -> 4777616
+phase intervals 9415958 -> 4782346
+phase intervals 10197697 -> 4699314
+phase intervals 10721971 -> 5248570
+phase intervals 10459813 -> 5310030
+Both/All hub phases fail for 3350 raw contexts.
+Exceptional quotient vertices 135
+All 1099490708188 retained hub-component reversal classes balanced and connected; 0 detached retained classes; M41 >= 1099490708188

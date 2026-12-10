@@ -1,8 +1,8 @@
 # Order 41: physical-class capacity certificate
 
 The first capacity certificate gives **1,099,490,708,310**, six bits below the
-matching-only upper bound. The best checked witness remains
-**1,099,490,708,169**, leaving a gap of 141 for that first certificate. This is not an exact optimum.
+matching-only upper bound. The witness used in the original comparison was
+**1,099,490,708,169**, giving a then-current gap of 141. This is not an exact optimum.
 
 The existing matching dual bounds the number of omitted classes below by
 19,870,884. In any actual omitted-class decomposition its slack identity
