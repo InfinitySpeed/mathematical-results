@@ -11,8 +11,11 @@ A binary orientable sequence is a circular binary word whose windows of a specif
 | 21 | **1,038,614** | [Exact result, witness and two checkable certificates](order-21/). The best earlier public construction located is 1,037,322. |
 | 22 | **2,086,042** | [Exact result, witness and checkable upper certificate](order-22/). The best earlier public construction located is 2,084,626. |
 | 23 | **4,172,220** | [Exact result, witness and checkable upper certificate](order-23/). The best earlier public construction located is 4,169,792. |
+| 24 | **8,364,461** | [Exact result, witness and checkable upper certificate](order-24/). The best earlier public construction located is 8,361,474. |
+| 25 | **16,729,014** | [Exact result, witness and checkable upper certificate](order-25/). The best earlier public construction located is 16,723,980. |
+| 26 | **33,501,736** | [Exact result, witness and checkable upper certificate](order-26/). The best earlier public construction located is 33,496,470. |
 
-The next unresolved order identified in the checked references is 24. [Van den Berg's Table 1](https://doi.org/10.5281/zenodo.24717490) gives a construction of length 8,361,474 at that order; this is a lower bound, not a proven optimum.
+The constructions listed for orders 21–26 are from [van den Berg, Table 1](https://doi.org/10.5281/zenodo.24717490). The exact values in this repository have reproducible computer-assisted proofs; no external review or acceptance is claimed for orders 24–26.
 
 ## Archived independent checks
 
