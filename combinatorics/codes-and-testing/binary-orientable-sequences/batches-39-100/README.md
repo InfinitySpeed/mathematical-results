@@ -74,10 +74,14 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 40 | 549,745,353,730 | 549,745,353,730 | [Exact, upper and attaining witness](../order-40/). |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
-| 43 | 4,398,002,544,288 | 4,398,002,583,102 | [Twice-checked exact-order-42 lift](Order-43-lift-from-exact-42.zip) and [fully feasible matching-dual checkpoint](Order-43-matching-upper-checkpoint-2.zip); width 38,814. |
+| 43 | 4,398,002,544,288 | 4,398,002,549,292 | [Twice-checked exact-order-42 lift](Order-43-lift-from-exact-42.zip) and [converged matching upper certificate](Order-43-converged-upper.zip); width 5,004. |
 | 44 | 8,796,044,784,802 | 8,796,048,632,447 | Checked construction and [verified dual ascent](Order-44-dual-ascent-upper.zip); width 3,847,645. |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Checked construction and [verified dual ascent](Order-45-dual-ascent-upper.zip); width 7,695,553. |
-| 46 | 35,184,271,424,346 | 35,184,282,499,417 | Checked even necklace construction; symbolic upper. |
+| 46 | 35,184,271,424,346 | 35,184,279,790,296 | Checked even necklace construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 8,365,950. |
+| 47 | 70,368,542,848,692 | 70,368,559,585,332 | Constructive XOR lift of the checked order-46 sequence and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 16,736,640. |
+| 48 | 140,736,884,455,818 | 140,737,295,369,403 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 410,913,585. |
+| 49 | 281,474,154,627,414 | 281,474,590,745,342 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 436,117,928. |
+| 50 | 562,948,695,233,400 | 562,949,550,675,987 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 855,442,587. |
 
 The original matching engine supports orders up through 43. The new
 order 43–45 archives use an endpoint-distance bound and include the generator
@@ -98,7 +102,7 @@ replay commands. Their difference was 20; the archived interval is superseded by
 
 The numeric witnesses for 41–43 can be regenerated from these sources:
 decode the exact order-40 witness and run `lift-even 40` for order 41;
-run `even-necklace 42` for order 42 and pipe its output through
+replay the exact order-42 omission list and pipe it through
 `lift-even 42` for order 43. The verification phases are `0011` for odd
 and `01` for even orders. Use `check-witness-streaming 43 0011 4` for
 order 43 (last parameter is the number of slabs), with omitted classes

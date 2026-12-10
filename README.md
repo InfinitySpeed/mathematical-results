@@ -49,10 +49,14 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | --- | --- | --- | --- |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | Exact: independently checked witness adds 734 bits over the checked lift; capacity proof removes 122 bits from the unmarked matching upper bound |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | Exact: independently checked witness gains 1,087,330 bits over the earlier verified witness; the final dual closes the last bit |
-| 43 | 4,398,002,544,288 | 4,398,002,583,102 | Verified construction and fully feasible matching-dual checkpoint; width 38,814 |
+| 43 | 4,398,002,544,288 | 4,398,002,549,292 | Twice-checked exact-order-42 lift and converged matching upper; width 5,004 |
 | 44 | 8,796,044,784,802 | 8,796,048,632,447 | Verified construction and verified dual ascent; width 3,847,645 |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Verified construction and verified dual ascent; width 7,695,553 |
-| 46 | 35,184,271,424,346 | 35,184,282,499,417 | Checked even construction and symbolic upper; no exact maximum asserted |
+| 46 | 35,184,271,424,346 | 35,184,279,790,296 | Checked even necklace construction and verified endpoint certificate; width 8,365,950 |
+| 47 | 70,368,542,848,692 | 70,368,559,585,332 | Constructive XOR lift of the checked order-46 sequence and verified endpoint certificate; width 16,736,640 |
+| 48 | 140,736,884,455,818 | 140,737,295,369,403 | Published analytical construction and verified endpoint certificate; width 410,913,585 |
+| 49 | 281,474,154,627,414 | 281,474,590,745,342 | Published analytical construction and verified endpoint certificate; width 436,117,928 |
+| 50 | 562,948,695,233,400 | 562,949,550,675,987 | Published analytical construction and verified endpoint certificate; width 855,442,587 |
 
 Across orders 39–100, exact palindrome-return counting improves van den Berg’s general upper in Remark 3.6 at all 62 orders. The reference lower in those symbolic intervals is the Dai–Martin–Robshaw–Wild construction, in the form given by Gabrić and Sawada. The symbolic intervals are not 62 solved orders. The table shows the named general comparison, not a claim that it beats every order-specific certificate.
 
