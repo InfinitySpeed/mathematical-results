@@ -49,7 +49,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | --- | --- | --- | --- |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | Exact: independently checked witness adds 734 bits over the checked lift; capacity proof removes 122 bits from the unmarked matching upper bound |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | Exact: independently checked witness gains 1,087,330 bits over the earlier verified witness; the final dual closes the last bit |
-| 43 | 4,398,000,368,748 | 4,398,005,126,321 | Checked construction and numerical upper; 782,325 below the analytical ledger bound; width 4,757,573 |
+| 43 | 4,398,002,544,288 | 4,398,005,126,321 | Twice-checked exact-order-42 lift gains 2,175,540 bits over the earlier verified construction; width 2,582,033 |
 | 44 | 8,796,044,784,802 | 8,796,049,539,962 | Checked construction and numerical upper; 783,850 below the analytical ledger bound; width 4,755,160 |
 | 45 | 17,592,089,569,604 | 17,592,099,084,152 | Checked construction and numerical upper; 1,563,472 below the analytical ledger bound; width 9,514,548 |
 | 46 | 35,184,271,424,346 | 35,184,282,499,417 | Checked even construction and symbolic upper; no exact maximum asserted |

@@ -74,7 +74,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 40 | 549,745,353,730 | 549,745,353,730 | [Exact, upper and attaining witness](../order-40/). |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
-| 43 | 4,398,000,368,748 | 4,398,005,126,321 | Checked construction and [independently verified parity certificate](Order-43-parity-upper-certificate.zip); 782,325 below the symbolic upper; width 4,757,573. |
+| 43 | 4,398,002,544,288 | 4,398,005,126,321 | [Twice-checked lift from the exact order-42 witness](Order-43-lift-from-exact-42.zip), +2,175,540 versus the prior construction; [parity upper certificate](Order-43-parity-upper-certificate.zip); width 2,582,033. |
 | 44 | 8,796,044,784,802 | 8,796,049,539,962 | Checked construction and [independently verified parity certificate](Order-44-parity-upper-certificate.zip); 783,850 below the symbolic upper; width 4,755,160. |
 | 45 | 17,592,089,569,604 | 17,592,099,084,152 | Checked construction and [independently verified parity certificate](Order-45-parity-upper-certificate.zip); 1,563,472 below the symbolic upper; width 9,514,548. |
 | 46 | 35,184,271,424,346 | 35,184,282,499,417 | Checked even necklace construction; symbolic upper. |
