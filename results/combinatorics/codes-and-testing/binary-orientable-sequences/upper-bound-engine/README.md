@@ -75,3 +75,7 @@ second pass; radius 1 took three. Radius 2 is a search heuristic, not a
 guarantee of stronger bounds for every order. On order 38 the same pipeline
 verified an upper bound of **137,433,986,454**, 52 below its empty-mark bound.
 No matching lower bound or exact order-38 result is claimed.
+
+See the [logical audit](LOGIC-AUDIT.md) for the distinction between signed
+walks and physical trails, and for an independently checkable restriction of
+the order-38 witness search.

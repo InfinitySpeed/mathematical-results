@@ -96,10 +96,16 @@ int main(int argc,char**argv){
   vector<pair<U,int>> G; G.reserve(N); for(int j=0;j<N;j++)G.emplace_back(t2[j].c>>k,j);
   sort(G.begin(),G.end());
   U lb=(1ULL<<(m-k))-1, sb=(1ULL<<k)-1;
+  vector<U> route;route.reserve(k);
   for(int z=0;z<N;z++){
    U key=t[z].c&lb;
-   for(auto it=lower_bound(G.begin(),G.end(),make_pair(key,z+1));it!=G.end()&&it->first==key;it++)
-     if(path(t[z],t2[it->second],t2[it->second].c&sb,k))seeds[k].emplace_back(z,it->second);
+   for(auto it=lower_bound(G.begin(),G.end(),make_pair(key,z+1));it!=G.end()&&it->first==key;it++){
+     route.clear();
+     // Once cached, a seed is not revalidated on graph construction. A signed
+     // walk can repeat a physical reversal class even with legal ports.
+     if(path(t[z],t2[it->second],t2[it->second].c&sb,k,&route)&&simple(route))
+       seeds[k].emplace_back(z,it->second);
+   }
   }
  }
  for(int k=0;k<=seed_end;++k) {
