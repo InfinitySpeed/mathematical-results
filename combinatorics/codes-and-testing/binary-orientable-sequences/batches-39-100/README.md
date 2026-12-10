@@ -75,7 +75,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | [Exact: attaining witness and independently checked integer upper certificate](../order-43/). |
-| 44 | 8,796,044,789,377 | 8,796,048,435,921 | [Checked signed-path exchange construction](Order-44-path-exchange-lower.zip) and [verified odd-component upper bound](Order-44-odd-overlap-upper.zip); width 3,646,544. |
+| 44 | 8,796,044,790,549 | 8,796,048,435,921 | [Checked signed-path exchange construction](Order-44-triple-exchange-lower.zip) and [verified odd-component upper bound](Order-44-odd-overlap-upper.zip); width 3,645,372. |
 | 45 | 17,592,089,569,604 | 17,592,097,245,797 | Checked construction and [verified saturated signed-route dual ascent](Order-45-saturated-dual-upper.zip); width 7,676,193. |
 | 46 | 35,184,271,424,346 | 35,184,276,994,980 | Checked even necklace construction and [verified odd-overlap certificate](Orders-46-50-odd-overlap-upper.zip); width 5,570,634. |
 | 47 | 70,368,542,848,692 | 70,368,553,989,335 | Constructive XOR lift of the checked order-46 sequence and [verified odd-overlap certificate](Orders-46-50-odd-overlap-upper.zip); width 11,140,643. |
@@ -111,9 +111,9 @@ on standard input. The first failing untiled run is not used as evidence.
 
 ### Order-44 construction replay
 
-The [current construction](Order-44-path-exchange-lower.zip) applies a checked signed-path delta to the even necklace base, improving the attainable period by 4,575 bits. The commands below regenerate the base only.
+The [current construction](Order-44-triple-exchange-lower.zip) applies a checked signed-path delta to the even necklace base, improving the attainable period by 5,747 bits. The commands below regenerate the base only.
 
-The lower witness uses the even necklace construction independently
+The unmodified base uses the even necklace construction independently
 checked on the actual order-44 omission set. The streaming verifier
 reports zero detached retained classes. The numerical upper certificate is
 listed separately above; it does not meet the witness. No exact result or
