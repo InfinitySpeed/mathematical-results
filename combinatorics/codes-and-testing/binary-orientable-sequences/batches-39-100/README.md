@@ -73,7 +73,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 39 | 274,867,975,284 | 274,867,975,284 | [Exact, upper and attaining witness](../order-39/). |
 | 40 | 549,745,353,730 | 549,745,353,730 | [Exact, upper and attaining witness](../order-40/). |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
-| 42 | 2,199,000,184,814 | 2,199,001,272,260 | [Independently checked improved witness](Order-42-improved-witness.zip), +440 over the checked construction, and [numerical upper certificate](Order-42-upper-certificate.zip); width 1,087,446. |
+| 42 | 2,199,000,184,814 | 2,199,001,272,212 | [Independently checked improved witness](Order-42-improved-witness.zip), +440 over the checked construction, and [converged matching upper certificate](Order-42-converged-upper.zip); width 1,087,398. |
 | 43 | 4,398,000,368,748 | 4,398,005,126,321 | Checked construction and [independently verified parity certificate](Order-43-parity-upper-certificate.zip); 782,325 below the symbolic upper; width 4,757,573. |
 | 44 | 8,796,044,784,802 | 8,796,049,539,962 | Checked construction and [independently verified parity certificate](Order-44-parity-upper-certificate.zip); 783,850 below the symbolic upper; width 4,755,160. |
 | 45 | 17,592,089,569,604 | 17,592,099,084,152 | Checked construction and [independently verified parity certificate](Order-45-parity-upper-certificate.zip); 1,563,472 below the symbolic upper; width 9,514,548. |
@@ -126,11 +126,7 @@ checks. The reserve-enabled generator implements the same construction
 as `even-necklace.cpp` but avoids reallocating its large vectors.
 
 
-The order-42 upper is a verified early dual checkpoint, not a fully
-converged matching calculation. After the second restricted match, the
-compact solver raised some node potentials to cover every remaining
-violated inequality; then the independent checker accepted the result.
-This improves the previous symbolic upper by 1,682,063.
+The order-42 unmarked matching calculation converged and its dual was independently checked. It lowers the earlier dual checkpoint by 48 bits. The relaxation can reuse physical classes, so this is not yet a proof of attainment.
 
 Orders 45 and 46 also passed numerical witness checks. To replay 45, run
 the order-44 generator and pipe the omitted classes through lift-even
