@@ -1,13 +1,13 @@
 # Binary cyclic orientable sequences: order 33
 
-The certified interval is **4,293,926,163 ≤ M33 ≤ 4,293,926,170**. The gap is **7 bits**; the maximum is not determined here.
+The exact maximum is **M33 = 4,293,926,168**. A balanced, connected construction omits 975,592 reversal classes; the verified integer upper certificate shows that no cyclic orientable sequence can omit fewer.
 
 Two sparse connectivity checks and an exact integer upper certificate.
 
 ## Reproduce the result
 
-1. Download the [verification archive](Binary-orientable-order-33-certified-gap7.zip).
-2. Verify its SHA-256: `215d118e5b08930e62e953293f61b9c2275dac8b1a9b30a71f2049e623a9e448`.
+1. Download the [verification archive](Binary-orientable-order-33-exact.zip).
+2. Verify its SHA-256: `8c0b231bc5d36dd930da275775e472314189d16c6cd105d4458b1f8e05257318`.
 3. Extract the archive and follow its proof and replay instructions. The upper-bound replay does not run the optimizer used to find the certificate.
 
 ## Comparison

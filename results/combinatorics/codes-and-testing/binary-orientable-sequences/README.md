@@ -4,6 +4,19 @@ A binary orientable sequence is a circular binary word whose windows of a specif
 
 | Order | Exact maximum period | Attribution and scope |
 |---:|---:|---|
+| 1–4 | None | No positive period is possible; [exhaustive check](#orders-1-to-4). |
+| 5 | 6 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 6 | 16 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 7 | 36 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 8 | 92 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 9 | 194 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 10 | 426 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 11 | 860 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 12 | 1,856 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 13 | 3,728 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 14 | 7,738 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 15 | 15,504 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
+| 16 | 31,776 | Mitchell; see the independent certificates in [van den Berg, Table 2](https://doi.org/10.5281/zenodo.24717490). |
 | 17 | 63,578 | Published by [van den Berg](https://zenodo.org/records/23897688); independently reproduced here. |
 | 18 | 128,794 | Published by [van den Berg](https://zenodo.org/records/23897688); independently reproduced here with a DRAT certificate. |
 | 19 | 257,650 | Published by [van den Berg](https://doi.org/10.5281/zenodo.24717490). The earlier repository construction of 257,588 is weaker. |
@@ -20,6 +33,7 @@ A binary orientable sequence is a circular binary word whose windows of a specif
 | 30 | **536,626,864** | [Exact result and replayable proof](order-30/). |
 | 31 | **1,073,254,294** | [Exact result and replayable proof](order-31/). |
 | 32 | **2,146,962,967** | [Exact result and replayable proof](order-32/). |
+| 33 | **4,293,926,168** | [Exact result and replayable proof](order-33/). |
 | 34 | **8,588,825,508** | [Exact result and replayable proof](order-34/). |
 
 The earlier public construction lengths for orders 21–31 are from [van den Berg, Table 1](https://doi.org/10.5281/zenodo.24717490). That table does not list orders 32 and above. The exact results in this repository have reproducible computer-assisted proofs. No peer review or external acceptance is claimed here.
@@ -28,8 +42,7 @@ The earlier public construction lengths for orders 21–31 are from [van den Ber
 
 | Order | Lower bound | Upper bound | Gap | Proof |
 |---:|---:|---:|---:|---|
-| 33 | 4,293,926,163 | 4,293,926,170 | 7 | [Replay both bounds](order-33/) |
-| 35 | 17,177,652,102 | 17,177,652,117 | 15 | [Replay both bounds](order-35/) |
+| 35 | 17,177,652,102 | 17,177,652,104 | 2 | [Replay both bounds](order-35/) |
 
 ## Archived independent checks
 
@@ -37,3 +50,18 @@ The earlier public construction lengths for orders 21–31 are from [van den Ber
 - [Order-17 proof and historical bounds](../../../../research/bounds-and-certificates/proofs/binary-orientable-sequences.md) · [order-17 replay ZIP](../../../../research/bounds-and-certificates/certificates/Orientable-Sequences-Exact-Order-17.zip)
 
 The archived order-17 and order-18 checks do not claim priority or count as new records.
+
+## Orders 1 to 4
+
+There are at most `(2**n - 2**((n+1)//2))//2` nonpalindromic reversal classes, so it suffices to enumerate circular words up to that length. This standard-Python check excludes every positive period:
+
+```python
+from itertools import product
+
+for n in range(1, 5):
+    cap = (2**n - 2**((n + 1)//2))//2
+    for p in range(1, cap + 1):
+        for bits in product("01", repeat=p):
+            w = ["".join(bits[(i+j) % p] for j in range(n)) for i in range(p)]
+            assert len(set(w + [x[::-1] for x in w])) < 2*p
+```
