@@ -9,7 +9,7 @@ Browse by **domain → family → problem**. Each dossier links to the result, i
 | [Algebra and number theory](results/algebra-and-number-theory/) | Matrix and polynomial rank, inequalities and arithmetic |
 | [Optimization](results/optimization/) | Routing, scheduling, assignment and logic synthesis |
 
-**Binary orientable sequences:** the exact maximum is determined [through order 38](results/combinatorics/codes-and-testing/binary-orientable-sequences/), with replayable certificates for orders 21–38.
+**Binary orientable sequences:** the exact maximum is determined [through order 39](results/combinatorics/codes-and-testing/binary-orientable-sequences/), with replayable certificates for orders 21–39.
 
 [Full topic tree](results/) · [Results and comparisons](catalogue/index.md) · [Verification guide](catalogue/verification.md) · [Audit and replay archives](research/bounds-and-certificates/audit/)
 

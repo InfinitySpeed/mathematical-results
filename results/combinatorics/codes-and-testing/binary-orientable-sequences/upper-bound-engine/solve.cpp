@@ -13,7 +13,7 @@ int main(int argc,char**argv){
  auto lap=[&](const char* label){auto now=Clock::now(); cerr<<"TIMING "<<label<<" "<<chrono::duration<double>(now-tick).count()<<'\n';tick=now;};
  if(argc!=4){cerr<<"usage: solve ITERATION_LIMIT ORDER MARKS_FILE\n";return 2;}
  int n=atoi(argv[2]),m=n-1,L=n+4;
- if(n<5||n>39){cerr<<"order must be 5..39\n";return 2;} U V=1ULL<<m,mask=V-1;
+ if(n<5||n>43){cerr<<"order must be 5..43\n";return 2;} U V=1ULL<<m,mask=V-1;
  vector<array<U,2>> p(1ULL<<((m+1)/2)); vector<U> cand;
  auto pidx=[&](U v){return v>>(m/2);};
  auto vrev=[&](U v){return rev(v,m);};

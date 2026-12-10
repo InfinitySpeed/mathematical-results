@@ -68,10 +68,14 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 
 ## Order-specific numerical progress
 
-| Order | Independently checked lower | Matching upper | Status |
+| Order | Verified lower | Certified upper | Status |
 |---:|---:|---:|---|
-| 39 | 274,867,972,908 | 274,867,975,386 | First pass; interval of width 2,478. |
+| 39 | 274,867,975,284 | 274,867,975,284 | [Exact, upper and attaining witness](../order-39/). |
+| 40 | 549,745,353,710 | 549,745,353,734 | Width 24; [upper-bound certificate](Order-40-upper-certificate.zip). |
+| 41 | 1,099,489,606,236 | 1,099,492,374,312 | Checked lift of the order-40 necklace construction; symbolic upper. |
+| 42 | 2,199,000,184,374 | 2,199,002,954,323 | Checked even necklace construction; symbolic upper. |
 
-The order-39 lower is the verified connected lift of the order-38 witness;
-the upper is from the zero-mark matching run. Later tighter certificates
-replace these preliminary endpoints in the ledger.
+The upper solver and proof checker support orders up through 43; this is
+an input limit, not a feasibility guarantee. Orders 41–42 use a
+one-phase-at-a-time witness checker to limit memory. The symbolic engine
+does not materialize any exponentially long sequence.

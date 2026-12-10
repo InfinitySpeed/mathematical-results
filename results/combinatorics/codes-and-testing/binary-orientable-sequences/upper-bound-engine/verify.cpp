@@ -19,7 +19,7 @@ U port(U v,U w,int side){
 pair<U,U> ends(U w){return {port(w>>1,w,0)^1,port(w&mask,w,1)};}
 struct Terminal{U v;int s;};
 int main(int argc,char**argv){
- assert(argc==4);n=atoi(argv[3]);assert(5<=n&&n<=39);m=n-1;L=n+4;V=1ULL<<m;mask=V-1;NN=1ULL<<n;
+ assert(argc==4);n=atoi(argv[3]);assert(5<=n&&n<=43);m=n-1;L=n+4;V=1ULL<<m;mask=V-1;NN=1ULL<<n;
  vector<U> def;
  for(U a=0;a<(1ULL<<((n+1)/2));a++){U w=(a<<(n/2))|rv(a>>(n%2),n/2);def.push_back(can(w>>1,m));def.push_back(can(w&mask,m));}
  for(U a=0;a<(1ULL<<((m+1)/2));a++)def.push_back((a<<(m/2))|rv(a>>(m%2),m/2));
@@ -87,7 +87,7 @@ int main(int argc,char**argv){
        for(unsigned p=0;p<(d<=m?1u:1u<<(d-m));++p){
        uint64_t add=((uint64_t)p<<m)|(mate(T[j].v)&lo);
        U a=T[i].v,st=state(T[i]),target=state(T[j])^1;
-       bool valid=true;long long c=0;U W[42];
+       bool valid=true;long long c=0;U W[64];
        for(int bit=d-1;bit>=0;--bit){
          U w=(a<<1)|((add>>bit)&1),r=rv(w,n);
          if(w==r||trackedPhysical.count(min(w,r))){valid=false;break;}

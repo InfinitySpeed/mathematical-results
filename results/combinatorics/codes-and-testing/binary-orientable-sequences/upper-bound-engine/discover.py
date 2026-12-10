@@ -3,7 +3,7 @@
 import argparse, json, os, re, subprocess, time
 from pathlib import Path
 p=argparse.ArgumentParser(description=__doc__)
-p.add_argument('order',type=int,choices=range(5,40),metavar='ORDER')
+p.add_argument('order',type=int,choices=range(5,44),metavar='ORDER')
 p.add_argument('--solver',required=True,type=Path)
 p.add_argument('--verifier',required=True,type=Path)
 p.add_argument('--workdir',required=True,type=Path)
