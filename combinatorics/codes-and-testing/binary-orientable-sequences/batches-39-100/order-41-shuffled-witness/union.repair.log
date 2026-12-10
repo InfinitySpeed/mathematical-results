@@ -1,0 +1,4 @@
+Propagation forced 7677778 omissions and excluded 104659 classes.
+Contracted 36276691 support classes into 2330254 path edges.
+physical support 36276691 dummies 2028334 graph 6688842 nodes 7586778 edges
+restricted optimum 19871006 ; period 1099490708194 ; blossoms 68753

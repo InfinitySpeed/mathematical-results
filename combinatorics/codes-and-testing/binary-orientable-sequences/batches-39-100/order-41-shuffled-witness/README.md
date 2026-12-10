@@ -11,3 +11,14 @@ expansion. Restricted physical repair enforces the distinct reversal
 classes. The two checkers in the replay verify the balance and
 connectivity of the retained classes independently. Reproduction used
 GCC with libstdc++ on Linux; the witness digest is checked explicitly.
+
+## Stronger witness by combining two relaxations
+
+The strongest witness here has period **1,099,490,708,194** (25 bits
+above the starting witness) and omits 19,871,006 classes. Run
+replay-union.sh with the two replay working directories printed by
+the earlier matching-repair replay and by replay.sh, respectively.
+The new support combines those routes with the support of a second
+relaxed solution in which the first six contested reversal classes
+are enforced directly. Both connectivity checks certify the resulting
+period with zero detached classes.
