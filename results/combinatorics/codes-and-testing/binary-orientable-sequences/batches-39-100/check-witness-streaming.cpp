@@ -55,7 +55,12 @@ int main(int argc,char**argv){
    for(auto q:L){if(i&&q.a<=L[i-1].b)L[i-1].b=max(L[i-1].b,q.b);else L[i++]=q;}
    L.resize(i);
  };
- vector<Range>I{{0,V}};
+ vector<Range>I;
+ uint64_t slabs=argc>3?strtoull(argv[3],nullptr,10):1;
+ assert(slabs&&slabs<=V&&V%slabs==0);
+ for(U offset=0;offset<V;offset+=V/slabs){
+ const U limit=offset+V/slabs;
+ vector<Range>active{{offset,limit}};
  for(int phase=0;phase<h;phase++){
    vector<Range>L;
    // Count the phase intervals first, then allocate exactly once. A suffix
@@ -66,9 +71,11 @@ int main(int argc,char**argv){
      for(int d=1;d<=m;d++){
        U s=w&((1ull<<d)-1);
        if(prefix[phase][d]==s){
+          U z=rv(w>>d,n-d)<<(d-1),t=z+(1ull<<(d-1));
+          U a=max(z,offset),b=min(t,limit);
+          if(a>=b)continue;
           if(!collect){++count;continue;}
-          U z=rv(w>>d,n-d)<<(d-1);
-          L.push_back({z,z+(1ull<<(d-1))});
+          L.push_back({a,b});
        }else{
           bool any=false;for(int a=0;a<h;++a)if(prefix[a][d]==s){any=true;break;}
           if(!any)break;
@@ -82,11 +89,13 @@ int main(int argc,char**argv){
    each();L.reserve(count);collect=true;each();assert(L.size()==count);
    auto before=L.size();merge(L);cerr<<"phase intervals "<<before<<" -> "<<L.size()<<"\n";
    vector<Range>J;size_t i=0,j=0;
-   while(i<I.size()&&j<L.size()){
-     U a=max(I[i].a,L[j].a),b=min(I[i].b,L[j].b);if(a<b)J.push_back({a,b});
-     if(I[i].b<L[j].b)++i;else ++j;
+   while(i<active.size()&&j<L.size()){
+     U a=max(active[i].a,L[j].a),b=min(active[i].b,L[j].b);if(a<b)J.push_back({a,b});
+     if(active[i].b<L[j].b)++i;else ++j;
    }
-   I.swap(J);
+   active.swap(J);
+ }
+ I.insert(I.end(),active.begin(),active.end());
  }
  U exceptional=0;for(auto q:I)exceptional+=q.b-q.a;
  cerr<<"Both/All hub phases fail for "<<exceptional<<" raw contexts.\n";

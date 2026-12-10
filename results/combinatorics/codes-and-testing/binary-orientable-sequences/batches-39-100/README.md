@@ -71,11 +71,31 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | Order | Verified lower | Certified upper | Status |
 |---:|---:|---:|---|
 | 39 | 274,867,975,284 | 274,867,975,284 | [Exact, upper and attaining witness](../order-39/). |
-| 40 | 549,745,353,710 | 549,745,353,734 | Width 24; [upper-bound certificate](Order-40-upper-certificate.zip). |
-| 41 | 1,099,489,606,236 | 1,099,492,374,312 | Checked lift of the order-40 necklace construction; symbolic upper. |
+| 40 | 549,745,353,710 | 549,745,353,730 | Width 20; upper certificate and connected lower witness in split archive below. |
+| 41 | 1,099,490,707,420 | 1,099,492,374,312 | Checked lift of the improved order-40 witness; symbolic upper. |
 | 42 | 2,199,000,184,374 | 2,199,002,954,323 | Checked even necklace construction; symbolic upper. |
+| 43 | 4,398,000,368,748 | 4,398,005,908,646 | Checked lift of the order-42 necklace construction; symbolic upper. |
 
 The upper solver and proof checker support orders up through 43; this is
-an input limit, not a feasibility guarantee. Orders 41–42 use a
-one-phase-at-a-time witness checker to limit memory. The symbolic engine
+an input limit, not a feasibility guarantee. Orders 41–43 use a
+one-phase-at-a-time witness checker to limit memory; order 43 also uses four context slabs. The untiled attempt was killed; the tiled replay passed. The symbolic engine
 does not materialize any exponentially long sequence.
+
+
+### Order-40 interval replay
+
+Download [part 0](Order-40-interval.zip.part0) and
+[part 1](Order-40-interval.zip.part1). Concatenate the two files in numeric
+order (on Unix: `cat Order-40-interval.zip.part0 Order-40-interval.zip.part1 > Order-40-interval.zip`).
+The SHA-256 of the joined ZIP is
+`cbdbbcbb3bf6bf6ea4ea2a03289db9590d2841dd9c49a896179c4287033e88c4`.
+It includes both the upper-bound certificate and the lower witness, with
+replay commands. Their difference is 20; it does not prove an exact maximum.
+
+The numeric witnesses for 41–43 can be regenerated from these sources:
+decode the order-40 lower witness and run `lift-even 40` for order 41;
+run `even-necklace 42` for order 42 and pipe its output through
+`lift-even 42` for order 43. The verification phases are `0011` for odd
+and `01` for even orders. Use `check-witness-streaming 43 0011 4` for
+order 43 (last parameter is the number of slabs), with omitted classes
+on standard input. The first failing untiled run is not used as evidence.
