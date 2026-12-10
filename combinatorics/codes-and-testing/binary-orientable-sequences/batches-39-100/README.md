@@ -74,14 +74,14 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 40 | 549,745,353,730 | 549,745,353,730 | [Exact, upper and attaining witness](../order-40/). |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
-| 43 | 4,398,002,549,165 | 4,398,002,549,168 | [Twice-checked 1,049-mark repair](Order-43-1049-mix-replay.zip), 5 bits above the [marked-slack repair](Order-43-marked-slack-replay.zip), and [verified marked-route upper certificate](Order-43-1049-marked-upper.zip); width 3. |
-| 44 | 8,796,044,784,802 | 8,796,048,632,447 | Checked construction and [verified dual ascent](Order-44-dual-ascent-upper.zip); width 3,847,645. |
+| 43 | 4,398,002,549,165 | 4,398,002,549,166 | [Twice-checked 1,049-mark repair](Order-43-1049-mix-replay.zip), 5 bits above the [marked-slack repair](Order-43-marked-slack-replay.zip), and [verified marked-route upper certificate](Order-43-1303-marked-upper.zip); width 1. |
+| 44 | 8,796,044,784,802 | 8,796,048,632,447 | Checked construction and [verified dual ascent](Order-44-dual-ascent-upper.zip); width 1,847,645. |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Checked construction and [verified dual ascent](Order-45-dual-ascent-upper.zip); width 7,695,553. |
-| 46 | 35,184,271,424,346 | 35,184,279,790,296 | Checked even necklace construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 3,365,950. |
+| 46 | 35,184,271,424,346 | 35,184,279,790,296 | Checked even necklace construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 1,365,950. |
 | 47 | 70,368,542,848,692 | 70,368,559,585,332 | Constructive XOR lift of the checked order-46 sequence and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 16,736,640. |
 | 48 | 140,736,884,455,818 | 140,737,295,369,403 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 410,913,585. |
 | 49 | 281,474,154,627,414 | 281,474,590,745,342 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 436,117,928. |
-| 50 | 562,948,695,233,400 | 562,949,550,675,987 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 355,442,587. |
+| 50 | 562,948,695,233,400 | 562,949,550,675,987 | Published analytical construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 155,442,587. |
 
 The original matching engine supports orders up through 43. The new
 order 43–45 archives use an endpoint-distance bound and include the generator
