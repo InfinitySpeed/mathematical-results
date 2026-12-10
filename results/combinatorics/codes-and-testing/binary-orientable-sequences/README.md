@@ -45,6 +45,8 @@ The earlier public construction lengths for orders 21–31 are from [van den Ber
 
 The solver starts without a supplied witness or a list of marked classes. It first allows physical window reuse in the matching relaxation, then enforces single use where the relaxed candidate actually repeats a window. An exact upper bound can be certified before the solver finds a valid sequence. At orders 36 and 37 a separate repair pass produced connected witnesses meeting the bounds. Replaying a proof does not run either optimizer.
 
+The [fast upper-bound engine](upper-bound-engine/) includes the source, paired benchmarks, and the independent checker. It does not replace the per-order proof archives.
+
 ## Archived independent checks
 
 - [Order-18 proof](../../../../research/bounds-and-certificates/audit/orientable/ORDER-18.md) · [order-18 replay ZIP](../../../../research/bounds-and-certificates/audit/Orientable-order-18-proof.zip)
