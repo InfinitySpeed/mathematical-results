@@ -42,7 +42,7 @@ The earlier public construction lengths for orders 21–31 are from [van den Ber
 
 | Order | Lower bound | Upper bound | Gap | Proof |
 |---:|---:|---:|---:|---|
-| 35 | 17,177,652,102 | 17,177,652,104 | 2 | [Replay both bounds](order-35/) |
+| 35 | 17,177,652,102 | 17,177,652,103 | 1 | [Replay both bounds](order-35/) |
 
 ## Archived independent checks
 
