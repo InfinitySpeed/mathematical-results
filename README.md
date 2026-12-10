@@ -49,7 +49,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | --- | --- | --- | --- |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | Exact: independently checked witness adds 734 bits over the checked lift; capacity proof removes 122 bits from the unmarked matching upper bound |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | Exact: independently checked witness gains 1,087,330 bits over the earlier verified witness; the final dual closes the last bit |
-| 43 | 4,398,002,549,155 | 4,398,002,549,180 | Twice-checked marked-support repair improves the original order-42 lift by 4,867 bits; certified width 25 |
+| 43 | 4,398,002,549,160 | 4,398,002,549,180 | Twice-checked marked-slack repair improves the original order-42 lift by 4,872 bits; certified width 20 |
 | 44 | 8,796,044,784,802 | 8,796,048,632,447 | Verified construction and verified dual ascent; width 3,847,645 |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Verified construction and verified dual ascent; width 7,695,553 |
 | 46 | 35,184,271,424,346 | 35,184,279,790,296 | Checked even necklace construction and verified endpoint certificate; width 8,365,950 |

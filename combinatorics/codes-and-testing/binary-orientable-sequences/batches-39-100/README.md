@@ -74,7 +74,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 40 | 549,745,353,730 | 549,745,353,730 | [Exact, upper and attaining witness](../order-40/). |
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
-| 43 | 4,398,002,549,155 | 4,398,002,549,180 | [Twice-checked marked-support repair](Order-43-marked-mix-replay.zip), 23 bits above the [slack-guided repair](Order-43-slack-repair-replay.zip), and [verified marked-route upper certificate](Order-43-645-marked-upper.zip); width 25. |
+| 43 | 4,398,002,549,160 | 4,398,002,549,180 | [Twice-checked marked-slack repair](Order-43-marked-slack-replay.zip), 5 bits above the [marked-support repair](Order-43-marked-mix-replay.zip), and [verified marked-route upper certificate](Order-43-645-marked-upper.zip); width 20. |
 | 44 | 8,796,044,784,802 | 8,796,048,632,447 | Checked construction and [verified dual ascent](Order-44-dual-ascent-upper.zip); width 3,847,645. |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Checked construction and [verified dual ascent](Order-45-dual-ascent-upper.zip); width 7,695,553. |
 | 46 | 35,184,271,424,346 | 35,184,279,790,296 | Checked even necklace construction and [verified endpoint certificate](Orders-46-50-bounds-and-order-47-lift.zip); width 8,365,950. |
