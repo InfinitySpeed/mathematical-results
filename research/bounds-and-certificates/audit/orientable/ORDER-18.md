@@ -1,6 +1,6 @@
 # Exact maximum of an order-18 binary orientable sequence: 128,794
 
-For definitions and the balanced-quotient reduction, see the [original proof of order 17 and order-18 bounds](https://github.com/InfinitySpeed/mathematical-results/blob/9f19ba7eee5be5bfeed56e071ddc15047356ceb7/research/bounds-and-certificates/proofs/binary-orientable-sequences.md). The new statement is an exact value, not just a feasible period. The project already had the explicit order-18 period 128,794; its previous upper bound was 128,796. The external methodological predecessor is [Mitchell](https://arxiv.org/abs/2610.33601).
+**Attribution:** Van den Berg already published the same exact value in his [2 November preprint](https://zenodo.org/records/23897688), now superseded by the [consolidated paper](https://doi.org/10.5281/zenodo.24717490). This dossier independently verifies the same value using a distinct SAT certificate; it is not a new optimum. The repository's earlier order-18 interval was [128,794, 128,796]. See the [archived order-17 proof and definitions](../../proofs/binary-orientable-sequences.md) and the [current sequence dossier](../../../../results/combinatorics/codes-and-testing/binary-orientable-sequences/).
 
 There are 130,816 nonpalindromic word reversal orbits. A period of length at least 128,795 would remove at most 2,021. Let b be the 0/1 vector of removed orbits. The independently certified integer dual has scale D=2 and baseline L=4040. With reduced costs z, negative multipliers q and parity cuts Cb<=h, the exact identity is
 ```

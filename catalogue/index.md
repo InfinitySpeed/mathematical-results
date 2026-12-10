@@ -32,6 +32,7 @@ The comparisons below are to the references identified in the linked dossiers. R
 
 | Dossier | Comparison or exact statement | What it establishes |
 |---|---|---|
+| [Binary orientable sequences: order 21](../results/combinatorics/codes-and-testing/binary-orientable-sequences/order-21/) | Previously published construction **1,037,322**; exact maximum **1,038,614**. | Explicit witness and two integer upper certificates; specialist review pending. Orders 17 and 18 are independent verifications, not new records. |
 | [Zarankiewicz 21 × 24](../results/graphs/extremal-graphs/zarankiewicz/21x24/README.md) | Lower bound **210 → 212** ones with no all-ones 3 × 3 submatrix. | Exact construction; the cited upper bound is 216. |
 | [Eleven covering designs](../results/reference/RESULTS-14-VERIFIED.md#covering-designs) | Eleven block-count comparisons; example: C(89,21,6), **47,017 → 42,606** (−9.38%). | Each construction covers every required subset. The dossier does not claim registration or optimality. |
 | [Covering design C(46,10,3)](../results/combinatorics/designs/covering-designs/c46-k10-t3-174.md) | **177** in the cited public comparison; **175** in the earlier repository version; **174** in the current certificate. | A 174-block upper bound, not an exact minimum. |
