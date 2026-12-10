@@ -73,8 +73,9 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 39 | 274,867,975,284 | 274,867,975,284 | [Exact, upper and attaining witness](../order-39/). |
 | 40 | 549,745,353,710 | 549,745,353,730 | Width 20; upper certificate and connected lower witness in split archive below. |
 | 41 | 1,099,490,707,420 | 1,099,490,708,316 | Width 896; checked lift of the order-40 witness and [matching upper certificate](Order-41-upper-certificate.zip). |
-| 42 | 2,199,000,184,374 | 2,199,002,954,323 | Checked even necklace construction; symbolic upper. |
+| 42 | 2,199,000,184,374 | 2,199,001,272,260 | Width 1,087,886; checked construction and [independently verified upper checkpoint](Order-42-upper-certificate.zip). |
 | 43 | 4,398,000,368,748 | 4,398,005,908,646 | Checked lift of the order-42 necklace construction; symbolic upper. |
+| 44 | 8,796,044,784,802 | 8,796,050,323,812 | Checked even necklace construction; symbolic upper. |
 
 The upper solver and proof checker support orders up through 43; this is
 an input limit, not a feasibility guarantee. Orders 41–43 use a
@@ -99,3 +100,30 @@ run `even-necklace 42` for order 42 and pipe its output through
 and `01` for even orders. Use `check-witness-streaming 43 0011 4` for
 order 43 (last parameter is the number of slabs), with omitted classes
 on standard input. The first failing untiled run is not used as evidence.
+
+
+### Order-44 construction replay
+
+The lower witness uses the even necklace construction independently
+checked on the actual order-44 omission set. The streaming verifier
+reports zero detached retained classes; the upper bound remains symbolic.
+No exact result or publication priority is asserted.
+
+```sh
+g++ -O3 -std=c++17 even-necklace-reserve.cpp -o even-necklace
+g++ -O3 -std=c++17 check-witness-streaming.cpp -o check-witness
+./even-necklace 44 > omitted44.txt
+./check-witness 44 01 4 < omitted44.txt
+```
+
+The decimal intermediate is roughly 618 MiB. The [verification
+transcript](lower44.log) records the signed balance and connectivity
+checks. The reserve-enabled generator implements the same construction
+as `even-necklace.cpp` but avoids reallocating its large vectors.
+
+
+The order-42 upper is a verified early dual checkpoint, not a fully
+converged matching calculation. After the second restricted match, the
+compact solver raised some node potentials to cover every remaining
+violated inequality; then the independent checker accepted the result.
+This improves the previous symbolic upper by 1,682,063.
