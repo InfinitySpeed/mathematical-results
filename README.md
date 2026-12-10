@@ -50,7 +50,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 41 | 1,099,490,707,460 | 1,099,490,708,316 | Verified lift of exact order 40, plus a numerical upper; width 856 |
 | 42 | 2,199,000,184,374 | 2,199,001,272,260 | Checked even construction and early numerical dual; upper improves on the symbolic bound by 1,682,063 |
 | 43 | 4,398,000,368,748 | 4,398,005,126,321 | Checked construction and numerical upper; 782,325 below the analytical ledger bound; width 4,757,573 |
-| 44 | 8,796,044,784,802 | 8,796,049,929,446 | Checked construction and numerical upper; 394,366 below the analytical ledger bound; width 5,144,644 |
+| 44 | 8,796,044,784,802 | 8,796,049,539,962 | Checked construction and numerical upper; 783,850 below the analytical ledger bound; width 4,755,160 |
 | 45 | 17,592,089,569,604 | 17,592,099,863,447 | Checked construction and numerical upper; 784,177 below the analytical ledger bound; width 10,293,843 |
 | 46 | 35,184,271,424,346 | 35,184,282,499,417 | Checked even construction and symbolic upper; no exact maximum asserted |
 
