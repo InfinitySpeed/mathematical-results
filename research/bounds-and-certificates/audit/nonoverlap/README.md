@@ -22,7 +22,7 @@ does not determine S(30) or improve the lower bound.
 
 The checked public Leaps in Bounds reference for S(30) remained
 13,390,727; the previous project bound is not to be conflated with
-that catalogue value. Earlier S(30) proof checks out. Its sweep
+that catalogue value. The [maintainer requested a Lean proof or peer-reviewed publication](https://github.com/daniel-munro/leaps-in-bounds/discussions/367); the project bound is not incorporated there. Earlier S(30) proof checks out. Its sweep
 script used zero as the length-one sentinel; the row of this sweep
 with d=n-1 must not use that sentinel as an upper bound. All chosen
 reported cutoff rows for n=30,...,39 have no length-one pair, so this

@@ -1,6 +1,6 @@
 # Four improved ORTEC2022 VRPTW MonoCost solutions
 
-These are four improvements on separate published instances of the asymmetric vehicle-routing problem with time windows. The comparison uses the public ORTEC2022 comparison pinned at commit `204a9b7cb73e84825f03ccb304b45a74967c9092`. This is a public construction deposit, not an optimality claim or an upstream leaderboard acceptance.
+These are four improvements on separate published instances of the asymmetric vehicle-routing problem with time windows. The comparison uses the public ORTEC2022 comparison pinned at commit `204a9b7cb73e84825f03ccb304b45a74967c9092`. MAMUT lists all 13 improvements across this dossier and its addenda as [accepted, incumbent-verified MonoCost solutions](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/blob/main/CHANGELOG.md#2026-12-09), credited to InfinitySpeed. The [verification record](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/blob/main/contributions/2026-12-09-issue-1.json) identifies the one corrected-window curated variant. None is a proof of optimality.
 
 | Instance and pinned previous solution | Published baseline | New cost | Routes, unchanged |
 |---|---:|---:|---:|

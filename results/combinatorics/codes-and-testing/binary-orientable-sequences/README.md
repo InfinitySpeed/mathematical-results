@@ -36,8 +36,14 @@ A binary orientable sequence is a circular binary word whose windows of a specif
 | 33 | **4,293,926,168** | [Exact result and replayable proof](order-33/). |
 | 34 | **8,588,825,508** | [Exact result and replayable proof](order-34/). |
 | 35 | **17,177,652,102** | [Exact result and two replayable upper certificates](order-35/). |
+| 36 | **34,357,388,844** | [Exact result and replayable proof](order-36/). |
+| 37 | **68,714,778,136** | [Exact result and replayable proof](order-37/). |
 
 The earlier public construction lengths for orders 21–31 are from [van den Berg, Table 1](https://doi.org/10.5281/zenodo.24717490). That table does not list orders 32 and above. The exact results in this repository have reproducible computer-assisted proofs. No peer review or external acceptance is claimed here.
+
+## How the bounds are found
+
+The solver starts without a supplied witness or a list of marked classes. It first allows physical window reuse in the matching relaxation, then enforces single use where the relaxed candidate actually repeats a window. An exact upper bound can be certified before the solver finds a valid sequence. At orders 36 and 37 a separate repair pass produced connected witnesses meeting the bounds. Replaying a proof does not run either optimizer.
 
 ## Archived independent checks
 

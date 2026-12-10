@@ -1,6 +1,5 @@
 # Heilbronn triangle problem
 
 - [Heilbronn36](heilbronn36.md)
-- [Disk 93](disk-93/)
-- [Disk 93 to 95](disk-93-to-95/)
-- [Disk 94](disk-94/)
+- [Disk configurations for 93–97 points, merged into the public catalogue](disk-93-to-95/)
+- Earlier work: [93 points](disk-93/) · [94 points](disk-94/)

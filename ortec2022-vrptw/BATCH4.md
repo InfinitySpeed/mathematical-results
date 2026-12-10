@@ -1,6 +1,6 @@
 # ORTEC2022 VRPTW, improved MonoCost incumbents
 
-Public baseline pinned to the current ORTEC2022 default branch at commit 204a9b7cb73e84825f03ccb304b45a74967c9092. Compare only exact total travel duration, not a lexicographic fleet objective. No optimality claimed. The upstream data are not repackaged; download from the cited links. They are CC BY-NC 4.0.
+Historical public baseline pinned to ORTEC2022 commit 204a9b7cb73e84825f03ccb304b45a74967c9092. Compare only exact total travel duration, not a lexicographic fleet objective. MAMUT [published these routes as verified incumbents](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/blob/main/CHANGELOG.md#2026-12-09); optimality is not claimed. The upstream data are not repackaged; download from the cited links. They are CC BY-NC 4.0.
 
 The published incumbent was a warm start for PyVRP 0.14.1 at seed 592, four seconds on CPU for d86faab0 and seed 599, five seconds on CPU for c0f56186. The native C++ dyadic and Python Fraction modes of the official mamut-routing-lib 0.13.0 checker independently agree on both baseline and candidate values.
 

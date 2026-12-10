@@ -2,9 +2,9 @@
 
 **Current best:** See the [newer checked configurations for 93–95 points](../disk-93-to-95/README.md).
 
-In a disk of area 1, an explicit set of 93 points has minimum triangle area **at least 0.00067749125**. The [public 93-point configuration](https://math.tejstead.com/heilbronn/circle/93/) has minimum area approximately **0.0006721550792** in the same normalization. The new construction improves that value by about **0.794%**.
+In a disk of area 1, an explicit set of 93 points has minimum triangle area **at least 0.00067749125**. The historical public 93-point configuration had minimum area approximately **0.0006721550792** in the same normalization. The new construction improves that value by about **0.794%**.
 
-For a stronger comparison, the best 93-point subset of the public configurations with 94 through 100 points has normalized minimum area approximately **0.0006759423998**. The new construction improves that value by about **0.229%**. The strongest deletion-only reference is obtained by deleting point 41 (zero-based) from the 94-point configuration; coordinates and attribution are in the [public dataset](https://math.tejstead.com/heilbronn/circle/94/points.json).
+For the original comparison, the best 93-point subset of the then-public configurations with 94 through 100 points has normalized minimum area approximately **0.0006759423998**. The new construction improves that value by about **0.229%**. The strongest deletion-only reference is obtained by deleting point 41 (zero-based) from the 94-point configuration; the live catalogue coordinates have since changed.
 
 ## Exact certificate
 
@@ -18,7 +18,7 @@ It is attained on triple (31, 40, 66), with zero-based indexing. Dividing by π 
 
 ```sh
 python verify_cert.py cert_disk_93.json
-# Optional: download the public coordinates and replay the comparisons.
+# Optional: compare to the live public coordinates; they are not the original snapshots.
 mkdir -p baseline
 for n in 93 94 95 96 97 98 99 100; do
   curl -fsSL "https://math.tejstead.com/heilbronn/circle/$n/points.json" -o "baseline/$n.json"

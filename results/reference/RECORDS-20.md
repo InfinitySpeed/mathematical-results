@@ -4,7 +4,7 @@ The table documents results for twenty benchmark instances or mathematical bound
 
 [Browse by topic](../../catalogue/index.md) · [Verification guide](../../catalogue/verification.md)
 
-Each comparison uses the instance and cost definition in its linked dossier. Reported comparisons are fixed to the references identified in the dossiers; this is not a live leaderboard.
+The 13 ORTEC entries are [published as verified incumbents by MAMUT](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/blob/main/CHANGELOG.md#2026-12-09); the original comparison costs below are historical. Each comparison uses the instance and cost definition in its linked dossier. Reported comparisons are fixed to the references identified in the dossiers; this is not a live leaderboard.
 
 ## Results
 
@@ -22,7 +22,7 @@ Each comparison uses the instance and cost definition in its linked dossier. Rep
 | 10 | CVRPLib XTW-n280 | 42,967 → **42,839** (17 routes) | [CVRPLib history](https://galgos.inf.puc-rio.br/cvrplib/en/bounds/774) · [earlier witness, 42,966](../optimization/routing/cvrplib-xtw-n280/) |
 | 11 | ORTEC 2e2ef021, curated MAMUT variant | 198,614 → 197,058 | [Routes](../optimization/routing/ortec2022-vrptw/BATCH3.md) |
 | 12 | ORTEC fd32ebe8 | 127,913 → 127,844 | [Routes](../optimization/routing/ortec2022-vrptw/BATCH3.md) |
-| 13 | QAPLIB tai256c | 44,706,334 → 44,738,918 lower bound | [Exact three-branch proof](../optimization/assignment/quadratic-assignment/THREE-BRANCH-PROOF.md) |
+| 13 | QAPLIB tai256c | 44,738,918 → **44,749,290** certified lower bound | [Latest proof and earlier bounds](../optimization/assignment/quadratic-assignment/TAI256C-RESULTS.md) |
 | 14 | Number of tests for nontrivial d-disjunct matrices | 0.92865 → 0.92873 leading coefficient (plus explicit linear terms) | [Proof for all positive integers d](../combinatorics/codes-and-testing/group-testing/bound-92873.md) |
 | 15 | ORTEC c0f56186 | 263,488 → 263,410 | [Routes](../optimization/routing/ortec2022-vrptw/BATCH4.md) |
 | 16 | ORTEC d86faab0 | 165,117 → 165,102 | [Routes](../optimization/routing/ortec2022-vrptw/BATCH4.md) |

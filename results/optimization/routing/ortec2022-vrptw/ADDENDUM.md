@@ -1,6 +1,6 @@
 # Three further verified ORTEC2022 MonoCost improvements
 
-These are separate instances from the [first four](README.md), under the same benchmark rules and upstream revision `204a9b7cb73e84825f03ccb304b45a74967c9092`. All are feasible incumbent improvements, not proofs of optimality or upstream leaderboard acceptance.
+These are separate instances from the [first four](README.md), under the same benchmark rules and upstream revision `204a9b7cb73e84825f03ccb304b45a74967c9092`. MAMUT [published these routes as verified incumbents](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/blob/main/CHANGELOG.md#2026-12-09); optimality is not claimed.
 
 | Instance and pinned comparison | Published cost | New cost | Routes unchanged | Seed and CPU budget |
 |---|---:|---:|---:|---:|
