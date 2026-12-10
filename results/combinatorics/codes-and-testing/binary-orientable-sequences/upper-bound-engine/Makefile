@@ -9,3 +9,11 @@ baseline: baseline.cpp
 verify: verify.cpp
 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
 .PHONY: all
+proof-guided: force expand repair
+force: force.cpp
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
+expand: expand.cpp
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
+repair: repair.cpp
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< -o $@
+.PHONY: proof-guided

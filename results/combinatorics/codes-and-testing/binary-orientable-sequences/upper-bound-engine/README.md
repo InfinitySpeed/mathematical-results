@@ -74,7 +74,7 @@ the collisions from the first pass and reaches the exact upper bound on the
 second pass; radius 1 took three. Radius 2 is a search heuristic, not a
 guarantee of stronger bounds for every order. On order 38 the same pipeline
 verified an upper bound of **137,433,986,454**, 52 below its empty-mark bound.
-No matching lower bound or exact order-38 result is claimed.
+The [proof-guided witness engine](PROOF-GUIDED.md) subsequently attained this bound; see the [order-38 replay proof](../order-38/).
 
 See the [logical audit](LOGIC-AUDIT.md) for the distinction between signed
 walks and physical trails, and for an independently checkable restriction of

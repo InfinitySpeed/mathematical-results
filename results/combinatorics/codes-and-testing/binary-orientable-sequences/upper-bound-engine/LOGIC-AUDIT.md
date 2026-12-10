@@ -92,4 +92,4 @@ first physical class even when their full route is not fixed. It excluded only
 matching with collisions does not refute equality: other tight matchings may
 avoid them. A practical next step is a sparse exact search on the tight
 routes with physical capacity cuts and the one-crossing constraints, rather
-than enumerating all 41.6 million routes up front. Order 38 is not closed.
+than enumerating all 41.6 million routes up front. This describes the audit before the [proof-guided repair](PROOF-GUIDED.md) found an [attaining order-38 witness](../order-38/).
