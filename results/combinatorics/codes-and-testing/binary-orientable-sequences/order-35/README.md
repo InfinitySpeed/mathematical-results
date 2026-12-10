@@ -1,14 +1,14 @@
 # Binary cyclic orientable sequences: order 35
 
-The certified interval is **17,177,652,102 ≤ M35 ≤ 17,177,652,103**. The gap is **1 bit**; the maximum is not determined here.
+The exact maximum is **M35 = 17,177,652,102**. A balanced, connected construction omits 2,086,010 reversal classes; two integer upper certificates prove that no cyclic orientable sequence can omit fewer.
 
-Independent sparse connectivity and priced-trail upper checkers, replayed from the archive.
+Both upper certificates enforce selected physical capacities directly, using two different sets of constrained reversal classes. Two independent connectivity checks verify the sparse witness.
 
 ## Reproduce the result
 
-1. Download the [verification archive](orientable_order35_certificate_gap1.zip).
-2. Verify its SHA-256: `f765c8430109d4dc1ff86c6b6457e18e03242732c12059aa3759c7dadfa34f93`.
-3. Extract the archive and follow its proof and replay instructions. The upper-bound replay does not run the optimizer used to find the certificate.
+1. Download the [verification archive](Binary-orientable-order-35-exact.zip).
+2. Verify its SHA-256: `ba387f139aef1803864288e0b2d913506a1171c158a3c51dce713dd9a9f3f2a6`.
+3. Extract the archive and run `bash replay.sh` with C++17/C++20 compilers and Python 3. No optimizer is needed for either upper-bound replay.
 
 ## Comparison
 

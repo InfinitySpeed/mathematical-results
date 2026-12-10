@@ -35,14 +35,9 @@ A binary orientable sequence is a circular binary word whose windows of a specif
 | 32 | **2,146,962,967** | [Exact result and replayable proof](order-32/). |
 | 33 | **4,293,926,168** | [Exact result and replayable proof](order-33/). |
 | 34 | **8,588,825,508** | [Exact result and replayable proof](order-34/). |
+| 35 | **17,177,652,102** | [Exact result and two replayable upper certificates](order-35/). |
 
 The earlier public construction lengths for orders 21–31 are from [van den Berg, Table 1](https://doi.org/10.5281/zenodo.24717490). That table does not list orders 32 and above. The exact results in this repository have reproducible computer-assisted proofs. No peer review or external acceptance is claimed here.
-
-## Certified intervals for unresolved orders
-
-| Order | Lower bound | Upper bound | Gap | Proof |
-|---:|---:|---:|---:|---|
-| 35 | 17,177,652,102 | 17,177,652,103 | 1 | [Replay both bounds](order-35/) |
 
 ## Archived independent checks
 
