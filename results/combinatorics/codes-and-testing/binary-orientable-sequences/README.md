@@ -14,8 +14,22 @@ A binary orientable sequence is a circular binary word whose windows of a specif
 | 24 | **8,364,461** | [Exact result, witness and checkable upper certificate](order-24/). The best earlier public construction located is 8,361,474. |
 | 25 | **16,729,014** | [Exact result, witness and checkable upper certificate](order-25/). The best earlier public construction located is 16,723,980. |
 | 26 | **33,501,736** | [Exact result, witness and checkable upper certificate](order-26/). The best earlier public construction located is 33,496,470. |
+| 27 | **67,003,746** | [Exact result and replayable proof](order-27/). |
+| 28 | **134,104,292** | [Exact result and replayable proof](order-28/). |
+| 29 | **268,208,744** | [Exact result and replayable proof](order-29/). |
+| 30 | **536,626,864** | [Exact result and replayable proof](order-30/). |
+| 31 | **1,073,254,294** | [Exact result and replayable proof](order-31/). |
+| 32 | **2,146,962,967** | [Exact result and replayable proof](order-32/). |
+| 34 | **8,588,825,508** | [Exact result and replayable proof](order-34/). |
 
-The constructions listed for orders 21–26 are from [van den Berg, Table 1](https://doi.org/10.5281/zenodo.24717490). The exact values in this repository have reproducible computer-assisted proofs; no external review or acceptance is claimed for orders 24–26.
+The earlier public construction lengths for orders 21–31 are from [van den Berg, Table 1](https://doi.org/10.5281/zenodo.24717490). That table does not list orders 32 and above. The exact results in this repository have reproducible computer-assisted proofs. No peer review or external acceptance is claimed here.
+
+## Certified intervals for unresolved orders
+
+| Order | Lower bound | Upper bound | Gap | Proof |
+|---:|---:|---:|---:|---|
+| 33 | 4,293,926,163 | 4,293,926,170 | 7 | [Replay both bounds](order-33/) |
+| 35 | 17,177,652,102 | 17,177,652,117 | 15 | [Replay both bounds](order-35/) |
 
 ## Archived independent checks
 
