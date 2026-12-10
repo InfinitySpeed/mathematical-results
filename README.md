@@ -53,7 +53,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 44 | 8,796,044,784,802 | 8,796,048,623,052 | Verified construction and verified dual ascent; width 3,838,250 |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Verified construction and verified dual ascent; width 7,695,553 |
 | 46 | 35,184,271,424,346 | 35,184,276,999,210 | Checked even necklace construction and verified balanced-component certificate; width 5,574,864 |
-| 47 | 70,368,542,848,692 | 70,368,558,256,950 | Constructive XOR lift of the checked order-46 sequence and verified extended-overlap certificate; width 15,408,258 |
+| 47 | 70,368,542,848,692 | 70,368,553,997,365 | Constructive XOR lift of the checked order-46 sequence and verified balanced-component certificate; width 11,148,673 |
 | 48 | 140,736,884,455,818 | 140,737,289,778,457 | Published analytical construction and verified balanced-component certificate; width 405,322,639 |
 | 49 | 281,474,154,627,414 | 281,474,590,745,342 | Published analytical construction and verified endpoint certificate; width 436,117,928 |
 | 50 | 562,948,695,233,400 | 562,949,550,675,987 | Published analytical construction and verified endpoint certificate; width 855,442,587 |
