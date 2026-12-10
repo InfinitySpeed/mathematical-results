@@ -47,7 +47,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 
 | Order | Attained lower bound | Certified upper bound | Scope |
 | --- | --- | --- | --- |
-| 41 | 1,099,490,708,169 | 1,099,490,708,316 | Verified physical repair adds 709 bits over the checked lift; width 147 |
+| 41 | 1,099,490,708,169 | 1,099,490,708,313 | Verified physical repair adds 709 bits over the checked lift; capacity proof removes 3 bits from the matching upper bound; width 144 |
 | 42 | 2,199,000,184,814 | 2,199,001,272,260 | Verified repair adds 440 bits over the checked necklace construction; width 1,087,446. Upper improves on the symbolic bound by 1,682,063 |
 | 43 | 4,398,000,368,748 | 4,398,005,126,321 | Checked construction and numerical upper; 782,325 below the analytical ledger bound; width 4,757,573 |
 | 44 | 8,796,044,784,802 | 8,796,049,539,962 | Checked construction and numerical upper; 783,850 below the analytical ledger bound; width 4,755,160 |
