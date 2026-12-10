@@ -52,7 +52,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | Exact; attainable witness independently checked, upper and lower bounds coincide. |
 | 44 | 8,796,044,784,802 | 8,796,048,623,052 | Verified construction and verified dual ascent; width 3,838,250 |
 | 45 | 17,592,089,569,604 | 17,592,097,265,157 | Verified construction and verified dual ascent; width 7,695,553 |
-| 46 | 35,184,271,424,346 | 35,184,279,126,671 | Checked even necklace construction and verified extended-overlap certificate; width 7,702,325 |
+| 46 | 35,184,271,424,346 | 35,184,276,999,210 | Checked even necklace construction and verified balanced-component certificate; width 5,574,864 |
 | 47 | 70,368,542,848,692 | 70,368,558,256,950 | Constructive XOR lift of the checked order-46 sequence and verified extended-overlap certificate; width 15,408,258 |
 | 48 | 140,736,884,455,818 | 140,737,294,034,904 | Published analytical construction and verified extended-overlap certificate; width 409,579,086 |
 | 49 | 281,474,154,627,414 | 281,474,590,745,342 | Published analytical construction and verified endpoint certificate; width 436,117,928 |
