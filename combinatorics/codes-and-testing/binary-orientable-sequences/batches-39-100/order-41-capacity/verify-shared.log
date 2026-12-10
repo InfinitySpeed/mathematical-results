@@ -1,0 +1,6 @@
+triple 8738 34952 139810 threshold 4096
+triple 559241 664099 690313 threshold 11264
+triple 1406836 1433050 1537908 threshold 11264
+triple 1957339 2062197 2088411 threshold 4096
+Verified 4 disjoint triples; minimum shared-path slack 24576 / 4096; extra integral omissions 6
+M <= 1099490708310

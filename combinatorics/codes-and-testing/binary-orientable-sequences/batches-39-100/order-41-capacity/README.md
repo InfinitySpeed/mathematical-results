@@ -1,8 +1,8 @@
 # Order 41: physical-class capacity certificate
 
-The certified upper bound is **1,099,490,708,313**, three bits below the
+The certified upper bound is **1,099,490,708,310**, six bits below the
 matching-only upper bound. The best checked witness remains
-**1,099,490,708,169**, leaving a gap of 144. This is not an exact optimum.
+**1,099,490,708,169**, leaving a gap of 141. This is not an exact optimum.
 
 The existing matching dual bounds the number of omitted classes below by
 19,870,884. In any actual omitted-class decomposition its slack identity
@@ -17,7 +17,19 @@ paths had slack strictly below the threshold, x would have to be paired
 with y and with z. This is impossible. The rows have disjoint terminal sets;
 choosing one high-slack terminal from each row counts each path at most
 twice. The four checked thresholds are 1, 2, 2 and 1, in omitted-class units.
-Their sum is 6, so there are at least 3 extra omissions.
+Their sum is 6, so the elementary argument gives at least 3 extra omissions.
+
+The stronger checker raises the enumeration cap to four units. For each
+triple it finds a lower bound for the slack of a route missing a required
+class at a selected terminal. It also checks the minimum slack of a single
+route that misses required classes at selected terminals from *both* of
+two distinct triples. Indeed every triple has at least one terminal whose
+route misses a required class, by physical capacity. Choosing such a
+terminal in each triple partitions the triples into singleton or paired
+blocks according to whether the chosen terminals use the same path.
+A four-bit subset dynamic program minimizes the resulting costs over all
+partitions. It gives six units of necessary path slack, without charging
+any odd-set deficit or closed trail.
 
 The verifier enumerates all competing signed routes from the listed
 terminals below the threshold cap; it starts at each listed terminal and
@@ -35,6 +47,8 @@ check its dual, then reproduce the capacity strengthening:
 unzip -o ../Order-41-upper-certificate.zip -d matching
 g++ -O3 -std=c++17 -fopenmp matching/verify.cpp -o check-matching
 g++ -O3 -std=c++17 -fopenmp verify-triples.cpp -o check-capacity
+g++ -O3 -std=c++17 -fopenmp verify-shared.cpp -o check-shared
 OMP_NUM_THREADS=3 ./check-matching matching/upper.dual matching/marks.txt 41
 OMP_NUM_THREADS=3 ./check-capacity matching/upper.dual matching/marks.txt 41 triples.txt
+OMP_NUM_THREADS=3 ./check-shared matching/upper.dual matching/marks.txt 41 triples.txt
 ~~~
