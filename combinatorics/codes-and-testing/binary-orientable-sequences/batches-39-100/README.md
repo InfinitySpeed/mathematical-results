@@ -76,7 +76,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | [Exact: attaining witness and independently checked integer upper certificate](../order-43/). |
 | 44 | 8,796,044,784,802 | 8,796,048,623,052 | Checked construction and [verified dual ascent](Order-44-saturated-dual-upper.zip); width 3,838,250. |
-| 45 | 17,592,089,569,604 | 17,592,097,265,157 | Checked construction and [verified dual ascent](Order-45-dual-ascent-upper.zip); width 7,695,553. |
+| 45 | 17,592,089,569,604 | 17,592,097,245,797 | Checked construction and [verified saturated signed-route dual ascent](Order-45-saturated-dual-upper.zip); width 7,676,193. |
 | 46 | 35,184,271,424,346 | 35,184,276,999,210 | Checked even necklace construction and [verified balanced-component certificate](Order-46-balanced-component-upper.zip); width 5,574,864. |
 | 47 | 70,368,542,848,692 | 70,368,553,997,365 | Constructive XOR lift of the checked order-46 sequence and [verified balanced-component certificate](Order-47-balanced-component-upper.zip); width 11,148,673. |
 | 48 | 140,736,884,455,818 | 140,737,289,778,457 | Published analytical construction and [verified balanced-component certificate](Order-48-balanced-component-upper.zip); width 405,322,639. |
