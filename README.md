@@ -55,8 +55,8 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 46 | 35,184,271,424,346 | 35,184,276,999,210 | Checked even necklace construction and verified balanced-component certificate; width 5,574,864 |
 | 47 | 70,368,542,848,692 | 70,368,553,997,365 | Constructive XOR lift of the checked order-46 sequence and verified balanced-component certificate; width 11,148,673 |
 | 48 | 140,736,884,455,818 | 140,737,289,778,457 | Published analytical construction and verified balanced-component certificate; width 405,322,639 |
-| 49 | 281,474,154,627,414 | 281,474,590,745,342 | Published analytical construction and verified endpoint certificate; width 436,117,928 |
-| 50 | 562,948,695,233,400 | 562,949,550,675,987 | Published analytical construction and verified endpoint certificate; width 855,442,587 |
+| 49 | 281,474,154,627,414 | 281,474,588,074,584 | Published analytical construction and verified extended-overlap certificate (cap h+5); width 433,447,170 |
+| 50 | 562,948,695,233,400 | 562,949,548,003,802 | Published analytical construction and verified extended-overlap certificate (cap h+5); width 852,770,402 |
 
 Across orders 39–100, exact palindrome-return counting improves van den Berg’s general upper in Remark 3.6 at all 62 orders. The reference lower in those symbolic intervals is the Dai–Martin–Robshaw–Wild construction, in the form given by Gabrić and Sawada. The symbolic intervals are not 62 solved orders. The table shows the named general comparison, not a claim that it beats every order-specific certificate.
 
