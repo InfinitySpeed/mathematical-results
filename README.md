@@ -1,5 +1,18 @@
 # Mathematical Results
 
+Computational proofs, constructions and benchmark improvements. Choose a folder by topic.
+
+| Folder | Look here for |
+| :--- | :--- |
+| **Combinatorics** | Binary sequences · covering designs · codes · Ramsey numbers |
+| **Geometry** | Circle packing · point placement · distances and geometric colouring |
+| **Graph theory** | Cages · graph colouring · extremal graphs |
+| **Optimization** | Vehicle routing · scheduling · logic circuits |
+| **Algebra and number theory** | Hadamard matrices · polynomial rank · Collatz · Goldbach |
+
+<details>
+<summary><strong>All results and comparisons with public references</strong></summary>
+
 This catalogue records the strongest verified result for each scope examined. Public references are named in text. A new construction is a feasible bound, not an optimum; a submission is not acceptance. Historical gains and comparisons against earlier repository versions are labelled separately. Where no same-scope public comparator was located, no public record is claimed.
 
 ## Combinatorics
@@ -274,3 +287,5 @@ The 13 ORTEC Monocost improvements were published by MAMUT as incumbent-verified
 - Collatz: six specified cycle shapes excluded at 169 local minima, and one at 170, extending cases of the cited method. These are not global cycle exclusions. Goldbach: two scoped barriers for specified one-prime tests, not a resolution of Goldbach.
 
 Excluded as public improvements: matches to already published values, superseded entries when reporting current status, restricted experiments without a changed global bound, unsupported claims, and constructions weaker than a known theorem. They are not added to a record count.
+
+</details>

@@ -1,5 +1,7 @@
-# Graphs
+# Graph theory
 
-- [Colouring](colouring/)
-- [Extremal graphs](extremal-graphs/)
-- [Graph invariants](graph-invariants/)
+| Open | What is inside |
+| :--- | :--- |
+| [**Extremal graphs**](extremal-graphs/) | Cages, Zarankiewicz and related bounds |
+| [**Graph colouring**](colouring/) | Colouring constructions and certificates |
+| [**Graph invariants**](graph-invariants/) | Domination and related invariants |
