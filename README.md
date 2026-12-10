@@ -50,7 +50,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | Exact: independently checked witness adds 734 bits over the checked lift; capacity proof removes 122 bits from the unmarked matching upper bound |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | Exact: independently checked witness gains 1,087,330 bits over the earlier verified witness; the final dual closes the last bit |
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | Exact; attainable witness independently checked, upper and lower bounds coincide. |
-| 44 | 8,796,044,784,802 | 8,796,048,623,052 | Verified construction and verified dual ascent; width 3,838,250 |
+| 44 | 8,796,044,784,802 | 8,796,048,435,921 | Verified construction and verified odd-component upper bound; width 3,651,119 |
 | 45 | 17,592,089,569,604 | 17,592,097,245,797 | Checked construction and verified saturated signed-route dual ascent; width 7,676,193 |
 | 46 | 35,184,271,424,346 | 35,184,276,994,980 | Checked even necklace construction and verified odd-overlap certificate; width 5,570,634 |
 | 47 | 70,368,542,848,692 | 70,368,553,989,335 | Constructive XOR lift of the checked order-46 sequence and verified odd-overlap certificate; width 11,140,643 |
