@@ -55,7 +55,7 @@ OMP_NUM_THREADS=3 ./check-shared matching/upper.dual matching/marks.txt 41 tripl
 
 ## Stronger bound by explicitly enforcing six physical classes
 
-The current certified upper bound is **1,099,490,708,292** (24 below the
+The six-class certified upper bound is **1,099,490,708,292** (24 below the
 unmarked matching bound). The six contested reversal classes identified
 above can be enforced exactly, rather than charged indirectly. Remove
 each marked class from the routes and introduce its two signed endpoints
@@ -74,4 +74,21 @@ check all relevant route inequalities:
 ~~~sh
 python3 reconstruct-marked-dual.py matching/upper.dual marked-dual.patch > marked.dual
 OMP_NUM_THREADS=3 ./check-matching marked.dual marked-classes.txt 41
+~~~
+
+## Bulk capacity split
+
+The same construction with 522 distinct marked classes gives
+**M41 ≤ 1,099,490,708,214**. The dual certifies at least 19,870,986
+omissions, 102 above the unmarked relaxation. The marks are the union
+of the initial six classes and the repeated physical classes in a
+deterministically shuffled unmarked relaxed solution. The archive
+../Order-41-522-class-upper.zip contains the complete dual, marks,
+standalone verifier and output. No lower bound is inferred from this
+relaxation; its selected routes still have capacity conflicts.
+
+~~~sh
+unzip -o ../Order-41-522-class-upper.zip -d bulk
+g++ -O3 -std=c++17 -fopenmp bulk/verify.cpp -o check-bulk
+OMP_NUM_THREADS=3 ./check-bulk bulk/upper.dual bulk/marks.txt 41
 ~~~
