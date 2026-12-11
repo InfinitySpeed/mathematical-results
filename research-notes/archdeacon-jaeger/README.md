@@ -17,6 +17,7 @@ The conjecture asks for at most five classes of directed circuits in every bridg
 | [07: Pentagons and cap flexibility](07-pentagon-and-cap) | Conditions allowing a designated pentagon to lift, local obstructions, and marked test runs. |
 | [08: Fifty hypotheses](08-fifty-hypotheses) | Full research ledger, this batch's exact replay scripts and logs. The original ledger is in French. |
 | [09: Finite-reduction attempt](09-reductions) | The attempt to reduce all cases to a finite test, three standalone checkers, and the original proof notes in French. |
+| [10: Continued research](10-continued-research) | 38 exact archives, restricted theorems, stress tests, negative results, and later working code. Includes the planar-cut theorem and standalone checker. |
 | [Research notes](notes) | Modular-flow lifting, cut gluing, long-cycle obstructions and a compact record of which methods remain open. |
 | [Original bundles](original-bundles) | Exact archives from these experiments and their SHA-256 digests. |
 

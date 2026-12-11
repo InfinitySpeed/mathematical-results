@@ -1,0 +1,2 @@
+# Exploratory scripts and falsified shortcuts
+This folder preserves work in progress, not the proof. In particular, a root-labelled dual is not necessarily a proper face colouring by five unit-vector potentials with a single sign. A two-vertex cap or a square wheel-compatibility check is not sufficient for arbitrary planar disks. The sampling of the remaining pentagram/parity case only suggests a stronger claim; it does not prove it. For the verified theorem and its standalone verifier see ../planar-cut-recolouring.

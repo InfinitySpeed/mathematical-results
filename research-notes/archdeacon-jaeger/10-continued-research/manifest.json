@@ -1,0 +1,279 @@
+[
+  {
+    "name": "Jaeger-affine-catalogue.tar.gz",
+    "sha256": "85c06370e24988a740c98fd4fbbb1f3d0f7c99f69f47cfbec5d7796bd6b95319",
+    "bytes": 1296274,
+    "parts": [
+      "parts/Jaeger-affine-catalogue.tar.gz/part-000",
+      "parts/Jaeger-affine-catalogue.tar.gz/part-001"
+    ]
+  },
+  {
+    "name": "Jaeger-arbitrary-five-wire-twists.tar.gz",
+    "sha256": "025a186c30ba491821fcf7c11eb0c5c6d22eea3de2c2d28c6bcc79ef2d7b81ce",
+    "bytes": 19064,
+    "path": "archives/Jaeger-arbitrary-five-wire-twists.tar.gz"
+  },
+  {
+    "name": "Jaeger-arbitrary-snark-substitutions.tar.gz",
+    "sha256": "f516a62d7e2f7d1f95f18b848ff1f1f4f21e8419d790c4225604618bd009a6a4",
+    "bytes": 314032,
+    "path": "archives/Jaeger-arbitrary-snark-substitutions.tar.gz"
+  },
+  {
+    "name": "Jaeger-branching-checkpoint.tar.gz",
+    "sha256": "b0fd0687577c155a339c18ad6179a19f468c9ceed9b271b41b865705bff5148e",
+    "bytes": 18502,
+    "path": "archives/Jaeger-branching-checkpoint.tar.gz"
+  },
+  {
+    "name": "Jaeger-branching-five.tar.gz",
+    "sha256": "192b183335975c59f166299570646944213a4e4193ab57ccf1a3a331849bb92c",
+    "bytes": 19546,
+    "path": "archives/Jaeger-branching-five.tar.gz"
+  },
+  {
+    "name": "Jaeger-cutwidth-six.tar.gz",
+    "sha256": "9a264a42e2d549a3cfd88fb3be25c5cd2b97c7a2aa8a1ccbf0edb62eda1aca52",
+    "bytes": 650805,
+    "path": "archives/Jaeger-cutwidth-six.tar.gz"
+  },
+  {
+    "name": "Jaeger-cyclic-five-next-checkpoint.tar.gz",
+    "sha256": "f215a8f6cab5ed8892282070b2ec24e0d8b0c866e5e995bfddedd67e7d11c180",
+    "bytes": 10573,
+    "path": "archives/Jaeger-cyclic-five-next-checkpoint.tar.gz"
+  },
+  {
+    "name": "Jaeger-cyclic-six-unbounded-oddness.tar.gz",
+    "sha256": "6d1969101c644eae4a71a8819acb4064fec2b3ffe0c76c4a845f66592bd573d7",
+    "bytes": 58081,
+    "path": "archives/Jaeger-cyclic-six-unbounded-oddness.tar.gz"
+  },
+  {
+    "name": "Jaeger-cyclic-weaves-and-odd-cut.tar.gz",
+    "sha256": "5fac834b9d0a83e47de1bc9613c8ab4e6ec2daff482e8b185074b683965f1e0c",
+    "bytes": 43248,
+    "path": "archives/Jaeger-cyclic-weaves-and-odd-cut.tar.gz"
+  },
+  {
+    "name": "Jaeger-cyclic5-optimal-40n-family.tar.gz",
+    "sha256": "7da86b34d33fb130e8f5f3d66a85ef72ec58952f8a180bfb4d6ec8d8ec41d922",
+    "bytes": 36945,
+    "path": "archives/Jaeger-cyclic5-optimal-40n-family.tar.gz"
+  },
+  {
+    "name": "Jaeger-five-cut-routing.tar.gz",
+    "sha256": "b00013183921e3246a02a722df9150874192104c303bb803fdef25d8b0dba6b6",
+    "bytes": 19974,
+    "path": "archives/Jaeger-five-cut-routing.tar.gz"
+  },
+  {
+    "name": "Jaeger-five-cut-small-shores.tar.gz",
+    "sha256": "a4eab9954d56ec9803f1f4443107fab657b2c8594604e39be64f4d2f3ebe2432",
+    "bytes": 13335123,
+    "parts": [
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-000",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-001",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-002",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-003",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-004",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-005",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-006",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-007",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-008",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-009",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-010",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-011",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-012",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-013",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-014",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-015",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-016",
+      "parts/Jaeger-five-cut-small-shores.tar.gz/part-017"
+    ]
+  },
+  {
+    "name": "Jaeger-fixed-flow-distance-20-percent.tar.gz",
+    "sha256": "dc545b425ccbfa057f3d5bf3f901a2ae921f358893d9a2770331df1c4822f267",
+    "bytes": 14701,
+    "path": "archives/Jaeger-fixed-flow-distance-20-percent.tar.gz"
+  },
+  {
+    "name": "Jaeger-flow-resistant-family.tar.gz",
+    "sha256": "54efee3d403aebeca13ccee65815cd53a13f7673fe7630ee6725f0f05768a708",
+    "bytes": 3877,
+    "path": "archives/Jaeger-flow-resistant-family.tar.gz"
+  },
+  {
+    "name": "Jaeger-global-affine-and-arbitrary-wiring.tar.gz",
+    "sha256": "095ea4f553b32570a0bff6d9fd2ada014e3517528d30f5ce90af0e0a9c30b6bb",
+    "bytes": 65009,
+    "path": "archives/Jaeger-global-affine-and-arbitrary-wiring.tar.gz"
+  },
+  {
+    "name": "Jaeger-matching-parity-and-resistance.tar.gz",
+    "sha256": "707a8c7c8bfa5082433ec573e9c3d1c8ea43585562fce6da1454b153e7437c98",
+    "bytes": 10059,
+    "path": "archives/Jaeger-matching-parity-and-resistance.tar.gz"
+  },
+  {
+    "name": "Jaeger-nearly-spanning.tar.gz",
+    "sha256": "27ef2aedbe4f8f16d8e2beadc55a630f7b76ced3deccee3c1be405381c85c7f1",
+    "bytes": 9992700,
+    "parts": [
+      "parts/Jaeger-nearly-spanning.tar.gz/part-000",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-001",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-002",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-003",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-004",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-005",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-006",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-007",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-008",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-009",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-010",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-011",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-012",
+      "parts/Jaeger-nearly-spanning.tar.gz/part-013"
+    ]
+  },
+  {
+    "name": "Jaeger-nine-templates.tar.gz",
+    "sha256": "aa14efa3d05c46d74a2db310326d160c06bedd759d32d3fab7701c7d23859069",
+    "bytes": 7802,
+    "path": "archives/Jaeger-nine-templates.tar.gz"
+  },
+  {
+    "name": "Jaeger-planar-cut-recolouring.tar.gz",
+    "sha256": "651ed6bcda3abc145f3780d4e20e7a55535a29454f2b92fd3e6d48dd7692a17a",
+    "bytes": 6232,
+    "path": "archives/Jaeger-planar-cut-recolouring.tar.gz"
+  },
+  {
+    "name": "Jaeger-same-optimal-matching-opposite-flows.tar.gz",
+    "sha256": "7e8f7750d05e2abb88dcceee8aa0f45db6fa34ff6e7c9204a2c0b5d6bc48f6a5",
+    "bytes": 248482,
+    "path": "archives/Jaeger-same-optimal-matching-opposite-flows.tar.gz"
+  },
+  {
+    "name": "Jaeger-separated-orientation-palette.tar.gz",
+    "sha256": "c6c9b3ef15c2ed3f09efbbf71065fcc45da6a396c8e8896cf9005d6ee2af7fde",
+    "bytes": 11607,
+    "path": "archives/Jaeger-separated-orientation-palette.tar.gz"
+  },
+  {
+    "name": "Jaeger-simultaneous-insertion.tar.gz",
+    "sha256": "6cb7ea3b5d001db8a53bbc1ab31bfef152157324d1c6eb513d9d093f27a95340",
+    "bytes": 39531,
+    "path": "archives/Jaeger-simultaneous-insertion.tar.gz"
+  },
+  {
+    "name": "Jaeger-six-port-superposition.tar.gz",
+    "sha256": "c5cdfef4a7999df54aee9ed482b6ff36432a4489218a93156da094e7151312c4",
+    "bytes": 6552,
+    "path": "archives/Jaeger-six-port-superposition.tar.gz"
+  },
+  {
+    "name": "Jaeger-strong-catalogue-34-40.tar.gz",
+    "sha256": "7882c66478bfbd2ff9c0d6ab5048b150efbf309dd1822bf07847504db3787aae",
+    "bytes": 628262,
+    "path": "archives/Jaeger-strong-catalogue-34-40.tar.gz"
+  },
+  {
+    "name": "Jaeger-unbounded-deficit-cyclic5.tar.gz",
+    "sha256": "b9405fbe2e600279d1105bf0dfa2af16ffd33c82025cbb1f1781c95d3d0c43ca",
+    "bytes": 7853,
+    "path": "archives/Jaeger-unbounded-deficit-cyclic5.tar.gz"
+  },
+  {
+    "name": "Jaeger-unbounded-orientation-cost.tar.gz",
+    "sha256": "4679d8a42e43cbc9363c87fcc3bef899abc48270076702451eb9f640d56790b1",
+    "bytes": 39150,
+    "path": "archives/Jaeger-unbounded-orientation-cost.tar.gz"
+  },
+  {
+    "name": "Jaeger-universal-boundary.tar.gz",
+    "sha256": "8d2cc654aa541299e7bf8430b932c43da1538d9eeda57d71c2bd563cfd6a7116",
+    "bytes": 8361,
+    "path": "archives/Jaeger-universal-boundary.tar.gz"
+  },
+  {
+    "name": "Jaeger-width7-macro-checkpoint.tar.gz",
+    "sha256": "ce66589487aa364e665dff7243e9e20446c8abdd62dcd6d5e80940b03d2537a7",
+    "bytes": 4695,
+    "path": "archives/Jaeger-width7-macro-checkpoint.tar.gz"
+  },
+  {
+    "name": "O5CDC-HardPack-v1.zip",
+    "sha256": "770a6818a6e9a18461bd875614cb844122c8ce8c9c28db4c19d94d61b3402ee0",
+    "bytes": 1360221,
+    "parts": [
+      "parts/O5CDC-HardPack-v1.zip/part-000",
+      "parts/O5CDC-HardPack-v1.zip/part-001"
+    ]
+  },
+  {
+    "name": "O5CDC-edge-separation-repro.tar.gz",
+    "path": "archives/O5CDC-edge-separation-repro.tar.gz",
+    "bytes": 162939,
+    "sha256": "e93cc97e129603824e3764ff2a8888e30bf7c77b86fc330bda137ec609e7595f"
+  },
+  {
+    "name": "O5CDC-five-colour-repair.tar.gz",
+    "sha256": "d9793f8c680af90f0754574ac3af2a3dde995bd7698b4a2e45eedf9524f47dbc",
+    "bytes": 4716,
+    "path": "archives/O5CDC-five-colour-repair.tar.gz"
+  },
+  {
+    "name": "O5CDC-four-port-gluing.tar.gz",
+    "sha256": "3985c891aaf305bef2930c7a53a4fa7d86cfeddd02d562875ec9ac3652b1813a",
+    "bytes": 5825910,
+    "parts": [
+      "parts/O5CDC-four-port-gluing.tar.gz/part-000",
+      "parts/O5CDC-four-port-gluing.tar.gz/part-001",
+      "parts/O5CDC-four-port-gluing.tar.gz/part-002",
+      "parts/O5CDC-four-port-gluing.tar.gz/part-003",
+      "parts/O5CDC-four-port-gluing.tar.gz/part-004",
+      "parts/O5CDC-four-port-gluing.tar.gz/part-005",
+      "parts/O5CDC-four-port-gluing.tar.gz/part-006",
+      "parts/O5CDC-four-port-gluing.tar.gz/part-007"
+    ]
+  },
+  {
+    "name": "O5CDC-general-insertion.tar.gz",
+    "sha256": "cbb4cc5fb1c38fbd1d3a03b8ffb6a6b2364c416069717a21aa4d2e9193213bcd",
+    "bytes": 7034,
+    "path": "archives/O5CDC-general-insertion.tar.gz"
+  },
+  {
+    "name": "O5CDC-general-proof-attempt-expanded.tar.gz",
+    "sha256": "2e2152a13b846cbc246d644a4a87412d845d76087654256b30b4d68d4d3b4408",
+    "bytes": 7839,
+    "path": "archives/O5CDC-general-proof-attempt-expanded.tar.gz"
+  },
+  {
+    "name": "O5CDC-general-proof-attempt.tar.gz",
+    "sha256": "781c2ed5383041667e06990d49c69145dde8a9827307639b36ecd1a60c140f4e",
+    "bytes": 7185,
+    "path": "archives/O5CDC-general-proof-attempt.tar.gz"
+  },
+  {
+    "name": "O5CDC-inverse-obstruction-search.tar.gz",
+    "sha256": "7f33c98c6297abac772ec6df80b8849d073810981fdb71b1b366f4ae93464fb8",
+    "bytes": 29773,
+    "path": "archives/O5CDC-inverse-obstruction-search.tar.gz"
+  },
+  {
+    "name": "O5CDC-prepare-before-inserting.tar.gz",
+    "sha256": "4f14783ae65eda042fe7787c789fb229c06211da5255b683f87393b2f12c4df2",
+    "bytes": 733958,
+    "path": "archives/O5CDC-prepare-before-inserting.tar.gz"
+  },
+  {
+    "name": "O5CDC-turn-obstructions.tar.gz",
+    "sha256": "f525474314cf0be32136011e7fe31e8fdff2393aa8dcd3e80248bc8b305868c9",
+    "bytes": 726938,
+    "path": "archives/O5CDC-turn-obstructions.tar.gz"
+  }
+]
