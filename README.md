@@ -53,7 +53,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 44 | 8,796,044,790,549 | 8,796,048,072,064 | Verified longer construction (+5,747 bits) and verified matching-deficiency upper bound (363,857 lower); width 3,281,515 |
 | 45 | 17,592,089,581,082 | 17,592,096,144,926 | Verified longer XOR-lift construction (+11,478 bits) and verified matching-deficiency upper bound (1,100,871 lower than the saturated dual); width 6,563,844 |
 | 46 | 35,184,271,424,346 | 35,184,276,803,800 | Checked even necklace construction and verified signed matching upper bound (191,180 lower); width 5,379,454 |
-| 47 | 70,368,542,848,692 | 70,368,553,602,083 | Constructive XOR lift of the checked order-46 sequence and verified full signed upper bound (121,627 lower); width 10,753,391 |
+| 47 | 70,368,542,848,692 | 70,368,553,551,061 | Constructive XOR lift of the checked order-46 sequence and verified full signed upper bound (121,627 lower); width 10,702,369 |
 | 48 | 140,737,278,637,258 | 140,737,289,492,183 | Checked even-necklace construction and verified full signed upper bound; width 10,854,925 |
 | 49 | 281,474,557,274,516 | 281,474,579,244,107 | Constructive XOR lift of the checked order-48 sequence and verified matching-deficiency upper bound; width 21,969,591 |
 | 50 | 562,949,517,209,514 | 562,949,539,175,136 | Checked even-necklace construction and verified matching-deficiency upper bound; width 21,965,622 |
