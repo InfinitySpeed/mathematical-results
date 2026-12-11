@@ -81,7 +81,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 47 | 70,368,542,848,692 | 70,368,553,551,061 | Constructive XOR lift of the checked order-46 sequence and [verified full signed upper bound](Order-47-full-signed-and-extended-upper-fffmmxxxx.zip); width 10,702,369. |
 | 48 | 140,737,278,637,258 | 140,737,289,389,626 | [Checked even-necklace construction](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified full signed upper bound](Order-48-full-signed-upper-ffmmm.zip); width 10,752,368. |
 | 49 | 281,474,557,274,516 | 281,474,578,760,912 | [Constructive XOR lift of the checked order-48 sequence](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified full signed overlap upper bound](Order-49-full-signed-upper-ffmmmmmmm.zip); width 21,486,396. |
-| 50 | 562,949,517,209,514 | 562,949,538,899,135 | [Checked even-necklace construction](Order-50-even-necklace-lower.zip) and [verified full signed overlap upper bound](Order-50-full-signed-upper-ftmmmmmmm.zip); width 21,689,621. |
+| 50 | 562,949,517,209,514 | 562,949,538,693,678 | [Checked even-necklace construction](Order-50-even-necklace-lower.zip) and [verified full signed overlap upper bound](Order-50-full-signed-upper-ffmmmmmmm.zip); width 21,484,164. |
 
 The original matching engine supports orders up through 43. The new
 order 43–45 archives use an endpoint-distance bound and include the generator
