@@ -80,7 +80,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 46 | 35,184,271,424,346 | 35,184,276,803,800 | Checked even necklace construction and [verified signed matching upper bound](Order-46-signed-full-overlap-thresholds-0-and-1.zip); width 5,379,454. |
 | 47 | 70,368,542,848,692 | 70,368,553,867,708 | Constructive XOR lift of the checked order-46 sequence and [verified matching-deficiency upper bound](Order-47-matching-deficiency-upper.zip); width 11,019,016. |
 | 48 | 140,737,278,637,258 | 140,737,289,625,429 | [Checked even-necklace construction](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified matching-deficiency upper bound](Order-48-matching-deficiency-upper.zip); width 10,988,171. |
-| 49 | 281,474,557,274,516 | 281,474,579,533,007 | [Constructive XOR lift of the checked order-48 sequence](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified odd-overlap certificate](Orders-46-50-odd-overlap-upper.zip); width 22,258,491. |
+| 49 | 281,474,557,274,516 | 281,474,579,244,107 | [Constructive XOR lift of the checked order-48 sequence](Orders-48-49-even-necklace-and-lift-lower.zip) and [verified matching-deficiency upper bound](Order-49-matching-deficiency-upper.zip); width 21,969,591. |
 | 50 | 562,949,517,209,514 | 562,949,539,464,556 | [Checked even-necklace construction](Order-50-even-necklace-lower.zip) and [verified upper-bound certificate](Orders-46-50-odd-overlap-upper.zip); width 22,255,042. |
 
 The original matching engine supports orders up through 43. The new
