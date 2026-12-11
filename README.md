@@ -53,7 +53,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 44 | 8,796,044,790,549 | 8,796,048,009,782 | Verified longer construction (+5,747 bits) and verified signed colors/Tutte upper bound; width 3,219,233 |
 | 45 | 17,592,089,581,082 | 17,592,096,017,145 | Verified longer XOR-lift construction (+11,478 bits) and verified signed colors/Tutte upper bound; width 6,436,063 |
 | 46 | 35,184,271,424,346 | 35,184,276,713,179 | Checked even necklace construction and verified signed matching upper bound (281,801 lower than earlier odd-overlap bound); width 5,288,833 |
-| 47 | 70,368,542,848,692 | 70,368,553,486,950 | Constructive XOR lift of the checked order-46 sequence and verified signed Hall and Tutte upper bound (185,738 lower than earlier signed certificate); width 10,638,258 |
+| 47 | 70,368,542,848,692 | 70,368,553,447,902 | Constructive XOR lift of the checked order-46 sequence and verified signed Hall and Tutte upper bound (103,159 lower than earlier signed certificate); width 10,599,210 |
 | 48 | 140,737,278,637,258 | 140,737,289,389,626 | Checked even-necklace construction and verified full signed upper bound; width 10,752,368 |
 | 49 | 281,474,557,274,516 | 281,474,578,760,912 | Constructive XOR lift of the checked order-48 sequence and verified full signed overlap upper bound; width 21,486,396 |
 | 50 | 562,949,517,209,514 | 562,949,538,693,678 | Checked even-necklace construction and verified full signed overlap upper bound; width 21,484,164 |
