@@ -51,7 +51,7 @@ The order-40 gap was reduced from more than 550,000 to 42, then 24, then 20. The
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | Exact: independently checked witness gains 1,087,330 bits over the earlier verified witness; the final dual closes the last bit |
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | Exact; attainable witness independently checked, upper and lower bounds coincide. |
 | 44 | 8,796,044,790,549 | 8,796,048,009,782 | Verified longer construction (+5,747 bits) and verified signed colors/Tutte upper bound; width 3,219,233 |
-| 45 | 17,592,089,581,082 | 17,592,096,144,926 | Verified longer XOR-lift construction (+11,478 bits) and verified matching-deficiency upper bound (1,100,871 lower than the saturated dual); width 6,563,844 |
+| 45 | 17,592,089,581,082 | 17,592,096,017,145 | Verified longer XOR-lift construction (+11,478 bits) and verified signed colors/Tutte upper bound; width 6,436,063 |
 | 46 | 35,184,271,424,346 | 35,184,276,803,800 | Checked even necklace construction and verified signed matching upper bound (191,180 lower); width 5,379,454 |
 | 47 | 70,368,542,848,692 | 70,368,553,551,061 | Constructive XOR lift of the checked order-46 sequence and verified full signed upper bound (121,627 lower); width 10,702,369 |
 | 48 | 140,737,278,637,258 | 140,737,289,389,626 | Checked even-necklace construction and verified full signed upper bound; width 10,752,368 |
