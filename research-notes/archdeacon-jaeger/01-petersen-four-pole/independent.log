@@ -1,0 +1,22 @@
+independent verified hog-57244-lifted.witness.json
+independent verified hog-57244-reduced.witness.json
+independent verified hog-57244.witness.json
+independent verified hog-57278-lifted.witness.json
+independent verified hog-57278-reduced.witness.json
+independent verified hog-57278.witness.json
+independent verified hog-57280-lifted.witness.json
+independent verified hog-57280-reduced.witness.json
+independent verified hog-57280.witness.json
+independent verified petersen.witness.json
+independent verified putman-112-d3-lifted.witness.json
+independent verified putman-112-d3-reduced.witness.json
+independent verified putman-112-d3.witness.json
+independent verified putman-112-main-lifted.witness.json
+independent verified putman-112-main-reduced.witness.json
+independent verified putman-112-main.witness.json
+exact W boundary classes 24 admitted 21 cap types [8, 8, 8] adjacent square-cap overlaps 0
+square cap obstruction: [[0, 1], [1, 2], [1, 0], [2, 1]]
+square cap obstruction: [[0, 1], [1, 2], [3, 0], [2, 3]]
+square cap obstruction: [[0, 1], [2, 0], [1, 3], [3, 2]]
+square cap obstruction: [[0, 1], [2, 0], [1, 0], [0, 2]]
+exact square boundary classes 24 admitted 14 cap types [8, 8, 8] adjacent square-cap overlaps 2

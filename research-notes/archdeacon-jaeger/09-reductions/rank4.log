@@ -1,0 +1,2 @@
+{ counts: 120, graph: { S: [ 8, 112 ], edges: 276 } }
+Minimum connected exchange rank across 8/112 cut: 4; explicit 15-edge witness checked.

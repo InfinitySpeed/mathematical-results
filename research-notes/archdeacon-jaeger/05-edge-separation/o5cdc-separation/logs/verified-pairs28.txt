@@ -1,0 +1,1 @@
+independently validated 33010 adjacent pairings; initial=31049 transposition=1145 new search=816

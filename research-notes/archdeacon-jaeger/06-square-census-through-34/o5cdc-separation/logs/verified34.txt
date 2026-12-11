@@ -1,0 +1,1 @@
+n34 input=25286953 graphs-with-squares=21453366 graphs-with-only-disjoint-squares=17023268 marked-squares=38732970 adjacent=26232981 diagonal=5296404 both=0 none-on-first-cover=7203585

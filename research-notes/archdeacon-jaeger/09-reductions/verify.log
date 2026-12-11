@@ -1,0 +1,7 @@
+All three 4-port tree-cap obstructions verified.
+Exact signed path certificates verified through distance 100.
+5 ports: all 15 labelled trees have distant consecutive ports.
+6 ports: all 105 labelled trees have distant consecutive ports.
+7 ports: all 945 labelled trees have distant consecutive ports.
+8 ports: all 10395 labelled trees have distant consecutive ports.
+34-vertex 6+0 hexagon example: cyclic cut tests passed; even 2-factor [34].

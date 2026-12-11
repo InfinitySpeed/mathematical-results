@@ -1,0 +1,1 @@
+graphs=1492 distinct-pair witnesses=7309 independently verified separated pairs=1078512 two-cut exclusions=0

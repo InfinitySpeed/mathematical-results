@@ -1,0 +1,1 @@
+graphs=28399 pentagons=275356 verified pure=275356 not verified=0

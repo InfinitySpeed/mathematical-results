@@ -1,0 +1,1 @@
+through28 input=14008 graphs-with-squares=10762 graphs-with-only-disjoint-squares=8195 marked-squares=16505 adjacent=11073 diagonal=2407 both=0 none-on-first-cover=5432 repaired=5432

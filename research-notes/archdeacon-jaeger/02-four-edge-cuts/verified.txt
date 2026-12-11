@@ -1,0 +1,7 @@
+8 1 0
+10 6 0
+12 51 1
+14 568 15
+16 7679 207
+18 118239 2839
+PASS: exhaustive graph list; independent integer-vector witness checks

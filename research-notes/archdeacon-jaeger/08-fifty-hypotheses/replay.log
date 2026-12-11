@@ -1,0 +1,8 @@
+Helly: all 15,504 five-witness sets checked; threshold 5 is sharp
+Explicit flower construction: J5 through J101 verified
+Heawood: arithmetic non-lift certificate and two face witnesses verified
+Fixed-flow signs: cube and Möbius checked; six claw-necklace seed paths verified
+3 {'balanced': 120, 'lift': 120, 'pure': 120, 'adjacent': 120, 'adjacent_lift': 120}
+4 {'balanced': 1860, 'lift': 1100, 'pure': 500, 'adjacent': 240, 'adjacent_lift': 240}
+5 {'balanced': 23280, 'lift': 7800, 'pure': 1800, 'adjacent': 240, 'adjacent_lift': 0}
+6 {'balanced': 342200, 'lift': 47180, 'pure': 6020, 'adjacent': 3600, 'adjacent_lift': 840}

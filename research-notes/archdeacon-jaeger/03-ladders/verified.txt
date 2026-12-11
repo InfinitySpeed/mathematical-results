@@ -1,0 +1,4 @@
+Labeled boundary tuples at lengths 1..6: 720 1100 1120 1120 1120 1120
+All 400 states checked; recurrence closes exactly after lengths 3 and 4.
+6 10
+8 3360
