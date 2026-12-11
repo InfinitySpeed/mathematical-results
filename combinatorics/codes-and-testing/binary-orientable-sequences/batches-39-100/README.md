@@ -75,7 +75,7 @@ python3 make_batches.py exact-palindromes.tsv replayed-batches
 | 41 | 1,099,490,708,194 | 1,099,490,708,194 | [Exact: attaining witness and certified upper](../order-41/), 734 above the checked lift and 122 below the unmarked matching upper bound. |
 | 42 | 2,199,001,272,144 | 2,199,001,272,144 | [Exact: attaining witness and independently checked integer upper certificate](../order-42/). |
 | 43 | 4,398,002,549,166 | 4,398,002,549,166 | [Exact: attaining witness and independently checked integer upper certificate](../order-43/). |
-| 44 | 8,796,044,790,549 | 8,796,048,064,330 | [Checked signed-path exchange construction](Order-44-triple-exchange-lower.zip) and [verified signed Tutte upper bound](Order-44-signed-tutte-upper.zip); width 3,273,781. |
+| 44 | 8,796,044,790,549 | 8,796,048,009,782 | [Checked signed-path exchange construction](Order-44-triple-exchange-lower.zip) and [verified signed colors and Tutte upper bound](Order-44-signed-colors-and-tutte-upper.zip); width 3,219,233. |
 | 45 | 17,592,089,581,082 | 17,592,096,144,926 | [Checked odd-weight XOR-lift construction](Order-45-odd-weight-exchange-lift.zip) and [verified matching-deficiency upper bound](Order-45-multithreshold-matching-upper.zip); width 6,563,844. |
 | 46 | 35,184,271,424,346 | 35,184,276,803,800 | Checked even necklace construction and [verified signed matching upper bound](Order-46-signed-full-overlap-thresholds-0-and-1.zip); width 5,379,454. |
 | 47 | 70,368,542,848,692 | 70,368,553,551,061 | Constructive XOR lift of the checked order-46 sequence and [verified full signed upper bound](Order-47-full-signed-and-extended-upper-fffmmxxxx.zip); width 10,702,369. |
