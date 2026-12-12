@@ -138,3 +138,10 @@ lrat-trim "$base-augmented.cnf" "$base.lrat"
 The expected LRAT result is `s VERIFIED` with exit 20. This also
 excludes t=4: at degree 14 only t=5,6,7 remain. The full one-high-vertex
 case remains open in this computation.
+
+[Marked-path continuation](marked-path-continuation/) excludes three
+more profiles with hub degree and matching count (12,1), (12,2),
+and (14,5). It includes explicit contradictory path pairs and
+seven standalone LRAT rechecks of the last fixed-U profiles.
+Only matching sizes 6 and 7 remain at hub degree 14;
+the full one-high-vertex case is not closed.
