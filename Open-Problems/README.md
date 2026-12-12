@@ -21,3 +21,4 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | 2026-12-12 01:30 | [Graceful tree conjecture](2026-12-12/0130-utc-graceful-tree/) | 4 | 50 distinct, 47 refuted and 3 proved | Exact contiguous-gap criterion; counterexamples to fixed-label induction only |
 | 2026-12-12 02:00 | [Turán tetrahedron](2026-12-12/0200-utc-turan-tetrahedron/) | 4 | 48 exact local + 2 analytic | 23 passed and 27 refuted; two-clone class cannot improve 5/9 |
 | 2026-12-12 02:30 | [Erdős–Straus](2026-12-12/0230-utc-erdos-straus/) | 4 | 48 distinct CRT templates + 2 analytic | Exact conditional identities and an infinite obstruction to this finite menu; no frontier improvement |
+| 2026-12-12 03:00 | [Erdős–Moser](2026-12-12/0300-utc-erdos-moser/) | 5 | 5 tested; 45 not tested | Prime-power survivor formula and infinite obstruction to a fixed modular menu with fixed additive tolerance; no bound improvement |
