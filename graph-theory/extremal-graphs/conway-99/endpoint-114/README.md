@@ -38,3 +38,5 @@ python3 endpoint-114/verify.py
 The integer count witness at b=97 passes all these necessary inequalities. It illustrates the gap to a proof of 113; no existence or attainability claim follows.
 
 Follow-up: [red-line compatibility and the ten-match cap](RED-LINE-COMPATIBILITY.md).
+
+Further follow-up: [joint line directions at 114](JOINT-LINE-COUNTS.md).
