@@ -17,7 +17,7 @@ const K=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>j).filter(j
 const full=n=>{const P=K(n),L=P.flatMap((row,x)=>row.map(y=>[x,y]));return L.map(([x,y],j)=>L.map(([z,w],i)=>i!==j&&(x===z||x===w&&y===z)?i:-1).filter(i=>i>=0));};
 let seed=18;function r(x){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed>>>8)%x;}let out=[];
 for(let d=2;d<=4;d++){const b=Math.floor(d*d/4)+d-1,C=full(d+1);if(!exact(C,b)||exact(C,b-1))throw "extremal";const hist=Array.from({length:80},(_,j)=>{let A=K(d+1);for(let t=0;t<j%6;t++)A=trunc(A,r(A.length));return A;});let mx=0;for(const G of hist){if(!exact(G,b))throw "upper";let x=b;while(x>0&&exact(G,x-1))x--;mx=Math.max(mx,x);}out.push([d,C.length,b,hist.length,mx]);}
-text(out);
+console.log(out);
 ```
 
 ## #10: Universal simultaneous two-factor bound and a sharper bound per input tour
@@ -41,7 +41,7 @@ const mat=(n,x)=>Array.from({length:n},()=>Array(n).fill(x));function repair(T,B
 function tails(T,D,B){let a=Array(9).fill(0),b=Array(9).fill(0);for(let i=0;i<T.length;i++){const u=T[i],v=T[(i+1)%T.length];for(let q=1;q<=D[u][v];q++){a[q]++;if(B[u][v])b[q]++;}}return [a,b];}
 let seed=2910427;function rnd(x){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed>>>8)%x;}let stats=[0,0,0,0];
 for(let n=4;n<=22;n++)for(let s=1;n>=2*s+2;s++)for(let j=0;j<20;j++){const D=mat(n,0),rank=mat(n,0), A=[];for(let u=0;u<n;u++)for(let v=u+1;v<n;v++)D[u][v]=D[v][u]=1+rnd(8),A.push([u,v]);A.sort(([u,v],[p,q])=>D[u][v]-D[p][q]||u-p||v-q);A.forEach(([u,v],i)=>rank[u][v]=rank[v][u]=i+1);const B=mask(D,s,rank);stats[0]++;for(let k=0;k<8;k++){const T=Array.from({length:n},(_,i)=>i);for(let i=n-1;i>0;i--){const j=rnd(i+1);[T[i],T[j]]=[T[j],T[i]];}const [a,b]=tails(T,D,B);stats[2]+=repair(T,B,rank);const [y]=tails(T,D,B);for(let q=1;q<=8;q++){if(y[q]>a[q]+b[q])throw "tail";stats[3]++;}stats[1]++;}}
-text(stats);
+console.log(stats);
 ```
 
 Both replays run in Node with const text = console.log;.
