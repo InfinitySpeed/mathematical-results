@@ -87,3 +87,7 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 ## Lehmer-only run
 
 [100 tested hypotheses and exact replays](batches/46-lehmer-100-hypotheses.md). Best reproducing changes: 15,105→14,857 complete Schur calls with identical pass sets counted; all 996 noncyclotomic members of 20 sparse slices in degrees 56–72 above 5/4. No global bound or record change.
+
+## Fifty per topic: 750 tested assertions
+
+[15 ledgers, 750 exact or explicitly scoped finite tests](batches/47-fifty-each/README.md). Independently checked order-912 dyadic minimum 32 in the C6 setting; scoped determinant, sieve, motif, geometry and counterexample banks. No broad conjecture closure.
