@@ -1,5 +1,7 @@
 # Colored-deck reconstruction through order eight
 
+**Prior-art correction:** [Dowd, §§1 and 6](https://pdfs.semanticscholar.org/bda0/9f758b7dcd7846151768959a201ba0089093.pdf) already reports the vertex-colored result through order nine. This is a separate reproducible order-eight check, not a new verification range. The conditional anchor argument can use Dowd's order-nine result as its finite subroutine.
+
 Here colors are fixed labels. The input is the full multiset of induced vertex-deleted graphs with the surviving vertices colored. Color multiplicities of the parent are determined since each vertex survives in exactly n−1 cards. Our result is computational for an eight-vertex core, and gives a conditional arbitrary-order theorem by the [prior anchor reduction](09-anchor-colored-deck-replay.md). It does not solve general graph reconstruction.
 
 1. Monochrome order eight follows from [McKay's ordinary reconstruction verification](https://arxiv.org/abs/2102.01942).
