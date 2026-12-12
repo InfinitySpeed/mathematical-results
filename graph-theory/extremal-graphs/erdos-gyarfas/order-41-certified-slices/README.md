@@ -48,3 +48,8 @@ The [follow-up dossier](fixed-auxiliary/) gives the full native replays
 for both 264-type m=13 cases, and for all 800 m=12 types at h=10 and B=43.
 This closes the B=43 cell at h=10, not the whole order. It also archives
 the h=9, B=42 checks and six independent SAT proof examples.
+
+A separate [structural proof and independent replays](one-high-structural/)
+exclude four further hub-degree / internal-matching profiles in the
+one-high-vertex case. They are finite scoped exclusions, not an
+exclusion of the full one-high-vertex case.

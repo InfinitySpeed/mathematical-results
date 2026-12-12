@@ -97,3 +97,20 @@ classes. Direct cycle enumeration and an independent backtracking
 isomorphism check verify this catalogue. The same degree argument
 excludes 87 types. The partial ledger also records any attached native
 receipts, without claiming to close that cell.
+
+The last [B=41, m=10 frontier](coverage-h10-B41-m10.json) starts
+with 859 auxiliary types, obtained from 7,227 raw extensions. The
+nine-vertex eight-edge predecessor catalogue has 187 types, whose
+orbit masses agree with a separate enumeration of 18,492,255
+labelled graphs. The new ten-vertex catalogue was checked again
+by explicit cycle enumeration and backtracking isomorphism.
+The excess-degree rule alone excludes 66 of the 859 types.
+
+The new P3 variant also uses an isolated cubic path on three vertices.
+If its ends share a high neighbor the path is on a 4-cycle. Otherwise
+deleting the whole component can only create a degree deficit at a
+degree-four high vertex shared by the middle and one end; require
+that witness. Its solver variant orders single-high-neighbor cubic
+vertices by that neighbor (safe relabelling), disables SMS symmetry,
+and uses the proper-3-core blocker. That blocker uses the published
+bound through order 40. These are native zero receipts, not LRAT.

@@ -1,0 +1,2 @@
+{'base_or_derived_cycle': 6872, 'base': 4570, 'cycles': {4: 57, 8: 688, 16: 1557, 32: 0}}
+LRAT verified against the augmented CNF; 2302 literal cycle clauses

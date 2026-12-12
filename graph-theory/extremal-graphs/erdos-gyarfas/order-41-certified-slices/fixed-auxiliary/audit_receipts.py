@@ -15,6 +15,8 @@ def catalog(h, m):
         stem = "M-deficit7-h10-lifts-1615.json"
     elif m == 11:
         stem = "M-deficit9-h10-lifts-next-public.json"
+    elif m == 10:
+        stem = "M-deficit10-h10-lifts-next-public.json"
     else:
         stem = "M-deficit8-h10-lifts-2111.json"
     return json.loads((T / stem).read_text())["graphs"]
@@ -63,7 +65,8 @@ core = json.loads((D / "coverage-core.json").read_text())
 m12 = json.loads((D / "coverage-h10-B43-m12.json").read_text())
 extra = json.loads((D / "coverage-h10-B41-m12.json").read_text())
 extra11 = json.loads((D / "coverage-h10-B41-m11.json").read_text())
-for row in core + [m12, extra, extra11]:
+extra10 = json.loads((D / "coverage-h10-B41-m10.json").read_text())
+for row in core + [m12, extra, extra11, extra10]:
     B, m = row["B"], row["m"]
     h = 9 if B == 42 else 10
     graphs = catalog(h, m)
