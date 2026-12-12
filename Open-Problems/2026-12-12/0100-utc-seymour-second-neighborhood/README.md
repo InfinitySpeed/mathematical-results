@@ -1,5 +1,7 @@
 # Seymour's second-neighborhood conjecture: saturation at n=2δ+3
 
+> **Status correction:** [OpenAI's full statement and proof](https://github.com/openai/math/blob/main/preprints/A-proof-of-Seymours-second-neighborhood-conjecture-September-23-2026/paper.pdf) (September 23, 2026), with [Lean proof](https://github.com/openai/math/blob/main/lean/OAI/Combinatorics/SecondNeighborhood/Main.lean) and [scope notes](https://github.com/openai/math/blob/main/lean/docs/173.md) predates this run. The computations and argument below are retained as a restricted alternative and are not an advance on the general conjecture.
+
 - [Verified baseline and known reductions](STATE-OF-THE-ART.md)
 - [Written proof: saturation disjointness and indegree-deficit inequality](proofs/saturation.md)
 - [50-hypothesis ledger and four iterations](hypotheses.md)
