@@ -140,3 +140,7 @@ Independent replay counts are distinct from hypotheses: the 365,000 Hadamard com
 ### 08:45 UTC: three more six-input lateral-pair orbits
 
 - **#3:** [Three exact weighted support certificates](batches/67-six-input-three-lateral-pair-orbits.md): [10,12,19], [10,12,25] and [10,13,17]. The first two were unfinished at the previous checkpoint and now have verified exact completions. All 491,856 remaining cones of the third are certified by ordered weighted degree. Exactly two lateral pairs with one singleton: 12 of 15 scoped support orbits proved. This is three structural assertions, not a count of the millions of machine states or a general arity-six theorem.
+
+### 10:45 UTC: the exactly-two-lateral-pair six-input subclass
+
+- **#3:** [All fifteen full-span independent support orbits](batches/69-six-input-exactly-two-pairs-complete.md) are now covered. Three new support assertions; 3,678,795 derivative-degree residual tables and 36,711,000 ordered nonstar checks are proof cases, not additional hypotheses. No full six-input or asymptotic bound.
