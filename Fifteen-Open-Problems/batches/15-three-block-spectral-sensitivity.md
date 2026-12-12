@@ -29,3 +29,87 @@ In all cases λ²≥N−1, finishing the proof. Extra sensitive edges cannot mak
 The same bound holds for F=g(h_1,h_2,h_3) on disjoint blocks whenever each inner h_i satisfies bs(h_i)≤λ(h_i)²; no interchangeability assumption is needed here. Constant inner functions can be discarded. The F sensitivity operator is partitioned into sectors labeled by inner output vectors. Between sectors differing in coordinate i its block is a cross-output adjacency of h_i tensored with identities, or zero according to g. Comparing norms sector by sector gives an upper bound by the spectral radius of the g sensitivity cube with edge weights λ(h_i). Conversely take tensor products of chosen left and right top singular vectors of those cross-output adjacency matrices, one tensor per sector. Their induced matrix is exactly the weighted sensitivity cube, giving equality. Compare [the perfect composition theorem for equal inner functions](https://arxiv.org/abs/2004.13231).
 
 Fix an inner output y. The minimal subsets sensitive for g at y form an antichain. A packing of disjoint sensitive sets of F maps to a collection of such subsets, choosing one minimal subset of the changed inner outputs per sensitive set. Its incidence in each direction i is at most bs(h_i), hence at most d_i=λ(h_i)². With at least two singleton minimal subsets, all minimal subsets are singletons, and their sum of d_i is covered by the star at y. With just one singleton i, the only other possible subset is the pair {j,k}; bound the packing by d_i+min(d_j,d_k) if that pair occurs. The direction i meets another active direction somewhere: if not, an i-edge propagates across the entire cube and all others are insensitive. A mixed star pays this bound. With no singletons and a common direction, charge only that shared direction. The only other nonempty family is the three pairs, coverable by the two cheapest directions; any mixed star has at least that combined weight squared. This proves the claim.
+
+Because coordinate projections satisfy the inequality, closure under the above composition also proves it for any read-once formula over Boolean gates of fan-in at most three.
+
+## Exact tests
+
+The local replay below tested 9,856 weighted corner completions with no failures. A separate restricted family of 12,288 OR-lateral-lift grid profiles included 11,898 with all three blocks active; 268 required a full sensitivity check beyond comparison with the number of input bits and gave no counterexample. These are configurations, not independent hypotheses. The analytic proofs do not depend on the finite controls.
+
+```js
+function corner(){
+ let results=[];
+ for(let a=2;a<=8;a++)for(let b=a;b<=15;b++){
+  let cut=a+b+1,n=12, coordinates=Array.from({length:n},(_,i)=>[i/6|0,(i%6)/3|0,i%3]), ids=(x,y,z)=>6*x+3*y+z;
+  let init={0:0,6:1,3:1,1:0,2:1}, free=coordinates.map((_,i)=>i).filter(i=>!(i in init)), V=coordinates.flatMap(([x,y,z],i)=>(x+y+z)%2?[]:[i]);
+  const edges=coordinates.flatMap(([x,y,z],i)=>[[x<1, ids(x+1,y,z),a,1],[y<1,ids(x,y+1,z),b,1],[z<2,ids(x,y,z+1),2-z,z+1]].filter(([ok])=>ok).map(([_,j,d,e])=>[i,j,d,e]));
+  let bad=[],hist={};
+  for(let f=0;f<1<<free.length;f++){
+   let F=Array.from({length:n},(_,i)=>i in init?init[i]:f>>free.indexOf(i)&1), Q=Array.from({length:n},()=>Array(n).fill(0));
+   for(let [i,j,d,e] of edges)if(F[i]!=F[j]){Q[i][j]=d;Q[j][i]=e;}
+   const M=V.map(i=>V.map(j=>BigInt((i===j?cut:0)-Q[i].reduce((z,q,k)=>z+q*Q[k][j],0))));
+   let prev=1n,pd=true;
+   for(let k=0;k<M.length;k++){
+    const p=M[k][k];if(p<=0n){pd=false;break;}
+    for(let i=k+1;i<M.length;i++)for(let j=k+1;j<M.length;j++)M[i][j]=(p*M[i][j]-M[i][k]*M[k][j])/prev;
+    prev=p;
+   }
+   if(pd){bad.push(F.join(""));let key=[F[4],F[5],F[7],F[8]].join("");hist[key]=(hist[key]||0)+1;}
+  }
+  results.push({a,b,checked:1<<free.length,bad:bad.length,first:bad[0],hist});
+ }
+ return results;
+}
+
+console.log(JSON.stringify(corner()));
+```
+
+```js
+function t3(){
+  let rngState=37197; const rnd=()=>((rngState=(Math.imul(rngState,1664525)+1013904223)>>>0)>>>8)&1;
+  function scan(D,mode,limit){
+   const [a,b,c]=D, W=c+1,U=(b+1)*W,N=(a+1)*U,n=a+b+c;
+   const A=Array.from({length:N},(_,i)=>[i/U|0,(i%U)/W|0,i%W]),stride=[U,W,1],
+     pairs=A.flatMap((w,i)=>w.flatMap((h,k)=>h<D[k]?[[i,i+stride[k],D[k]-h,h+1,k]]:[]));
+   const V=A.map((w,i)=>w.reduce((s,x)=>s+x,0)%2===0?i:-1).filter(i=>i>=0);
+   let sat=0,nontrivial=0,fails=[],considered=0,unique=new Set;
+   for(let z=0;z<limit;z++){
+    const F=mode===0?A.map(([x,y,w])=>{let i=(x>0?6:0)+(y>0?3:0)+w;return i?z>>(i-1)&1:0;}):A.map((_,i)=>i?rnd():0);
+    const key=F.join("");if(unique.has(key))continue;unique.add(key);
+    let active=0, Q=Array.from({length:N},()=>Array(N).fill(0));
+    for(let [i,j,d,e,k] of pairs)if(F[i]!==F[j]){Q[i][j]=d;Q[j][i]=e;active|=1<<k;}
+    if(active!==7)continue;considered++;
+    let maxQ=0;for(let i=0;i<N;i++)maxQ=Math.max(maxQ,Q[i].reduce((z,q,j)=>z+q*Q[j][i],0));
+    if(maxQ>=n)continue;nontrivial++;
+    const sq=V.map(i=>V.map(j=>Q[i].reduce((z,q,k)=>z+q*Q[k][j],0)));
+    function pdAt(cut) {
+      const M=sq.map((row,i)=>row.map((v,j)=>BigInt((i===j?cut:0)-v)));
+      let prev=1n;
+      for(let k=0;k<M.length;k++){
+       const p=M[k][k];if(p<=0n)return false;
+       for(let i=k+1;i<M.length;i++)for(let j=k+1;j<M.length;j++)M[i][j]=(p*M[i][j]-M[i][k]*M[k][j])/prev;
+       prev=p;
+      }
+      return true;
+    }
+    if(!pdAt(n))continue;sat++;
+    let bs=0;
+    for(let i=0;i<N;i++){
+     const w=A[i],caps=w.flatMap((x,k)=>[D[k]-x,x]),types=A.flatMap((v,j)=>F[i]===F[j]?[]:[v.flatMap((x,k)=>[Math.max(0,x-w[k]),Math.max(0,w[k]-x)])]);
+     const memo=new Map;
+     function rec(r){let key=r.join(","),best=0;
+       if(memo.has(key))return memo.get(key);
+       for(let t of types)if(t.every((q,j)=>q<=r[j]))best=Math.max(best,1+rec(r.map((q,j)=>q-t[j])));
+       memo.set(key,best);return best;
+     }
+     bs=Math.max(bs,rec(caps));
+    }
+    if(pdAt(bs))fails.push({bs,F,maxQ,z});
+   }
+   return {D,mode,generated:limit,unique:unique.size,considered,nontrivial,lambdaBelowTotal:sat,counterexamples:fails.length,first:fails[0]};
+  }
+  return [[2,2,2],[2,3,2],[2,5,2],[2,8,2],[3,8,2],[3,12,2]].map(d=>scan(d,0,2048)).concat([[2,2,1],[3,4,1],[4,6,1],[2,2,2],[2,3,2],[2,4,2]].map(d=>scan(d,1,700)));
+}
+
+console.log(JSON.stringify(t3()));
+```
