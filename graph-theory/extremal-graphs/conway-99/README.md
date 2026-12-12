@@ -3,6 +3,8 @@
 
 ## Outcome
 
+[How the bounds went from 120 to 112, and an exact shell reduction for the existence problem](FROM-120-TO-112.md).
+
 **Global bound of 112.** [The direct spectral proof](BOUND-112.md) rules out anticomplete red triangles and then bounds their total matching count. Combining this with the earlier zero-red budget gives at most 112 grids, with no case split at 114. Existence and attainability remain open.
 
 **Integer eigenvectors.** [Two shell identities](NORM-28.md) force at least 557 antipodal pairs of signed unit eigenvectors with 9, 12, 13 or 14 vertices of each sign. They also force at least 119 antipodal pairs of squared norm 28 with all pairings divisible by seven. The [coefficient check](norm28_check.py) uses two binary forms and integer arithmetic.
