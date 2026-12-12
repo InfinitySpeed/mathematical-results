@@ -1,0 +1,3 @@
+# Degree-ten positive control for the Lehmer checks
+
+Lehmer's polynomial x^10+x^9−x^7−x^6−x^5−x^4−x^3+x+1 corresponds to g(t)=t^5+t^4−5t^3−5t^2+4t+3 under t=x+x^(−1). Clearing denominators, signs at −2, −17/10, −1, −1/2, 1, 2, and 61/30 are respectively −, +, −, +, −, −, +. The exact cleared values are −1, 46853, −1, 13, −1, −1, 6762031. There are five distinct interval roots: four inside (−2,2), one between 2 and 61/30. The former pairs lie on the unit circle, and the final one gives exactly one real reciprocal pair, whose outer root lies in (1,6/5). This is an exact positive control, not a new low-measure witness.
