@@ -1,0 +1,21 @@
+# Sharp corruption distance from an affine quotient
+
+## General theorem
+
+Let C be an index-one OA(q²,q+1,q,2), regarded as a set of q² words of length q+1. Every two distinct words of C agree in exactly one coordinate: by orthogonality they cannot agree in two, and each word agrees with exactly q−1 other words in each coordinate, accounting for all q²−1. For a multiset U of qb words, suppose each of the q symbols occurs exactly b times in each coordinate. Write r=b mod q, 0≤r<q. Then
+
+    sum_{u in U} min_{c in C} Hamming(u,c) >= r(q-r).
+
+This is sharp for every b, even if each modified row changes at most one coordinate. To prove the bound, take a nearest c for each u. For each changed coordinate i with old symbol a and new symbol b', contribute to the function F on C the indicator of the fibre c'_i=b' minus the indicator of c'_i=a. Summing all these contributions gives sum F=0 and L1 cost at most 2q times the number of replacements. Relative to any c' in C, the total number of agreements with U is (q+1)b by balance. Before replacements this total was qb+q times the number of chosen centres equal to c'. Hence F(c')≡b mod q. If r>0 and P is the sum of its positive entries, it is also minus the sum of the negative entries. There are at most P/r positive entries and P/(q−r) negative ones, and none are zero. Since there are q² entries, P≥q·r(q−r), proving the claim. For r=0 the bound is trivial and attained.
+
+For the sharp example write b=kq+r. Start with k full copies of C, then add all rows on r selected symbol fibres of a fixed coordinate. Each of the other coordinates is already balanced. On each selected fibre change q−r distinct rows at the fixed coordinate, once to each unselected symbol. The new column counts become exactly b, with r(q−r) edits. The lower bound forces this edit count to be the distance to the closest codewords, too.
+
+## Necessary condition on an order-12 extension
+
+Take four columns of an index-one order-12 orthogonal array. In each, group the fine symbols into three blocks of four. Compare the projected rows with the affine ternary array C=(x,y,x+y,2x+y), using arithmetic mod 3. If an additional orthogonal order-12 column exists, each of its 12 symbol classes has 12 projected words, balanced at b=4. Each class must have distance cost at least two by the theorem. The nine words of C are a perfect radius-one Hamming code in the ternary four-coordinate space (disjoint radius-one balls, nine times nine words). Thus each projected outlier has distance exactly one and **at least 24 projected rows must lie outside C**. In particular a perfectly consistent coarse projection cannot extend by one column, covering direct products and any lifts with that exact quotient; the theorem does not impose this quotient on an arbitrary projective plane.
+
+At equality in a single class the two outliers have nearest codewords with the same old symbol in the coordinate they change, they both change that same coordinate, and their new symbols differ. For an outlier, its increment function F_w is −1 on its old fibre, +1 on its new fibre, and 0 on the third fibre. At r=1, b=4 and exactly two edits, the sum of the two increments must be the constant 1 mod 3. Comparing their three-level values forces the same direction, because distinct coordinate partitions are orthogonal; then −1 cannot be paired with 0 or +1, so their old fibres agree, and the two new fibres must be the other two. Thus there are 4·3·3·3=108 minimizing pairs. The code checks all 2,628 pairs with repetition by independently testing line counts.
+
+The bound **24** remains attainable if one requires all coarse pair marginals to equal 16, and the 12 proposed symbol classes to be balanced, but omits fine-symbol orthogonality. The replay constructs an explicit 144-row coarse model by summing four three-class translation orbits. This is a sharp relaxation, not an array of order 12 or a projective plane.
+
+Four stages: exact quotient obstruction; approximate edit-distance bound with equality construction; ternary minimum-class classification checked by direct counts; global coarse-pair relaxation construction. Exact replay verifies 123 sharpness cases, all 2,628 ternary pairs, and the global coarse witness. No unrestricted plane solution or novelty priority claim.
