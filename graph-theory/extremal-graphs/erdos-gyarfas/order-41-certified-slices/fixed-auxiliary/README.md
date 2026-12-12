@@ -1,0 +1,75 @@
+# Fixed auxiliary graphs at order 41
+
+This is a continuation of the [order-41 ledger](../README.md). It
+**does not establish the Erdős–Gyárfás conjecture at order 41**. The
+unrestricted published verification remains through 40 vertices
+([Ducoffe–Dumitru](https://arxiv.org/abs/2609.28594)).
+
+Write H for the vertices of degree at least four, h for their count,
+B for the sum of their degrees, and m for the number of edges in
+the simple auxiliary graph on H formed by replacing each cubic
+vertex with two high neighbors by an edge between those neighbors.
+
+| Fixed case | Result |
+| --- | --- |
+| h=10, B=41, m=13 | All 264 auxiliary types excluded. |
+| h=10, B=43, m=13 | All 264 auxiliary types excluded. |
+| h=10, B=43, m=12 | All 800 auxiliary types excluded. Together with the already excluded m=14 case, this closes B=43 at h=10. |
+| h=9, B=42, m=11,12 | All 159 and 33 types respectively excluded. |
+| h=9, B=42, m=10 | 119/273 types excluded; not closed. |
+
+At h=10, the remaining B=41 cases have m=10,11,12.
+The prior B=45 case was already closed. Neither h=10 nor the
+unrestricted order is claimed closed.
+
+### What can be replayed
+
+- The archives contain the actual native or no-symmetry input CNFs,
+  zero-result logs and per-case receipts. A receipt is not a standalone
+  SAT proof. Only the six named LRAT archives add standalone proofs for
+  the particular fixed-type inputs.
+- The [path-component rule](path-component-rule.md) justifies the extra
+  constraints in the P4 variant. It does not prune the six standalone
+  LRAT inputs. Unfinished runs or timeouts are not counted.
+- The 800-type catalogue is obtained from the complete nine-vertex
+  catalogues at 10, 11 and 12 edges by reversing deletion of a vertex
+  of degree at most two. The independent catalogue audit tests actual
+  short cycles and uses a separate backtracking isomorphism checker.
+- The isolated one-defect-order21 archive records a native exclusion
+  under its one-defect degree pattern, not a standalone proof. The
+  reduction of a possible articulation to two such blocks at order 41
+  is Theorem 2.3 of Ducoffe–Dumitru.
+
+To unpack in a separate scratch directory (several hundred MB expanded):
+
+```sh
+dir="$(pwd)"
+sha256sum -c SHA256SUMS
+mkdir -p replay-work
+cd replay-work
+for a in "$dir"/*.tar.xz; do tar -xf "$a"; done
+python3 "$dir/audit_receipts.py"
+python3 trials/audit_m13_catalog_1615.py
+python3 trials/audit_m12_catalog_2111.py
+python3 trials/prove_p4_components_2111.py
+```
+
+For each of the six standalone proofs, run the independent augmentation
+audit, then [lrat-trim](https://github.com/arminbiere/lrat-trim), e.g.:
+
+```sh
+python3 trials/audit_eg41_augmented_2111.py trials/M43m13-sorted-plain/M57.cnf trials/M43m13-pure-LRAT-2111/M57.cnf
+lrat-trim trials/M43m13-pure-LRAT-2111/M57.cnf trials/M43m13-pure-LRAT-2111/M57.lrat
+```
+
+The expected result is `s VERIFIED` and exit 20. The augmentation audit
+reconstructs the cycle behind every extra clause and verifies base
+retention. M57 uses a checked trimmed LRAT against the original augmented
+CNF. Use the pinned native solver and patches documented in the parent
+directory for graph-native replay; no binaries are redistributed here.
+
+For a native fixed-type replay, use singleton initial partition cells for
+the first h+m vertices, then nonzero cells of sizes 41-h-B+m and B-2m,
+with `--connected` and the dyadic cycle propagator enabled. The native
+runner scripts in the source archive record the full arguments. The
+digest manifest checks the published files.

@@ -9,7 +9,7 @@ research branches.
 | [Conway's 99-graph](graph-theory/extremal-graphs/conway-99) | 49 of 102 profiles excluded in the conditional 117 frontier; the global bound stays 117. |
 | [Binary covering array](combinatorics/designs/covering-arrays/strength-9-20-binary) | CAN(9,20,2) ≤ 3,492; every projection-pattern requirement checked. |
 | [53 unit squares](geometry/packing/unit-squares/n-053-third-insertion) | Strict lower bound 7.6399974997; both axes of the rational certificate replayed. |
-| [Erdős–Gyárfás at order 41](graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices) | Specified slices excluded; order 41 is not closed. |
+| [Erdős–Gyárfás at order 41](graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices) | Specified slices excluded, now including all h=10, B=43 types; order 41 is not closed. See the [fixed-auxiliary continuation](graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices/fixed-auxiliary). |
 | [Degree eight, girth seven](graph-theory/extremal-graphs/degree-eight-girth-seven/local-exchanges) | Four particular 754-vertex graphs cannot be repaired by up to three edge replacements. |
 | [Weight-15 codes](combinatorics/codes-and-testing/constant-weight-codes/a32-d12-w15) | Exact local exchange bounds around two 646-word witnesses. |
 | [Weight-six code, length 40](combinatorics/codes-and-testing/constant-weight-codes/a40-d10-w6) | Up to nine deletions ruled out around the published 45-word reference; only a slice at ten. |

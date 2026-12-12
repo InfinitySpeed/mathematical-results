@@ -41,3 +41,10 @@ EG_CYCLE_MAX=32 smsg --no-SMS --vertices 41 --all-graphs --dimacs CASE.cnf --fre
 For `jobs/n41-h11.cnf` and `jobs/n41-h12.cnf`, omit `--no-SMS` and append
 `--initial-partition 11 30 --connected` or
 `--initial-partition 12 29 --connected`, respectively.
+
+## Fixed-auxiliary continuation
+
+The [follow-up dossier](fixed-auxiliary/) gives the full native replays
+for both 264-type m=13 cases, and for all 800 m=12 types at h=10 and B=43.
+This closes the B=43 cell at h=10, not the whole order. It also archives
+the h=9, B=42 checks and six independent SAT proof examples.

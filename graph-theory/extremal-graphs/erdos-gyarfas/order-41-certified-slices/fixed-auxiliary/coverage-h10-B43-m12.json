@@ -1,0 +1,12 @@
+{
+  "B": 43,
+  "m": 12,
+  "denominator": 800,
+  "distinct": 800,
+  "missing": [],
+  "variants": {
+    "trials/M-lifts/h10-B43-m12": 764,
+    "trials/M-lifts-p4-2111/h10-B43-m12": 90,
+    "trials/M43m12-sorted-public": 0
+  }
+}

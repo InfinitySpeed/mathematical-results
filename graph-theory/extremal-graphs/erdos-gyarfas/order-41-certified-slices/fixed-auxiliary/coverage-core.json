@@ -1,0 +1,54 @@
+[
+  {
+    "B": 41,
+    "m": 13,
+    "denominator": 264,
+    "distinct": 264,
+    "variants": {
+      "trials/M-lifts/h10-B41-m13": 264,
+      "trials/M41m13-sorted-plain": 7
+    }
+  },
+  {
+    "B": 43,
+    "m": 13,
+    "denominator": 264,
+    "distinct": 264,
+    "variants": {
+      "trials/M-lifts/h10-B43-m13": 264,
+      "trials/M43m13-sorted-plain": 15
+    }
+  },
+  {
+    "B": 42,
+    "m": 10,
+    "denominator": 273,
+    "distinct": 119,
+    "variants": {
+      "trials/M-lifts/h9-B42-m10": 114,
+      "trials/M-lifts-components/h9-B42-m10": 5,
+      "trials/M42m10-sorted-eager": 1
+    }
+  },
+  {
+    "B": 42,
+    "m": 11,
+    "denominator": 159,
+    "distinct": 159,
+    "variants": {
+      "trials/M-lifts/h9-B42-m11": 153,
+      "trials/M42m11-sorted-plain": 5,
+      "trials/M42m11-eager": 1,
+      "trials/M-lifts-shortpaths/h9-B42-m11": 0
+    }
+  },
+  {
+    "B": 42,
+    "m": 12,
+    "denominator": 33,
+    "distinct": 33,
+    "variants": {
+      "trials/M-lifts/h9-B42-m12": 33
+    }
+  }
+]
