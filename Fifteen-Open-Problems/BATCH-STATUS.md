@@ -19,3 +19,16 @@ The overall target is 500 hypotheses per topic. This first batch does **not** co
 | 13 | Berry–Tabor | Two scoped resonance results and 24 exact grid checks | [Nongeneric boxes and nonuniformity](batches/06-berry-tabor-and-kpz.md), not a generic refutation. |
 | 14 | KPZ | Exact finite L² criterion and 100 parameter settings | [Correlated Gaussian polymer](batches/06-berry-tabor-and-kpz.md); not strong-coupling universality. |
 | 15 | Lehmer | Two disk-screen hypotheses and an exact degree-ten positive control | [Certified calibration through degree eight](batches/01-lehmer.md), [known positive control](batches/08-lehmer-positive-control.md), not a new low-degree record. |
+
+
+## Immediate follow-up
+
+The new results below were obtained in the research run requested separately from the half-hour rotation. The 500-hypothesis targets are **not completed on all fifteen topics**; large enumerations are still counts of objects, not counts of methods.
+
+| # | New result | Verification and scope |
+|---:|---|---|
+| 3 | [Three-block spectral inequality and selector/composition lemmas](batches/15-three-block-spectral-sensitivity.md) | Analytic for arbitrary block sizes when one block has size at most two; includes all read-once Boolean formulas of fan-in at most three. 9,856 local completions and 12,288 structured profiles as controls. |
+| 9 | [All colored graphs through order eight](batches/14-colored-reconstruction-order-eight.md) | 26,657,584 colored classes in the six outstanding palettes, no collisions, independent orbit totals. At arbitrary total order, applies if the asymmetric-anchor reduction leaves a core of at most eight vertices. A compressed-deck shortcut is false at order sixteen. |
+| 10 | [Sharp metric TSP pruning loss](batches/11-sharp-tsp-pruning.md) | Symmetric n−2 nearest-neighbor graph retains a tour costing at most 4/3 times optimum, with matching limiting 3D examples. 2,171 exact or interval-certified controls. Not an approximation scheme. |
+| 12 | [Uniform spherical gap for periodic foams](batches/12-periodic-foam-uniform-gap.md) | Quantitative isoperimetry plus sphere packing, with exact quadrature. A uniform lower bound, not a result near the known foam candidate or a priority claim. |
+| 13 | [Residual nonconvergence of unfolded nearest-neighbor gaps](batches/13-berry-tabor-residual-gaps.md) | Dense Gδ null exceptional set in rectangular 3D boxes. Compatible with almost-everywhere Berry–Tabor. |
