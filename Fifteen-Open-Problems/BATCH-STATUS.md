@@ -120,3 +120,11 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 - **#3:** [Six-input one-singleton packings with at most one lateral pair](batches/61-six-input-singleton-one-pair.md). All 18 new support orbits proved for arbitrary nonnegative real weights; 1,910,035 residual truth-table/support pairs are not independent hypotheses. Exact cubics close the 12,642 cones not certified by scalar/pair tests. Six variables without the packing hypothesis remain unresolved.
 
 New analysis scope this pass: three spherical conclusions, three prism quotient cases and 18 Boolean support hypotheses, not a 500-per-problem completion.
+
+### 07:45 UTC: skew circulants, cyclic half-turns, and two Boolean support types
+
+- **#2:** [Skew cases for the order-2676 bordered two-circulant template](batches/62-hadamard-2676-skew-sectors.md). Two skew sequences are impossible by the exact seventh-root divisibility test. A mixed symmetric/skew pair has only two seven-residue patterns (after normalization), which are not binary lifts. No Hadamard matrix of this order is constructed or ruled out generally.
+- **#8:** [All even cyclic half-turn generator systems, sharp at length 32](batches/63-erdos-gyarfas-even-cyclic-half-turn.md). Adds the three missing cyclic quotient sizes 8, 10 and 12; an infinite exact family with quotient C12 needs length 32. The result is for the prescribed degree-three generator pattern, not arbitrary Cayley graphs.
+- **#3:** [Two six-input lateral two-pair types](batches/64-six-input-singleton-two-pairs.md) certified for arbitrary nonnegative real weights. The exact quartic replay closes the final 34 cones in the harder orbit; this is not a general arity-six bound.
+
+Independent replay counts are distinct from hypotheses: the 365,000 Hadamard compressed pairs, the symbolic Cayley nodes and the Boolean table/cone checks are not independent hypotheses. This pass records two Hadamard sector assertions, three cyclic quotient assertions plus sharpness, and two Boolean support assertions. The 500-per-problem targets remain unmet.
