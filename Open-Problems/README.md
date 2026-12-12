@@ -18,3 +18,4 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | UTC start | Open problem | Iterations | Hypotheses tested | Outcome |
 | --- | --- | ---: | ---: | --- |
 | 2026-12-12 01:00 | [Seymour’s exact second neighborhood](2026-12-12/0100-utc-seymour-second-neighborhood/) | 4 | 47 computational + 3 analytic | Restricted first-boundary theorem; general conjecture open |
+| 2026-12-12 01:30 | [Graceful tree conjecture](2026-12-12/0130-utc-graceful-tree/) | 4 | 50 distinct, 47 refuted and 3 proved | Exact contiguous-gap criterion; counterexamples to fixed-label induction only |
