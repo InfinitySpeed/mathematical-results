@@ -17,3 +17,4 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 
 | UTC start | Open problem | Iterations | Hypotheses tested | Outcome |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-12 01:00 | [Seymour’s exact second neighborhood](2026-12-12/0100-utc-seymour-second-neighborhood/) | 4 | 47 computational + 3 analytic | Restricted first-boundary theorem; general conjecture open |
