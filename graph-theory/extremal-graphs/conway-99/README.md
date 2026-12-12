@@ -1,9 +1,17 @@
-# Conway’s 99-graph: at most 117 rook grids
+# Conway’s 99-graph: at most 114 rook grids
 12 December 2026 · Research dossier · Unrefereed
 
 ## Outcome
 
-**Local profile exclusions at the 117-grid target.** The [version-2 certificates](solver-v2/README.md), [ten projected-core certificates](conditional-117-sweep/README.md), and [signature-moment obstruction](signature-moments/README.md) exclude 24, 10, and 15 disjoint classes in the 102-class necessary local catalogue. The 53 others are not excluded by these certificates. All of these exclusions are local; the global bound remains 117. The [general pruning notes](generic-rules/README.md) state thirteen independent or complementary necessary checks.
+**Integer eigenvectors.** [Two shell identities](NORM-28.md) force at least 557 antipodal pairs of signed unit eigenvectors with 9, 12, 13 or 14 vertices of each sign. They also force at least 119 antipodal pairs of squared norm 28 with all pairings divisible by seven. The [coefficient check](norm28_check.py) uses two binary forms and integer arithmetic.
+
+**Triangle completion.** [The two-fibre reduction](TRIANGLE-COMPLETION.md) reconstructs the remaining graph by exact subset sums and row intersections. The finite search excludes simultaneous cyclic label pairings even when the graph matching between the two fibres is unrestricted. General pairings remain open.
+
+**Rooted independent sets.** [Counting opposite-sign conflicts](HEMISPHERE.md) gives at least 25 neighborhood transversals extending to 14 independent vertices at each root. At any root in at least 14 grids, one transversal extends to 15.
+
+**Global bound of 114.** [The witness loss proof](BOUND-114.md) counts the missing crossing witnesses on edges of line degree zero or one and shows that an all-red grid forces zero red axes at every exterior point. Together with the earlier transport results this excludes 115 or more grids. The existence question remains open. The 117-grid dossiers below are historical.
+
+**Local profile exclusions at the 117-grid target.** The [version-2 certificates](solver-v2/README.md), [ten projected-core certificates](conditional-117-sweep/README.md), and [signature-moment obstruction](signature-moments/README.md) exclude 24, 10, and 15 disjoint classes in the 102-class necessary local catalogue. The 53 others are not excluded by these certificates. The [general pruning notes](generic-rules/README.md) state thirteen independent or complementary necessary checks.
 
 **Global bound: 117.** [The mixed-grid obstruction and parametric certificate](bound-117/README.md) exclude the entire interval starting at 118, split only by parity. The existence problem remains open.
 
