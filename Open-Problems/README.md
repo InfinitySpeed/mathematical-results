@@ -50,3 +50,5 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 - **2026-12-12 19:30 UTC — [Quantitative edge Folkman residue subfamily](2026-12-12/1930-utc-edge-folkman-residue-colourings/).** Four stages, 12 scoped tests. Exact census of 546 sectors; ten ordinary colourings rescue direction failures, eight triangular K4-free cases remain. No unrestricted bound change.
 
 - **2026-12-12 20:00 UTC — [Carmichael totient unitary packets](2026-12-12/2000-utc-carmichael-totient-unitary-packets/).** Four stages, ten scoped tests; exact support-hitting criterion for unitary replacements, 1,104 scoped input packets, and an independently verified failure of singleton-only conditions. No overall bound change.
+
+- **2026-12-12 20:30 UTC — [Order-12 plane coarse quotients](2026-12-12/2030-utc-projective-plane-12-coarse-quotient/).** Four stages, eight scoped tests; sharp general affine-quotient corruption bound, at least 24 coarse outliers for a restricted order-12 extension, and an exact sharp coarse model. No unrestricted resolution.
