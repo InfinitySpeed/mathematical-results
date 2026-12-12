@@ -1,0 +1,23 @@
+{
+  "one": {
+    "count": 6000,
+    "distinct": 0,
+    "maxDelta": 15.988189525540577
+  },
+  "two": {
+    "count": 6600,
+    "improve": 6165
+  },
+  "table": {
+    "cases": 50,
+    "prefixes": 108455,
+    "strictlyBeatBestProgression": 45
+  },
+  "four": {
+    "count": 312
+  },
+  "general": {
+    "count": 6600,
+    "largestWitnessSlack": 45
+  }
+}
