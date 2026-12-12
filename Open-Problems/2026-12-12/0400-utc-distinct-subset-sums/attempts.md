@@ -1,0 +1,6 @@
+# Additional attempts and controls
+
+- Direct unsigned subset-sum bitset replay at exact overlap seven, cap 718: all 330 cores, matching the three winners of the native signed-difference searches. An extra duplicate signed JS search was stopped after producing the same three and then zero at cap 594. Separate input paths are preferable to repeatedly running the same routine.
+- Exact six-overlap exploratory scan at cap 717: timeout after 359 completed cores (out of 462), so no exhaustive claim. Displayed valid witnesses include `{285,433,489,550,570,590,593,616,630,662,667}`, `{285,464,587,590,592,593,594,601,612,632,671}`, `{285,433,467,550,570,581,590,612,633,654,713}`, and `{285,351,510,550,570,590,593,669,670,702,714}`. They do not improve the seed or certify a local threshold. The complete cap-594 scan is separate.
+- Reverse neighborhood around the discovered max-595 witness: up to cap 594, fixing nine or eight witness entries produced no hit (10 and 45 cores respectively). Fixing seven produced one hit over 120 cores, the original Conway–Guy seed. Same positive-difference algorithm, with its seed constant replaced by the displayed max-595 set; this is exploratory and not counted as independent confirmation.
+- Coordinate perturbation boxes around the two seeds were attempted separately with a short Python budget; not used as a certificate.
