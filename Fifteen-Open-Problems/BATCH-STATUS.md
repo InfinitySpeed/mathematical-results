@@ -106,3 +106,8 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 
 - **#10:** [Line and thin-strip TSP candidate graphs](batches/52-tsp-line-and-strip.md). Exact symmetric pruning on the line for n≥2s+2, sharp for guaranteed existence; a thin-strip ratio explicitly controlled by width and spacing. No general fixed-dimensional approximation gain.
 - **#4:** [Cycle-linked and permutation-holonomy color cells](batches/53-cycle-transport-graph-isomorphism.md). Explicit polynomial transport for arbitrarily large cells under stated intercell and interior promises. Nonabelian match holonomies allowed. No unrestricted GI result. Both replays executed after readback; test configurations are not independent hypotheses.
+
+### 05:45 UTC: elementary 2-quotients, separated ladders, and six-input circuits
+
+- **#8:** [All elementary-abelian 2-quotients, sharp length 16](batches/54-erdos-gyarfas-elementary-two-quotient.md). Rank and group order unrestricted with abelian kernel. Nine exact voltage-lattice templates, 97 nodes, 445 repeat cases independently checked. The 44-vertex graph needs 16; no novelty or minimum order claimed for that graph. [Separated involutive ladders](batches/55-erdos-gyarfas-separated-ladder.md) give the uniform bound 32 for a different family that includes independent projections in C_m × C2 for all m≥7. Three analytic assertions across these two notes, not 445 hypotheses.
+- **#3:** [Six inputs with one singleton and a pair-free optimal lateral packing](batches/56-six-input-singleton-without-pairs.md). 24 support hypotheses proved for arbitrary nonnegative real weights; 60,769 truth-table/support checks are not additional hypotheses. No full result for six inputs.
