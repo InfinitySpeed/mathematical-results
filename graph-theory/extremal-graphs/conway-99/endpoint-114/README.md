@@ -40,3 +40,5 @@ The integer count witness at b=97 passes all these necessary inequalities. It il
 Follow-up: [red-line compatibility and the ten-match cap](RED-LINE-COMPATIBILITY.md).
 
 Further follow-up: [joint line directions at 114](JOINT-LINE-COUNTS.md).
+
+Further follow-up: [zero-red packing and exact score certificates](ZERO-RED-PACKING.md).
