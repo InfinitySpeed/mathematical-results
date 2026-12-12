@@ -1,0 +1,8 @@
+Markstrom1 {'sets': 30463}
+Markstrom2 {'sets': 30999}
+Markstrom3 {'sets': 28249}
+Markstrom4 {'sets': 27265, 'loss2': 3, 'lift16': 3}
+GP(5,2) {'sets': 75, 'loss0': 5, 'lift8': 5}
+GP(10,2) {'sets': 5827, 'loss0': 5, 'lift8': 5}
+GP(10,3) {'sets': 6211, 'loss0': 35, 'lift8': 35}
+Heawood {'sets': 457, 'loss0': 14, 'lift8': 14}
