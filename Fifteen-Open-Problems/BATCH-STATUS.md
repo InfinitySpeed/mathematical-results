@@ -148,3 +148,11 @@ Independent replay counts are distinct from hypotheses: the 365,000 Hadamard com
 ### 11:45 UTC follow-through, 12 December
 
 - **#4 graph isomorphism: two scoped assertions.** [Parity blocks with bounded errors](batches/70-parity-block-isomorphism.md) gives exact rectangular recognition and reduces isomorphism to bounded generalized color valence by introducing size-two selector classes. Uniqueness at the square boundary 4d is refuted constructively. The [replay](batches/70a-parity-block-replay.js) checks 937,216 model assignments and eight ambiguity controls; these are coverage, not hypothesis counts. No general GI result or new 500-target completion.
+
+### 12:45 UTC follow-through, 12 December
+
+- **#10:** [Exact sparse nearest-neighbor loss on alternating Euclidean strips](batches/71-tsp-alternating-strip/). Exact horizontal-band and symmetric candidate-graph optimum, and an exact nonzero limiting loss on arbitrarily thin strips. Three assertions; 345 independent DP controls are not hypotheses. No general fixed-dimensional approximation breakthrough.
+- **#9:** [Ordinary reconstruction with all twin classes of size at least three](batches/72-twin-class-vertex-reconstruction.md). Recognizes the class against any deck competitor, then recovers weighted quotient orbits by a polynomial argument. Also tests and refutes the weaker card-no-singleton criterion. Two assertions; the 33,864 small graphs and 1,024 quotient weightings are controls.
+- **#2:** [Two obstructions in the primitive mod-three Williamson spectrum at length 669](batches/73-williamson-223-spectrum.md). No opposite pair of projected squares, no equal triple, hence at least three distinct values. Two scoped assertions, not a construction or unrestricted nonexistence result.
+
+All replays checked after readback. Seven scoped mathematical assertions tested; no claim of completing 500 hypotheses on any lane, independent priority, or solving an unrestricted conjecture.
