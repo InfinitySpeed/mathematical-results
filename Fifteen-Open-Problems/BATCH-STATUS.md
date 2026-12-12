@@ -52,3 +52,7 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 - **#12:** [Soft-sphere non-sphericity](batches/23-foam-soft-sphere-gap.md). Certified mean squared asymmetry now at least 17·10⁻⁶; effect on the spherical area lower bound is at most 4.42 parts per million via this certificate.
 - **#13:** [Hausdorff and packing dimensions of a collapse locus](batches/21-berry-tabor-collapse-dimension.md). For normalized rectangular 3D parameters, the simple-spectrum subsequential collapse set has local Hausdorff dimension between 1 and 1+2/(κ+1)<2, but full packing dimension 2. This is not a classification of all failures of the gap law.
 - **#15:** [PSD filter](batches/24-lehmer-phase-moment-psd.md). It reduced our degree-12 disk checks from 18,824 to 17,973; no Mahler measure lower bound change or speed improvement asserted.
+
+## Full closure of one five-input family
+
+- **#3:** [Five-input singleton-and-pair family, all weights](batches/26-five-input-one-family-closed.md). Two exact replays now certify all 33,554,432 normalized rooted tables of this antichain type for arbitrary nonnegative real weights; residual 82,566 → 0. Other five-input types remain, and the general inequality has known counterexamples.
