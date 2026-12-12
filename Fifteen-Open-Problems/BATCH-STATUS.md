@@ -136,3 +136,7 @@ Independent replay counts are distinct from hypotheses: the 365,000 Hadamard com
 ### 08:44 UTC: Erdős–Gyárfás 100-route campaign
 
 - **#8:** [Proofs, negative results, and exact replay for the 100-route campaign](batches/66-erdos-gyarfas-100-hypotheses/). The minimum-counterexample deficit improves from 7 to 8, and to 11 when h≥21. The extreme deficit-eight layer has five possible orders and pathwidth at most 24; neither these orders nor the general conjecture are closed. Counts distinguish completed scoped tests, partial attempts, and untested routes. The original bundle includes code, raw data, and checksums.
+
+### 08:45 UTC: three more six-input lateral-pair orbits
+
+- **#3:** [Three exact weighted support certificates](batches/67-six-input-three-lateral-pair-orbits.md): [10,12,19], [10,12,25] and [10,13,17]. The first two were unfinished at the previous checkpoint and now have verified exact completions. All 491,856 remaining cones of the third are certified by ordered weighted degree. Exactly two lateral pairs with one singleton: 12 of 15 scoped support orbits proved. This is three structural assertions, not a count of the millions of machine states or a general arity-six theorem.
