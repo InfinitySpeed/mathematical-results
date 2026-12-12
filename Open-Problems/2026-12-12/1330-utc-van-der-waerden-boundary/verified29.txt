@@ -1,0 +1,5 @@
+public witness verified; progressions 1140833
+side=0 bit=0 cap=29 rounds=[188, 67, 38, 26, 19, 10, 9, 19, 18, 23, 15, 16, 14, 18, 17, 37, 43, 88, 121, 209, 247, 373, 526, 737, 618, 197] remaining=10 arithmetic_witnesses=18513 blocked=(0, 617)
+side=0 bit=1 cap=29 rounds=[189, 66, 37, 24, 18, 8, 8, 14, 12, 14, 10, 16, 14, 13, 14, 22, 22, 35, 39, 83, 123, 220, 249, 359, 498, 704, 645] remaining=247 arithmetic_witnesses=17820 blocked=(0, 47)
+side=1 bit=0 cap=29 rounds=[188, 67, 38, 26, 19, 10, 9, 19, 18, 23, 15, 16, 14, 18, 17, 37, 43, 88, 121, 209, 247, 373, 526, 737, 618, 197] remaining=10 arithmetic_witnesses=18513 blocked=(1, 617)
+side=1 bit=1 cap=29 rounds=[189, 66, 37, 24, 18, 8, 8, 14, 12, 14, 10, 16, 14, 13, 14, 22, 22, 35, 39, 83, 123, 220, 249, 359, 498, 704, 645] remaining=247 arithmetic_witnesses=17822 blocked=(3421, 47)
