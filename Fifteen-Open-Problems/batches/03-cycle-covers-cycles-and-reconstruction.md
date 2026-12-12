@@ -58,3 +58,44 @@ const visited=new Set;
 for(const L of [4,8,16,32]){const rows=[];function go(w,p,x,y){if(visited.size>=500)return;let i=w.length,z=i%2?-1:1;for(let c=0;c<3;c++){if(w.at(-1)===c)continue;const X=x+z*(c===1),Y=y+z*(c===2);if(i+1===L){if(!X&&!Y&&w[0]!==c){const a=[...w,c],key=canon(a);if(!visited.has(key)){visited.add(key);rows.push({key,ds:witnessDiff(a)});}}}else if(!p.has([(i+1)%2,X,Y].join())){const k=[(i+1)%2,X,Y].join();p.add(k);w.push(c);go(w,p,X,Y);w.pop();p.delete(k);}if(visited.size>=500)return;}}
 go([0],new Set(['0,0,0','1,0,0']),0,0);rows.sort((a,b)=>a.ds.length-b.ds.length||a.key.localeCompare(b.key));console.log(JSON.stringify({L,n:rows.length,rows}));}
 ```
+
+### Reconstruction: structural strengthening and fingerprint trials
+
+Iterate the singleton-color refinement: after peeling all singleton-colored vertices and refining remaining colors by adjacency to them, the reduced colored deck is available and its new multiplicities recoverable. Continue on that deck. If this leaves a core of size at most seven, use the proved small colored-deck reconstruction and back-substitute. The size-two terminal case may use its predecessor deck, which has size at least three, to determine the edge. Prior exact small graph work is McKay, https://arxiv.org/abs/2102.01942.
+
+Fingerprint experiments: 500 candidate 4-feature subsets, some mathematically redundant, tested on all 156 n=6 graph representatives, 433 survived; all survivors tested on all 1,044 n=7, 422 survived; first 20 survivors tested on all 12,346 n=8, 11 survived. The simple winning [0,1,2,6] reduces to [1,6], since the sorted degree distribution determines both edge count and maximum degree. Therefore the multiset of cards' (sorted degree lists, sorted length-two walk counts from each vertex) distinguishes all order-8 graphs in this exact experiment. This is a digest result, not a reconstruction record. Result JSON: {"train6":500,"pass6":433,"test7":433,"pass7":422,"test8":20,"pass8":11,"first":[{"p":[0,1,2,4],"c6":0,"c7":0,"c8":89},{"p":[0,1,2,6],"c6":0,"c7":0,"c8":0},{"p":[0,1,2,8],"c6":0,"c7":0,"c8":24},{"p":[0,1,2,9],"c6":0,"c7":0,"c8":24},{"p":[0,1,2,12],"c6":0,"c7":0,"c8":0},{"p":[0,1,3,4],"c6":0,"c7":0,"c8":89},{"p":[0,1,3,6],"c6":0,"c7":0,"c8":0},{"p":[0,1,3,8],"c6":0,"c7":0,"c8":24},{"p":[0,1,3,9],"c6":0,"c7":0,"c8":24},{"p":[0,1,3,12],"c6":0,"c7":0,"c8":0},{"p":[0,1,4,5],"c6":0,"c7":0,"c8":0},{"p":[0,1,4,6],"c6":0,"c7":0,"c8":0},{"p":[0,1,4,7],"c6":0,"c7":0,"c8":0},{"p":[0,1,4,8],"c6":0,"c7":0,"c8":24},{"p":[0,1,4,9],"c6":0,"c7":0,"c8":24},{"p":[0,1,4,10],"c6":0,"c7":0,"c8":20},{"p":[0,1,4,11],"c6":0,"c7":0,"c8":0},{"p":[0,1,4,12],"c6":0,"c7":0,"c8":0},{"p":[0,1,5,6],"c6":0,"c7":0,"c8":0},{"p":[0,1,5,8],"c6":0,"c7":0,"c8":0}]}.
+
+Standalone replay (outputs per-subset ledger):
+
+```js
+function A(){
+function edges(n){let out=[];for(let j=1;j<n;j++)for(let i=0;i<j;i++)out.push([i,j]);return out;}
+const es=Array.from({length:9},(_,i)=>edges(i)), ib=Array.from({length:8},(_,i)=>Array.from({length:8},(_,j)=>i===j?0:1<<(Math.max(i,j)*(Math.max(i,j)-1)/2+Math.min(i,j))));
+function canon(n,g,full){let deg=new Uint8Array(n), V=[];for(let i=0;i<n;i++){V.push(i);for(let j=0;j<n;j++)if(ib[i][j]&g)deg[i]++;}V.sort((a,b)=>deg[a]-deg[b]);let best=1<<es[n].length, perms=[];let p=new Uint8Array(n);
+function go(i,used,mask){if(i===n){if(mask<best){best=mask;perms=[];}if(full&&mask===best)perms.push([...p]);return;}
+for(const j of V){if(deg[j]<deg[V[i]])continue;if(deg[j]>deg[V[i]])break;if((used>>j)&1)continue;p[i]=j;let m=mask;for(let h=0;h<i;h++)if(ib[p[h]][j]&g)m|=ib[h][i];go(i+1,used|1<<j,m);}}
+go(0,0,0);return {best,perms};}
+const reps=[new Set([0])];for(let n=1;n<=8;n++){const s=new Set;for(const g of reps.at(-1))for(let v=0;v<(1<<(n-1));v++)s.add(canon(n,g|(v<<(es[n-1].length)),false).best);reps.push(s);}
+return {es,ib,canon,reps};}
+function setup(reps){const hist=x=>x.sort((a,b)=>a-b).join('.');
+function features(n,g){const E=Array.from({length:n},()=>0);for(let j=1;j<n;j++)for(let i=0;i<j;i++)if(g>>>(j*(j-1)/2+i)&1){E[i]|=1<<j;E[j]|=1<<i;}
+function pop(x){let z=0;while(x){x&=x-1;z++;}return z;}
+const d=E.map(pop), pairs=[], dists=[], turns=[], triangles=[], row=[], trianglesPairs=[], induced=Array(7).fill(0);let q4=0;
+for(let i=0;i<n;i++){let p=1<<i,q=p,h=0;const r=[];while(q){let z=0;for(let j=0;j<n;j++)if(q>>j&1)z|=E[j];q=z&~p;p|=q;r.push(pop(q));}dists.push(r.join('.'));turns.push(d.reduce((a,b,j)=>a+(E[i]>>j&1?b:0),0));}
+for(let j=1;j<n;j++)for(let i=0;i<j;i++){const c=pop(E[i]&E[j]);pairs.push(c);if(E[i]>>j&1)trianglesPairs.push(c);q4+=c*(c-1)/2;}
+for(let k=3;k<n;k++)for(let i=0;i<k;i++)for(let j=i+1;j<k;j++)for(let t=j+1;t<k;t++){const s=(1<<i)|(1<<j)|(1<<t)|(1<<k);let a=pop(E[i]&s)+pop(E[j]&s)+pop(E[t]&s)+pop(E[k]&s);induced[a/2]++;}
+let c=[0,0,0];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=j+1;k<n;k++)c[(E[i]>>j&1)+(E[i]>>k&1)+(E[j]>>k&1)-1]++; // property below from common-neighbor counts
+const max=Math.max(...d),min=Math.min(...d),sum=d.reduce((a,b)=>a+b,0)/2;let localTri=E.map((s,i)=>d.reduce((a,_,j)=>a+(s>>j&1?pop(E[j]&s):0),0)/2);
+return [String(sum),hist(d),String(max),String(min),String(localTri.reduce((a,b)=>a+b)/3),String(q4/2),hist(turns),hist(pairs),hist(trianglesPairs),hist(localTri),dists.sort().join(';'),induced.join('.'),hist(d.map((x,i)=>x*16+turns[i]))];}
+function rows(n){const cache=new Map;return reps[n].map(mask=>Array.from({length:n},(_,v)=>{let g=0,h=0;for(let j=1;j<n;j++)for(let i=0;i<j;i++)if(i!==v&&j!==v)g|=(mask>>>(j*(j-1)/2+i)&1)<<h++;if(!cache.has(g))cache.set(g,features(n-1,g));return cache.get(g);}));}
+return {rows};}
+const {rows}=setup(A().reps.map(s=>[...s]));const r6=rows(6),r7=rows(7);const tested=[];function check(R,p){const s=new Set;for(const D of R)s.add(D.map(r=>p.map(i=>r[i]).join('|')).sort().join('/'));return R.length-s.size;}
+for(let a=0;a<13;a++)for(let b=a+1;b<13;b++)for(let c=b+1;c<13;c++)for(let d=c+1;d<13;d++){if(tested.length>=500)continue;const p=[a,b,c,d],c6=check(r6,p);tested.push({p,c6});}
+const keep=tested.filter(r=>r.c6===0);for(const r of keep)r.c7=check(r7,r.p);
+const keep2=keep.filter(r=>r.c7===0);const r8=rows(8);for(const r of keep2.slice(0,20))r.c8=check(r8,r.p);
+console.log(JSON.stringify(tested));
+```
+
+### Adaptive follow-up to 500 O5CDC templates
+
+Four of the twenty unresolved generalized Petersen parameter settings yielded certificates after deterministic simulated annealing over rotation masks. In order: GP(13,5): (a,b)=(5066,5066); GP(17,4): (99360,46858); GP(17,7): (55729,51544); GP(23,10): (7920469,3705177). Each can be replayed as `test(n,k,a,b,n)===1` in standalone code above (which checks arc balance and distinct color). Combined 91/107. Search spent 429,200 scored proposals, not new independent hypotheses. Per-setting exact ledger: [{"n":13,"k":5,"hit":{"a":5066,"b":5066,"faces":7},"calls":1320,"best":0},{"n":17,"k":4,"hit":{"a":99360,"b":46858,"faces":7},"calls":20772,"best":0},{"n":17,"k":5,"hit":null,"calls":24000,"best":0},{"n":17,"k":7,"hit":{"a":55729,"b":51544,"faces":7},"calls":3566,"best":0},{"n":19,"k":3,"hit":null,"calls":24000,"best":0},{"n":19,"k":5,"hit":null,"calls":24000,"best":0},{"n":19,"k":6,"hit":null,"calls":24000,"best":1},{"n":19,"k":7,"hit":null,"calls":24000,"best":0},{"n":19,"k":8,"hit":null,"calls":24000,"best":1},{"n":22,"k":8,"hit":null,"calls":24000,"best":0},{"n":23,"k":4,"hit":null,"calls":24000,"best":1},{"n":23,"k":5,"hit":null,"calls":24000,"best":1},{"n":23,"k":6,"hit":null,"calls":24000,"best":1},{"n":23,"k":8,"hit":null,"calls":24000,"best":1},{"n":23,"k":9,"hit":null,"calls":24000,"best":1},{"n":23,"k":10,"hit":{"a":7920469,"b":3705177,"faces":11},"calls":19542,"best":0},{"n":25,"k":3,"hit":null,"calls":24000,"best":0},{"n":25,"k":7,"hit":null,"calls":24000,"best":2},{"n":25,"k":8,"hit":null,"calls":24000,"best":1},{"n":25,"k":10,"hit":null,"calls":24000,"best":0}].
