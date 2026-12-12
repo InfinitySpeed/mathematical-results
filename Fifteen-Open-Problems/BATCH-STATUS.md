@@ -83,3 +83,7 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 - **#6, #8 and #9:** [Verified oriented Petersen covers, one cyclic-six projection branch, and a twelve-vertex limit of the two-pattern certificate](batches/45-graph-replays-and-c6-branch.md).
 - **#11 and #12:** [Rational orientation in percolation and sharper internal foam certificate](batches/42-oriented-percolation-foam-grid.md).
 - **#13 and #14:** [Improved rank-two exact-collision lower estimate and second-moment crossover](batches/41-collisions-kpz-crossover.md).
+
+## Lehmer-only run
+
+[100 tested hypotheses and exact replays](batches/46-lehmer-100-hypotheses.md). Best reproducing changes: 15,105→14,857 complete Schur calls with identical pass sets counted; all 996 noncyclotomic members of 20 sparse slices in degrees 56–72 above 5/4. No global bound or record change.
