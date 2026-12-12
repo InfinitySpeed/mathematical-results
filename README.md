@@ -4,9 +4,9 @@ Computational proofs, constructions and benchmark improvements. Choose a folder 
 
 | Folder | Look here for |
 | :--- | :--- |
-| **Combinatorics** | Binary sequences · covering designs · codes · Ramsey numbers |
+| **Combinatorics** | Binary sequences · covering designs · codes · Ramsey numbers · Boolean complexity |
 | **Geometry** | Circle packing · point placement · distances and geometric colouring |
-| **Graph theory** | Cages · graph colouring · extremal graphs |
+| **Graph theory** | Cages · graph colouring · extremal graphs · treewidth |
 | **Optimization** | Vehicle routing · scheduling · logic circuits |
 | **Algebra and number theory** | Hadamard matrices · polynomial rank · Collatz · Goldbach |
 
@@ -16,6 +16,10 @@ Computational proofs, constructions and benchmark improvements. Choose a folder 
 This catalogue records the strongest verified result for each scope examined. Public references are named in text. A new construction is a feasible bound, not an optimum; a submission is not acceptance. Historical gains and comparisons against earlier repository versions are labelled separately. Where no same-scope public comparator was located, no public record is claimed.
 
 ## Combinatorics
+
+### Boolean complexity
+
+- Exact computational proofs establish the weighted fractional block-sensitivity inequality for gates with at most five inputs and preservation under disjoint-variable composition. A separate six-input theorem covers only inputs with no sensitive single-coordinate flip. These are restricted theorems with reproducible certificates, not general or priority claims.
 
 ### Binary orientable sequences
 An exact period below means both a verified connected construction and a matching integer upper certificate. Orders 17–20 were already settled in van den Berg’s consolidated preprint; the repository is not claiming priority for those orders.
@@ -160,6 +164,8 @@ These are covering upper bounds, not exact minima or claims of registry approval
 - The density Hales–Jewett value 183 is an independent replay of a known result, not a gain.
 
 ## Graph theory
+
+- For dimension d≥2, the maximum treewidth over graphs of vertex-truncated d-simplices is exactly floor(d²/4)+d−1. Truncating all the original vertices attains the bound. The proof credits Harvey–Wood for the complete-graph line-graph formula; the result concerns this construction only, not the general Hirsch conjecture.
 
 - Zarankiewicz 21 by 24, no all-ones 3-by-3 submatrix: explicit construction 210 to 212 ones against Jason Davies’s public value, with upper 216 unchanged. Square upper bounds for sizes 25–29 are 258, 277, 298, 319 and 340; at size 25 the correct comparison for the new step is Davies averaging 259 to 258, not the older table value 283. At size 26 the comparison is 278 to 277. At 25 by 30, 31 and 32 the stated earlier bounds 306, 315, 325 become 305, 314, 324. Catalogue incorporation is not claimed.
 - Erdős–Gyárfás: for all counterexamples the published half-order maximum-degree cap improves to 5(n−1)/13 rounded down (20 to 15 at order 41). For a minimum-order, minimum-size counterexample only, the cap improves further to 3(n−1)/8 rounded down (14 at order 41). Its edge upper bound becomes 2n−10, versus 2n−2 in the cited preprint and 2n−5 in a public proposal without attached proof.

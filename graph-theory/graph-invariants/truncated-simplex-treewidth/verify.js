@@ -1,0 +1,7 @@
+function trunc(A,v){const N=A.length, ns=A[v], B=A.map(a=>[...a]); for(let j=0;j<ns.length;j++){const u=ns[j], w=j?N+j-1:v; B[u]=B[u].map(x=>x===v?w:x); B[w]=[u,...ns.map((_,k)=>k?N+k-1:v).filter(x=>x!==w)];}return B;}
+function exact(A,k){const n=A.length,M=(1<<n)-1, B=A.map(a=>a.reduce((x,v)=>x|1<<v,0)),memo=new Uint8Array(1<<n);const pop=x=>{let c=0;while(x){c++;x&=x-1;}return c;};function tryS(S){if(S===M)return true;if(memo[S])return false;for(let v=0;v<n;v++)if(!(S>>v&1)){let R=B[v], todo=R&S, x;while(todo){x=todo&-todo;todo^=x;const u=31-Math.clz32(x);todo|=B[u]&S&~R;R|=B[u];}if(pop(R&~S&~(1<<v))<=k&&tryS(S|1<<v))return true;}memo[S]=1;return false;}return tryS(0);}
+const K=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>j).filter(j=>i!==j));
+const full=n=>{const P=K(n),L=P.flatMap((row,x)=>row.map(y=>[x,y]));return L.map(([x,y],j)=>L.map(([z,w],i)=>i!==j&&(x===z||x===w&&y===z)?i:-1).filter(i=>i>=0));};
+let seed=18;function r(x){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed>>>8)%x;}let out=[];
+for(let d=2;d<=4;d++){const b=Math.floor(d*d/4)+d-1,C=full(d+1);if(!exact(C,b)||exact(C,b-1))throw "extremal";const hist=Array.from({length:80},(_,j)=>{let A=K(d+1);for(let t=0;t<j%6;t++)A=trunc(A,r(A.length));return A;});let mx=0;for(const G of hist){if(!exact(G,b))throw "upper";let x=b;while(x>0&&exact(G,x-1))x--;mx=Math.max(mx,x);}out.push([d,C.length,b,hist.length,mx]);}
+console.log(out);

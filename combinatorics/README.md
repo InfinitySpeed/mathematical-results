@@ -7,3 +7,4 @@
 | [**Codes and group testing**](codes-and-testing/) | Covering, non-overlapping and locating-dominating codes |
 | [**Ramsey theory**](ramsey-theory/) | Ramsey, van der Waerden and density Hales–Jewett |
 | [**Other designs**](designs/) | Configurations and the social golfer problem |
+| [**Boolean complexity**](boolean-complexity/) | Verified weighted spectral bounds for restricted classes of Boolean gates |
