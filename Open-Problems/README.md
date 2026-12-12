@@ -56,3 +56,5 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 - **2026-12-12 22:00 UTC — [Finite Gilbreath extension stability](2026-12-12/2200-utc-gilbreath-extension-width/).** Four stages, eight scoped tests; all-length classification of extension width at most nine (Muney §16(5)), 587,224 exact prefix comparisons and separate literal-triangle replay. No claim about the prime conjecture.
 
 - **2026-12-12 22:30 UTC — [Mäkelä local digram obligations](2026-12-12/2230-utc-makela-missing-factors/).** Four stages, fifty scoped tests. Sharp windows of 64 for all three doubles and 93 for eight digrams; exact classification of the ten minimum masks of 16 forbidden half-lengths for the first bound. Original infinite question remains open.
+
+- **2026-12-12 23:00 UTC — [Smaller modulus-six AFK counterexamples](2026-12-12/2300-utc-afk-six-counterexample-size/).** Four stages, fifty scoped tests. Orders 178 (loopless multigraph), 790 (simple), and 1447 (simple bipartite), versus Ning's explicit 265 / 2827 / 3283. Exact generated graphs and independent modular obstruction checker; no claim of optimal order.
