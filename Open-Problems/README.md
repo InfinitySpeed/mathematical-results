@@ -52,3 +52,5 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 - **2026-12-12 20:00 UTC — [Carmichael totient unitary packets](2026-12-12/2000-utc-carmichael-totient-unitary-packets/).** Four stages, ten scoped tests; exact support-hitting criterion for unitary replacements, 1,104 scoped input packets, and an independently verified failure of singleton-only conditions. No overall bound change.
 
 - **2026-12-12 20:30 UTC — [Order-12 plane coarse quotients](2026-12-12/2030-utc-projective-plane-12-coarse-quotient/).** Four stages, eight scoped tests; sharp general affine-quotient corruption bound, at least 24 coarse outliers for a restricted order-12 extension, and an exact sharp coarse model. No unrestricted resolution.
+
+- **2026-12-12 22:00 UTC — [Finite Gilbreath extension stability](2026-12-12/2200-utc-gilbreath-extension-width/).** Four stages, eight scoped tests; all-length classification of extension width at most nine (Muney §16(5)), 587,224 exact prefix comparisons and separate literal-triangle replay. No claim about the prime conjecture.
