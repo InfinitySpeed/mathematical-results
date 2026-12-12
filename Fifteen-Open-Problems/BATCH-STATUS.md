@@ -1,5 +1,7 @@
 # Initial campaign ledger
 
+**Priority correction:** See the [15-topic prior-art audit](PRIOR-ART-AUDIT.md). Order-eight colored reconstruction replicates a result already reported through order nine; the generalized dihedral cycle result is subsumed by prior cycle-spectrum results; the generalized Petersen orientable-cover trials measure the template search, not new existence cases.
+
 The overall target is 500 hypotheses per topic. This first batch does **not** complete the 7,500-hypothesis target. Counts below separate mathematically framed claims, distinct concrete templates, coverage configurations, and parameter probes. The latter are not interchangeable. No general conjecture is settled by this batch.
 
 | # | Topic | What actually ran or was proved | Scope |
