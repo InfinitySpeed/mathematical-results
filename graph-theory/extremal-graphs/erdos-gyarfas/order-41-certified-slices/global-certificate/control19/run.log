@@ -1,0 +1,19 @@
+The output might contain isomorphic copies of the same graph. Set 'cutoff' to 0 to avoid this potentially resulting in a performance loss.
+Number of graphs: 0
+Maximal depth: 1284
+Average depth: 115.973967
+Statistics for MinimalityChecker:
+	Calls: 14410
+	Time in seconds: 0.3258
+	Added clauses: 2160
+Statistics for EG two-defect cores <=21:
+	Calls: 14773
+	Time in seconds: 0.1046
+	Added clauses: 8772
+Statistics for EG exact simple cycles:
+	Calls: 59262
+	Time in seconds: 0.2958
+	Added clauses: 31577
+Result: 20
+Total time: 8.528520
+NATIVE_EXIT 20

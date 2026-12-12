@@ -1,0 +1,22 @@
+diff --git a/src/options.cpp b/src/options.cpp
+index 2739d39..18fcdb5 100644
+--- a/src/options.cpp
++++ b/src/options.cpp
+@@ -80,6 +80,8 @@ void initOptions(SolverConfig &config, struct minimality_config_t &minimalityCon
+ }
+ 
+ #include "graphPropagators/connectedChecker.hpp"
++#include "egcycle.hpp"
++#include "egsmallcore.hpp"
+ #include "graphPropagators/planarity.hpp"
+ #include "graphPropagators/coloringCheck.hpp"
+ #include "other/forbiddenSubgraph.hpp"
+@@ -88,6 +90,8 @@ void initOptions(SolverConfig &config, struct minimality_config_t &minimalityCon
+ void addPropagators(GraphSolver *solver, const propagators_config_t &propagatorsConfig)
+ {
+     vector<vector<int>> edgeVariables = solver->getEdgeVariables();
++    if (const char* f=std::getenv("EG_SMALL_CORE_FREQ")) solver->addPartiallyDefinedGraphChecker(new EGSmallCore(std::max(1,std::atoi(f))));
++    if (const char* l=std::getenv("EG_CYCLE_MAX")) solver->addPartiallyDefinedGraphChecker(new EGCycleChecker(propagatorsConfig.frequencyForbiddenSubgraphs,std::atoi(l)));
+ 
+     if (propagatorsConfig.generate_connected)
+         solver->addPartiallyDefinedGraphChecker(new ConnectedChecker());

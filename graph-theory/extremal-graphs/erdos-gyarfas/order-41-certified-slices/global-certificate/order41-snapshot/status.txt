@@ -1,0 +1,1 @@
+Certified restart loaded 298653 distinct previously audited graph clauses. Snapshot is not a verdict.

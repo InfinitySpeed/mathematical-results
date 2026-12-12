@@ -1,0 +1,21 @@
+# One order-41 search, without degree-profile splits
+
+**Status: no unrestricted order-41 conclusion.** The attempted runs use one formula per solver configuration, each ranging over all permitted degree profiles. A time cap is not an exhaustive count.
+
+## Why the anchored formula covers a minimum counterexample
+
+Use Ducoffe and Dumitru's [order-40 theorem and doubling lemma](https://arxiv.org/abs/2609.28594). At odd order at least one vertex has degree above three. The high-vertex auxiliary graph M is 2-degenerate. Choose a high vertex v with M-degree at most two. It has at least four neighbors, at least two of which have v as their only high neighbor. Mark two such neighbors a and b. Each has two cubic neighbors, and at most one is also adjacent to v (otherwise there is a C4). Thus select one cubic exterior neighbor c of a and one cubic exterior neighbor d of b. These are distinct, since a common one makes a C4 through v. The seven labels are v, a, b, two other neighbors of v, c, d. The coloring partition `1 1 1 2 1 1 (n-7)` preserves all of this; in a row-lex minimum the last cell has the non-neighbors of v before its neighbors, so the static edge ordering loses no class. The optional strong configuration adds the independently computed M edge caps and the [degree-14 bound at order 41](../../degree-refinement-3-over-8.md) rather than making separate jobs.
+
+## Independently checked clauses and restart
+
+The added native filter tests whether currently present edges contain a subgraph on at most 21 vertices with minimum degree two and with at most two vertices of degree two. Such a subgraph already has a forbidden cycle by the [finite two-defect result](../two-vertex-separators/README.md). For each tested pair of potential degree-two vertices the filter peels all other vertices of degree below three; the pair budget is a speed heuristic only. The engine does not need to find every such small subgraph for the clause produced by any hit to be sound.
+
+`audit_checkpoint.py` independently checks each positive-edge core and each simple-cycle record, translates it into an edge clause, and permits reusing only complete, audited records across restarts. `audit_symmetry.py` checks each symmetry clause against the actual recorded color-preserving permutation. It independently verifies, by feasibility of the equal prefix of the two edge vectors, that every completion violating the clause would be lexicographically larger than that permutation. The certifiable configuration disables unlogged native connectivity and unlogged proper-core cuts. If a global run terminates, the logged clauses can be placed in a plain CNF and replayed with CaDiCaL and an external LRAT checker; there is no such completed proof at order 41.
+
+## Reproduction
+
+The SMS pin is `464f12f1fd36b496e7ba9ecf29c08cfbc711249`, its CaDiCaL pin is `b023aaf059babf867a7fdfc5fb342d52ffbccb25`, and Boost is 1.83. In a clone of the SMS pin apply `options.patch` and copy both headers to its `src/`. The builder expects the directory layout in `build-command.sh`: an SMS clone at `sms-pinned` with prebuilt pinned CaDiCaL and Boost headers under `boost/usr/include`. Set `EG_ROOT` to the adjacent replay stack (for `sms_lh.py`, its Python graph builder, and the Boost runtime) and set `EG_BINARY` explicitly when locating the rebuilt solver elsewhere.
+
+`EG_CERTIFIABLE=1 EG_SMALL_CORE_FREQ=25 EG_SMALL_CORE_PAIRS=36 python run_global.py 19 path/to/control` followed by `python audit_symmetry.py path/to/control 19 --emit-resume` yields the auditable order-19 control. On that control 40,349 graph-theoretic and 2,160 symmetry records passed independent validation; the plain CNF replay returned UNSAT and its LRAT independently verified. This is a pipeline control at an already-known order, not a new order bound. The `planted-control` example supplies one fully auditable mixed-core cut on a fixed known order-21 graph.
+
+At 41, `EG_CERTIFIABLE=1 EG_STRONG_CAPS=1 EG_SMALL_CORE_FREQ=45 EG_SMALL_CORE_PAIRS=36 TIMEOUT=... python run_global.py 41 path/to/new-run` starts the global proof attempt. Set `EG_RESUME_DIRS` to colon-separated earlier order-41 directories to reuse audited cycle and mixed-core clauses, plus checked same-partition symmetry clauses in certifiable mode. The run log distinguishes a native verdict from `TIMEOUT_NO_VERDICT`.

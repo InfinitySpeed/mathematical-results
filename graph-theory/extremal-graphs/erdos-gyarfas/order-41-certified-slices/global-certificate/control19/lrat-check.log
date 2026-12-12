@@ -1,0 +1,22 @@
+c LRAT-TRIM Version 0.2.1-rc3 trims LRAT proofs
+c Copyright (c) 2023-2026 A. Biere, F. Pollitt, Univ. Freiburg
+c reading CNF and LRAT files
+c backward checking trimmed clauses after trimming proof
+c reading CNF from 'cert19/all-audited.cnf'
+c found 'p cnf 5184 71619' header
+c parsed CNF with 71619 added clauses
+c parsing original CNF took 0.01 seconds and needed 7 MB memory
+c reading proof from 'cert19/replayed.lrat'
+c parsed original proof with 181745 added and 163288 deleted clauses
+c parsing original proof took 0.06 seconds and needed 37 MB memory
+c trimmed 71619 original clauses in CNF to 26732 clauses 37%
+c trimmed 181745 added clauses in original proof to 92552 clauses 51%
+c trimming proof took 0.02 seconds
+c backward checking proof took 0.10 seconds
+s VERIFIED
+c checked 92552 clauses 432264 per second
+c resolved 2308213 clauses 24.94 per checked clause
+c assigned 3376166 literals 36.48 per checked clause
+c maximum-resident-set-size of 37 MB
+c process-time of 0.21 seconds (100.31 %)
+c wall-clock-time of 0.21 seconds
