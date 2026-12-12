@@ -1,0 +1,194 @@
+[
+  {
+    "axes": "100111011100111110000",
+    "edges": 12,
+    "directory": "evidence/certificates/100111011100111110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "5a6cdc20ab6703e666925cbae8c0adbaa0839aa9123d71f061085ebcb1d14a75"
+  },
+  {
+    "axes": "100111100010111110000",
+    "edges": 11,
+    "directory": "evidence/certificates/100111100010111110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "ca343234a93adaa269942c74c9ccba0ebcae9f4c02af969a623b67be2d6cd1c9"
+  },
+  {
+    "axes": "100111101101101110000",
+    "edges": 12,
+    "directory": "evidence/certificates/100111101101101110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "42a830b969c0c26473a6c6bd19a698a6f87afec0dd5959b016d68fd79727b619"
+  },
+  {
+    "axes": "100111110000111110000",
+    "edges": 11,
+    "directory": "evidence/certificates/100111110000111110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "2e92395e4f8b3f0bdfedaeeeb7586ab88e49d6a986f12acdb42cfbc10339900f"
+  },
+  {
+    "axes": "100111110010111110000",
+    "edges": 12,
+    "directory": "evidence/certificates/100111110010111110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "7e4119d3533101019ba3b410b0ce2ff6b33746a221e2241e85770d9e0da8a797"
+  },
+  {
+    "axes": "100111111000111110000",
+    "edges": 12,
+    "directory": "evidence/certificates/100111111000111110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "c1cab7c16dd1e0812f6a8789855b4c9e7cb003cf19d3e87002ba41ae42ea74e4"
+  },
+  {
+    "axes": "101011010111011100000",
+    "edges": 11,
+    "directory": "evidence/certificates/101011010111011100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "4651de241d90ce1f803d3e9f9214320af491c4fb3d71d6692e232c08de172f03"
+  },
+  {
+    "axes": "101011100111011100000",
+    "edges": 11,
+    "directory": "evidence/certificates/101011100111011100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "6485afa5577621c156a73ca6ac4b7629e741fd7a46fcb8fd45c4a66f08196f2e"
+  },
+  {
+    "axes": "101011101101011100000",
+    "edges": 11,
+    "directory": "evidence/certificates/101011101101011100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "010ee01b7d86fe95ead66640a9d489a140ca977cb1e4e1dcf71f24d5f9527fd7"
+  },
+  {
+    "axes": "101011101101101110000",
+    "edges": 12,
+    "directory": "evidence/certificates/101011101101101110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "2300c36e1ad4240f06f1fb9f2f5d77b0918b72705083f81f3cd9cdeaa810d751"
+  },
+  {
+    "axes": "101011111001011100000",
+    "edges": 11,
+    "directory": "evidence/certificates/101011111001011100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "d3b17177213e26b8b926af9390546152a963341d8d5b1401b6200f08adf3e238"
+  },
+  {
+    "axes": "101101101101101110000",
+    "edges": 12,
+    "directory": "evidence/certificates/101101101101101110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "9bcaf0497e36006e4c74aebeff3b25592cdfd9a0e240381133a2e3b5849fca6f"
+  },
+  {
+    "axes": "101101101101110110000",
+    "edges": 12,
+    "directory": "evidence/certificates/101101101101110110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "d6e6bdc437661af781b75b4f1a77961eccb180b95c49bf4ea281a5b70e26721c"
+  },
+  {
+    "axes": "101110011101110100000",
+    "edges": 11,
+    "directory": "evidence/certificates/101110011101110100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "4d71de5785d7a2c86d8eaf8de21a658e166d8c883d73d87ad5c249c36482f005"
+  },
+  {
+    "axes": "101110101101110110000",
+    "edges": 12,
+    "directory": "evidence/certificates/101110101101110110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "e979d1109e1d27b994aab0f42c64ec4bb4c06cb8e7d9f6b73423892303777f95"
+  },
+  {
+    "axes": "101110110101110100000",
+    "edges": 11,
+    "directory": "evidence/certificates/101110110101110100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "e3d82fd030da10cd372be9c9975097d2549bc6ce0007d0b16885a596c4766e07"
+  },
+  {
+    "axes": "101110111001110100000",
+    "edges": 11,
+    "directory": "evidence/certificates/101110111001110100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "11fbe74ac0610fbe3c29ec7db2a3ca038030c04631575e178f9c28f25013b436"
+  },
+  {
+    "axes": "110011011101110100000",
+    "edges": 11,
+    "directory": "evidence/certificates/110011011101110100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "64988b81d59b1915106b65eff799902626d534db131c446246565683d557c2f5"
+  },
+  {
+    "axes": "111001011101110100000",
+    "edges": 11,
+    "directory": "evidence/certificates/111001011101110100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "b615517d78a4e4e1c810a091eaa83c2ace51987612078451f8de125068dd34f4"
+  },
+  {
+    "axes": "111111001110101110000",
+    "edges": 13,
+    "directory": "evidence/certificates/111111001110101110000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "f75cb8b8642ddf79ceb90d768100884f08151020904acde29401e80988f2d88e"
+  },
+  {
+    "axes": "111111001111011100000",
+    "edges": 13,
+    "directory": "evidence/certificates/111111001111011100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "48ce10e5c93d98647f22e809b53946292d2f137d79504f8cd0e87e1163b0a33c"
+  },
+  {
+    "axes": "111111010111011100000",
+    "edges": 13,
+    "directory": "evidence/certificates/111111010111011100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "90943f66b9a52333c1e75dc5dff0afe017540c4f51f2c30e1aaa50c3a95b5f36"
+  },
+  {
+    "axes": "111111011101110000000",
+    "edges": 12,
+    "directory": "evidence/certificates/111111011101110000000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "f2bcc26946b7dad1d66a7e882b174c2315a72d15363fed89efcac015be5d2015"
+  },
+  {
+    "axes": "111111011101110100000",
+    "edges": 13,
+    "directory": "evidence/certificates/111111011101110100000",
+    "kind": "core",
+    "min_target": 0,
+    "proof_sha256": "ee895dee14d6955f17a15b54bd5202d36e9dbaf115417ad5a26c93aadbf16488"
+  }
+]

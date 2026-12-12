@@ -1,0 +1,27 @@
+{
+  "status": "UNSAT_VERIFIED",
+  "options": [
+    "--mini",
+    "--mini-cut-control",
+    "--lazy",
+    "--target",
+    "0"
+  ],
+  "base_sha256": "54ab647a30c6f7ce43b823a5f121203effc7f1e20a69a0c20b9727459679b923",
+  "runs": 2,
+  "batches": [
+    {
+      "model": "model-0.txt",
+      "inspect": 10,
+      "info": "prism cuts 0, bad pair codegrees 12"
+    }
+  ],
+  "generation_seconds": 0.00267,
+  "cnf_bytes": 407,
+  "backend": "incremental",
+  "final_cnf_sha256": "89c70a283ef361dbee8f0e607268bd2c0bafa6ea53ac6149b4923f234e2e1179",
+  "proof_sha256": "1f1f22ffbeb06377513ff463abd239cb43e73b16dcd8fe5c4afc4f2ae9a005ff",
+  "elapsed_seconds": 0.0574,
+  "peak_child_rss_kib": 63104,
+  "cuts": 10
+}

@@ -1,0 +1,21 @@
+{
+  "status": "SAT_VERIFIED",
+  "options": [
+    "--mini"
+  ],
+  "base_sha256": "f7b2df79fa244ee6962093be6d25743df0873ad30af519a0c05bce7bcc5034df",
+  "runs": 1,
+  "batches": [
+    {
+      "model": "model-0.txt",
+      "inspect": 20,
+      "info": "SRG valid; grids 1"
+    }
+  ],
+  "generation_seconds": 0.0025,
+  "cnf_bytes": 1862,
+  "backend": "incremental",
+  "elapsed_seconds": 0.00804,
+  "peak_child_rss_kib": 12032,
+  "cuts": 0
+}

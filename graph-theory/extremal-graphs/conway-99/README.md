@@ -3,6 +3,8 @@
 
 ## Outcome
 
+**Local profile exclusions at the 117-grid target.** The [version-2 certificates](solver-v2/README.md), [ten projected-core certificates](conditional-117-sweep/README.md), and [signature-moment obstruction](signature-moments/README.md) exclude 24, 10, and 15 disjoint classes in the 102-class necessary local catalogue. The 53 others are not excluded by these certificates. All of these exclusions are local; the global bound remains 117. The [general pruning notes](generic-rules/README.md) state thirteen independent or complementary necessary checks.
+
 **Global bound: 117.** [The mixed-grid obstruction and parametric certificate](bound-117/README.md) exclude the entire interval starting at 118, split only by parity. The existence problem remains open.
 
 **117-grid refinement:** [The single-core argument](slice-117/README.md) shows that a core is the only mixed grid if it occurs. Exact conditional certificates reduce the outside-prism cap at 117 from 61 to 22; the global grid bound remains 117.

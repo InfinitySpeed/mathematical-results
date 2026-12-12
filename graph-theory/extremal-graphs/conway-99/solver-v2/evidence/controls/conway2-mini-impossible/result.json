@@ -1,0 +1,19 @@
+{
+  "status": "UNSAT_VERIFIED",
+  "options": [
+    "--mini",
+    "--target",
+    "2"
+  ],
+  "base_sha256": "2bc2fef277327bcaf39322fd1d8629537e954a43d321203ab9ba73fa92102f1e",
+  "runs": 1,
+  "batches": [],
+  "generation_seconds": 0.00209,
+  "cnf_bytes": 819,
+  "backend": "incremental",
+  "final_cnf_sha256": "2bc2fef277327bcaf39322fd1d8629537e954a43d321203ab9ba73fa92102f1e",
+  "proof_sha256": "5ce70ed0c6cfb9cca10f5fba32531467103ed408beb4b204883ace055a00fa92",
+  "elapsed_seconds": 0.20394,
+  "peak_child_rss_kib": 63104,
+  "cuts": 0
+}
