@@ -72,3 +72,4 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 - **#13, #14:** [Exact spectral collisions and critical polymer moments](batches/35-parallel-berry-kpz.md).
 - **#11, #12:** [Exponential rectangle crossing and nonperiodic foams](batches/36-parallel-percolation-foam.md).
 - **#7, #10:** [Exact truncation distances and lexicographic tour repair with a tie caveat](batches/37-parallel-hirsch-tsp.md).
+- **#2, #5:** [Prime-adic obstruction for symmetric Legendre pairs, including the 2676 ansatz; exact half-integral append obstruction in the dimension-17 construction](batches/38-parallel-hadamard-spherical.md). Neither result changes the unrestricted benchmark.
