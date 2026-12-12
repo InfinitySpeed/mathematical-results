@@ -144,3 +144,7 @@ Independent replay counts are distinct from hypotheses: the 365,000 Hadamard com
 ### 10:45 UTC: the exactly-two-lateral-pair six-input subclass
 
 - **#3:** [All fifteen full-span independent support orbits](batches/69-six-input-exactly-two-pairs-complete.md) are now covered. Three new support assertions; 3,678,795 derivative-degree residual tables and 36,711,000 ordered nonstar checks are proof cases, not additional hypotheses. No full six-input or asymptotic bound.
+
+### 11:45 UTC follow-through, 12 December
+
+- **#4 graph isomorphism: two scoped assertions.** [Parity blocks with bounded errors](batches/70-parity-block-isomorphism.md) gives exact rectangular recognition and reduces isomorphism to bounded generalized color valence by introducing size-two selector classes. Uniqueness at the square boundary 4d is refuted constructively. The [replay](batches/70a-parity-block-replay.js) checks 937,216 model assignments and eight ambiguity controls; these are coverage, not hypothesis counts. No general GI result or new 500-target completion.
