@@ -36,3 +36,5 @@ The b=0 case is impossible by the grid-incidence sum. Every certificate checks a
 python3 endpoint-114/verify.py
 ```
 The integer count witness at b=97 passes all these necessary inequalities. It illustrates the gap to a proof of 113; no existence or attainability claim follows.
+
+Follow-up: [red-line compatibility and the ten-match cap](RED-LINE-COMPATIBILITY.md).
