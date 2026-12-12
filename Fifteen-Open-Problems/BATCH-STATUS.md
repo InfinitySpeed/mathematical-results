@@ -189,3 +189,7 @@ All six proof and replay files from these two occurrences read back byte-for-byt
 ### 19:45 UTC follow-through, 12 December
 
 - **#11:** [Final-column swap formula and width-four obstruction](batches/82-percolation-final-column.md). Three scoped assertions: exact swap comparison for arbitrary preceding strips, a robust finite ordering criterion, and an exact 4-by-3 counterexample to common rank alignment and marginal reachability sorting. Independent layout optimum 0.935436679 versus 0.935302894 aligned, checked over 2,304 distinct layouts, two independent witness flood fills plus 42 separate controls. These are not hypothesis counts. No infinite threshold or 500-per-problem completion.
+
+### 22:45 UTC follow-through, 12 December
+
+- **#11:** [Minimal obstruction to rank alignment](batches/83-percolation-minimal-alignment.md). Rank alignment always maximizes crossing with at most two columns, and the previous width-four obstruction is tightened to the smallest possible dimensions, 3 by 3. Counterexample persists with pairwise distinct probabilities in every column. Two scoped assertions, with 270 exact cross-checked orientations (controls, not hypotheses). No infinite-lattice threshold improvement or 500-per-problem completion.
