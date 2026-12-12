@@ -63,3 +63,12 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 ## Fifty-hypothesis batch
 
 [Fifty tests across all fifteen subjects](batches/28-fifty-hypotheses.md): 39 scoped confirmations, including known controls, and 11 refutations or failed usefulness tests. Includes exact bottleneck-TSP preservation, two new five-input antichain families (subsequently covered by the stronger disjoint-block result above), sharpened cyclic-quotient cycle lengths, and pruning improvements that do not alter Lehmer's bound.
+
+## Follow-up across all fifteen subjects
+
+- **#3:** [Five-input fractional composition theorem](batches/32-five-input-fractional-composition.md), for arbitrary nonnegative real weights and overlapping supports. Preserves both ordinary and fractional block-sensitivity bounds under disjoint-input composition, up to arbitrary depth with fan-in at most five. Exact case certificates read back and executed. The unrestricted inequality is not claimed.
+- **#1, #4, #15:** [Finite-fiber extremum, path-cell graph isomorphism, and negative Mahler test](batches/33-parallel-fibers-gi-mahler.md).
+- **#6, #8, #9:** [Low-cut transfer, cyclic quotient C5 with cycle length at most 16, and two-statistic graph reconstruction certificate](batches/34-parallel-graph-theory.md).
+- **#13, #14:** [Exact spectral collisions and critical polymer moments](batches/35-parallel-berry-kpz.md).
+- **#11, #12:** [Exponential rectangle crossing and nonperiodic foams](batches/36-parallel-percolation-foam.md).
+- **#7, #10:** [Exact truncation distances and lexicographic tour repair with a tie caveat](batches/37-parallel-hirsch-tsp.md).
