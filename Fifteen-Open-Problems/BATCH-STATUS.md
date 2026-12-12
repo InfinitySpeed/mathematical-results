@@ -97,3 +97,7 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 - **#8:** [Full cyclic-six quotient theorem, sharp at 32](batches/50-erdos-gyarfas-c6-sharp.md). C4, C8, C16, or C32 for every connected Cayley graph in the class, for all group orders. The earlier order-912 example certifies that 16 is not enough. This is not the unrestricted conjecture.
 - **#3:** [Six inputs, one singleton and two active lateral types](batches/49-six-input-one-singleton-two-types.md). Five full-union patterns, exact nonnegative-real certificates for 934,429 degree-surviving tables. This is partial arity-six coverage.
 - **#10:** [Sharp endpoint-rank limits](batches/48-endpoint-ranks-tours-trees.md). Every rank pair can occur on a mandatory planar Euclidean tour edge, but the rank-sum cutoff is sharp for MST. Two mathematical assertions, separate from 15,870 control configurations.
+
+### Sharp length 16 for odd abelian quotients
+
+[Batch 51](batches/51-erdos-gyarfas-odd-abelian-quotient.md) proves a uniform optimal bound of 16 for all connected Cayley graphs of degree at least 3 with an abelian normal subgroup and an abelian quotient of odd order. This includes even-order groups and nonsplit extensions. The 310-vertex sharp example has C16 but no C4 or C8. The four C5 proof nodes and 250,864 diagnostic quotient pairs are not independent hypotheses. Qualitative existence in the class already follows from Burkhart; priority for the uniform sharp bound is not asserted. General Erdős–Gyárfás and the campaign targets remain open.
