@@ -204,3 +204,10 @@ for(const a of M.rows){
  const [p,q]=a.witness;assert(p>0&&p<65535&&q>0&&q<65535&&((p^q^65535)===a.m),"both mixed");
 }
 console.log(JSON.stringify({equatorCases:eqchecked,parameters:32,crossEdges:edge.length,allEdges:E.length,components:comps.length,directOppositeEdgeCounts:[...targets].sort((a,b)=>a-b),matchMaskOrbits:M.rows.length,distinguishable:M.counts}));
+
+const sup=Array.from({length:16},(_,i)=>i);
+const incidence=(W,n)=>sup.map(i=>W.filter(w=>w>>i&1).length*(n-2));
+assert(incidence(octads,8).every(x=>x===90),"extension octad certificate");
+assert(incidence(crosses,6).every(x=>x===24)&&crosses.length*6*2===192,"extension latitude certificate");
+for(let i=0;i<16;i++)for(let j=i+1;j<16;j++)assert(octads.some(e=>(e>>i&1)&&(e>>j&1)),"extension pairs");
+console.log("extension: opposite signs of height velocity forced by 90 and 24,192");
