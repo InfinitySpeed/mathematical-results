@@ -1,0 +1,43 @@
+# Erdős–Gyárfás at order 41: verified slices
+
+The unrestricted benchmark of Ducoffe and Dumitru
+([arXiv:2609.28594](https://arxiv.org/abs/2609.28594),
+[encodings](https://github.com/bogdan27182/eg-paper)) is through order 40.
+This dossier does **not** close order 41. It records scoped exclusions
+under the smallest-counterexample reduction: h counts vertices of degree
+at least four, B is the sum of their degrees and m counts the doubled
+paths represented by edges of the auxiliary graph.
+
+| Slice | Evidence |
+| --- | --- |
+| h=11 and h=12 | Zero-result graph-native traversals; input CNF and logs included. |
+| h=10, m=14, B∈{41,43,45} | 54 zero-result fixed-type traversals per B, with explicit safe L1 order and SMS symmetry disabled. Inputs and receipts included. |
+| h=9, B=44 | 33 pure-CNF LRAT check receipts in the manifest; one full independently replayed proof (M01) is included. |
+
+The graph-native logs are reproducible computations, not standalone LRAT
+proofs. The 33 manifest entries are receipts, not 33 included proof files.
+For the bundled M01 exemplar, from this directory:
+
+```sh
+sha256sum -c SHA256SUMS
+tar -xf lrat-M01-and-h11-h12.tar.xz
+python3 audit_trim_cycles.py trials/M44-sorted-plain/M01.cnf trials/M44-pure-LRAT/M01.cnf
+lrat-trim trials/M44-pure-LRAT/M01.cnf trials/M44-pure-LRAT/M01.short.lrat
+```
+
+The Python audit checks that every augmented clause not already in the
+base excludes a simple cycle of length 4, 8, 16 or 32. The external
+[lrat-trim](https://github.com/arminbiere/lrat-trim) then checks UNSAT of
+that augmented CNF. Do not mix the given LRAT with a renumbered CNF.
+
+For native replay, compile the pinned
+[sat-modulo-symmetries](https://github.com/markirch/sat-modulo-symmetries)
+and [CaDiCaL](https://github.com/markirch/cadical_sms) revisions from
+`src/`, including the included `src/options.diff.gz` patch and cycle callback header.
+For an extracted fixed-type CNF, use:
+```sh
+EG_CYCLE_MAX=32 smsg --no-SMS --vertices 41 --all-graphs --dimacs CASE.cnf --frequency-forbidden-subgraphs 5
+```
+For `jobs/n41-h11.cnf` and `jobs/n41-h12.cnf`, omit `--no-SMS` and append
+`--initial-partition 11 30 --connected` or
+`--initial-partition 12 29 --connected`, respectively.

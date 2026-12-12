@@ -1,0 +1,9 @@
+d=0 reps=1 burnside=1 active=0 twice=0 calls=0 K6nodes=36
+d=1 reps=5 burnside=5 active=0 twice=0 calls=0 K6nodes=274
+d=2 reps=65 burnside=65 active=0 twice=0 calls=0 K6nodes=4846
+d=3 reps=773 burnside=773 active=1 twice=1 calls=4 K6nodes=74801
+d=4 reps=7689 burnside=7689 active=32 twice=8 calls=29 K6nodes=939090
+d=5 reps=61851 burnside=61851 active=734 twice=82 calls=336 K6nodes=9383981
+d=6 reps=409442 burnside=409442 active=8960 twice=1852 calls=8503 K6nodes=76475787
+d=7 reps=2274626 burnside=2274626 active=115698 twice=35459 calls=206164 K6nodes=520893176
+d=8 reps=10791014 burnside=10791014 active=1323931 twice=498626 calls=4101215 K6nodes=3028811579

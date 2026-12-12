@@ -1,0 +1,4 @@
+prime 999983 all 576 output tensor slices passed; seconds 18.303211862000012
+prime 999979 all 576 output tensor slices passed; seconds 19.137590101
+prime 999961 all 576 output tensor slices passed; seconds 18.529678939000007
+EXACT via CRT, coefficient-difference bound 644451147886455900 versus modulus product 999923001838986077

@@ -8,3 +8,7 @@ These manuscripts are archived for review. They are AI-assisted preprints, not p
 | **Cycle lengths in ordered towers of Cayley graphs** | Abelian and central lifting, orderable towers, and sharp torsion-free nilpotent bounds in classes one through five. | [PDF](ordered-cayley-towers/manuscript.pdf) · [LaTeX](ordered-cayley-towers/manuscript.tex) · [standalone verifier](ordered-cayley-towers/verify_sharpness.py) · [archive](ordered-cayley-towers/reproducibility.zip) |
 
 Neither preprint resolves the unrestricted Erdős–Gyárfás conjecture.
+
+Final releases on Zenodo: [metabelian Cayley graphs](https://doi.org/10.5281/zenodo.25130232)
+and [ordered Cayley towers](https://doi.org/10.5281/zenodo.25129985).
+The GitHub files above remain the historical version 3 snapshots.
