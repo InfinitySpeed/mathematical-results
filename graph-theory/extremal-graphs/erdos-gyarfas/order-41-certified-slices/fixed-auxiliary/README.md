@@ -114,3 +114,8 @@ that witness. Its solver variant orders single-high-neighbor cubic
 vertices by that neighbor (safe relabelling), disables SMS symmetry,
 and uses the proper-3-core blocker. That blocker uses the published
 bound through order 40. These are native zero receipts, not LRAT.
+
+[Pointed degree-five continuation](pointed-degree-five/) fixes the
+entire high/low incidence pattern when the degree-five vertex is
+already forced by the auxiliary graph. It verifies 322 additional
+fixed types at B=41 and closes both forced degree-five subbranches.
