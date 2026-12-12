@@ -128,3 +128,7 @@ New analysis scope this pass: three spherical conclusions, three prism quotient 
 - **#3:** [Two six-input lateral two-pair types](batches/64-six-input-singleton-two-pairs.md) certified for arbitrary nonnegative real weights. The exact quartic replay closes the final 34 cones in the harder orbit; this is not a general arity-six bound.
 
 Independent replay counts are distinct from hypotheses: the 365,000 Hadamard compressed pairs, the symbolic Cayley nodes and the Boolean table/cone checks are not independent hypotheses. This pass records two Hadamard sector assertions, three cyclic quotient assertions plus sharpness, and two Boolean support assertions. The 500-per-problem targets remain unmet.
+
+### 08:18 UTC: Erdős–Gyárfás follow-up
+
+- **#8:** [Pathwidth five and minimal counterexamples](batches/65-erdos-gyarfas-pathwidth-five/). Exact finite-state replays prove that at pathwidth at most five a graph of minimum degree three has a 4-, 8-, or 16-cycle. The explicit width-four, 33-vertex witness has neither a 4- nor an 8-cycle. Two separate enumerations also strengthen the structural inequality for a minimum counterexample from ell−2h≥3 to ell−2h≥7. The general conjecture is not resolved; capped attempts, code, and logs are included.
