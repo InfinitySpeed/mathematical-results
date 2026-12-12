@@ -1,5 +1,7 @@
 # Further restrictions at the 114-grid endpoint
 
+**Historical endpoint.** [The direct spectral proof](../BOUND-112.md) now gives a global bound of 112, so the 114 endpoint below is ruled out. The original experimental records are preserved.
+
 **Result.** If a Conway 99-graph has 114 induced rook grids, it has at most **two standard points**, at most **eleven points on no red line**, and **no core grid**. More generally, a graph with a core has at most **112 grids**. The unrestricted upper bound remains 114. A surviving integer count profile is included; it is not a Conway graph or a construction.
 
 A point is standard if its axis graph consists of the union of two full stars. A red line is a triangle in six grids, and a core is a grid with at least two red lines in each direction. We use the [114-bound witness loss and local accounting](../BOUND-114.md), the [global mixed-grid restrictions](../bound-117/README.md), and the [typed incidence model](../bound-118/README.md).

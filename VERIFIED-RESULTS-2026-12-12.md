@@ -6,7 +6,7 @@ research branches.
 
 | Dossier | Verified statement |
 | --- | --- |
-| [Conway's 99-graph](graph-theory/extremal-graphs/conway-99) | 49 of 102 profiles excluded in the conditional 117 frontier; the global bound stays 117. |
+| [Conway's 99-graph](graph-theory/extremal-graphs/conway-99) | At most 112 induced rook grids by a [direct spectral argument](graph-theory/extremal-graphs/conway-99/BOUND-112.md); graph existence remains open. |
 | [Binary covering array](combinatorics/designs/covering-arrays/strength-9-20-binary) | CAN(9,20,2) ≤ 3,492; every projection-pattern requirement checked. |
 | [53 unit squares](geometry/packing/unit-squares/n-053-third-insertion) | Strict lower bound 7.6399974997; both axes of the rational certificate replayed. |
 | [Erdős–Gyárfás at order 41](graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices) | Specified slices excluded, now including all h=10, B=43 types; order 41 is not closed. See the [fixed-auxiliary continuation](graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices/fixed-auxiliary). |
