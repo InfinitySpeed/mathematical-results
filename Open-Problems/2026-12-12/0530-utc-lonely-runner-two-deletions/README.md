@@ -15,3 +15,14 @@ For positive integer speeds S, let L(S)=max over real t of min_{v in S} ||vt||, 
 - [Relative spectra](https://arxiv.org/abs/2611.38398) concerns the structure of torus spectra, not an exact formula for the two-deletion family.
 
 Target gate: searches under two deletions, deletion values, two omitted speeds, and replacement classification found exact one-deletion formulae but not a closed two-deletion formula. A new small parametrized list of exact witness times or a provably sharp obstruction for intact insertion is meaningful scoped progress; neither is a solution of the general conjecture or a priority claim.
+
+## Outcomes and reproducibility
+
+Two scoped theorems are established in the [proof](proofs/two-deletions-and-terminal-block.md):
+
+1. Removing any two speeds from [N] gives an **exact** maximum that is the largest of at most seven explicit rational candidates. For N>=5 deleting the two largest uniquely minimizes this maximum. This does not classify the family after arbitrary reinsertion.
+2. Starting with n−1 consecutive speeds, replace the largest k by arbitrary integers >=n. If n>=3k and n>=3, these configurations are all **strictly above** the conjectured threshold. A single explicit time interval suffices, even with no upper bound on the new speeds. The proof estimates actual periodic-interval overlap, not just its density. The per-speed step fails at n=3k−1; that is not a counterexample to the conjecture or the theorem outside its range.
+
+The [ledger](hypotheses.md) records 12 hypotheses and their outcomes over five iterations; 38 were not tested. No mapped upper runner count or unrestricted conjecture result is claimed.
+
+Run `node verification/check.js`: the seven-term formula matches direct coprime-time enumeration for all 5,452 pairs at N=4–32, and its explicit witness is checked for all 287,976 pairs through N=120. Two exact overlap calculations agree and establish the strict inequality in 22,621,636 finite speed cases through n=500, with the remaining speeds covered by proof, not sampling. There are also 499 exact near-boundary checks. These configurations are not independent hypotheses.
