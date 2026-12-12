@@ -5,6 +5,7 @@ This programme is separate from the self-directed 30-minute research rotation. I
 ## Browse
 
 - [Problem list and scope](STATE-OF-THE-ART.md)
+- [Initial campaign ledger](BATCH-STATUS.md)
 - [Research batches](batches/)
 - [Lehmer: exact trace-polynomial replay](verification/lehmer-trace-schur.js)
 
