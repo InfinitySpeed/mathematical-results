@@ -73,3 +73,13 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 - **#11, #12:** [Exponential rectangle crossing and nonperiodic foams](batches/36-parallel-percolation-foam.md).
 - **#7, #10:** [Exact truncation distances and lexicographic tour repair with a tie caveat](batches/37-parallel-hirsch-tsp.md).
 - **#2, #5:** [Prime-adic obstruction for symmetric Legendre pairs, including the 2676 ansatz; exact half-integral append obstruction in the dimension-17 construction](batches/38-parallel-hadamard-spherical.md). Neither result changes the unrestricted benchmark.
+
+## Next simultaneous pass across all fifteen
+
+- **#3:** [Six inputs at roots with no sensitive single-coordinate flip](batches/39-six-input-zero-singleton.md). Arbitrary weights and overlapping fractional packs. The difficult quartic cases and every cubic residual independently checked. The general six-input composition theorem is still out of reach from this result alone.
+- **#7 and #10:** [Exact maximum treewidth of vertex-truncated simplices and uniform factor-two tour repair](batches/43-treewidth-tsp-upper.md). Neither settles a general Hirsch/TSP problem.
+- **#1, #4 and #15:** [Finite-fiber profile theorem and counterexample, elementary-abelian transporter, weighted Mahler padding](batches/40-fiber-orbits-mahler-padding.md). No one-way hardness, general GI, or new Mahler lower bound.
+- **#2 and #5:** [Odd residue-degree screen for symmetric Legendre pairs, impossibility of third-integral additions to the fixed kissing core](batches/44-odd-residue-and-third-grid.md).
+- **#6, #8 and #9:** [Verified oriented Petersen covers, one cyclic-six projection branch, and a twelve-vertex limit of the two-pattern certificate](batches/45-graph-replays-and-c6-branch.md).
+- **#11 and #12:** [Rational orientation in percolation and sharper internal foam certificate](batches/42-oriented-percolation-foam-grid.md).
+- **#13 and #14:** [Improved rank-two exact-collision lower estimate and second-moment crossover](batches/41-collisions-kpz-crossover.md).
