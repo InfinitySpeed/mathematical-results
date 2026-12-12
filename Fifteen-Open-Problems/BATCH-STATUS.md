@@ -56,3 +56,4 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 ## Full closure of one five-input family
 
 - **#3:** [Five-input singleton-and-pair family, all weights](batches/26-five-input-one-family-closed.md). Two exact replays now certify all 33,554,432 normalized rooted tables of this antichain type for arbitrary nonnegative real weights; residual 82,566 → 0. Other five-input types remain, and the general inequality has known counterexamples.
+- **#8:** [Cyclic quotients of orders three and four](batches/27-abelian-kernels-cyclic-quotients.md). For an abelian normal kernel, C3 yields a 4- or 8-cycle; C4 yields a 4-, 8- or 16-cycle. The explicit cubic example of order 60 requires the 16 option. Symbolic word replay and 60,894 cyclic-kernel controls passed. No priority claim.
