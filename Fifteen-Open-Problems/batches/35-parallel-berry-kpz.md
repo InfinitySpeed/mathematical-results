@@ -5,9 +5,7 @@ Two scoped rigorous results. Neither settles the requested open conjecture; no p
 ## #13: exact-collision exponent in every noncommensurable rank-two diagonal triple
 
 Let c=(c₁,c₂,c₃)>0 have rational rank two and all pairwise ratios irrational. For positive integral states n, E_n=Σ c_i n_i². Let D(E) count **ordered distinct pairs of states** whose energies agree and are ≤E. Then, for fixed c,
-[
-   Omega_c(E) le D(E) le O_cigl(E(1+log E)^7igr).
-]
+**Ω_c(E) ≤ D(E) ≤ O_c(E(1+log E)^7).**
 In particular D(E)=E^(1+o(1)), and exact-collision pairs per level vanish like at most O(E^(-1/2)(1+log E)^7). This is separate from arbitrarily small *positive* gaps or the nearest-neighbor Poisson question.
 
 The integer kernel of c is Zk for primitive integral k, with every coordinate nonzero (an absent coordinate would give a rational pairwise ratio). For M=√E and any collision, n_i²−m_i²=t k_i for nonzero integer t of size O_c(M²). For fixed t, the number of ordered positive pairs (n_i,m_i) is at most τ(|t k_i|), by factorization (n_i−m_i)(n_i+m_i). Using τ(ab)≤τ(a)τ(b) gives a product bound O_c(τ(|t|)^3). On prime powers (j+1)^3≤binomial(j+7,7)=τ₈(p^j). For example this follows by induction from 1+7/(j+1) ≥ (1+1/(j+1))³ for j≥0. Hence τ(m)^3≤τ₈(m). Counting ordered factorizations d₁···d₈≤X by summing first seven factors and bounding the final count by X/(d₁···d₇) gives Σ_{m≤X}τ₈(m)≤X(1+log X)^7. This proves upper bound.
@@ -23,14 +21,7 @@ Take d≥3, discrete nearest-neighbor walk, independent centered Gaussian time l
 - d=4: h(s)=s log(1/s), L=c_d J.
 - d≥5: h(s)=s, L=Σ_{n≥1}n[p_n(x,y)] on A.
 Here J is the all-one matrix, and c_d=2(d/(4π))^(d/2) is the local central limit constant for difference walk on its index-two parity lattice. Then A_c=lᵀ L U_(t_c) r>0 and
-[
-  mathbb E W_N(t_c)^2 sim rac{B}{A_cGamma(1+gamma)}
-   egin{cases}
-     sqrt N&d=3,\
-     N/log N&d=4,\
-     N&dge 5,
-   end{cases}
-]
+**E[W_N(t_c)^2] ∼ B/[A_c Γ(1+γ)] × √N for d=3, N/log N for d=4, and N for d≥5.**
 where γ=1/2 for d=3 and γ=1 otherwise. W_N(t) is normalized with β=√t. The result is a moment statement, not an identification of the strong-disorder or KPZ transition.
 
 Proof: Gaussian averaging and expansion over marked times give nonnegative terms. For z∈(0,1), coefficient-wise summation over the final horizon N adds a factor 1/(1−z), so Σ_N z^N E W_N(t_c)²=(1−z)^−1 e₀ᵀ(I−H_z U_(t_c))^−1 1. Each H_z is strictly smaller than H_1 for z<1. The local central limit estimate p_n(x,y)∼c_d n^(−d/2) for fixed x,y∈A gives H_1−H_z∼h(1−z)L entrywise. In d=3 substitute z=e^(−v) and rescale n v in Σ(1−e^(−vn))n^(−3/2); the integral ∫_0^∞(1−e^(−x))x^(−3/2)dx=2√π. In d=4 split at n≤1/v: (1−e^(−vn))=vn+O(v²n²), giving v log(1/v) as main term and O(v) from error and high-n tail. In higher d use dominated convergence after division by 1−z. The LLT constant follows from covariance (2/d)I per step and index-two sublattice; equivalently the Fourier symbol ((Σ cos θ_i)/d)^2 has two quadratic maxima on the original torus. Entrywise asymptotic transfer from p_n∼c_dn^(−d/2) follows by bounding a large-n tail between (1±ε) times the model sum and noting finite prefixes are O(v).
