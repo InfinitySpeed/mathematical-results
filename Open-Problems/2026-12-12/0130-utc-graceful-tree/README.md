@@ -15,3 +15,7 @@ Rosa's graceful tree conjecture asks whether every finite n-vertex tree admits a
 ## Residual target
 
 Fix one existing graceful labeling and keep the old vertex order. Seek a necessary-and-sufficient criterion for inserting prescribed batches of leaves, characterize failures of elementary sequential insertion, and test whether a small finite simultaneous move set plausibly supports an all-orders induction. This is stronger than mere existence for the extended tree and may fail even when the conjecture holds. A meaningful result here is an all-orders criterion or a certified obstruction to a specific induction mechanism, not another small tree labeled gracefully.
+
+## Outcome
+
+Four iterations tested 50 distinct statements in total: 47 refuted and three proved, all scoped to label-order preservation. A contiguous gap filled with leaves at one root is possible at arbitrary width if and only if a one-leaf insertion at the same cut is possible. Noncontiguous slots genuinely differ: the four-vertex star gives an exact two-leaf success at a root supporting no first step. An independent enumerator also found 36 graceful labeled order-nine trees admitting insertions only at the two extreme labels. None is a counterexample to the conjecture. [Proof](proofs/interval-insertion.md) · [Ledger](hypotheses.md) · [Main replay](verification/search.js) · [Extended replay](verification/extended.js).
