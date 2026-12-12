@@ -219,3 +219,80 @@ Cubic output: `{"graphs":54,"labeledGraphs":9949,"cubic":1131,"labeledCubic":786
 Quartic output (without example tables): `[{"shape":[3],"autos":48,"graphs":569,"labeledGraphs":16369,"tables":3153,"labeledByShape":31590,"nodes":247483,"bad":13,"badLabeled":78,"types":{"2,2,2":10,"2,2,2,2":1,"2,2,2,2,2,3,3":2}},{"shape":[3,5],"autos":12,"graphs":963,"labeledGraphs":8178,"tables":1119,"labeledByShape":4485,"nodes":217003,"bad":0,"badLabeled":0,"types":{}},{"shape":[3,5,9],"autos":12,"graphs":531,"labeledGraphs":4083,"tables":18,"labeledByShape":23,"nodes":40626,"bad":0,"badLabeled":0,"types":{}},{"shape":[3,5,6],"autos":36,"graphs":217,"labeledGraphs":4083,"tables":105,"labeledByShape":147,"nodes":22751,"bad":0,"badLabeled":0,"types":{}}]`
 
 Mass certificate output: `[{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,5,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24],"hist":{"1":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,42],"hist":{"1":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,36,42],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,49],"hist":{"1":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,36,49],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,42,49],"hist":{"1":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24],"hist":{"1":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,36],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,41],"hist":{"1":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,36,41],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,50],"hist":{"1":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,36,50],"hist":{"2":1},"left":0,"byOrder":{},"still":[]},{"ids":[3,12,20,24,41,50],"hist":{"1":1},"left":0,"byOrder":{},"still":[]}]`
+
+## Independent cubic completeness replay
+Direct labeled enumeration, no isomorphism quotient at all, with fixed triple-bit order and bitset lower/upper feasibility pruning (not the orbit-representative solver's mutable constraint counters). Exact: 9,949 pair graphs, 6,907,699 search nodes, 78,613 Boolean tables, 0 star-transversal failures.
+
+```js
+function auditCubicFast(){
+ const pc=new Uint8Array(1<<20);for(let i=1;i<pc.length;i++)pc[i]=pc[i>>1]+(i&1);
+ const V=Array.from({length:64},(_,i)=>i),B=[1,2,4,8,16,32],P=V.filter(x=>pc[x]===2),T=V.filter(x=>pc[x]===3),Q=V.filter(x=>pc[x]>=4);
+ const G=Q.map(q=>[P.reduce((a,t,i)=>a+((t&q)===t?1<<i:0),0),T.reduce((a,t,i)=>a+((t&q)===t?1<<i:0),0),pc[q]-3]);
+ let count=0,bad=0,graphs=0,nodes=0;
+ for(let e=0;e<32768;e++){
+  if(pc[e]>6)continue;graphs++;
+  const W=G.map(([m,n,k])=>[n,k*pc[e&m]]),F=V.map(x=>pc[x]===2?e>>P.indexOf(x)&1:0);
+  function search(use,ones){
+    nodes++;
+    for(let [m,s] of W)if(pc[m&ones]>s+1||pc[m&((use^1048575)|ones)]<s)return;
+    if(use===1048575){
+      count++;T.forEach((v,i)=>F[v]=ones>>i&1);Q.forEach((q,i)=>F[q]=pc[W[i][0]&ones]-W[i][1]);
+      let min=[];for(let x=1;x<64;x++)if(F[x]&&!min.some(v=>(v&x)===v))min.push(x);
+      if(!V.some(x=>{let star=B.reduce((s,b)=>s+(F[x]!==F[x^b]?b:0),0);return min.every(k=>k&star);}))bad++;
+      return;
+    }
+    const b=(~use)&(use+1);search(use|b,ones);search(use|b,ones|b);
+  }
+  search(0,0);
+ }
+ return {graphs,count,bad,nodes};
+}
+console.log(auditCubicFast());
+```
+Result: `{"graphs":9949,"count":78613,"bad":0,"nodes":6907699}`
+
+## Independent quartic verification
+Checked every labeled pair graph containing each fixed quartic-complement shape, independently of the symmetry reduction. Uses bitset bounds instead of mutable interval counters, and separate reconstruction. Exact (labeled graphs, tables, no-star tables): single (16,369;31,590;78), two-leaf star (8,178;4,485;0), three-leaf star (4,083;23;0), triangle (4,083;147;0). Perfect agreement. Multiplying by the numbers of distinct labels for each complement shape (15,60,60,20) gives 747,270 labeled hard-quartic tables globally; no double counting because each table has a unique quartic support. There are 1,170 labeled tables in this hard quartic subfamily with no star transversal (all handled by exact weighted-mass residues).
+
+```js
+function auditQuarticFast(){
+ const pc=new Uint8Array(1<<20);for(let i=1;i<pc.length;i++)pc[i]=pc[i>>1]+(i&1);
+ const V=Array.from({length:64},(_,i)=>i),B=[1,2,4,8,16,32],P=V.filter(x=>pc[x]===2),T=V.filter(x=>pc[x]===3),Q=V.filter(x=>pc[x]===4),R=V.filter(x=>pc[x]>=5);
+ function mask(L,S){return L.reduce((m,x,i)=>m|((x&S)===x?1<<i:0),0);}
+ const QQ=Q.map(x=>[mask(P,x),mask(T,x)]),RR=R.map(x=>[mask(P,x),mask(T,x),pc[x]-3]);
+ let out=[];
+ for(let shape of [[3],[3,5],[3,5,9],[3,5,6]]){
+  const keep=shape.reduce((s,x)=>s|1<<P.indexOf(x),0),S=shape.map(x=>63^x),NQ=Q.filter(x=>!S.includes(x)).map(x=>Q.indexOf(x));let total=0,bad=0,graphs=0,nodes=0;
+  for(let m=0;m<32768;m++){
+   if((m&keep)!==keep||pc[m]>13)continue;graphs++;
+   let F=V.map(x=>pc[x]===2?m>>P.indexOf(x)&1:0),target=QQ.map(a=>pc[a[0]&m]);
+   const strength=i=>NQ.reduce((z,k)=>z+((QQ[k][1]&(1<<i))?Math.abs(2-target[k]):0),0);
+   const order=T.map((_,i)=>i).sort((i,j)=>strength(j)-strength(i));
+   function go(i,u,w){
+    nodes++;
+    for(let j of NQ){let q=QQ[j][1];if(pc[q&w]>target[j]+1||pc[q&(w|(~u&1048575))]<target[j])return;}
+    if(i===20){
+      let bs=QQ.map(([pm,tm],j)=>pc[tm&w]-target[j]);
+      NQ.forEach(j=>F[Q[j]]=bs[j]);T.forEach((v,j)=>F[v]=w>>j&1);
+      const full=RR.map(([pm,tm,a])=>pc[w&tm]-a*pc[m&pm]);
+      for(let z=0;z<1<<S.length;z++){
+        let delta=S.map((q,j)=>(z>>j&1)-bs[Q.indexOf(q)]);
+        if(delta.includes(0))continue;
+        let vv=full.map((r,j)=>r+S.reduce((a,q,k)=>a+((q&R[j])===q?delta[k]:0),0));
+        if(vv.some(x=>x!==0&&x!==1))continue;
+        S.forEach((v,j)=>F[v]=z>>j&1);R.forEach((v,j)=>F[v]=vv[j]);
+        total++;let L=[];for(let x=1;x<64;x++)if(F[x]&&!L.some(y=>(x&y)===y))L.push(x);
+        if(!V.some(x=>{let s=B.reduce((r,b)=>r+(F[x]!==F[x^b]?b:0),0);return L.every(k=>k&s);}))bad++;
+      }return;
+    }
+    const b=1<<order[i];go(i+1,u|b,w);go(i+1,u|b,w|b);
+   }
+   go(0,0,0);
+  }
+  out.push({shape,graphs,total,bad,nodes});console.log(out.at(-1));
+ }
+ return out;
+}
+console.log(auditQuarticFast());
+```
+Result: `[{"shape":[3],"graphs":16369,"total":31590,"bad":78,"nodes":8990449},{"shape":[3,5],"graphs":8178,"total":4485,"bad":0,"nodes":2315408},{"shape":[3,5,9],"graphs":4083,"total":23,"bad":0,"nodes":318801},{"shape":[3,5,6],"graphs":4083,"total":147,"bad":0,"nodes":209663}]`
