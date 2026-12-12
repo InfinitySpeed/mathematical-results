@@ -101,3 +101,8 @@ The [prior-art audit](PRIOR-ART-AUDIT.md) governs priority claims; this pass did
 ### Sharp length 16 for odd abelian quotients
 
 [Batch 51](batches/51-erdos-gyarfas-odd-abelian-quotient.md) proves a uniform optimal bound of 16 for all connected Cayley graphs of degree at least 3 with an abelian normal subgroup and an abelian quotient of odd order. This includes even-order groups and nonsplit extensions. The 310-vertex sharp example has C16 but no C4 or C8. The four C5 proof nodes and 250,864 diagnostic quotient pairs are not independent hypotheses. Qualitative existence in the class already follows from Burkhart; priority for the uniform sharp bound is not asserted. General Erdős–Gyárfás and the campaign targets remain open.
+
+### Two scoped polynomial and geometric results
+
+- **#10:** [Line and thin-strip TSP candidate graphs](batches/52-tsp-line-and-strip.md). Exact symmetric pruning on the line for n≥2s+2, sharp for guaranteed existence; a thin-strip ratio explicitly controlled by width and spacing. No general fixed-dimensional approximation gain.
+- **#4:** [Cycle-linked and permutation-holonomy color cells](batches/53-cycle-transport-graph-isomorphism.md). Explicit polynomial transport for arbitrarily large cells under stated intercell and interior promises. Nonabelian match holonomies allowed. No unrestricted GI result. Both replays executed after readback; test configurations are not independent hypotheses.
