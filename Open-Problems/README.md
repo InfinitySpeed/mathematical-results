@@ -1,0 +1,19 @@
+# Open-problem research log
+
+This branch records exploratory work on distinct open mathematical problems. The working goal for each problem is **50 distinct hypotheses tested across 3–5 adaptive iterations**; counts below reflect tests actually performed, not the target. An open problem stays open unless a complete proof or a counterexample is supplied and verified.
+
+## Browse the runs
+
+Each problem has a dated directory: `YYYY-MM-DD/HHMM-utc-problem-slug/`.
+
+- `README.md`: precise question, public baseline, primary references, outcome, and remaining gaps.
+- `hypotheses.csv` or `hypotheses.md`: ledger of actual tests, negative results, and proposals not yet tested.
+- `iterations/`: what each round found and how it changed the next one.
+- `proofs/` and `verification/`: proofs, certificates, and replay tools when available.
+
+Status labels distinguish **verified proof**, **certified finite result**, **conditional result**, **experiment**, **refuted**, **timeout**, and **untested**. A finite experiment is not a proof of an unrestricted conjecture.
+
+## Run index
+
+| UTC start | Open problem | Iterations | Hypotheses tested | Outcome |
+| --- | --- | ---: | ---: | --- |
