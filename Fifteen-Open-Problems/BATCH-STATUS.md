@@ -132,3 +132,7 @@ Independent replay counts are distinct from hypotheses: the 365,000 Hadamard com
 ### 08:18 UTC: Erdős–Gyárfás follow-up
 
 - **#8:** [Pathwidth five and minimal counterexamples](batches/65-erdos-gyarfas-pathwidth-five/). Exact finite-state replays prove that at pathwidth at most five a graph of minimum degree three has a 4-, 8-, or 16-cycle. The explicit width-four, 33-vertex witness has neither a 4- nor an 8-cycle. Two separate enumerations also strengthen the structural inequality for a minimum counterexample from ell−2h≥3 to ell−2h≥7. The general conjecture is not resolved; capped attempts, code, and logs are included.
+
+### 08:44 UTC: Erdős–Gyárfás 100-route campaign
+
+- **#8:** [Proofs, negative results, and exact replay for the 100-route campaign](batches/66-erdos-gyarfas-100-hypotheses/). The minimum-counterexample deficit improves from 7 to 8, and to 11 when h≥21. The extreme deficit-eight layer has five possible orders and pathwidth at most 24; neither these orders nor the general conjecture are closed. Counts distinguish completed scoped tests, partial attempts, and untested routes. The original bundle includes code, raw data, and checksums.
