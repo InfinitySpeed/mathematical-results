@@ -113,3 +113,51 @@ function t3(){
 
 console.log(JSON.stringify(t3()));
 ```
+
+## Where the local certificate fails
+
+For an outer table with four inputs, represent its values on input masks 1 through 15 by the bits (least-significant first) of the integer 3564, with g(0)=0. The minimal sensitive sets at zero have masks 3, 4 and 8, giving block sensitivity 3. Its sensitivity graph consists of the two cycles 0–4–5–7–15–11–10–8–0 and 1–3–2–6–14–12–13–9–1. Thus the largest unweighted star certifies at most 2, whereas the squared spectral radius is 4. This falsifies the local-star proof method at four inputs, not the inequality itself.
+
+A finite sweep used 4,480 weighted three-input cases and 131,072 four-input cases. It found 293 local-star failures at four inputs, all satisfying the full spectral check. These tests involve a finite set of integer weights, not a proof for all weights or arbitrary four-input compositions.
+
+```js
+function tW2(){
+ function scan(k,Ds){
+   const N=1<<k, L=1<<(N-1), nb=Array.from({length:k},(_,i)=>1<<i);
+   const V=Array.from({length:N},(_,x)=>x).filter(x=>x.toString(2).replaceAll("0","").length%2===0);
+   let count=0,bad=0,first=null,spectralTests=0,starObstructions=[];
+   for(let D of Ds){
+ let firstStar=null;
+    const memoTop=new Map;
+    for(let g=0;g<L;g++){
+      const F=x=>x?g>>(x-1)&1:0;count++;
+      let types=[],mask=0;
+      for(let M=1;M<N;M++)if(F(M)&&types.every(B=>(B&M)!==B)){types.push(M);mask|=1<<(M-1);}
+      let bs=memoTop.get(mask);
+      if(bs===undefined){
+       const memo=new Map;
+       function rec(R){
+          const key=R.join();if(memo.has(key))return memo.get(key);
+          let out=0;
+          for(let t of types)if(R.every((q,i)=>!(t&nb[i])||q>0))out=Math.max(out,1+rec(R.map((q,i)=>q-Number(Boolean(t&nb[i])))));
+          memo.set(key,out);return out;
+       }
+       bs=rec(D);memoTop.set(mask,bs);
+      }
+      if(!bs)continue;
+      let maxStar=0;for(let x=0;x<N;x++)maxStar=Math.max(maxStar,D.reduce((s,d,i)=>s+d*Number(F(x)!==F(x^nb[i])),0));
+      if(maxStar>=bs)continue;spectralTests++; if(!firstStar){firstStar={g,D,bs,maxStar,types};starObstructions.push(firstStar);}
+      const Q=Array.from({length:N},(_,x)=>Array.from({length:N},(_,y)=>{let i=nb.indexOf(x^y);return i>=0&&F(x)!==F(y)?(x&nb[i]?1:D[i]):0;}));
+      const M=V.map(i=>V.map(j=>BigInt((i===j?bs:0)-Q[i].reduce((z,q,t)=>z+q*Q[t][j],0))));let prev=1n,pd=true;
+      for(let i=0;i<M.length;i++){const p=M[i][i];if(p<=0n){pd=false;break;}for(let j=i+1;j<M.length;j++)for(let u=i+1;u<M.length;u++)M[j][u]=(p*M[j][u]-M[j][i]*M[i][u])/prev;prev=p;}
+      if(pd){bad++;if(!first)first={g,D,bs,maxStar};}
+    }
+   }
+   return {k,weightProfiles:Ds.length,count,spectralTests,bad,first,starObstructions};
+ }
+ const v=[1,2,3,4,5],W=v.flatMap(a=>v.filter(b=>b>=a).flatMap(b=>v.filter(c=>c>=b).map(c=>[a,b,c])));
+ return [scan(3,W),scan(4,[[1,1,1,1],[1,1,1,2],[1,1,2,2],[1,2,2,3]])];
+}
+
+console.log(JSON.stringify(tW2()));
+```
