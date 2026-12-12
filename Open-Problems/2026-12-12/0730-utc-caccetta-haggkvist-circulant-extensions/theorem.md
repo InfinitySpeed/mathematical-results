@@ -2,7 +2,7 @@
 
 ## Statement
 
-Let k ≥ 3, r ≥ 1 and (N=kr+1). Let (D) be an oriented graph with no directed cycle of length at most (k). Suppose it contains a labeled copy (H) of the directed circulant on (ℤ/Nℤ) with arcs (u → u+s) for each (1 ≤ s ≤ r), and (X=V(D) minus H) is independent. All interfaces between (H) and (X) are permitted subject to the given absence of short cycles. Then for **every** nonnegative vertex weighting of total mass one, some vertex has out-neighbor mass at most (r/N).
+Let k ≥ 3, r ≥ 1 and (N=kr+1). Let (D) be an oriented graph with no directed cycle of length at most (k). Suppose it contains an induced labeled copy (H) of the directed circulant on (ℤ/Nℤ) with arcs (u → u+s) for each (1 ≤ s ≤ r), and (X=V(D) minus H) is independent. All interfaces between (H) and (X) are permitted subject to the given absence of short cycles. Then for **every** nonnegative vertex weighting of total mass one, some vertex has out-neighbor mass at most (r/N).
 
 The theorem applies to ordinary independent-class blow-ups as well. If a separate positive-integer class-weight total is (n), the minimum outdegree of the blow-up is at most `⌊rn/N⌋`, strictly below (n/k). No unrestricted Caccetta–Häggkvist threshold or exact-order improvement is claimed.
 
