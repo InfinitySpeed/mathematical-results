@@ -21,6 +21,18 @@ def witnessed(pairs):
         assert len(w)==64 and literal(w,['00'])==set(h)
         out.append(frozenset(h))
     return out
+for x in c['pilot_single_forbidden']+c['pilot_multiple_forbidden']:
+    assert len(x['best'])==x['longest'] and not literal(x['best'],x['forbid'])
+for row in c['bounded_other_experiments']['structural.log']:
+    f,z=row.split(' | '); zz=z.split(); w=zz[6]
+    assert len(w)==int(zz[3]) and not literal(w,f.split())
+for cap in (1,2):
+    row=c['bounded_other_experiments'][f'capped-{cap}.log'].split()
+    w=row[6]
+    assert len(w)==int(row[3]) and not literal(w,[])
+    assert sum(w[i:i+2]=='00' for i in range(len(w)-1))<=cap
+assert all(len({w[i:i+2] for i in range(len(w)-1)})==7
+           for w in c['full_word_cases']['01-12']['extremizers'])
 E=set(c['mandatory'])
 assert set().union(*witnessed(c['singleton_witnesses']))==E
 assert all(len(p[1])==1 for p in c['singleton_witnesses'])
