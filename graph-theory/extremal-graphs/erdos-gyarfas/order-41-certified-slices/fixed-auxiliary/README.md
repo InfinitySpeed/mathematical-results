@@ -89,3 +89,10 @@ all ten choices for the degree-five vertex and agrees on every type.
 The tight-CNF variant also sets the implied per-high degree cap of five.
 The audit takes the union rather than counting a type twice. This is a
 partial frontier; no closure is claimed.
+
+For the neighboring [B=41, m=11 frontier](coverage-h10-B41-m11.json),
+the deletion extension gives 8,016 raw graphs in 1,053 isomorphism
+classes. Direct cycle enumeration and an independent backtracking
+isomorphism check verify this catalogue. The same degree argument
+excludes 87 types. The partial ledger also records any attached native
+receipts, without claiming to close that cell.

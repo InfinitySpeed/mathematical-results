@@ -13,6 +13,8 @@ def catalog(h, m):
         stem = f"M-catalog/n9-m{m}.json"
     elif m == 13:
         stem = "M-deficit7-h10-lifts-1615.json"
+    elif m == 11:
+        stem = "M-deficit9-h10-lifts-next-public.json"
     else:
         stem = "M-deficit8-h10-lifts-2111.json"
     return json.loads((T / stem).read_text())["graphs"]
@@ -60,7 +62,8 @@ def inspect(directory, h, B, m, expected, graphs):
 core = json.loads((D / "coverage-core.json").read_text())
 m12 = json.loads((D / "coverage-h10-B43-m12.json").read_text())
 extra = json.loads((D / "coverage-h10-B41-m12.json").read_text())
-for row in core + [m12, extra]:
+extra11 = json.loads((D / "coverage-h10-B41-m11.json").read_text())
+for row in core + [m12, extra, extra11]:
     B, m = row["B"], row["m"]
     h = 9 if B == 42 else 10
     graphs = catalog(h, m)
@@ -77,7 +80,7 @@ for row in core + [m12, extra]:
             assert possible == (e <= B - 4*h)
             if not possible:
                 independently_bad[i] = {"scenario": i, "degrees": d, "necessary_excess": e}
-        assert len(saved) == 73 and list(independently_bad.values()) == saved
+        assert len(saved) == row.get("analytical_count", 73) and list(independently_bad.values()) == saved
         assert len(set(independently_bad) - solved) == row["analytic_exclusive"]
         solved.update(independently_bad)
     assert len(solved) == row["distinct"]
