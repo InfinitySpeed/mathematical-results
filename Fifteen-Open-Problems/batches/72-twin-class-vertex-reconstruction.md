@@ -19,3 +19,38 @@ const N=5,P=[];for(let shift=0;shift<N;shift++)for(const r of [-1,1])P.push(Arra
 gen([]);return {all,allCardsNoSingles,hidden,hist,recognized,safe,raw,orbit};}
 return run();
 ```
+
+## Optional t-deletion extension
+For an integer t≥1, any graph with min twin-class size ≥3t+2 is reconstructible from the multiset of all n−t induced cards against arbitrary competitors. These cards have classes of size ≥2t+2, and the typed quotient is unchanged. For a hypothetical competitor H with class A of size a≤t+1, fix u∈A. Examine all t-sets of deleted vertices disjoint from A. For each v outside A choose one vertex witnessing that u,v are not twins. If the witness lies in A, v cannot join u's twin class under this deletion. Otherwise v can survive and become its member in at most C(n−a−2,t−1) deletion sets. The average over all C(n−a,t) deletion sets of the number of such outsiders joining A is therefore at most (n−a) C(n−a−2,t−1)/C(n−a,t) = t(n−a−t)/(n−a−1) ≤ t. The card class of u must instead have at least 2t+2−a≥t+1 joining outsiders in every such card, a contradiction. Thus H also has all classes≥t+2. No t-deletions can lose or merge those initial classes: original witnesses in any class have enough same-class copies even after excluding the two compared vertices and t deletions. More precisely, if a witness is in one compared vertex's class, there are at least t+1 candidates, and otherwise there are at least t+2. All class types remain visible, since sizes after deletion are at least two.
+
+The t-deck encodes D^t F_w/t!, with weight coefficients ∏_i C(w_i,r_i) for any deletion pattern r summing to t. If difference H of two orbit polynomials has D^t H=0, H(x+s·1) has degree less than t in s. Since H is divisible by x_1^t, H(x+s·1) vanishes to order at least t at s=−x_1, so it is zero. This also proves weight recovery whenever both candidate parents are known to have stable typed quotients and min class size≥t+2. For t=1 the preceding stronger theorem has threshold 3 instead of 5. Separate analytic extension, no novelty guarantee.
+
+**Tighter threshold for t≥2:** 3t+1 suffices, not only 3t+2. With this threshold each card class has size at least 2t+1 and an offending A of size at most t+1 would require at least t outsiders in every considered card. The displayed average is strictly below t when t≥2 because n−a−t<n−a−1. For t=1 use the separate elementary threshold 3 theorem. Primary publication closest in scope: Groenland–Johnston–Scott–Tan, [Reconstruction from smaller cards](https://arxiv.org/abs/2103.13359), [journal DOI](https://doi.org/10.1007/s11856-025-2858-3), establishes tree reconstruction and recognizability results from smaller decks, not a twin-quotient result on the cited evidence. Searches for twin blow-ups, weighted quotient and smaller decks surfaced no identical result; novelty remains unclaimed.
+
+Independent t-deletion controls: 243 ordered vectors, 39 dihedral orbits per t; 585, 1,365, and 2,730 weighted deletion patterns, no collisions. These finite controls test weight recovery, not recognition against arbitrary competitors (proved above).
+
+```js
+const size=5, G=[];
+for(let i=0;i<size;i++)for(let d of [1,-1])G.push(Array.from({length:size},(_,j)=>(i+d*j+size)%size));
+const canonical=w=>G.map(p=>p.map(i=>w[i]).join(',')).sort()[0];
+function count(t){
+  const n=3*t+1, seen=new Map(), types=new Set();let weights=0, patterns=0;
+  function loop(w){
+    if(w.length<size){for(let v=n;v<=n+2;v++)loop(w.concat(v));return;}
+    weights++;
+    const key=canonical(w);if(types.has(key))return;types.add(key);
+    const deck=new Map(),nCk=(a,b)=>{let r=1;for(let i=1;i<=b;i++)r=r*(a-i+1)/i;return r;};
+    function del(i,b,V,c){
+      if(i===size){if(!b){const a=canonical(V);deck.set(a,(deck.get(a)??0)+c);patterns++;}return;}
+      for(let j=0;j<=b;j++)del(i+1,b-j,V.concat(w[i]-j),c*nCk(w[i],j));
+    }
+    del(0,t,[],1);
+    const g=[...deck].sort((a,b)=>a[0].localeCompare(b[0])).map(x=>x.join(':')).join(';');
+    if(seen.has(g))throw Error('deck collision');
+    seen.set(g,key);
+  }
+  loop([]);
+  return {t,weights,orbits:types.size,patterns};
+}
+console.log(JSON.stringify([2,3,4].map(count)));
+```
