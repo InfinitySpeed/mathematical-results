@@ -13,12 +13,13 @@ vertex with two high neighbors by an edge between those neighbors.
 | Fixed case | Result |
 | --- | --- |
 | h=10, B=41, m=13 | All 264 auxiliary types excluded. |
+| h=10, B=41, m=12 | All 800 auxiliary types excluded, including the analytical degree exclusions. |
 | h=10, B=43, m=13 | All 264 auxiliary types excluded. |
 | h=10, B=43, m=12 | All 800 auxiliary types excluded. Together with the already excluded m=14 case, this closes B=43 at h=10. |
 | h=9, B=42, m=11,12 | All 159 and 33 types respectively excluded. |
 | h=9, B=42, m=10 | 119/273 types excluded; not closed. |
 
-At h=10, the remaining B=41 cases have m=10,11,12.
+At h=10, the remaining B=41 cases have m=10,11.
 The prior B=45 case was already closed. Neither h=10 nor the
 unrestricted order is claimed closed.
 
@@ -74,9 +75,9 @@ with `--connected` and the dyadic cycle propagator enabled. The native
 runner scripts in the source archive record the full arguments. The
 digest manifest checks the published files.
 
-### Remaining B=41, m=12 frontier
+### Complete B=41, m=12 case
 
-The [partial ledger](coverage-h10-B41-m12.json) records the current
+The [complete ledger](coverage-h10-B41-m12.json) records the
 union of solver exclusions and a separate degree argument. The same
 800-type auxiliary catalogue applies. At B=41 there is precisely one
 high vertex of degree five; the other nine each have degree four.
@@ -87,8 +88,8 @@ If d_M(v) is the auxiliary degree, then d_M(v) ≤ degree_G(v), hence
 Exactly 73 catalogue types fail this test. The separate check enumerates
 all ten choices for the degree-five vertex and agrees on every type.
 The tight-CNF variant also sets the implied per-high degree cap of five.
-The audit takes the union rather than counting a type twice. This is a
-partial frontier; no closure is claimed.
+The audit takes the union rather than counting a type twice. All 800
+fixed types are now excluded; this does not close B=41.
 
 For the neighboring [B=41, m=11 frontier](coverage-h10-B41-m11.json),
 the deletion extension gives 8,016 raw graphs in 1,053 isomorphism
