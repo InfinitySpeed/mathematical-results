@@ -119,3 +119,7 @@ bound through order 40. These are native zero receipts, not LRAT.
 entire high/low incidence pattern when the degree-five vertex is
 already forced by the auxiliary graph. It verifies 322 additional
 fixed types at B=41 and closes both forced degree-five subbranches.
+
+[Mobile incidence reduction](mobile-incidence/) handles all possible
+degree-five vertices together in a single formula for each remaining
+auxiliary type. Its first twelve additional exclusions are audited.
