@@ -59,12 +59,27 @@ def inspect(directory, h, B, m, expected, graphs):
 
 core = json.loads((D / "coverage-core.json").read_text())
 m12 = json.loads((D / "coverage-h10-B43-m12.json").read_text())
-for row in core + [m12]:
+extra = json.loads((D / "coverage-h10-B41-m12.json").read_text())
+for row in core + [m12, extra]:
     B, m = row["B"], row["m"]
     h = 9 if B == 42 else 10
     graphs = catalog(h, m)
     assert len(graphs) == row["denominator"]
     solved = set().union(*(inspect(d, h, B, m, n, graphs) for d, n in row["variants"].items()))
+    if "analytical_record" in row:
+        assert len(solved) == row["distinct_solver"]
+        saved = json.loads((P / row["analytical_record"]).read_text())
+        independently_bad = {}
+        for i, g in enumerate(graphs):
+            d = [sum(v in e for e in g) for v in range(h)]
+            e = sum(max(0, v - 4) for v in d)
+            possible = any(all(x <= 4 + (j == v) for j, x in enumerate(d)) for v in range(h))
+            assert possible == (e <= B - 4*h)
+            if not possible:
+                independently_bad[i] = {"scenario": i, "degrees": d, "necessary_excess": e}
+        assert len(saved) == 73 and list(independently_bad.values()) == saved
+        assert len(set(independently_bad) - solved) == row["analytic_exclusive"]
+        solved.update(independently_bad)
     assert len(solved) == row["distinct"]
     assert row.get("missing", sorted(set(range(len(graphs))) - solved)) == sorted(set(range(len(graphs))) - solved)
     print(f"h={h}, B={B}, m={m}: {len(solved)}/{len(graphs)} distinct verified receipts")

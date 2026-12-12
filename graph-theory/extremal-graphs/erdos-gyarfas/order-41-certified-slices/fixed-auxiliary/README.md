@@ -73,3 +73,19 @@ the first h+m vertices, then nonzero cells of sizes 41-h-B+m and B-2m,
 with `--connected` and the dyadic cycle propagator enabled. The native
 runner scripts in the source archive record the full arguments. The
 digest manifest checks the published files.
+
+### Remaining B=41, m=12 frontier
+
+The [partial ledger](coverage-h10-B41-m12.json) records the current
+union of solver exclusions and a separate degree argument. The same
+800-type auxiliary catalogue applies. At B=41 there is precisely one
+high vertex of degree five; the other nine each have degree four.
+If d_M(v) is the auxiliary degree, then d_M(v) ≤ degree_G(v), hence
+
+    sum_{v in H} max(0, d_M(v) - 4) ≤ 1.
+
+Exactly 73 catalogue types fail this test. The separate check enumerates
+all ten choices for the degree-five vertex and agrees on every type.
+The tight-CNF variant also sets the implied per-high degree cap of five.
+The audit takes the union rather than counting a type twice. This is a
+partial frontier; no closure is claimed.
