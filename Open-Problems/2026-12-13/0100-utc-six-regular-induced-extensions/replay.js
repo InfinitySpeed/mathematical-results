@@ -172,6 +172,35 @@ function finiteControls(){
  return {tests,neighborhoods,cleanCertificates}
 }
 
+function editOrbit(D,C,maps){
+ const A=D.map(decode);
+ for(let i=0;i<16;i++)for(let j=0;j<i;j++)check(!iso(A[i],A[j]));
+ const pi=Array(16);
+ for(let r of maps){pi[r.i]=r.j;pi[r.j]=r.i}
+ const G=Array.from({length:16},()=>new Set),edges=[];
+ for(let i=0;i<8;i++){
+  const d=A[i].map(pc),l=Math.min(...d),h=Math.max(...d),extremes=[d.indexOf(l),d.indexOf(h)];
+  check(d.filter(t=>t===l).length===1&&d.filter(t=>t===h).length===1);
+  check(C[i].single.length===1&&extremes.every(t=>C[i].single[0].eds[0].includes(t)));
+  for(let x of C[i].pairs)check(extremes.some(t=>x.eds.every(e=>e.includes(t))));
+  const infos=[];
+  for(let x of [...C[i].single,...C[i].pairs]){
+   check(!x.witness);let B=A[i];for(let e of x.eds)B=flip(B,e);
+   let found=null;
+   for(let j=0;j<16&&!found;j++){let p=iso(B,A[j]);if(p)found={j,p}}
+   check(found&&new Set(found.p).size===27);
+   for(let a=0;a<27;a++)for(let b=0;b<27;b++)check((B[a]>>b&1)===(A[found.j][found.p[a]]>>found.p[b]&1));
+   G[i].add(found.j);G[pi[i]].add(pi[found.j]);infos.push(found)
+  }
+  edges.push(infos)
+ }
+ for(let i=0;i<16;i++)for(let j of G[i])check(G[j].has(i));
+ const seen=new Set([0]),q=[0];
+ for(let i=0;i<q.length;i++)for(let j of G[q[i]])if(!seen.has(j)){seen.add(j);q.push(j)}
+ check(q.length===16);
+ return {edges,component:q}
+}
+
 if(typeof require!=='undefined'&&require.main===module){
  const fs=require("node:fs");
  const crypto=require("node:crypto");
@@ -181,5 +210,7 @@ if(typeof require!=='undefined'&&require.main===module){
  for(let line of D)check(encode(decode(line))===line);
  const maps=complements(D),controls=finiteControls();
  const core=D.slice(0,8).map(line=>coreTests(decode(line),true));
- console.log(JSON.stringify({maps,controls,core},null,2));
+ const orbit=editOrbit(D,core,maps);
+ if(process.argv.includes('--rewire'))for(let i of [0,2])console.error(JSON.stringify([i,reattach(decode(D[i]),1000)]));
+ console.log(JSON.stringify({maps,controls,core,orbit},null,2));
 }
