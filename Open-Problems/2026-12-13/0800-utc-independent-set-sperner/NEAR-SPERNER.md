@@ -55,3 +55,26 @@ This extends to \(q_n\)-families. If \(q_n=o(\sqrt n)\), the largest \(q_n\) ori
 A short completely elementary instance is \(s=4\), using \((A_1,A_2,A_3)=(1/4,1/6,2/5)\). For \(P_1\) take the sole chain of cardinality 2. For \(P_2\) take one chain of cardinality 2 and a singleton. For \(P_3\) take the chain from empty through an endpoint to both endpoints, and the other two singleton sets. These already give \(\sqrt{v/c_4}<1.099\).
 
 See the certificate scripts and receipt for the stronger instance. They generate actual disjoint saturated chains, verify each member is legal and each chain inclusion valid, verify coverage against the Fibonacci cardinality, and compare the resulting exact rational expression in \(\mathbb Q(\sqrt5)\) with the stated rational cutoff. The analytic implication does not depend on the heuristic that found the partitions.
+
+For the strongest certified block choice use \(s=33\), with the following exact input fractions. Each row partitions the stated total number of independent sets of its path.
+
+| Free block size \(m\) | Independent sets \(F_{m+2}\) | Numerator for \(A_m\) | Denominator for \(A_m\) |
+|---:|---:|---:|---:|
+| 30 | 2,178,309 | 70,925,712 | 26,139,708 |
+| 31 | 3,524,578 | 118,300,740 | 42,294,936 |
+| 32 | 5,702,887 | 197,849,736 | 68,434,644 |
+
+The sum of these three certified block sizes is **11,405,774 independent sets**. With the probability formula above the bound is \(\sqrt{v/c_{33}}\approx1.0194810550\), strictly below **1.019482**. The strict comparison is exactly
+\[
+ c_{33}\,(1{,}019{,}482/1{,}000{,}000)^2>v
+\]
+in the quadratic field \(\mathbb Q(\sqrt5)\). This is an upper bound on the limiting ratio, not evidence for a positive actual excess. For an independent numerical check the script verifies \(c_{33}<v\); it also proves the rational cutoff for the tiny \(s=4\) example.
+
+Reproduce with Node:
+
+~~~sh
+node verify-bounds.js receipt  # exact histogram arithmetic only
+node --expose-gc --max-old-space-size=3200 verify-bounds.js full
+~~~
+
+Full mode reconstructs the partitions from fixed seeds, explicitly checks legality, uniqueness and saturated containment, and reproduces all three histograms before recomputing the bound. The seed affects the construction, not the proof criterion; an invalid candidate would fail the checks.
