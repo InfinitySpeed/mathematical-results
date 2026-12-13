@@ -3,6 +3,7 @@ phase,k,feet,scope,status
 2,4,5,4008004 ordered pairs,zero disagreements
 2,5,4,9363600 ordered pairs,zero disagreements
 2,7,3,16483600 ordered pairs,zero disagreements
+2,8,3,71166096 ordered pairs,zero disagreements
 3,arbitrary,arbitrary,top descent support and window equivalence,proof
 4,arbitrary,arbitrary,constructive interval matrix generation and positivity,proof
 5,bounded,bounded,300 seeded path/witness hypotheses,292 nontrivial and 8 identity cases

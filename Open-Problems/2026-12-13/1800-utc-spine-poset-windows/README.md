@@ -15,9 +15,9 @@ Barritz also states this general result in an [earlier candidate preprint](https
 ## Exact controls
 
 ```sh
-node verify-comparisons.cjs   # all 29,918,708 ordered represented pairs in four new regimes
+node verify-comparisons.cjs   # all 101,084,804 ordered represented pairs in five new regimes
 node verify-top.cjs           # independent gap/permutation enumeration; top coefficients and window minima
 node verify-paths.cjs         # exact decomposition and witness controls, 300 scheduled seeds
 ```
 
-The pair tests compare integer descent histograms, positive supports and windows on every represented pair in those regimes; they do not quotient by poset isomorphism. The 300 path controls include 292 nontrivial comparisons, 1,997 moves and 695 true nested swaps, distinct from the exhaustive pair and top-layer controls. Five phases: literature gate; extension enumeration; interior-slot/Hall proof; prefix-rank and descent injection proof; independent exact controls. The theorem does not depend on these counts.
+The pair tests compare integer descent histograms, positive supports and windows on every represented pair in those five regimes; they do not quotient by poset isomorphism. The 300 path controls include 292 nontrivial comparisons, 1,997 moves and 695 true nested swaps, distinct from the exhaustive pair and top-layer controls. Five phases: literature gate; extension enumeration; interior-slot/Hall proof; prefix-rank and descent injection proof; independent exact controls. The theorem does not depend on these counts.

@@ -31,6 +31,14 @@
       "pairs": 16483600,
       "dominance": 1110336,
       "extensions": 388484
+    },
+    {
+      "k": 8,
+      "feet": 3,
+      "objects": 8436,
+      "pairs": 71166096,
+      "dominance": 4199412,
+      "extensions": 985384
     }
   ],
   "top": [

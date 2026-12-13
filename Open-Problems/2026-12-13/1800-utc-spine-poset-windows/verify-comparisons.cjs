@@ -28,5 +28,5 @@ function run(k,f,cap=1e9){
  return {k,f,objects:obj.length,tests,compar,nt,err};
 }
 
-const inputs=[[3,5,252,63504,8381],[4,5,2002,4008004,310747],[5,4,3060,9363600,647142],[7,3,4060,16483600,1110336]];
+const inputs=[[3,5,252,63504,8381],[4,5,2002,4008004,310747],[5,4,3060,9363600,647142],[7,3,4060,16483600,1110336],[8,3,8436,71166096,4199412]];
 for(const [k,f,o,t,c] of inputs){const x=run(k,f);if(x.err||x.objects!==o||x.tests!==t||x.compar!==c)throw Error(JSON.stringify(x));console.log(JSON.stringify(x));}
