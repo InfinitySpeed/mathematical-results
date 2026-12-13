@@ -20,6 +20,8 @@ The classifications used as inputs are [McKay’s Appendix II, pp. 143–145](ht
 | Isomorphism types |1|2|2|4|3|8|4|14|9|22|8|74|14|56|48|286|
 | Sperner failures |0|0|0|0|0|0|0|0|0|0|0|1|0|1|0|16|
 
+As an additional finite comparison, among all orders up to 16 the doubled cube is the unique maximizer of the ratio of width to largest layer, namely 5/4. The maximum absolute excess is 28, attained by two distinct 16-vertex types. Thus the 12-vertex minimum does not replace the doubled cube as the strongest relative separation at these orders.
+
 The width check is exact: form the bipartite graph on two copies of all independent sets, connected by strict containment. Any matching defines a chain partition of size (|Q|-|M|) by joining matched sets. A matching of size (|Q|-maxᵣ  |Q_r|) is therefore a complete upper certificate, and a full layer gives equality. For reported failures the Python engine emits both the chain cover bound and an explicit antichain of that size, checked for pairwise incomparability. No integer-program solver or floating tolerance is used.
 
 ```sh
