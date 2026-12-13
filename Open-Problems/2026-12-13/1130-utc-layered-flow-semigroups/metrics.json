@@ -16,5 +16,8 @@
   "arbitrary_graphs": 4165,
   "arbitrary_fiber_supports": 170638,
   "preimage_cells": 128850,
-  "equality_and_image_cells": 25226
+  "equality_and_image_cells": 25226,
+  "height_three_exact_formula_controls": 485,
+  "height_three_state_visits": 4963584,
+  "height_three_additional_small_clause_controls": 2951
 }
