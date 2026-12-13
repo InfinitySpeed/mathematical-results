@@ -1,6 +1,6 @@
 # Hypothesis ledger
 
-Four adaptive rounds: (1) reachability normal form and definition boundaries; (2) shortest words, weighted extension, and complexity; (3) clue metrics and extremal laws; (4) independent validation and edge cases. The rows are claims or separately defined test domains, not individual solver states. “Refuted in complexity sense” means an unconditional hardness classification, not a proof of P≠NP or FP≠#P. General efficient membership at height three or higher, and pedagogical quality, were not established.
+Five adaptive rounds: (1) reachability normal form and definition boundaries; (2) shortest words, weighted extension, and complexity; (3) clue metrics and extremal laws; (4) independent validation and edge cases; (5) exact height-three decision boundary. The rows are claims or separately defined test domains, not individual solver states. “Refuted in complexity sense” means an unconditional hardness classification, not a proof of P≠NP or FP≠#P. Cyclic-system membership complexity, general spectrum computation above height two, and pedagogical quality were not established.
 
 | # | Focus | Claim or probe | Outcome |
 |---:|---|---|---|
@@ -54,3 +54,9 @@ Four adaptive rounds: (1) reachability normal form and definition boundaries; (2
 | 48 | Extrema | Saturated equalizer-size spectra factor as a product of linear terms | Proved and both word conventions checked against literal pairs through order 5. |
 | 49 | Extrema | Typical equalizer indicators are independent in saturated monoids | Proved for two independent uniformly chosen monoid maps; not asserted for general digraphs. |
 | 50 | Independent validation | Right-action generator and independent left-composition generator yield identical finite map/length tables | Exact SHA-256 agreement for each order 1–6, every map of every ordered height-two DAG. |
+| 51 | Height-three boundary | Clause reachability can encode strict relative order of two literal evacuations | Proved by irreversible merging and the fact a relay's own target must be preserved. |
+| 52 | Height-three boundary | Membership is NP-hard even for one sink and maximum outdegree three | Proved by the explicit signed-literal and clause gadget. |
+| 53 | Height-three boundary | Every reachable map at height three has a polynomial word certificate | Proved by at most 3n nontrivial moves; extends to n(n−1) in any DAG. |
+| 54 | Height-three boundary | The P-to-NP-complete dichotomy persists at every fixed exact height above three | Proved by the fixed terminal chain padding argument, preserving one sink and outdegree cap. |
+| 55 | Height-three validation | Complete formulas over one and two variables preserve satisfiability in an independent transition search | Exact targeted state search without invoking evacuation timing. |
+| 56 | Height-three validation | Three-variable controls preserve satisfiability and produce literal words where expected | Exact sampled transition searches and exhaustive small-clause constructive checks. |
