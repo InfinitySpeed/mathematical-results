@@ -35,4 +35,13 @@
 22. The finite cutoff can be audited in an independent direction with a different placement check: two independent solvers agreed through their complete overlap.
 23. For larger sizes a general floor-count obstruction follows merely from extrapolating the finite result: false as a method; all explicitly capped branches remain unresolved.
 
+## 5. Close the hard sides beyond 61
+
+24. Normalizing support sizes above their largest relevant value changes the allowed continuations: false, proved under monotone height and persistent barriers. This speeds the exact solver.
+25. Admissible 2D floor profiles always assemble independently as rows and columns: false; exact masks certify a genuine no-floor case at 77.
+26. The number of row hits of each tile size supplies a divisibility invariant independent of geometry: proved; it provides contradictions even when there are several possible slice profiles.
+27. When the only compatible cube floor is uniformly sized one can reduce the next step to a flat rectangular cap: proved; repeated at 75.
+28. Capped searches could still be useful if their unknown states were treated as exclusions: no. The stopping rule confines the exact higher cutoff to odd sides through 85; the optional 87 cap enumeration did not complete.
+29. The hard cap profiles can be checked by a right-to-left independent implementation and the positive profile witnesses by literal geometry: tested with exact integer states and cell coverage.
+
 Counts of candidate depths, board states, and arithmetic test parameters are not counted as additional hypotheses.
