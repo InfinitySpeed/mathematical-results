@@ -88,12 +88,12 @@ function runCounts(full=false){
  }
  const r10=survive(10).map(s=>[s,middle(5,10,s,10000000)]),a10=audit10(r10);
  if(a10.best!=="21791905020540810405984773376"||a10.tests!==21)throw Error("width 10 mismatch");
- const S=["DDDUDDUU","DDDUDUDD"],neg=[];
- for(let h=5;h<=8;h++){
+ const pairs=[["DDDUDDUU","DDDUDUDD"],["DDUDDUUD","DDUDUDDU"]],neg=[];
+ for(const S of pairs)for(let h=5;h<=8;h++){
   const p=S.map(s=>middle(h,9,s,12000000)),x=p.map(t=>BigInt(t.ways)),z=x[0]<x[1];
   if(z!==(h<8))throw Error("first pair sign");
-  if(full)for(let i=0;i<2;i++)if(backward(h,9,S[i],22000000).count!==p[i].ways)throw Error("reverse cross-check");
-  neg.push({h,p});
+  if(full&&S===pairs[0])for(let i=0;i<2;i++)if(backward(h,9,S[i],22000000).count!==p[i].ways)throw Error("reverse cross-check");
+  neg.push({S,h,p});
  }
  return {ref,r10,a10,neg};
 }
