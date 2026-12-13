@@ -465,16 +465,106 @@ function closureTest(E,n,y,maxNodes=50000,maxSize=3){
  rec(E,0);return cnt;
 }
 
+
+const localPre=Array.from({length:64},(_,i)=>i).filter(e=>pop(e)===3).map((e,i)=>({i,b:allPairs.reduce((q,p,j)=>q|((e&p)===p?1<<j:0),0)}));
+const localPaths=[];
+for(let a=0;a<6;a++)for(let b=0;b<6;b++)for(let c=0;c<6;c++)for(let d=a+1;d<6;d++){
+ if(new Set([a,b,c,d]).size!==4)continue;
+ const f=(x,y)=>1<<pairIndex[(1<<x)|(1<<y)];
+ localPaths.push([f(a,b)|f(c,d),f(b,c),f(a,d)]);
+}
+function localRules(P,Q,A,k=6){
+ if(P&Q)return 1;
+ for(const {i,b} of localPre){
+  const rr=pop(P&b),bb=pop(Q&b),a=A>>i&1;
+  if(rr&&bb&&(rr+bb!==2||!a))return 2;
+  if(a&&(rr>=2||bb>=2))return 3;
+ }
+ for(const [p,q,t] of localPaths)if(((P&p)===p&&(Q&q)&&!(P&t))||((Q&p)===p&&(P&q)&&!(Q&t)))return 4;
+ return 0;
+}
+function localControls(){
+ const S=solver(),cnt={all:0,passes2:0,passesRules:0,passRulesButFail2:0,failBy:[0,0,0,0,0]};
+ const pids=allPairs.filter(e=>e<16),Ts=allTriples.filter(e=>e<16);
+ for(let p=0;p<4**pids.length;p++){
+  let b=p,R=[],B=[];for(const e of pids){if(b&1)R.push(e);if(b&2)B.push(e);b>>=2;}
+  const P=R.reduce((a,e)=>a|1<<pairIndex[e],0),Q=B.reduce((a,e)=>a|1<<pairIndex[e],0);
+  for(let t=0;t<1<<Ts.length;t++){
+    const A=Ts.filter((e,i)=>t>>i&1),T=A.reduce((a,e)=>a|1<<tripleIndex[e],0),v=localRules(P,Q,T,4);
+    const F=[3,...A.map(e=>e<<2),...R.map(e=>e<<2|1),...B.map(e=>e<<2|2)].sort((a,b)=>pop(a)-pop(b)||a-b);
+    const z=S.get(F,6,true);cnt.all++;cnt.failBy[v]++;if(!v)cnt.passesRules++;
+    if(z.a){cnt.passes2++;if(v)throw Error(JSON.stringify({F,v}));}
+    else if(!v)cnt.passRulesButFail2++;
+  }
+ }
+ return cnt;
+}
+
+function n8OnePairRank3Fast(list){
+ const baseN=6,AList=list[6].filter(E=>E.every(e=>pop(e)===3)),UList=list[6].filter(E=>E.every(e=>2<=pop(e)&&pop(e)<=3));
+ const lowSet=new Set(list[6].map(E=>E.join(","))),G=new Map();
+ const cnt={base:AList.length,candidateU:UList.length,comparedAU:0,compatibleAU:0,validOneSelector:0,combinedOrdered:0,passesMinors:0,passes2:0,witnesses:[],counts:{integral2:0,integral3:0,fractionalPass:0,certifiedDual:0}};
+ const trueCache=new Set(),falseCache=new Set();
+ function three7(E){
+  const k=E.join(",");if(trueCache.has(k))return true;if(falseCache.has(k))return false;
+  let ok=true;outer:for(let u=0;u<7;u++)for(const c of [false,true])if(!lowSet.has(minor(E,u,c).join(","))){ok=false;break outer;}
+  if(ok)ok=supports(E,7,3); // if all proper minors 3-ideal, this is sufficient.
+  if(ok)trueCache.add(k);else if(falseCache.size<2000000)falseCache.add(k);
+  return ok;
+ }
+ const M=UList.map(E=>{
+  let pairs=0, triples=0;
+  for(const e of E)if(pop(e)===2)pairs|=1<<pairIndex[e];
+  else triples|=1<<tripleIndex[e];
+  const remaining=localPre.reduce((a,{i,b})=>a|((pairs&b)?1<<i:0),0),mono=localPre.reduce((a,{i,b})=>a|(pop(pairs&b)>=2?1<<i:0),0);
+  return {E,pairs,triples,remaining,mono};
+ });
+ for(const A of AList){
+  const bits=A.reduce((acc,e)=>acc|(1<<tripleIndex[e]),0), group=[];
+  for(const u of M){
+    cnt.comparedAU++;
+    // Exactly the projected triples not dominated by a new pair must be retained from A.
+    if((bits&~u.remaining)!==u.triples||(bits&u.mono))continue;
+    cnt.compatibleAU++;
+    const D=[...A,...allPairs.filter((f,j)=>u.pairs>>j&1).map(f=>f|64)].sort((a,b)=>a-b);
+    if(!three7(D))continue;cnt.validOneSelector++;
+    group.push(u.pairs);
+  }
+  G.set(bits,{A,group});
+ }
+ cnt.localPruned=0;cnt.alternatingPruned=0;
+ for(const [key,{A,group}] of G){for(const p of group)for(const q of group){
+  cnt.combinedOrdered++;if(localRules(p,q,key)){cnt.localPruned++;continue;}
+  if(localPaths.some(([e,f])=>((p&e)===e&&(q&f))||((q&e)===e&&(p&f)))){cnt.alternatingPruned++;continue;}
+  const P=allPairs.filter((f,j)=>p>>j&1),Q=allPairs.filter((f,j)=>q>>j&1);
+  // Tested all-low witness requires a nonempty A or a low-attached triple.
+  if(!A.length&&!P.length)continue;
+  const erase=[...A,...P,...Q].reduce((x,y)=>x|y,0);if(erase!==63)continue; // isolated vertex cannot occur in a minimal obstruction.
+  const E=[192,...A,...P.map(u=>u|64),...Q.map(u=>u|128)];
+  let ok=true;outer:for(let v=0;v<6;v++)for(const c of [false,true])if(!three7(minor(E,v,c))){ok=false;break outer;}
+  if(!ok)continue;cnt.passesMinors++;
+  const C=getCovers(E,8);
+  if(!certPack(C,Array(8).fill(1),2,cnt.counts))continue;cnt.passes2++;
+  const y=[1,1,1,1,1,1,1,2];
+  verifyComponents(E,y);
+  if(!certPack(C,y,3,cnt.counts))cnt.witnesses.push({E,y,diagnostic:exactPack(C,y,3,true)});
+ }
+ }
+ return {...cnt,cache:[trueCache.size,falseCache.size]};
+}
+
 const mode=process.argv[2], as=process.argv.slice(3).map(Number);
 function send(x){console.log(JSON.stringify(x));}
 if(mode==="literal" && Number.isInteger(as[0])&&as[0]>=3&&as[0]<=6)send(census(as[0],0));
 else if(mode==="single" && Number.isInteger(as[0])&&as[0]>=3&&as[0]<=6)send(census(as[0],3));
 else if(mode==="lift7"){const {list,counts}=through6();send({counts,result:liftSearch(list,7)});}
 else if(mode==="split7"){const {list,counts}=through6();send({counts,result:variantSearch(list,7)});}
+else if(mode==="local")send(localControls());
+else if(mode==="single8fast"){const {list,counts}=through6();send({counts,result:n8OnePairRank3Fast(list)});}
 else if(mode==="single8"){const {list,counts}=through6();send({counts,result:n8OnePairRank3(list)});}
 else if(mode==="witness6")send(witness6());
 else if(mode==="star")send(baseStarTests());
 else if(mode==="closure"){const seeds=baseStarTests().filter((_,i)=>[1,2,3,5,9].includes(i));for(const s of seeds){const y=Array(s.m).fill(1);y[s.m-1]=2;send({seed:s.F,name:s.name,...closureTest(s.F,s.m,y,12000,3)});}}
 else if(mode==="centred"){for(let n=0;n<=4;n++)send(pairCentredControls(n));}
 else if(mode==="quotient"){for(let n=3;n<=6;n++)send(quotientControls(n));}
-else throw Error("usage: node verify.js literal <3-6> | single <3-6> | lift7 | split7 | single8 | witness6 | star | closure | centred | quotient");
+else throw Error("usage: node verify.js literal <3-6> | single <3-6> | lift7 | split7 | single8 | single8fast | local | witness6 | star | closure | centred | quotient");
