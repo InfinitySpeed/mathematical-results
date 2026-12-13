@@ -32,3 +32,7 @@ If there are l interior minima, u interior maxima, and q other interior position
 The obstruction applies to any composition of bottom-interval enlargements, even if it involves arbitrary nonlocal permutations. For continuously variable upper entries, any `b` chosen from the bottom row alone that must work for **every** old upper filling must indeed contain all the intervals: otherwise put the offending second-row entry in an open part of the lost interval, then complete the strip. This does not prohibit injections that inspect and change an upper row, nor does it say that every particular integer-labelled completion with this bottom order is individually immovable.
 
 Finite controls separately enumerate **13,528** constructed rigid orders through width 20 and **142,548,918** visits in an exact subset/permutation comparison search. A separate bipartite-matching pilot found no new universal source-to-target substitutions beyond compositions of the known moves in the tested window lengths (23,624 ordered pairs after complement and known-move pruning). The analytic theorem is not merely an extrapolation from these checks.
+
+## Verified strip counts and a stricter limitation
+
+[Exact strip counts](STRIP-COUNTS.md) establish alternation at height five through width ten and show that the published width-nine suffix-repair failure is already present with only eight rows. Neither result resolves the full conjecture. See the [dated literature gate](STATE-OF-THE-ART.md) and [hypothesis ledger](HYPOTHESES.md).
