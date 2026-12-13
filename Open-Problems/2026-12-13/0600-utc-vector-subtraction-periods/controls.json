@@ -1,0 +1,309 @@
+{
+  "knownBandReference": {
+    "m": 3,
+    "chambers": 45,
+    "phases": 84712,
+    "cells": 49809584,
+    "infeasibleMismatches": 678112
+  },
+  "firstNewBandCropped": {
+    "m": 15,
+    "chambers": 21,
+    "phases": 101707,
+    "cells": 416835331,
+    "infeasibleMismatches": 2887774
+  },
+  "firstNewBandUncropped": {
+    "m": 15,
+    "chambers": 21,
+    "phases": 322591,
+    "cells": 2676417158,
+    "infeasibleMismatches": 9353097
+  },
+  "quadratic": [
+    {
+      "m": 1,
+      "a": 2,
+      "b": 5,
+      "chambers": 1,
+      "phases": 49,
+      "cells": 46255,
+      "infeasibleMismatches": 460
+    },
+    {
+      "m": 1,
+      "a": 3,
+      "b": 7,
+      "chambers": 1,
+      "phases": 100,
+      "cells": 179572,
+      "infeasibleMismatches": 539
+    },
+    {
+      "m": 1,
+      "a": 3,
+      "b": 8,
+      "chambers": 1,
+      "phases": 121,
+      "cells": 278634,
+      "infeasibleMismatches": 2055
+    },
+    {
+      "m": 11,
+      "a": 2,
+      "b": 45,
+      "chambers": 1,
+      "phases": 2209,
+      "cells": 39173035,
+      "infeasibleMismatches": 180244
+    },
+    {
+      "m": 12,
+      "a": 2,
+      "b": 49,
+      "chambers": 1,
+      "phases": 2601,
+      "cells": 53697484,
+      "infeasibleMismatches": 229724
+    },
+    {
+      "m": 13,
+      "a": 2,
+      "b": 53,
+      "chambers": 1,
+      "phases": 3025,
+      "cells": 71924097,
+      "infeasibleMismatches": 287492
+    },
+    {
+      "m": 14,
+      "a": 2,
+      "b": 57,
+      "chambers": 1,
+      "phases": 3481,
+      "cells": 94433386,
+      "infeasibleMismatches": 354188
+    },
+    {
+      "m": 15,
+      "a": 2,
+      "b": 61,
+      "chambers": 1,
+      "phases": 3969,
+      "cells": 121848103,
+      "infeasibleMismatches": 430452
+    }
+  ],
+  "dense": [
+    {
+      "a": 1,
+      "b": 5,
+      "m": 3,
+      "linear": true,
+      "n": [
+        471,
+        212,
+        320
+      ],
+      "entries": 7840
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "m": 3,
+      "linear": true,
+      "n": [
+        742,
+        305,
+        450
+      ],
+      "entries": 11680
+    },
+    {
+      "a": 1,
+      "b": 29,
+      "m": 15,
+      "linear": true,
+      "n": [
+        76155,
+        27692,
+        71456
+      ],
+      "entries": 3691072
+    },
+    {
+      "a": 1,
+      "b": 30,
+      "m": 15,
+      "linear": true,
+      "n": [
+        83266,
+        29609,
+        75690
+      ],
+      "entries": 4005424
+    },
+    {
+      "a": 2,
+      "b": 59,
+      "m": 15,
+      "linear": true,
+      "n": [
+        318542,
+        114570,
+        294234
+      ],
+      "entries": 15382560
+    },
+    {
+      "a": 3,
+      "b": 88,
+      "m": 15,
+      "linear": true,
+      "n": [
+        708708,
+        254915,
+        655690
+      ],
+      "entries": 34235568
+    },
+    {
+      "a": 3,
+      "b": 89,
+      "m": 15,
+      "linear": true,
+      "n": [
+        732826,
+        260666,
+        668392
+      ],
+      "entries": 35278568
+    },
+    {
+      "a": 1,
+      "b": 31,
+      "m": 16,
+      "linear": true,
+      "n": [
+        92784,
+        33570,
+        87420
+      ],
+      "entries": 4744312
+    },
+    {
+      "a": 1,
+      "b": 32,
+      "m": 16,
+      "linear": true,
+      "n": [
+        100881,
+        35743,
+        92256
+      ],
+      "entries": 5122500
+    },
+    {
+      "a": 2,
+      "b": 45,
+      "m": 11,
+      "linear": false,
+      "n": [
+        239982,
+        201842,
+        429938
+      ],
+      "entries": 35470215
+    },
+    {
+      "a": 2,
+      "b": 49,
+      "m": 12,
+      "linear": false,
+      "n": [
+        308550,
+        258594,
+        557726
+      ],
+      "entries": 49061781
+    },
+    {
+      "a": 2,
+      "b": 53,
+      "m": 13,
+      "linear": false,
+      "n": [
+        389070,
+        325074,
+        708618
+      ],
+      "entries": 66224067
+    },
+    {
+      "a": 2,
+      "b": 57,
+      "m": 14,
+      "linear": false,
+      "n": [
+        482502,
+        402050,
+        884534
+      ],
+      "entries": 87532881
+    },
+    {
+      "a": 2,
+      "b": 61,
+      "m": 15,
+      "linear": false,
+      "n": [
+        589806,
+        490290,
+        1087394
+      ],
+      "entries": 113607039
+    }
+  ],
+  "immutableSourceReplay": [
+    {
+      "a": 3,
+      "b": 89,
+      "m": 15,
+      "linear": true,
+      "n": [
+        732826,
+        260666,
+        668392
+      ],
+      "entries": 35278568
+    },
+    {
+      "a": 2,
+      "b": 61,
+      "m": 15,
+      "linear": false,
+      "n": [
+        589806,
+        490290,
+        1087394
+      ],
+      "entries": 113607039
+    },
+    {
+      "m": 11,
+      "a": 2,
+      "b": 45,
+      "chambers": 1,
+      "phases": 2209,
+      "cells": 39173035,
+      "infeasibleMismatches": 180244
+    },
+    {
+      "m": 15,
+      "chambers": 21,
+      "phases": 101707,
+      "cells": 416835331,
+      "infeasibleMismatches": 2887774
+    }
+  ]
+}
