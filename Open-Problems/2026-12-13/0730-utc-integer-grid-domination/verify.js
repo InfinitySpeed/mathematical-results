@@ -600,6 +600,21 @@ function allResidueDefects(z,word,bound=26,mod=26,res=13,cap=180000000){
  return {h,k,mod,res,bound,pairs,visited,probes,near,loaded,out};
 }
 
+
+function composeResidueControls(A,bulk){
+ const q=setup(8,2),cycle=[...bulk.slice(1),bulk[0]],K=26,d=Array(K).fill(1e9),L=Array(K).fill(1e9),W=Array(K).fill(null),edges=A.out.filter(z=>z&&z.r!==0);
+ d[0]=L[0]=0;W[0]=[];
+ for(let z=0;z<K;z++){let change=false;for(let i=0;i<K;i++)if(W[i])for(const e of edges){const j=(i+e.r)%K,c=d[i]+e.cost,n=L[i]+e.length;if(c<d[j]||c===d[j]&&n<L[j]){d[j]=c;L[j]=n;W[j]=W[i].concat(e.r);change=true;}}if(!change)break;}
+ const out=Array.from({length:K},(_,r)=>{const lo=((-46*r%13)+13)%13;return{r,cost:d[r],base:lo,excess:(d[r]-lo)/13,length:L[r],components:W[r]};});
+ const literal=[];
+ for(const a of out)for(const m of a.r===0?[1,2]:[0,1]){
+  const w=a.components.flatMap(r=>A.out[r].path).concat(...Array.from({length:m},()=>cycle)),n=w.length;let S=0,mi=Infinity;
+  for(let j=0;j<n;j++){const c=w[j],l=w[(j+n-1)%n],r=w[(j+1)%n];S+=q.W[c];for(let z=0;z<8;z++)mi=Math.min(mi,q.D[c*8+z]+q.D[l*8+z]+q.D[r*8+z]+(z?q.D[c*8+z-1]:0)+(z<7?q.D[c*8+z+1]:0));}
+  if(n%26!==a.r||mi<2||S!==Math.ceil(46*n/13)+a.excess)throw Error("literal composition mismatch");literal.push({residue:a.r,n,weight:S,minimumNeighborhood:mi});
+ }
+ return {out,literal};
+}
+
 const mode=process.argv[2],args=process.argv.slice(3).map(Number);
 function send(z){console.log(JSON.stringify(z));}
 if(mode==="lucas"){send(lucasControls(args[0]??300));}
@@ -610,10 +625,10 @@ else if(mode==="width9"){
  if(z.start!==38||z.period!==3||z.gain!==12||z.states!==450410||z.values.length!==42||z.values[10]!==42||z.values[20]!==82||z.values[30]!==122||z.values[40]!==162)throw Error("height-nine immutable checkpoint mismatch");
  send({...z,scalar:scalar(z)});
 }
-else if(["bulk","defect","patch","search13","allres"].includes(mode)){
+else if(["bulk","defect","patch","search13","allres","compose"].includes(mode)){
  const fs=require("node:fs"),path=require("node:path"),R=JSON.parse(fs.readFileSync(path.join(__dirname,"results.json"),"utf8"));
  if(mode==="bulk"){const [h,k]=args,z=R.profiles.find(r=>r.h===h&&r.k===k);if(!z||!z.period)throw Error("missing fixed-pair receipt");send(critical(z));}
- else{const z=R.profiles.find(r=>r.h===8&&r.k===2),b=R.bulkCriticalComponents.find(r=>r.h===8&&r.k===2);if(mode==="patch")send(patchHalf(b));else if(mode==="search13")send(search13(b.cyclic[0].word,R.cylinderOddDefect.path));else if(mode==="allres") send(allResidueDefects(z,b.cyclic[0].word,13,26,13,450000000));else send(minResidueDefect(z,b.cyclic[0].word,13,26,13,450000000));}
+ else{const z=R.profiles.find(r=>r.h===8&&r.k===2),b=R.bulkCriticalComponents.find(r=>r.h===8&&r.k===2);if(mode==="patch")send(patchHalf(b));else if(mode==="search13")send(search13(b.cyclic[0].word,R.cylinderOddDefect.path));else if(mode==="allres") send(allResidueDefects(z,b.cyclic[0].word,13,26,13,450000000));else if(mode==="compose")send(composeResidueControls(R.cylinderAllResidueWitnesses,b.cyclic[0].word));else send(minResidueDefect(z,b.cyclic[0].word,13,26,13,450000000));}
 }
 else if(["dense","blocked","pair"].includes(mode)){
  const [h,k,max=300]=args;if(![h,k,max].every(Number.isSafeInteger)||h<1||k<1||max<1||(k+1)**h>25000)throw Error("positive integers and a bounded state alphabet required");
@@ -625,4 +640,4 @@ else if(["dense","blocked","pair"].includes(mode)){
   send(pairReference(h,k,z.period,z.start,z.gain,z.values,args.length>=3?max:null));
  }
 }
-else throw Error("usage: node verify.js dense|blocked|pair h k [max] | lucas [maxHeight] | resonance [height period] | brute | bulk h k | patch | defect | search13 | allres | width9");
+else throw Error("usage: node verify.js dense|blocked|pair h k [max] | lucas [maxHeight] | resonance [height period] | brute | bulk h k | patch | defect | search13 | allres | compose | width9");
