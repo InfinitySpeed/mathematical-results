@@ -1,0 +1,6 @@
+# Adaptive ledger
+
+1. **Affine reduction:** Derived the normalization and conjectured that the reduced sliding scan loses no phase. Proved it algebraically; the independent coefficient checker agrees for 4073 primitive roots. The published 18 Ruzsa rows reproduce.
+2. **Numerical extensions:** Tested exactly 50 new scoped prime targets p>67 through 349 other than p=257. Each has an exact Ruzsa-window optimum and a literal full-partition check. These are 50 distinct quantitative instances, not 50 unrelated theoretical ideas. The p=257 normalized Ruzsa maximum was also computed but not presented as an overall lower-bound improvement because of a competing Singer family.
+3. **Boundary extensions:** Tested the hypothesis that recoloring only the new suffix cannot help. This fails for p=3,5,7 and holds despite locally flexible individual points for p=11,13. An exact branching search resolves these five cases. For p=17 through 79, a complete modular inspection yields 21901040 exclusions of alternative colors. Independent literal difference tests agree for 37872 placements at p=17,19.
+4. **Open next steps:** Recoloring part of the old core, proving rigidity uniformly in p, and exact unrestricted SR values are not settled. No timeout or failed restricted search is used as an unrestricted nonexistence proof.
