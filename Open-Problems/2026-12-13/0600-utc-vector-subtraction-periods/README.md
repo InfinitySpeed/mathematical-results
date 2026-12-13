@@ -4,13 +4,13 @@ The normal-play game T(a,b) allows a player to subtract (a,b), (b,a), or (a+b,a+
 
 ## The certified statement
 
-Let m be an integer from 15 through **28** and let a,b be any positive integers with (2m−1)a≤b≤2ma. Set p=2ma+b, r=2mb+a, q=p+r and W=r−p. If G is the Sprague–Grundy function, then
+Let m be an integer from 15 through **31** and let a,b be any positive integers with (2m−1)a≤b≤2ma. Set p=2ma+b, r=2mb+a, q=p+r and W=r−p. If G is the Sprague–Grundy function, then
 - G(x+p,y+r)=G(x,y) for every y≥x;
 - G(x+q,y+q)=G(x,y) whenever p≤x≤y<x+W.
 
-The complete receipt in [results.json](results.json) contains 14 certified linear bands, 1,201,970 phase pairs and 7,989,193,597 mex evaluations in the refined runs, with no feasible mismatch.
+The complete receipt in [results.json](results.json) gives detailed cell totals for 14 of the 17 certified linear bands: 1,201,970 phase pairs and 7,989,193,597 mex evaluations in the refined runs, with no feasible mismatch.
 
-These two rules, symmetry and the standard saturation bound reduce every position to a finite window (cf. [Chakrawar, Corollary 14](https://hexagonmath.org/pdf/2611.01142v1#page=10)). Each listed m covers all a, all integer b in its band and infinitely many distinct primitive ratios; it is not a collection of bounded-a examples. The right edge of the consecutive all-a linear bands moves from b/a=28 to b/a=56. This is not a statement about the intervening quadratic ranges. The eventual full conjecture, for all m, remains open. No claim is made about the least periods beyond what follows from the displayed translation invariances.
+These two rules, symmetry and the standard saturation bound reduce every position to a finite window (cf. [Chakrawar, Corollary 14](https://hexagonmath.org/pdf/2611.01142v1#page=10)). Each listed m covers all a, all integer b in its band and infinitely many distinct primitive ratios; it is not a collection of bounded-a examples. The right edge of the consecutive all-a linear bands moves from b/a=28 to b/a=62. This is not a statement about the intervening quadratic ranges. The eventual full conjecture, for all m, remains open. No claim is made about the least periods beyond what follows from the displayed translation invariances.
 
 [Chakrawar, Theorem 15](https://hexagonmath.org/pdf/2611.01142v1#page=11) covered all a when 2≤m≤14, and previously treated all m with a≤3 and individual pairs with larger m. See the [dated literature gate](STATE-OF-THE-ART.md).
 
@@ -24,7 +24,7 @@ The uncropped reference and two cropped algorithms agree on m=15. The independen
 
 Reproduce with no dependencies using Node.js:
 ```sh
-node verify-refined.js 15 16 17 18 19 20 21 22 23 24 25 26 27 28
+node verify-refined.js 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31
 node verify.js linear 15
 node verify-reference.js 15
 node verify.js quadratic 2 45
@@ -32,3 +32,5 @@ node verify.js dense 2 61
 ```
 
 See [iterations.md](iterations.md) and [hypotheses.md](hypotheses.md) for the 11 genuinely tested structural hypotheses in four adaptive rounds, resource caps and remaining proposals.
+
+The completed chambers for m=29–31 have 142,085, 151,033 and 160,253 phase pairs, respectively. The later m=32 run was not certified before the resource cutoff; no assertion is made for it.
