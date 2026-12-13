@@ -18,7 +18,7 @@ def form(t,d, timeout=60000, model=False):
  for v in range(n):
   Y.append(f'(define-fun y{v} () Bool (and {OR(v)} {OR(v+n)}))')
  Y.append('(assert ((_ at-most '+str(d)+') '+' '.join(f'y{v}' for v in range(n))+'))')
- if t>d:
+ if t>2*d:
   for i in range(3):
    Y.append(f'(assert {x(2*i*t,i)})')
    Y.append(f'(assert {x(n+((2*i+3)%6)*t,i)})')
