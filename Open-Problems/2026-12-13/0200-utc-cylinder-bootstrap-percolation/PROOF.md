@@ -39,6 +39,10 @@ For $n=4,5$, the checker also runs the transfer across columns, retaining the fi
 
 For $n=4$, the sharpened lower bound suffices. For $n=5$, equality $k=2m$ requires (e=c_0=0). The exact Boolean state transfer then rejects seed adjacencies and requires a mark before any component is forgotten (also at closure). The reachable whole state set at widths 4 and 8 is identical; closure accepts width 4 and rejects widths 3 and 5–7. Hence equality holds only at multiples of 4. At all other widths use the lower bound $2m+1$; the repeat witnesses meet it.
 
+## Covering lifts and unbounded families
+
+The map from the cylinder of circumference $dm$ to that of circumference $m$, by reduction modulo $m$ in every layer, is locally bijective on neighborhoods for all $m\ge3$. The full preimage of an initial configuration therefore evolves by exact preimage at every synchronous threshold-three round. In particular $f(dm,n)\le d f(m,n)$. If the integer edge bound $m(n+1)/3$ is met at the smaller circumference then the lifted upper bound meets the same bound at the larger circumference. Apply the exact formulas at circumference 6 for every even length, and circumference 8 at lengths congruent to 2 modulo 6 and at lengths 5 and 11.
+
 ## Running
 
 Run `node verify.js` without third-party libraries. The two algorithms use finite integer graph operations; there is no floating-point tolerance or asymptotic fitting in an exact claim.
