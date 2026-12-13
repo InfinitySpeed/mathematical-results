@@ -10,7 +10,7 @@ This 13 December 2026 investigation studies [Friedman's exact square-tray proble
 
 ## Files
 
-- [Public baseline](BASELINE.md), frozen before new experiments.
+- [Public baseline](STATE-OF-THE-ART.md), frozen before new experiments.
 - [Universal constructive theorem](UNIVERSAL-CONSTRUCTIONS.md).
 - [Finite proof and reproduction](FINITE-SPECTRA.md), [minima tables](TABLES.md) and [hypothesis ledger](LEDGER.md).
 - [Reference C++ census](native.cpp), [independent Python witness and structure check](verify_witnesses.py), [full census replay](replay_census.py), [certificates](certificates.json), and [compact receipt](census-receipt.txt).
