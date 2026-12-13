@@ -107,17 +107,24 @@ def pairlist(A,V):
    E.add(tuple(sorted({ix[v] for v in (x,y,z) if v})))
  return sorted(t for t in E if len(t)<3 or not any(tuple(v for j,v in enumerate(t) if i!=j) in E for i in range(3)))
 
-def replay(blob):
- A=[2,7,14]; V=smooth(500,[2,3,5,7]); E=aug(A,V)
+
+CASES={
+ 'two-seven-fourteen.rup.gz.b64':(500,[2,3,5,7],104,957,199,3932,9047),
+ 'smooth-294.rup.gz.b64':(294,[2,3,5,7],81,629,146,2597,10906),
+ 'dense-140.rup.gz.b64':(140,[],140,1421,131,5824,17360),
+}
+def replay(name,blob):
+ cap,primes,N,M,P,IC,RC=CASES[name]
+ A=[2,7,14]; V=smooth(cap,primes) if primes else list(range(1,cap+1)); E=aug(A,V)
  assert E==pairlist(A,V)
- assert (len(V),len(E),sum(len(e)==2 for e in E))==(104,957,199)
+ assert (len(V),len(E),sum(len(e)==2 for e in E))==(N,M,P)
  initial,_=cnf(V,E,4)
- assert len(initial)==3932
+ assert len(initial)==IC
  raw=gzip.decompress(base64.b64decode(blob)).decode()
  d=DRAT(4*len(V))
  for c in initial:d.insert(c)
  lines=raw.splitlines()
- assert len(lines)==9047
+ assert len(lines)==RC
  for i,line in enumerate(lines):
   assert not d.ended
   L=list(map(int,line.split()))
@@ -126,7 +133,29 @@ def replay(blob):
   assert d.rup(c),(i,c)
   d.insert(c)
  assert d.ended
- print(json.dumps({'V':len(V),'E':len(E),'binary':199,'input':len(initial),'RUP':len(lines),'propagations':d.props,'decodedSHA256':hashlib.sha256(raw.encode()).hexdigest()}))
+ print(json.dumps({'case':name,'V':N,'E':M,'binary':P,'input':IC,'RUP':RC,'propagations':d.props,'decodedSHA256':hashlib.sha256(raw.encode()).hexdigest()}))
+def witness(name,C):
+ A=[2,7,14]
+ V=smooth(288,[2,3,5,7]) if name=='smooth288' else list(range(1,140 if name=='dense139' else 841))
+ assert len(V)==len(C) and set(C)==set(range(4))
+ f=dict(zip(V,C));checks=0
+ X=V if name=='positive840' else [0]+V
+ for x in X:
+  for z in V:
+   n=14*z-2*x
+   if n<0 or n%7:continue
+   y=n//7
+   if y not in f and (y>0 or name=='positive840'):continue
+   checks+=1
+   assert len({f[t] for t in (x,y,z) if t})>=2,(name,x,y,z)
+ print(json.dumps({'witness':name,'labeled_solutions':checks}))
 if __name__=='__main__':
- p=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else pathlib.Path(__file__).with_name('two-seven-fourteen.rup.gz.b64')
- replay(p.read_text() if str(p)!='-' else sys.stdin.read())
+ path=pathlib.Path(__file__).parent
+ if len(sys.argv)>1 and sys.argv[1]=='-':
+  for name,blob in json.load(sys.stdin).items():
+   if name=='finite-avoiding-colours.json':
+    for k,C in json.loads(blob).items():witness(k,C)
+   else:replay(name,blob)
+ else:
+  for name in CASES:replay(name,(path/name).read_text())
+  for k,C in json.loads((path/'finite-avoiding-colours.json').read_text()).items():witness(k,C)
