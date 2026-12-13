@@ -64,3 +64,5 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 - **2026-12-13 00:00 UTC — [Exact affine Ruzsa windows and frozen-core extension rigidity](2026-12-13/0000-utc-sidon-ramsey-ruzsa-windows/).** Four stages, 50 new scoped prime targets. Exact faster affine-window census through prime 349, interval witnesses, and frozen-core rigidity for every tested prime 17–79. No unrestricted exact Sidon–Ramsey claim.
 
 - **2026-12-13 00:30 UTC — [All-length width-13 snake polyomino extremum](2026-12-13/0030-utc-width-13-snake-polyomino/).** Four stages, 13 tested structural hypotheses and 37 untested. Exact T(13,n) for every n, with eventual slope 8 and correction of period six; two exact frontiers and six literal pumped witness families. Generic all-height question remains open.
+
+- **2026-12-13 01:00 UTC — [Exactly-six regular-induced edit component](2026-12-13/0100-utc-six-regular-induced-extensions/).** Four stages, 13 structural tests. The 16 known 27-vertex witnesses form an entire connected component under clean one- or two-edge edits, and none extends to 28. Verified restricted census; global interval 28–52 unchanged.
