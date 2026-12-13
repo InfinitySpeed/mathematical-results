@@ -4,6 +4,8 @@ Computational proofs, constructions and benchmark improvements. Choose a folder 
 
 [Preprints](preprints/) · Manuscripts, sources, and reproducibility archives.
 
+[Selected verified research results](SELECTED-RESEARCH-RESULTS.md) · Theorems, constructions, and exact comparisons promoted from research branches.
+
 | Folder | Look here for |
 | :--- | :--- |
 | **Combinatorics** | Binary sequences · covering designs · codes · Ramsey numbers · Boolean complexity |
