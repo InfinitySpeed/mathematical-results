@@ -43,6 +43,16 @@ For $k=5$ the final checker may further remove a pair $(b,c)$ when its sorted im
 
 Finite field extensions are generated as $\mathbf F_p[X]/(f)$ with a **monic irreducible** polynomial, using the Frobenius/gcd criterion. Multiplicative squares are enumerated exactly, with the square count checked. The verifier records the polynomials to reconstruct all nonprime-field certificates.
 
+## Exact elliptic-trace shortcut for five roots
+
+The terms for subsets of 3 and 4 affine roots in the character expansion are the traces (up to sign) of exactly fifteen elliptic double covers, whose branch sets are the fifteen four-subsets of the six projective roots. For degree three the fourth branch point is infinity; for degree four all four roots are finite. Their absolute traces are functions of the cross-ratio invariant alone. Indeed, moving the branch set to $(\infty,0,1,z)$ by a fractional linear transformation changes the covering equation at most by a nonzero constant and a square rational factor: after transformation the two equations have the same odd valuations, so their ratio is constant times a square. A quadratic twist only reverses the trace. Thus the absolute trace is
+$
+ \tau(z)=\left|\sum_{x\in\mathbf F_q}\chi(x(x-1)(x-z))\right|,
+$
+which the program computes directly once per cross-ratio class.
+
+For a fixed projective six-set let $S$ be the sum of its fifteen precomputed absolute traces. Singleton contributions vanish; even-degree correction constants and excluded-root contributions together cost at most $95$. The only remaining character term, of degree five, has genus two and costs at most $4\sqrt q$. Hence the entire projective orbit passes when $q-95-S>4\sqrt q$. The implementation checks this inequality using integers (positivity and a squared comparison), and falls back to exact bitset checking if it does not apply. The main finite classification also runs a pure bitset checker, so the trace shortcut is not necessary to trust its result.
+
 ## Infinite-family upper bound on universal shattering
 
 If $q=t^d$ with $\mathbf F_t\subset \mathbf F_q$ and $W\subset \mathbf F_t$ of size $k$, the Frobenius automorphism $x\mapsto x^t$ fixes every element of $W$ and preserves squarehood. Thus all witnesses in one Frobenius orbit have identical patterns on $W$. Burnside's lemma gives a total of
@@ -56,3 +66,13 @@ $$
 u(q)\le \log_2 q-\log_2\log_2 q+\log_2\log_2\log_2q+O(1).
 $$
 This is a logarithmic-scale deficit from the bare counting upper bound on an infinite family. It does not upper-bound the size of the largest individual shattered set and says nothing of that strength for prime fields.
+
+## Exact full-subfield pattern counts in fixed-degree extensions
+
+Take the prescribed set to be all of $\mathbf F_t$, and let an outside witness have monic minimal polynomial $P$ of degree $e>1$ dividing $d$. Then
+$$
+ \chi_{t^d}(x-a)=\chi_t\!\left((-1)^d P(a)^{d/e}\right).
+$$
+This is the norm formula: the conjugates of $x$ from its degree-$e$ subfield each repeat $d/e$ times in the full extension. Since $q\equiv1\pmod4$, the constant $(-1)^d$ has positive character. Thus all degrees with even cofactor $d/e$ share one all-positive word. Each irreducible with odd cofactor contributes its own quadratic-character sign word as soon as $t>(2d-1)^2$: two distinct minimal polynomials $P,Q$ are coprime and squarefree, so identical signs at every $a$ would force the squarefree product $PQ$ to have character sum $t$, contradicting Weil for degree at most $2d$. The same bound for $P$ rules out the all-positive word in the odd-cofactor case.
+
+Consequently, in that range the exact number of patterns equals the sum of the counts of monic irreducible polynomials of degree $e$ over divisors $e>1$ with $d/e$ odd, plus one if there is any divisor $e>1$ with $d/e$ even. In the quadratic case $d=2$, the even-degree bound sharpens the distinctness threshold to $t>2\sqrt t+1$, hence $t\ge7$. The fields of order $t=3,5$ are verified by literal orbit checks. Thus for every odd $t\ge3$ in a quadratic extension there are exactly $t(t-1)/2$ patterns on the whole subfield, each with exactly $(t-1)/2$ positive signs by the character sum $-1$ of an irreducible monic quadratic.
