@@ -38,12 +38,12 @@ With signed Lucas values L_{-j}=(-1)^j L_j, define
 ```
 W_i = (L_N - (-1)^i L_{N-2i})/5,     0≤i≤N.
 ```
-These are integers because the Lucas sequence modulo 5 repeats (2,1,3,4). The values W_0=W_N=0 and the step-two Lucas recurrence give 3W_i+W_{i-1}+W_{i+1}=D. Thus w_i=W_i/D. The first numerator is coprime to D: any common divisor divides D and 5W_1−D=L_{N-2}; the step-two recurrence reduces the gcd of these two Lucas values to gcd(L_0,L_2)=1 or gcd(L_1,L_3)=1. Consequently a perfect labeling has every period divisible by d=D/gcd(D,k), and existence implies d|P, equivalently q|k.
+These are integers because the Lucas sequence modulo 5 repeats (2,1,3,4). The values W_0=W_N=0 and the step-two Lucas recurrence give 3W_i+W_{i-1}+W_{i+1}=D. Thus w_i=W_i/D. Summing the row equations, and using w_1=w_h, gives the explicit coefficient sum(w)=(h+2W_1/D)/5. The first numerator is coprime to D: any common divisor divides D and 5W_1−D=L_{N-2}; the step-two recurrence reduces the gcd of these two Lucas values to gcd(L_0,L_2)=1 or gcd(L_1,L_3)=1. Consequently a perfect labeling has every period divisible by d=D/gcd(D,k), and existence implies d|P, equivalently q|k.
 
 For clarity, the possible common factor has no prime 5 as Lucas numbers are never zero mod 5. Modulo 4 the Lucas sequence has period six (2,1,3,0,3,3); modulo 3 it has period eight (2,1,0,1,1,2,0,2). Thus g=gcd(D,P) is the product of:
 - 1 when 3 does not divide N, 2 when 6 divides N, and 4 when N is an odd multiple of 3;
 - 3 when N is 2 modulo 4, and 1 otherwise.
-This gives a direct formula with no factorization of D.
+This gives a direct formula with no factorization of D. The two factors cannot be 4 and 3 simultaneously because the former requires odd N. Thus g is always one of 1,2,3,4,6, and the smallest realizable period is always in this same list.
 
 ## 4. Constructive sufficiency and the least period
 
@@ -59,3 +59,30 @@ For h≥6 the minimum possible positive k under the threshold is at least 19: ch
 ## 5. Scope and a finite-dimensional description
 
 The unrestricted exact rectangle problem remains open. The result above fully decides equality with its continuous asymptotic coefficient for all h,k, and the possible least period of a zero-slack optimum, not the finite end corrections or the exact positive gap in all other cases. All perfect periodic laws lie in a real affine family with at most nine parameters: two real Fourier parameters if 2|N, three if 3|N, and four if 5|N. The small-period constructive description is independent of the fixed-height dynamic-programming certificates.
+
+## 6. Cylinders and the number of equality patterns
+
+For an actual simple cylinder P_h square C_n, n≥3, the continuous optimum is exactly nk sum(w): no horizontal end is missing, and the constant kw is feasible. An integer labeling has this same value if and only if all its inequalities are equalities. By the theorem above, the cylinder has zero integrality gap if and only if d=L_N/gcd(L_N,k) divides BOTH n and P. This includes all heights, demands, and circumferences, rather than only fixed-height cylinder cases. When the divisibility fails it does not calculate the integer optimum.
+
+Let r=2*[2|N]+3*[3|N]+4*[5|N]. The spectral list is complete, and every listed mode really occurs on the period-P cylinder (or on its degree-counted periodic word if P≤2). The homogeneous real solution space therefore has dimension exactly r. For each fixed h, let C_h be the compact rational polytope of period-P nonnegative real labels with exact demand one. It has a positive point and relative dimension r. Labelled bi-infinite perfect laws of demand k are exactly the integer points of k C_h. If k is an admissible multiple of q, choose an integer point z in q C_h from the templates. All integer labels at k=m q correspond to points of the rank-r lattice ker(A) intersect Z^(hP) in m(q C_h−z), where A is the integer closed-neighbourhood operator on the period word. This rational polytope contains a relative ball and is bounded, so the count is Theta_h(m^r), by comparing balls and boxes in a lattice basis (and is one if r=0). Counting the laws modulo translation changes these bounds by at most the constant factor P. For inadmissible demands the number is zero.
+
+## 7. A universal eventual period for the finite open optimum in the zero-gap regime
+
+Suppose q|k. Write m=k sum(w) and let d be the minimum period in the theorem. Let S be the number of compressed states in §1. Then
+```
+G(h,k,n+P)=G(h,k,n)+P m
+```
+for every sufficiently large n, with an explicit sufficient cutoff
+```
+B=9(d+1)hk,    n ≥ (B+1)(S+P+2)+B.
+```
+This is an upper period bound for the optimum sequence, not a statement that its least period equals d or P.
+
+To prove it, restrict a period-d perfect labeling to n columns and replace each end column by k's. This adds at most 2hk and the incomplete period contributes at most (d−1)hk above the bulk mean. For an optimal open labeling x, write its integral slack at (i,j) as the closed-neighbourhood sum minus k. The exact weighted identity is
+```
+G(h,k,n)−n m = sum_{i,j} w_i slack_{i,j}
+               + sum_i w_i(x_{i,1}+x_{i,n}).
+```
+Even for n=1 both missing horizontal copies are counted. Each column having positive slack somewhere contributes at least min(w)≥1/9. There are therefore at most B columns not wholly exact. The displayed length bound forces a consecutive exact run of at least S+P+2 columns.
+
+At a wholly exact column, the actual next column is precisely the stored residual d of its compressed state. In the first S+1 states of an exact run, two states repeat. The intervening columns form a perfect periodic word: its recurrence is deterministic while the columns are wholly exact, and the repeated endpoint is itself exact, so its actual predecessor also certifies equality across the new join. A perfect word has period P by §2. While there is exact run left, its continuation agrees with the same deterministic successor. There is enough room to delete a full period P, and a period may also be inserted at the join, preserving all constraints and all other columns. The cost of the inserted/deleted word is exactly P m. Insert it into an optimum of length n for one inequality and delete it from an optimum of length n+P for the other.
