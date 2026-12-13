@@ -319,11 +319,164 @@ function scalar(z){
 }
 
 
+
+function critical(z,stepLimit=2500000){
+ const {h,k,start,period:p,gain:g}=z,q=setup(h,k),T=build(q);
+ let aa=initial(q),J=new Int32Array(q.S).fill(INF);
+ for(let n=1;n<start+p;n++){if(n>=start)for(let i=0;i<aa.length;i++)if(aa[i]<INF)J[i]=Math.min(J[i],p*aa[i]-g*n);if(n+1<start+p)aa=advance(q,T,aa);}
+ if(J.some(a=>a===INF))throw Error("critical potential absent");
+ const P=J.slice();prefix(q,P);
+ const {C,W,V,D,H,U,S}=q,A=Array.from({length:S},()=>[]),R=Array.from({length:S},()=>[]);
+ const cmp={pairs:0,edges:0};
+ for(let c=0;c<C;c++)for(let b=0;b<C;b++){
+  const i=c*C+b,dst=T.B[i],u=P[T.A[i]],delta=u+p*W[c]-g-J[dst];if(delta<0)throw Error("invalid potential");
+  if(delta)continue;
+  cmp.pairs++;
+  const src=V[b],off=b*h,lim=Array.from({length:h},(_,j)=>Math.min(D[c*h+j],H[off+j]));
+  function visit(j,s){
+   if(j===h){if(J[s]===u){A[s].push(dst);R[dst].push(s);if(++cmp.edges>stepLimit)throw Error("critical graph cap");}return;}
+   for(let v=0;v<=lim[j];v++)visit(j+1,s+v*U[off+j]);
+  }
+  visit(0,src);
+ }
+ const seen=new Uint8Array(S),finish=[];
+ for(let i=0;i<S;i++)if(!seen[i]){
+   const st=[[i,0]];seen[i]=1;
+   while(st.length){const top=st.at(-1),v=top[0];if(top[1]<A[v].length){const w=A[v][top[1]++];if(!seen[w]){seen[w]=1;st.push([w,0]);}}
+    else{finish.push(v);st.pop();}}
+ }
+ const color=new Int32Array(S).fill(-1),cyclic=[];let scc=0,steps=0;
+ const colOf=v=>{let l=0,r=C;while(l+1<r){const m=(l+r)>>>1;if(V[m]<=v)l=m;else r=m;}return l;};
+ for(let j=finish.length-1;j>=0;j--){
+  const v=finish[j];if(color[v]>=0)continue;
+  const group=[v];color[v]=scc;
+  for(let t=0;t<group.length;t++)for(const w of R[group[t]])if(color[w]<0){color[w]=scc;group.push(w);}
+  if(group.length>1||A[v].includes(v)){
+   const inner=v=>A[v].filter(w=>color[w]===scc),m=group.reduce((a,v)=>a+inner(v).length,0),simple=m===group.length;
+   let word=null,Wt=null;
+   if(simple){let s=v,path=[];do{path.push(s);s=inner(s)[0];}while(s!==v);if(path.length!==group.length)throw Error("wrong cycle");word=path.map(s=>colOf(s));Wt=word.reduce((a,c)=>a+W[c],0);if(p*Wt!==g*group.length)throw Error("cycle weight mismatch");}
+
+   const simpleCycles=[],lim=2500000;
+   let complete=true;const touched=new Uint8Array(S),ids=group.slice().sort((a,b)=>a-b);
+   function emit(path){
+    const labels=path.map(colOf),total=labels.reduce((a,c)=>a+W[c],0),L=labels.length;
+    if(p*total!==g*L)throw Error("bulk word incorrect weight");
+    for(let j=0;j<L;j++)for(let i=0;i<h;i++){
+     const a=labels[(j+L-1)%L]*h,b=labels[j]*h,c=labels[(j+1)%L]*h;
+     if(D[a+i]+D[b+i]+D[c+i]+(i?D[b+i-1]:0)+(i+1<h?D[b+i+1]:0)<k)throw Error("literal bulk infeasibility");
+    }
+    simpleCycles.push({length:L,labels,weight:total});
+   }
+   function walk(s,t,path){
+    if(++steps>lim){complete=false;return;}
+    touched[t]=1;path.push(t);
+    for(const f of inner(t)){
+      if(f<s)continue;
+      if(f===s)emit(path);
+      else if(!touched[f]&&complete)walk(s,f,path);
+    }
+    path.pop();touched[t]=0;
+   }
+   if(simple)emit(word.map((_,j)=>{let t=v;while(j-->0)t=inner(t)[0];return t;}));
+   else if(group.length<=220)for(const z of ids){if(!complete)break;walk(z,z,[]);}
+   else complete=false;
+   cyclic.push({n:group.length,m,simple,word,Wt,simpleCycles,complete,internalAdjacency:ids.map(v=>[v,colOf(v),inner(v)])});
+
+  }
+  scc++;
+ }
+ return {h,k,g,p,states:S,tightPairs:cmp.pairs,tightEdges:cmp.edges,components:scc,cyclic};
+}
+
+function minResidueDefect(z,word,bound=26,mod=26,res=13,cap=180000000){
+ const {h,k,start,period:p,gain:g}=z,q=setup(h,k),T=blockSetup(q);
+ let A=initial(q),J=new Int32Array(q.S).fill(INF);
+ for(let n=1;n<start+p;n++){if(n>=start)for(let i=0;i<A.length;i++)if(A[i]<INF)J[i]=Math.min(J[i],p*A[i]-g*n);if(n+1<start+p)A=blockAdvance(q,T,A);}
+ const {C,S,V,H,D,W,U}=q,{cols,rad}=T,[r0,r1,r2]=rad;
+ const colOf=v=>{let a=0,b=C;while(a+1<b){const m=(a+b)>>>1;if(V[m]<=v)a=m;else b=m;}return a;};
+ const guards=Array.from({length:h},(_,i)=>4<<(3*i)).reduce((a,b)=>a|b,0),pack=new Uint32Array(C);
+ for(let c=0;c<C;c++)for(let i=0;i<h;i++)pack[c]|=D[c*h+i]<<(3*i);
+ function successor(b,c){return V[c]+cols[0][c*r0+b%r0]+cols[1][c*r1+Math.floor(b/r0)%r1]+cols[2][c*r2+Math.floor(b/(r0*r1))];}
+ let b=word[0],a=word.at(-1),s=V[b];for(let i=0;i<h;i++)s+=Math.max(0,H[b*h+i]-D[a*h+i])*U[b*h+i];
+ for(let i=0,t=s;i<word.length;i++){
+  const b=word[i],c=word[(i+1)%word.length],v=successor(b,c);
+  if(p*W[c]-g+J[t]-J[v]!==0)throw Error("base is not critical");t=v;
+ }
+ const INF8=255,dd=new Uint8Array(S*mod).fill(INF8),pre=new Int32Array(S*mod).fill(-1),startID=s*mod,target=startID+res,lists=Array.from({length:bound+1},()=>[]);
+ const M=new Map();let visited=0,probes=0,near=0,loaded=0;dd[startID]=0;lists[0].push(startID);
+ function loads(t){
+  if(M.has(t))return M.get(t);
+  const c0=colOf(t);let d=0,j=t-V[c0];for(let i=h-1;i>=0;i--){const a=Math.floor(j/U[c0*h+i]);j-=a*U[c0*h+i];d|=a<<(3*i);}
+  const x0=c0%r0,x1=Math.floor(c0/r0)%r1,x2=Math.floor(c0/(r0*r1)),L=[];loaded++;
+  for(let c=0;c<C;c++){
+   if((((pack[c]+guards-d)&guards)>>>0)!==(guards>>>0))continue;
+   if(++probes>cap)throw Error("defect adjacency budget");
+   const v=V[c]+cols[0][c*r0+x0]+cols[1][c*r1+x1]+cols[2][c*r2+x2],r=p*W[c]-g+J[t]-J[v];
+   if(r<0)throw Error("negative reduced cost");if(r<=bound){L.push(v,r);near++;}
+  }
+  M.set(t,L);return L;
+ }
+ let cost=null,path=null;
+ outer:for(let cost0=0;cost0<=bound;cost0++){
+  const L=lists[cost0];
+  for(let i=0;i<L.length;i++){
+   const x=L[i];if(dd[x]!==cost0)continue;visited++;
+   if(x===target){cost=cost0;break outer;}
+   const b=Math.floor(x/mod),res=(x%mod+1)%mod,R=loads(b);
+   for(let j=0;j<R.length;j+=2){
+    const y=R[j]*mod+res,cost1=cost0+R[j+1];
+    if(cost1<=bound&&cost1<dd[y]){dd[y]=cost1;pre[y]=x;lists[cost1].push(y);}
+   }
+  }
+ }
+ if(cost!==null){
+   path=[];let v=target;while(v!==startID){path.push(colOf(Math.floor(v/mod)));v=pre[v];if(v<0)throw Error("broken path");}
+   path.reverse();
+   const n=path.length,total=path.reduce((a,x)=>a+W[x],0);
+   if(n%mod!==res||p*total-g*n!==cost)throw Error("cycle deficient");
+   for(let j=0;j<n;j++)for(let i=0;i<h;i++){
+     const a=path[(j+n-1)%n]*h,b=path[j]*h,c=path[(j+1)%n]*h;
+     if(D[a+i]+D[b+i]+D[c+i]+(i?D[b+i-1]:0)+(i+1<h?D[b+i+1]:0)<k)throw Error("independent literal repair infeasible");
+   }
+ }
+ return {h,k,mod,res,bound,visited,probes,near,loaded,cost,path};
+}
+
+function patchHalf(z){
+ const {h,k}=z,q=setup(h,k),w=z.cyclic[0].word;const p=w.length/2;if(!Number.isInteger(p))throw Error("odd bulk word");
+ function chk(X,i,j){const n=X.length;
+  return X[j][i]+(i?X[j][i-1]:0)+(i+1<h?X[j][i+1]:0)+X[(j+n-1)%n][i]+X[(j+1)%n][i];
+ }
+ const output=[];
+ for(let a=0;a<w.length;a++){
+  const base=Array.from({length:p},(_,j)=>Array.from(q.D.slice(w[(a+j)%w.length]*h,w[(a+j)%w.length]*h+h)));
+  const bad=[];for(let j=0;j<p;j++)for(let i=0;i<h;i++){const c=chk(base,i,j);if(c<k)bad.push([i,j,k-c]);}
+  const rel=Array.from({length:p},(_,j)=>j).filter(j=>bad.some(([i,t])=>j===t||j===(t+1)%p||j===(t+p-1)%p)).flatMap(j=>Array.from({length:h},(_,i)=>[i,j])).filter(([i,j])=>base[j][i]<k);
+  let min=100,witness=null;
+  function fit(X,cap,use,start){
+   if(bad.every(([i,j])=>chk(X,i,j)>=k)){witness=use.slice();return true;}
+   if(!cap)return false;
+   for(let z=start;z<rel.length;z++){
+    const [i,j]=rel[z];if(X[j][i]>=k)continue;
+    X[j][i]++;use.push([i,j]);if(fit(X,cap-1,use,z))return true;use.pop();X[j][i]--;
+   }
+   return false;
+  }
+  for(let b=0;b<=5;b++){if(fit(base.map(v=>v.slice()),b,[],0)){min=b;break;}}
+  output.push({a,bad,min,witness});
+ }
+ const best=Math.min(...output.map(x=>x.min));return {h,k,p,best,output};
+}
 const mode=process.argv[2],args=process.argv.slice(3).map(Number);
 function send(z){console.log(JSON.stringify(z));}
 if(mode==="lucas"){send(lucasControls(args[0]??300));}
 else if(mode==="resonance"){send(resonanceControls(args[0]??150,args[1]??150));}
 else if(mode==="brute"){const R=bruteControls();send({fixtures:R.length,nodes:R.reduce((a,b)=>a+b.nodes,0)});}
+else if(["bulk","defect","patch"].includes(mode)){
+ const fs=require("node:fs"),path=require("node:path"),R=JSON.parse(fs.readFileSync(path.join(__dirname,"results.json"),"utf8"));
+ if(mode==="bulk"){const [h,k]=args,z=R.profiles.find(r=>r.h===h&&r.k===k);if(!z||!z.period)throw Error("missing fixed-pair receipt");send(critical(z));}
+ else{const z=R.profiles.find(r=>r.h===8&&r.k===2),b=R.bulkCriticalComponents.find(r=>r.h===8&&r.k===2);if(mode==="patch")send(patchHalf(b));else send(minResidueDefect(z,b.cyclic[0].word));}
+}
 else if(["dense","blocked","pair"].includes(mode)){
  const [h,k,max=300]=args;if(![h,k,max].every(Number.isSafeInteger)||h<1||k<1||max<1)throw Error("positive integers required");
  if(mode==="dense") {const x=solve(h,k,max);send({...x,scalar:scalar(x)});}
@@ -334,4 +487,4 @@ else if(["dense","blocked","pair"].includes(mode)){
   send(pairReference(h,k,z.period,z.start,z.gain,z.values,args.length>=3?max:null));
  }
 }
-else throw Error("usage: node verify.js dense|blocked|pair h k [max] | lucas [maxHeight] | resonance [height period] | brute");
+else throw Error("usage: node verify.js dense|blocked|pair h k [max] | lucas [maxHeight] | resonance [height period] | brute | bulk h k | patch | defect");
