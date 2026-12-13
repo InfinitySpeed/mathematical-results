@@ -39,3 +39,15 @@ This is a finite table-independent estimate, not an improved nonvanishing asympt
 ### Why this local exchange cannot prove optimality by itself
 
 For integers a,r≥1, take a direct sum of r identical blocks, each the 2413 pattern inflated by four increasing intervals of length a. No simple-pattern occurrence crosses a nontrivial direct-sum cut, by the same interval argument above. Within each block every copy uses four distinct intervals, and every such transversal is a copy. Thus the host has r a⁴ occurrences, while every vertex lies in a³ occurrences. Its exchange gain is therefore −c(u,v)≤0 for every delete-and-clone move, even though at fixed r its density tends to 3/(32r³) as a→∞. These positive limiting densities can be arbitrarily small compared with the known global density at least 0.1047. The statement is about this clone neighborhood, not arbitrary relocation, multiple-exchange stability, or constrained optima of other certified searches.
+
+## Faster exact insertion through a two-dimensional difference grid
+
+For parent positions i<j<l and their values a,b,v, an inserted point of rank y has x parent points before it. The four possible roles in a new copy give the following rectangles of integer slots (inclusive endpoints), each under the stated parent order. Here n is the child length:
+```
+new position in copy   guard        x interval       y interval
+first                  b<v<a        [0,i]            [b+1,v]
+second                 b<a<v        [i+1,j]          [v+1,n]
+third                  a<v<b        [j+1,l]          [1,a]
+fourth                 v<a<b        [l+1,n−1]        [a+1,b]
+```
+The guards and rank intervals follow by using p[k]<p[i]<p[l]<p[j] for the child and noting that exactly the old ranks at least y increase by one. Add one to each qualifying rectangle using four signed difference entries. A two-dimensional prefix sum gives all n² extension counts in O(n³) arithmetic steps per parent instead of the O(n⁵) direct search over new slots and old triples. Computing the pattern of a qualifying child and deduplicating its rotation orbit is an additional cost, not included in this arithmetic claim.
