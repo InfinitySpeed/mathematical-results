@@ -1,0 +1,9 @@
+# Jointly optimal time and space for a quadratic Bernoulli factory
+
+**Result.** For every fixed integer $m\ge1$, there is a deterministic, exact finite-state procedure outputting heads with probability $1/(2(1+2^m(2p-1)^2))$ from independent input coins of unknown bias $0<p<1$. It uses $O(2^{m/2})$ charged states and $O(2^m+1/[p(1-p)])$ expected input tosses. Uniformly on $[1/4,3/4]$ both resource orders are best possible. The state lower bound is due to Barritz; the toss lower bound is proved here even with unlimited memory. At the endpoints the dependence on $1/[p(1-p)]$ is also necessary; no matching pointwise lower bound on the $2^m$ term away from $1/2$ is claimed.
+
+The published upper bounds at the same state order were $O(2^{2m})$ on that interval and $O(2^{3m/2})$ at exactly $1/2$. The new algorithm reorders the two exit tests in the published adjacent-walk acceptance rule, so that the costly walk is run only after a successful, cheaper test. A separate, exact detector wrapper controls very skewed biases. Constants and exact state minima remain open; no claim of first discovery beyond the bounded prior-art check.
+
+- [State of the art and credit](STATE-OF-THE-ART.md); [analytic proof](PROOF.md); [hypothesis ledger](HYPOTHESES.md).
+- With Node.js, run `node verify.js` to reproduce `expected.json`. All identities and Markov-chain results are checked using exact integers or fractions. Human-readable decimal timings are illustrations, not the proof.
+- Checks: 49 old/new graph pairs; 48 wrapped machine graph cases, including input biases 1/100 and 99/100; 108 independent homogeneous-polynomial cases totaling 4,905 route identities; machine inventories for $m=1$ through 12. At fairness and $m=7$, the old and reverse graphs take approximately 5,302.05 and 2,165.66 expected tosses, respectively. This is not a pointwise finite-size dominance claim (and reverse has a larger finite state count in that example).
