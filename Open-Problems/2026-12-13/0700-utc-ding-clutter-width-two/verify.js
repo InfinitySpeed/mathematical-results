@@ -58,7 +58,7 @@ function pairBip(edges,n){
  return true;
 }
 function solver(){
- const cache=Array.from({length:9},()=>new Map()),ctr={computed:0,pack:0,pairImmediate:0,global2:0,global3:0,mini2:0,mini3:0};
+ const cache=Array.from({length:16},()=>new Map()),ctr={computed:0,pack:0,pairImmediate:0,global2:0,global3:0,mini2:0,mini3:0};
  function get(E,n,keep=false){
   if(!E.length||E[0]===0)return {a:1,b:1};
   const key=E.join(","),s=cache[n];if(!keep&&s.has(key))return s.get(key);
@@ -379,6 +379,92 @@ function census(n,prescribedPair){
  return {...R,counts:S.ctr};
 }
 function through6(){const S=candidateLists(5),r=allThreeLifts(S.out,6);S.out.push(r.output);return {list:S.out,counts:r.c};}
+
+function splitStar(E,n,v,blocks){
+ const ids=new Map();let k=0;for(let u=0;u<n;u++)if(u!==v)ids.set(u,k++);
+ const proj=e=>Array.from(ids,([u,j])=>e>>u&1?1<<j:0).reduce((a,b)=>a|b,0), t=n-1+blocks.length;
+ const F=E.filter(e=>!(e>>v&1)).map(proj);
+ for(let i=0;i<blocks.length;i++){F.push((1<<t)|(1<<(n-1+i)));for(const e of blocks[i])F.push(proj(e)|(1<<(n-1+i)));}
+ return normalize(F);
+}
+function setPartitions(A){
+ if(!A.length)return [[]];
+ const [x,...W]=A;
+ return setPartitions(W).flatMap(B=>[[[x],...B],...B.map((_,j)=>B.map((C,i)=>i===j?[x,...C]:C))]);
+}
+function baseStarTests(){
+ const fano=normalize(Array.from({length:7},(_,i)=>(1<<i)|(1<<((i+1)%7))|(1<<((i+3)%7))));
+ const cik=n=>normalize(Array.from({length:n},(_,i)=>(1<<i)|(1<<((i+1)%n))|(1<<((i+2)%n))));
+ const SS=solver(),R=[];
+ for(const [name,n,E] of [["C5^3",5,cik(5)],["Fano",7,fano],["C8^3",8,cik(8)]]){
+  const q=SS.get(E,n,true);
+  for(const v of [0]){
+   for(const B of setPartitions(E.filter(e=>e>>v&1)).filter(x=>x.length>=2)){
+    const F=splitStar(E,n,v,B),m=n+B.length;
+    const r=SS.get(F,m,true);
+    const ff=[];
+    for(let i=0;i<m;i++)for(const c of [false,true]){const M=minor(F,i,c),s=SS.get(M,m-1);if(!s.a||!s.b)ff.push({i,c,a:s.a,b:s.b});}
+    R.push({name,n,base:q,F,m,groups:B.map(a=>a.length),a:r.a,b:r.b,properBad:ff});
+   }
+  }
+ }
+ return R;
+}
+function closureTest(E,n,y,maxNodes=50000,maxSize=3){
+ const S=solver(),seen=new Set(),memos=Array.from({length:16},()=>new Map()),cnt={n,nodes:0,cap:false,bad2:0,badProper3:0,constraints:0,noFix:0,success:null,distance:{},maxSeen:0};
+ for(const e of E)if(y.reduce((a,x,i)=>a+(e>>i&1?x:0),0)<3)throw Error("bad initial witness");
+ const cost=(a,e)=>a.reduce((z,x,i)=>z+(e>>i&1?x:0),0);
+ const admissible=Array.from({length:1<<n},(_,i)=>i).filter(e=>2<=pop(e)&&pop(e)<=maxSize&&cost(y,e)>=3);
+ function add(a,v,x){const b=[...a];b.splice(v,0,x);return b;}
+ function bad(F,k,r){
+  const key=r+":"+F.join(","),memo=memos[k];if(memo.has(key))return memo.get(key);
+  if(!F.length||F[0]===0)return null;
+  let out=null;const g=getCovers(F,k),m=pop(F[0]),plain=Array(k).fill(1);
+  if(m>=r&&!exactPack(g,plain,r))out=plain;
+  if(!out&&r===3&&m===2){
+    const pairs=F.filter(e=>pop(e)===2), P=pairs.reduce((k,e)=>k|e,0);
+    for(let Z=P;;Z=(Z-1)&P){
+      if(pairs.every(e=>e&Z)&&pairs.reduce((acc,h)=>pop(h&Z)===1?acc|(h&Z):acc,0)===Z){
+       const b=Array.from({length:k},(_,i)=>1+(Z>>i&1));if(!exactPack(g,b,3)){out=b;break;}
+      }
+      if(!Z)break;
+    }
+  }
+  if(!out)outer:for(let v=0;v<k;v++)for(const c of [false,true]){
+    const T=minor(F,v,c),z=S.get(T,k-1);if(r===2?z.a:z.b)continue;
+    const b=bad(T,k-1,r);if(!b)throw Error("lost witness");
+    out=add(b,v,c?0:r);break outer;
+  }
+  if(!out)throw Error("bad cover unexpectedly missing");
+  if(F.some(e=>cost(out,e)<r)||exactPack(g,out,r))throw Error("bad certificate lift");
+  memo.set(key,out);return out;
+ }
+ function rec(F,depth){
+  if(cnt.success||cnt.cap)return;
+  const key=F.join(",");if(seen.has(key))return;seen.add(key);
+  if(++cnt.nodes>maxNodes){cnt.cap=true;return;}cnt.maxSeen=Math.max(cnt.maxSeen,depth);cnt.distance[depth]=(cnt.distance[depth]??0)+1;
+  let e2=false,failures=[];
+  const z=S.get(F,n);
+  if(!z.a){e2=true;cnt.bad2++;const b=bad(F,n,2);failures.push([b,2,-1,false]);}
+  else{
+   for(let v=0;v<n;v++)for(const c of [false,true]){const M=minor(F,v,c);if(!S.get(M,n-1).b)failures.push([add(bad(M,n-1,3),v,c?0:3),3,v,c]);}
+   if(!failures.length){
+    const p=exactPack(getCovers(F,n),y,3,true);if(p.pass)throw Error("fixed witness was lost");cnt.success={F,y,p};return;
+   }
+   cnt.badProper3++;
+  }
+  let cand=null;
+  for(const [b,r,v,c] of failures){
+    const list=admissible.filter(e=>!(v>=0&&!c&&(e>>v&1))&&!F.some(f=>(f&e)===f)&&cost(b,e)<r);
+    if(cand===null||list.length<cand.length)cand=list;
+  }
+  cnt.constraints+=failures.length;
+  if(!cand?.length){cnt.noFix++;return;}
+  for(const e of cand)rec(normalize([...F,e]),depth+1);
+ }
+ rec(E,0);return cnt;
+}
+
 const mode=process.argv[2], as=process.argv.slice(3).map(Number);
 function send(x){console.log(JSON.stringify(x));}
 if(mode==="literal" && Number.isInteger(as[0])&&as[0]>=3&&as[0]<=6)send(census(as[0],0));
@@ -387,6 +473,8 @@ else if(mode==="lift7"){const {list,counts}=through6();send({counts,result:liftS
 else if(mode==="split7"){const {list,counts}=through6();send({counts,result:variantSearch(list,7)});}
 else if(mode==="single8"){const {list,counts}=through6();send({counts,result:n8OnePairRank3(list)});}
 else if(mode==="witness6")send(witness6());
+else if(mode==="star")send(baseStarTests());
+else if(mode==="closure"){const seeds=baseStarTests().filter((_,i)=>[1,2,3,5,9].includes(i));for(const s of seeds){const y=Array(s.m).fill(1);y[s.m-1]=2;send({seed:s.F,name:s.name,...closureTest(s.F,s.m,y,12000,3)});}}
 else if(mode==="centred"){for(let n=0;n<=4;n++)send(pairCentredControls(n));}
 else if(mode==="quotient"){for(let n=3;n<=6;n++)send(quotientControls(n));}
-else throw Error("usage: node verify.js literal <3-6> | single <3-6> | lift7 | split7 | single8 | witness6 | centred | quotient");
+else throw Error("usage: node verify.js literal <3-6> | single <3-6> | lift7 | split7 | single8 | witness6 | star | closure | centred | quotient");
