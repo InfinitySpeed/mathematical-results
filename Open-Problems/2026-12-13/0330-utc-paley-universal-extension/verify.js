@@ -317,15 +317,18 @@ function cutoffAudit(){
  return R;
 }
 function run(options=[]){
- const pure=options.includes("--pure"),quick=options.includes("--quick"),four=[];
+ const pure=options.includes("--pure"),hybrid=options.includes("--hybrid"),quick=options.includes("--quick"),four=[];
  const r=options.find(x=>x.startsWith("--range="));
  let lo=5,hi=quick?593:1339;if(r)[lo,hi]=r.slice(8).split(":").map(Number);
  if(!r)for(let [q,p,d] of qp(169)){const f=field(p,d);for(let k of [2,3,4])four.push(testField(f,k));}
  const five=qp(hi).filter(([q])=>q>=lo).map(([q,p,d])=>{
    const F=field(p,d);
-   return q<433?testField(F,5):pure||q<953?projective(F,5):projectiveHybrid(F,5);
+   return q<433?testField(F,5):pure||q<953||(!hybrid&&q>=1181)?projective(F,5):projectiveHybrid(F,5);
  });
- if(r)return {lo,hi,pure,five};
+ const failedOrders=new Set([529,569,953]);
+ if(five.some(a=>a.cut||a.pass!==(a.q>=509&&!failedOrders.has(a.q))))throw Error("five-vertex theorem mismatch");
+ if(four.some(a=>a.cut||a.pass!==(a.q>=([0,0,9,29,89][a.k]))))throw Error("small theorem mismatch");
+ if(r)return {lo,hi,pure,hybrid,five};
  const affineCross=options.includes("--affine")?[509,521].map(q=>testField(field(q,1),5)):[];
  const failureOrbits=options.includes("--catalogue")?[529,569,953].map(q=>{const [,p,d]=qp(q).at(-1);return failCatalog(field(p,d));}):[];
  return {cutoff:cutoffAudit(),four,five,affineCross,failureOrbits,bolza:[569,953].map(q=>bolza(field(q,1))),projective:projectiveControls(),orbit:orbitControls(),traces:traceControls()};
