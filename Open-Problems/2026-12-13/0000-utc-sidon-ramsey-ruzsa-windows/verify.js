@@ -156,5 +156,39 @@ function makeReport(){
  return {rows:R,bounds:bound,audits};
 }
 
+function smallBoundary(){
+ const out=[];
+ for(const p of [3,5,7,11,13]){
+  const {m}=bestFor(p,false),v=p*(p-1);
+  let largest=m,cert=null,checks=0,maxNodes=0;
+  for(let n=v+m+1;;n++){
+   let found=false;
+   inner: for(const h of roots(p))for(let t=0;t<p-1;t++){
+    const z=boundary(p,h,t,n);checks++;maxNodes=Math.max(maxNodes,z.nodes);
+    ck(z.r!==null);
+    if(z.r){largest=n-v;cert={h,t,n,assignment:z.assignment};found=true;break inner;}
+   }
+   if(!found)break;
+  }
+  out.push({p,m,largest,cert,checks,maxNodes});
+ }
+ return out;
+}
+function directForcedControl(){
+ let trials=0;
+ for(const p of [17,19]){
+  const m=bestFor(p,false).m,v=p*(p-1);
+  for(const h of roots(p))for(let t=0;t<p-1;t++){
+   const C=classes(p,h,t,v),D=C.map(A=>new Set(A.flatMap(a=>A.filter(b=>b<a).map(b=>a-b))));
+   const colors=classes(p,h,t,v+m+1);
+   for(let x=v+1;x<=v+m+1;x++){
+    let normal=colors.findIndex(A=>A.includes(x));
+    for(let b=0;b<p;b++)if(b!==normal){ck(C[b].some(y=>D[b].has(x-y)));trials++;}
+   }
+  }
+ }
+ return trials;
+}
+
 function replay(){return {...makeReport(),small:smallBoundary(),directBoundaryPlacements:directForcedControl()};}
 if(typeof require!=='undefined'&&require.main===module) console.log(JSON.stringify(replay(),null,2));
