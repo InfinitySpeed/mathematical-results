@@ -350,6 +350,23 @@ function quotientControls(n){
 }
 
 
+
+function witness6(){
+ const S=solver(),R=[],n=6;
+ const perms0=A=>!A.length?[[]]:A.flatMap((x,i)=>perms0(A.filter((_,k)=>i!==k)).map(Q=>[x,...Q]));
+ const perms=perms0([2,3,4,5]).flatMap(q=>[[0,1,...q],[1,0,...q]]);
+ const p=(E,perm)=>E.map(e=>perm.reduce((u,v,i)=>u|(e>>i&1?1<<v:0),0)).sort((a,b)=>a-b).join(",");
+ countClutters(n,3,E=>{const z=S.get([...E],n,true);if(z.a&&!z.b)R.push([...E]);});
+ const groups=new Map();
+ for(const E of R){const k=perms.map(a=>p(E,a)).sort()[0];if(!groups.has(k))groups.set(k,[]);groups.get(k).push(E);}
+ const witness=Array.from(groups.values(),g=>{
+  const E=g[0],M=[];
+  for(let i=0;i<n;i++)for(const c of [false,true]){const F=minor(E,i,c),s=S.get(F,n-1);if(s.a&&!s.b)M.push({i,c,F,diag:s.diag});}
+  return {E,size:g.length,M};
+ });
+ return {n,count:R.length,witness};
+}
+
 function census(n,prescribedPair){
  const S=solver(),R={n,total:0,width2:0,ideal2:0,ideal23:0,minNon3Width2:[],byPairCount:{},width3MinNon3:0};
  R.total=countClutters(n,prescribedPair,E=>{
@@ -369,6 +386,7 @@ else if(mode==="single" && Number.isInteger(as[0])&&as[0]>=3&&as[0]<=6)send(cens
 else if(mode==="lift7"){const {list,counts}=through6();send({counts,result:liftSearch(list,7)});}
 else if(mode==="split7"){const {list,counts}=through6();send({counts,result:variantSearch(list,7)});}
 else if(mode==="single8"){const {list,counts}=through6();send({counts,result:n8OnePairRank3(list)});}
+else if(mode==="witness6")send(witness6());
 else if(mode==="centred"){for(let n=0;n<=4;n++)send(pairCentredControls(n));}
 else if(mode==="quotient"){for(let n=3;n<=6;n++)send(quotientControls(n));}
-else throw Error("usage: node verify.js literal <3-6> | single <3-6> | lift7 | split7 | single8 | centred | quotient");
+else throw Error("usage: node verify.js literal <3-6> | single <3-6> | lift7 | split7 | single8 | witness6 | centred | quotient");
