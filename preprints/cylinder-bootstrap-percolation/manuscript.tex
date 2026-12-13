@@ -1,0 +1,228 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{xcolor,graphicx}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\hypersetup{pdftitle={A primal--dual reduction for rooted forests and exact bootstrap percolation on cylinders},pdfauthor={InfinitySpeed},pdfsubject={Finite graph threshold dynamics and surface quadrangulations},pdfkeywords={bootstrap percolation; rooted forests; cylindrical grids; quadrangulations}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ind}[1]{\mathbf{1}_{\{#1\}}}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\title{\textbf{A primal--dual reduction for rooted forests}\\[2pt]
+and exact bootstrap percolation on cylinders}
+\author{InfinitySpeed}
+\date{13 December 2026 \quad\(\mid\)\quad Preprint, revised draft 1.1}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We determine the minimum size of a three-neighbour percolating set in every cylindrical grid \(C_m\square P_n\), answering Question~3.2 of Bushaw and Clifton. A counting identity expresses the remaining ambiguity as a one-seed defect. For even circumference \(m\ge6\) and odd length \(n\ge5\), an analytic reduction shows that the defect vanishes precisely when it vanishes on the cylinder with circumference \(m/2\) and length \((n-1)/2\). The reduction is a consequence of two broader results: independent seeds with a boundary-rooted forest complement are monochromatic in bipartite quadrangulations, and a corner refinement of a surface cellulation has an exact primal--dual description of its forest defect. As another application, we give a linear-time criterion for perfect configurations in refinements of polygon dissections. Finite, replayable frontier certificates support the cylindrical upper bound; the surface reduction and the odd-length equivalence do not rely on computation. Companion software returns both the minimum and an attaining seed set for any input dimensions.
+\end{abstract}
+\noindent\textbf{Keywords:} bootstrap percolation; induced forests; cylindrical grids; quadrangulations; graph duality.\\
+\textbf{MSC:} 05C35, 05D99.
+
+\section{Exact answer and scope}
+
+Three-neighbour bootstrap percolation initially activates a set \(S\) of vertices and repeatedly activates any remaining vertex with at least three active neighbours. A vertex never deactivates. Let \(f(m,n)\) be the minimum \(|S|\) that activates all of \(C_m\square P_n\), where \(m\ge3\), \(n\ge1\), and \(P_n\) has \(n\) vertices. The same threshold is used at the boundary. The problem is deterministic; it does not ask for a random critical probability.
+
+\begin{theorem}[Exact cylinder minimum]\label{th:main}
+For \(n=1\), \(f(m,1)=m\). For \(n\ge2\),
+\[
+ f(3,n)=n+2,\qquad
+ f(4,n)=\floor{3n/2}+1+\ind{n=3}.
+\]
+For \(m\ge5\), \(f(m,2)=m+\ind{m\text{ odd}}\) and \(f(m,3)=\ceil{3m/2}\).
+In the remaining range \(m\ge5,\ n\ge4\), set
+\[
+ L(m,n)=\ceil{\frac{m(n+1)+2\ind{m\text{ odd}}}{3}}.
+\]
+Then \(f(m,n)=L(m,n)+1\) if \(m\) is even, \(n\) is odd, \(3\mid m(n+1)\), and \(P(m,n)\) is false. Otherwise \(f(m,n)=L(m,n)\).
+The predicate \(P\), for \(m\ge3,\ n\ge2\), is determined by the following ordered rules:
+\[
+\begin{array}{ll}
+ m\text{ odd}:& \text{false};\\
+ m=4:& n\in\{2,5\};\\
+ m\ge6\text{ even},\ n\text{ even}:&3\mid m(n+1);\\
+ m\ge6\text{ even},\ n=3:&\text{false};\\
+ m\ge6\text{ even},\ n\ge5\text{ odd}:&P\bigl(m/2,(n-1)/2\bigr).
+\end{array}
+\]
+\end{theorem}
+
+Each recursive call strictly decreases both arguments. For example \(f(12,9)=40\) and \(f(18,9)=61\): the first reduces to the perfect \(6\times4\) case, while the second reduces to an odd circumference. For \(m\ge6\) even, no cylinder of length \(15\) is perfect, since iteration either reaches the small circumference rule or reaches length \(3\) (and neither branch yields perfection).
+
+\paragraph{Related work and contribution.}
+Benevides, Bermond, Lesfari and Nisse \cite{benevides} treat square grids and tori. For rectangles, Dukes, Noel and Romer \cite{dukes} characterize when the counting bound is attained; Hed\v{z}et and Henning \cite{hedzet} establish further grid cases. Bushaw and Clifton \cite{bushaw} determine the remaining rectangular values, and explain how the toroidal problem is covered by the decycling result of Pike and Zou \cite{pike}. Their Question~3.2 explicitly leaves \(C_m\square P_n\) open. The key distinction here is that the odd-length reduction is an equivalence: a perfect smaller cylinder gives a construction, and nonexistence on the smaller cylinder rules out equality on the larger one. The surface statement concerns a marked-forest deletion rule, which coincides with uniform threshold three on cylinders but not on general surface graphs.
+
+\section{Rooted forests and the counting defect}
+
+The two rim rows of a cylinder with \(n\ge2\) have degree three; all other vertices have degree four. Call the healthy vertices in the rim rows \emph{marks}. More generally, on a surface graph we consider the deletion rule that an unmarked healthy vertex can be deleted when its healthy degree is at most one, and a marked vertex when isolated. On the cylinder this is exactly the threshold-three rule. On a surface graph of varying degrees it amounts to activation thresholds \(\deg(v)-1\) off the boundary and \(\deg(v)\) at the boundary.
+
+\begin{lemma}\label{lem:forest}
+A seed set succeeds under this deletion rule if and only if its healthy induced graph is a forest with at most one mark in each component.
+\end{lemma}
+\begin{proof}
+A healthy cycle or a healthy path between two distinct marks is permanently stable. Conversely, in a tree with at most one mark, remove unmarked leaves until the tree is empty or consists of the isolated mark.
+\end{proof}
+
+For a successful \(S\), write \(e(S)\) for the number of edges within \(S\), and \(c_0\) for the number of healthy components without a mark. With \(u\) healthy vertices, \(c\) healthy components and \(b\) healthy marks, there are \(u-c\) healthy edges and the sum of healthy vertex degrees in the cylinder is \(4u-b\). The full grid has \(2mn-m\) edges, so
+\begin{equation}\label{eq:defect}
+ 3|S|=m(n+1)+e(S)+c_0,\qquad c_0=c-b.
+\end{equation}
+For odd \(m\), each rim contributes at least one seed--seed edge, since adjacent healthy rim vertices would join two marks. Thus \(L(m,n)\) is a lower bound. We call a configuration \emph{perfect} if its seeds are independent and every healthy component is a tree with exactly one mark. In the cylinder this means \(e(S)+c_0=0\). For even \(m\) with \(3\mid m(n+1)\), perfection is equivalent to attaining the counting bound.
+
+\section{The surface reduction}
+
+All cellulations below are finite and regular, with simple face boundaries and boundary cycles. The surfaces are compact and connected. The duality argument uses \(\mathbb F_2\) coefficients, so orientability is not required.
+
+\begin{lemma}[Monochromaticity]\label{lem:mono}
+In a bipartite quadrangulation of a surface, suppose \(S\) is independent and the induced healthy graph satisfies Lemma~\ref{lem:forest}, with every healthy boundary vertex marked. Then all seeds belong to the same bipartition class.
+\end{lemma}
+\begin{proof}
+Every square has one or two seeds: a square with none is a healthy cycle, and independence permits at most two. Triangulate a one-seed square using the diagonal through that seed, and a two-seed square using the diagonal joining the seeds. At every boundary the colours alternate between seed and healthy, because neither two adjacent seeds nor two adjacent healthy boundary vertices are allowed. Cap each boundary by a triangulated disk coned to one new seed, assigning this seed the bipartition colour of the seeds on its rim.
+
+In the resulting closed surface \(M\), let \(A\) be the full subcomplex on the seeds. Every edge of \(A\) has endpoints of the same colour. The full healthy subcomplex is exactly the original healthy forest: every added diagonal or cap spoke meets a seed, and every triangle contains a seed. The complement \(M\setminus A\) deformation retracts onto this forest by discarding seed barycentric weights and renormalizing the healthy weights within each simplex. The formulas agree on shared faces. Relative duality \cite[\S3.3, after Theorem~3.44]{hatcher} identifies \(H_2(M,M\setminus A;\mathbb F_2)\) with \(H^0(A;\mathbb F_2)\). The long exact sequence gives a surjection from \(H_2(M;\mathbb F_2)\), since \(H_1(M\setminus A;\mathbb F_2)=0\). The domain is one-dimensional and \(A\) is nonempty, so \(A\) is connected. Its edges preserve colour, proving the claim. The facewise triangulation can be treated as a \(\Delta\)-complex, to allow distinct diagonals with the same endpoints; a common subdivision justifies the use of relative duality for the underlying pair. The barycentric deformation is defined on the original triangulated cells.
+\end{proof}
+
+The same homological argument for a closed connected triangulated \(d\)-manifold, \(d\ge2\), and complementary full subcomplexes \(A,U\), with \(A\) nonempty and proper, gives the standard duality consequence
+\[
+ \#\pi_0(A)-1
+ =\dim_{\mathbb F_2}\ker\!\left(H_{d-1}(U;\mathbb F_2)
+                      \longrightarrow H_{d-1}(M;\mathbb F_2)\right).
+\]
+Here \(H_d(M\setminus A)=0\) because no component of that open manifold is compact. This identity is background, not a claim about arbitrary higher-dimensional threshold dynamics.
+
+\begin{theorem}[Primal--dual defect]\label{th:surface}
+Start with a regular polygonal cellulation of a surface with nonempty boundary. Assume each interior edge has two distinct incident faces. Form its corner quadrangulation by inserting an edge midpoint and a face centre, and joining each midpoint to its two original endpoints and the centres of its incident faces. Mark all boundary vertices. Prescribe that seeds lie in the colour of the original vertices and face centres, and seed every original boundary vertex.
+
+Let \(X\) be the healthy original vertices and \(Y\) the healthy face centres. Let \(D\) have one vertex per face and one edge per interior edge joining its incident faces, with no outside vertex. Keep parallel dual edges, and weight each face by its number of boundary edges. The seed set succeeds if and only if:
+\begin{enumerate}
+\item no vertex of \(X\) is incident with a face of \(Y\);
+\item the primal multigraph induced by \(X\) is a forest;
+\item \(D[Y]\) is a forest with at most one unit of mark weight in each component.
+\end{enumerate}
+For a successful set, its number of unmarked healthy components is the sum of the number of primal components on \(X\), the number of weight-zero dual components on \(Y\), and the number of interior edge midpoints with no healthy neighbour.
+
+In particular, there is a perfect configuration in this phase exactly when there is a set \(Y\) for which \(D\setminus Y\) induces no edges and every component of \(D[Y]\) is a tree of weight one.
+\end{theorem}
+\begin{proof}
+Every midpoint is healthy. An incident healthy original vertex and healthy face centre share the midpoints of the two adjacent sides at that corner, giving a healthy four-cycle. When mixed incidence is absent, any midpoint has zero, one or two healthy neighbours of a single type. The two-neighbour midpoints subdivide primal or dual edges; the one-neighbour midpoints are leaves; the zero-neighbour midpoints are isolated. A boundary midpoint is either an isolated mark or a marked leaf of its incident face centre. No primal component carries a mark, since the original boundary vertices are seeded. This proves the equivalence and the defect formula, also accounting for isolated boundary marks.
+
+Defect zero now forces \(X=\varnothing\). It also forbids uncovered interior midpoints, so every dual edge meets \(Y\), and each dual component must have weight one. These conditions suffice by the same construction. A parallel pair in either induced multigraph is a cycle, exactly as its subdivision in the healthy graph.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{fig-refinement.pdf}
+\caption{A corner refinement. Original vertices and face centres lie in the same bipartition class. If an original vertex and an incident face centre are both healthy, the healthy midpoints of the adjacent sides close the four-cycle in panel B.}
+\label{fig:refinement}
+\end{figure}
+
+\begin{corollary}[Polygon dissections]
+For a polygon dissected by noncrossing diagonals, without interior original vertices, the existence of a perfect configuration in its corner quadrangulation can be decided in linear time. If the dissection is a triangulation whose face dual is a path, perfection holds exactly for an odd number of triangles.
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:mono}, seeds have one colour. If the midpoint colour is chosen, all original vertices are healthy boundary marks. Each healthy midpoint of an interior diagonal would join two marks. A boundary midpoint is itself marked and would be adjacent to marked original vertices if healthy. Thus all midpoints would be seeds, leaving the healthy face centres isolated and unmarked. Thus only the colour in Theorem~\ref{th:surface} is possible.
+
+The dual of a polygon dissection is a tree. Root it and use three states at each vertex: excluded from \(Y\), in \(Y\) with open-component weight zero, or in \(Y\) with open-component weight one. An excluded parent requires each child to be selected and close a weight-one component; at a selected parent, selected children merge their weights and excluded children are allowed. The root is either excluded or selected with weight one. This computes the criterion in time linear in the tree. For a path-dual triangulation with at least two faces, the ends have weight two and the internal vertices weight one. Both selected and excluded sets must alternate along the path, with both ends excluded. This is possible exactly for odd path order. A single triangular face is excluded and also works.
+\end{proof}
+
+\pagebreak[2]
+\section{Odd-length cylinder equivalence}
+
+\begin{lemma}\label{lem:halving}
+For even \(m\ge6\) and odd \(n\ge5\), the large cylinder has a perfect configuration if and only if \(C_{m/2}\square P_{(n-1)/2}\) does.
+\end{lemma}
+\begin{proof}
+Take the annular square cellulation with graph \(C_{m/2}\square P_{(n+1)/2}\); its corner quadrangulation is \(C_m\square P_n\). The face dual is \(C_{m/2}\square P_{(n-1)/2}\). In this range each of its rim vertices has precisely one boundary-edge incidence from the original cellulation, so the weights in Theorem~\ref{th:surface} are the usual boundary marks. The smallest reduced circumference is three, giving the ordinary cycle, and the smallest reduced length is two, giving two distinct rims.
+
+By Lemma~\ref{lem:mono}, a perfect configuration in the large cylinder uses one colour. Translation by one column interchanges the colours and preserves the cylinder, so we may choose the colour of the original vertices and face centres. On the rims it seeds every original boundary vertex. Theorem~\ref{th:surface} then gives precisely the perfect-configuration criterion in the face dual. Conversely a perfect set in the face dual gives one in the large cylinder by the reverse construction in that theorem.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{fig-cylinder.pdf}
+\caption{A perfect \(12\times9\) cylinder and the \(6\times4\) configuration obtained by reduction. The seed counts are \(40\) and \(10\). The left configuration is obtained by lifting the right one; the companion program prints both using the same masks.}
+\label{fig:halving}
+\end{figure}
+
+\section{Small cases and the uniform upper bound}
+
+For \(n=1\), every vertex has degree two and must be seeded. If \(n=2\), every healthy vertex is marked, so healthy vertices must be independent. Their maximum is \(2\floor{m/2}\), achieved by taking one healthy vertex per column in alternating rows, leaving one column empty when \(m\) is odd. If \(n=3\), every column has at most two healthy vertices and adjacent columns cannot both have two: their marks meet directly on a rim or are connected through the middle row. Summing the adjacent-column limits gives at most \(\floor{3m/2}\) healthy vertices. Equality follows by using the two rim vertices of \(\floor{m/2}\) nonadjacent columns and only the middle vertex in every other column.
+
+For \(m=3\), the rims admit at most one healthy vertex each, and every other row admits at most two. Use alternating distinct healthy pairs in the interior, and the omitted vertex of the neighbouring interior row at each rim. The marks are isolated; consecutive pairs share just one column. The \(n=2\) case is covered above. For \(m=4\), two consecutive interior rows cannot both contain three healthy vertices: two distinct connecting edges between their connected triples would create a cycle. Thus there are at most \(2n+\floor{(n-1)/2}\) healthy vertices. At \(n=3\) a middle triple connects marks if each rim has two healthy vertices, reducing the bound by one. Sharp healthy row masks at lengths \(2,3,4\) are \((10,5),(5,14,1),(10,5,11,5)\) respectively, with columns numbered from the least significant bit. For odd \(n\ge5\) use \((5,14,5)\) followed by \((11,5)\) repeated \((n-3)/2\) times. Consecutive rows share just one position and the two isolated positions of the third row separate the components touching the ends. For even \(n\ge6\) append a row \(10\) to the construction at \(n-1\); the new marks are isolated. These cases prove the stated formulas and the \(m=4\) and \(n=3\) stops for perfection.
+
+\begin{lemma}[One-seed upper bound]\label{lem:upper}
+For \(m\ge5,\ n\ge4\),
+\[
+ f(m,n)\le L(m,n)+\ind{m\text{ even},\,n\text{ odd},\,3\mid m(n+1)}.
+\]
+\end{lemma}
+\begin{proof}
+The construction uses a six-column insertion. In an even-length cylinder, if an old seam has complementary columns alternating in opposite phases, insert a six-column strip with healthy row masks
+\[
+ 42,\ (23,58)^{(n-2)/2},\ 21 .
+\]
+Each of its two triples of columns consists of a vertical path rooted in one rim, healthy leaves, and isolated marks on the opposite rim. Both new seams have no edge between healthy vertices, so the forest criterion is preserved.
+
+For odd \(n\ge5\) use the row masks
+\[
+ 42,\ 21,\ 63,\ 42,\ (23,58)^{(n-5)/2},\ 21 .
+\]
+Its two side columns alternate in opposite phases except at row index \(2\) (starting at \(0\)), where both are healthy and the phases exchange. This strip has exactly one unmarked component joining those two ports. The full third row joins the healthy positions in the second and fourth rows; the first row is disjoint from the second. Below the fourth row the middle column of the first triple continues this component, with leaves on its sides, and stops before the last row. The second triple has a separate path rooted in the last row; its middle column is absent in the fourth row. All other components are isolated marks. Across an old seam matching these two side columns, the new strip therefore replaces the single healthy crossing by a path with tree branches and adds disjoint rooted trees. Either strip adds \(2(n+1)\) seeds, does not change \eqref{eq:defect}'s defect, and leaves a matching seam for further insertions.
+
+It remains to certify compatible base patterns at circumferences \(6,8,9,10,11,13\), one per residue modulo six, and the unrestricted values at \(5,7\). The finite transfer certificate in Appendix~\ref{app:cert} establishes the asserted upper values at each base. The other circumferences follow by insertion, since \(L\) increases by exactly \(2(n+1)\) when \(m\) increases by six, without changing its exceptional correction.
+\end{proof}
+
+Combining the lower bound with Lemma~\ref{lem:upper} leaves a choice only for even \(m\), odd \(n\) and integral \(m(n+1)/3\). In those cases equality is equivalent to perfection by \eqref{eq:defect}, and Lemma~\ref{lem:halving} decides it recursively. At even \(m\ge6\) and even length, equality with \(L\) is guaranteed by the same upper bound or the elementary \(n=2\) case, giving the stated perfect criterion. Odd \(m\) is never perfect by the rim count. This proves Theorem~\ref{th:main}.
+
+\appendix
+\section{Finite certificates and offline reproduction}\label{app:cert}
+The exact upper certificate represents a processed prefix by its occupied healthy frontier, the partition of that frontier induced by connectivity, and a flag indicating each component containing a mark. It can equivalently represent all marked components as attached to one auxiliary root. A new row introduces its known horizontal and previous-to-new edges and its boundary marks when applicable. Reject a cycle (including one through the auxiliary root, which would join two marks). Charge a seed--seed edge as soon as both endpoints are processed, and charge an unmarked component once it disappears from the frontier. Both charges are nonnegative. For each state keep only the least accrued defect, at cutoff four; the terminal row is marked, with remaining unmarked components charged at closure. The terminal choice and the continuation choices are distinct. All row masks are searched subject only to the required seam conditions, or with no seam restriction at circumferences \(5,7\).
+
+A repeated entire cost vector, with the seam phase included, certifies repetition of all future final defects, since the continuation and termination maps then agree. For the odd seam the exceptional third row is already processed before comparing vectors. Repetition concerns the integer defect, not merely a run of matching reported optima. These are the repeated prefix lengths for the compatible base patterns (rows about to be processed, counted from \(1\)):
+\begin{center}
+\begin{tabular}{c cc}
+\toprule
+Circumference & Alternating seam & Seam with single healthy edge \\
+\midrule
+6  & \(6,8\)   & \(7,9\)   \\
+8  & \(9,15\)  & \(11,17\) \\
+9  & \(8,12\)  & \(9,11\)  \\
+10 & \(11,17\)& \(17,23\) \\
+11 & \(26,32\)& \(19,25\) \\
+13 & \(16,28\)& \(20,32\) \\
+\midrule
+\multicolumn{3}{c}{Unrestricted seam: \(m=5\), repeat \(4,7\); \(m=7\), repeat \(6,9\).} \\
+\bottomrule
+\end{tabular}
+\end{center}
+The verification checks every required terminal deficit up to repetition, checks its residue alignment, and simulates ordinary threshold-three activation independently on each stored construction and three of its splices. The unrestricted bases \(5,7\) are rerun in the same standalone verifier.
+
+\paragraph{Constructing an optimum.}
+The evaluator follows Theorem~\ref{th:main} without building a graph. To emit actual seed positions, first apply the direct masks in the small cases. If an odd-length optimum is perfect, recursively construct its reduced perfect cylinder and lift by Theorem~\ref{th:surface}. In the other cases, start with the correct finite base frontier (or the unrestricted base at \(5,7\)) and insert six-column blocks until the requested circumference is reached. The generator reconstructs a base witness for a long length by following predecessor transitions backwards through the repeated vector: if the target length lies beyond the repeat, read the terminal choice and transition policy at the corresponding representative of the period. Every position in the resulting board is checked by directly simulating the threshold rule; the emitted size is checked against the formula. Thus the code provides more than number evaluation or a list of example optima.
+
+\paragraph{Data and code availability.}
+The offline companion archive is\par\smallskip\noindent\texttt{sources-et-certificats-cylindres-v1.1.zip}.\par\smallskip\noindent It includes the \LaTeX{} source, vector figures and their source, the C++17 and Python checkers, replay logs, example masks, and a per-file SHA-256 manifest. From the extracted directory:
+\begin{itemize}
+\item \texttt{python3 answer.py 18 9} returns \(61\);
+\item \texttt{python3 construct.py 12 9} prints an optimal seed mask;
+\item \texttt{python3 verify.py} reproduces the finite upper certificate;
+\item \texttt{python3 check\_reduction.py} checks the recursive predicate against independent finite controls, and \texttt{python3 check\_construct.py} checks optimal masks on a separate size panel.
+\end{itemize}
+Python 3.10+ and GCC with C++17 and 128-bit integer support suffice for the checks, without solvers, network access or a previous checkout. Run Python without \texttt{-O}. The analytic arguments do not depend on these additional validation panels. An earlier cylinder-only version is available at the \href{https://github.com/InfinitySpeed/mathematical-results/tree/69570e5f3e0d24da19cc655f147fa78bf63712c3/combinatorics/extremal-combinatorics/cylinder-bootstrap-percolation}{pinned GitHub commit \texttt{69570e5}}; use the companion archive for this version.
+
+\paragraph{Limitations.}
+The exact minima are proved for cylinders under the uniform threshold-three rule. For general surfaces the theorem is instead a structural criterion for the marked-forest rule and for the stated seed phase. The polygon application eliminates the other phase by a boundary argument; such an elimination is not claimed for arbitrary surfaces. The remaining rectangular strong-product problem of \cite{bushaw} is distinct.
+
+\begin{thebibliography}{9}
+\bibitem{benevides} F. Benevides, J.-C. Bermond, H. Lesfari and N. Nisse, Minimum lethal sets in grids and tori under 3-neighbour bootstrap percolation, \emph{European J. Combin.} 119 (2024), 103801. \href{https://doi.org/10.1016/j.ejc.2023.103801}{doi:10.1016/j.ejc.2023.103801}.
+\bibitem{bushaw} N. Bushaw and A. Clifton, 3-Neighbor bootstrap percolation on two-dimensional grids, \href{https://arxiv.org/abs/2608.06133v2}{arXiv:2608.06133v2} (2026), especially Question~3.2.
+\bibitem{dukes} P. J. Dukes, J. A. Noel and A. E. Romer, Extremal bounds for 3-neighbor bootstrap percolation in dimensions two and three, \emph{SIAM J. Discrete Math.} 37(3) (2023), 2088--2125. \href{https://doi.org/10.1137/22M1534195}{doi:10.1137/22M1534195}.
+\bibitem{hatcher} A. Hatcher, \emph{Algebraic Topology}, Cambridge University Press, 2002, \href{https://pi.math.cornell.edu/~Hatcher/AT/ATch3.pdf}{Section~3.3}.
+\bibitem{hedzet} J. Hed\v{z}et and M. A. Henning, 3-Neighbor bootstrap percolation on grids, \emph{Discuss. Math. Graph Theory} 45(1) (2025), 283--310. \href{https://doi.org/10.7151/dmgt.2531}{doi:10.7151/dmgt.2531}.
+\bibitem{pike} D. A. Pike and Y. Zou, Decycling Cartesian products of two cycles, \emph{SIAM J. Discrete Math.} 19(3) (2005), 651--663. \href{https://doi.org/10.1137/S089548010444016X}{doi:10.1137/S089548010444016X}.
+\end{thebibliography}
+\end{document}

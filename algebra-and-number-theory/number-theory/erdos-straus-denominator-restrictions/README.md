@@ -17,3 +17,7 @@ By enumerating the small products P and directly checking all reconstructed frac
 - [Exact obstruction to that cap](affine-cap-counterexample/README.md): the first prime that escapes this particular bounded recipe is 78,773,209. Its 33 tested denominators are all impossible, but the prime admits a decomposition at a different shift. Includes a complementary exact search with unbounded A.
 
 An affine **shift** c is possible only when c divides p+εu, where u=(p+c)/s, s=Ac−ε divides p+c, and ε=±1. Consequently a family with c/p tending to a positive constant whose reciprocal is not an integer has affine-invisible c for all sufficiently large p: u is bounded, so (p+εu)/c cannot be integer. For example take p=7849+9240n, q=158+186n, x=14q and c=999+1176n. The identity (x,110q,385pq) is an exact Type I decomposition; the progression contains infinitely many primes, all from the six classes. No c in this progression is binary because c+1≡6 modulo 7. These are missed solutions, not missed primes: other denominators for the same p can still work.
+
+## Upper endpoint for both types
+
+The separate [upper-end gap](upper-end-gap.md) excludes a window of width about 0.49 sqrt(p) below p/2 for any decomposition in the six classes. It contains an equality witness and an analytic proof.
