@@ -25,7 +25,7 @@ const sign=BigInt(a*(a-1)/2%2?-1:1);
 const gcd=(x,y)=>y===0n?(x<0n?-x:x):gcd(y,x%y);
 let x=W.map((_,i)=>BigInt(i===0)),out=[];
 for(let m=0;m<=mx;m++){let y=edges.map(E=>sign*E.reduce((v,j)=>v+x[j],0n));out.push(String(y.reduce((v,r,i)=>gcd(v,r-x[i]),0n)));x=y;}
-return {out,n:W.length};}
+const orbits=new Set(W.map(w=>{const A=Array(a*a).fill(0);w.forEach((v,i)=>A[W[0][i]*a+v]++);return A.join();}));return {out,n:W.length,orbits:orbits.size};}
 function certify(a,L){
 const b=a-2,expectedN={3:12,4:261}[a];
 const {dif,states}=solve(a,1,b+L+expectedN-1);
@@ -37,6 +37,7 @@ const v=u[i];if(v.every(x=>x===0)||v.every(x=>x%2===0)!==raised)throw Error('val
 return {a,L,n,periodVectorChecks:n,periodResidueChecks:L};}
 for(const [a,L,mx] of [[3,8,56],[4,48,55]]){
 const c=certify(a,L),d=direct(a,mx),s=solve(a,1,mx);
+if(d.orbits!==c.n)throw Error('missing orbits');
 if(d.out.some((x,i)=>x!==s.out[i]))throw Error('direct mismatch');
 console.log(JSON.stringify({...c,directWords:d.n,directTimes:d.out.length}));
 }
