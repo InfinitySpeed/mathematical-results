@@ -1,0 +1,10 @@
+connected 3 rank 36 den 2491464946878 dtype int64 removed 25866 zero 0 min/max -112899730233321 33749675254503
+retained 100580
+one_prism 3 rank 35 den 248225888340 dtype int64 removed 2132 zero 0 min/max -3790968197229 3409136146251
+retained 57272
+six_prisms 3 rank 31 den 540 dtype int64 removed 0 zero 0 min/max 7371 7371
+retained 5760
+two_equal_large 3 rank 35 den 68806800756 dtype int64 removed 345 zero 0 min/max -273428135838 941768220474
+retained 46775
+two_prisms 3 rank 34 den 2906533260 dtype int64 removed 148 zero 0 min/max -7628112387 39780020403
+retained 35604
