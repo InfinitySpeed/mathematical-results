@@ -54,3 +54,16 @@ Consequently increasing \(m\) by one simply increases the first coordinate of ea
 
 It follows that for each fixed \(r\) it suffices to certify both parities through \(m=7r-1\), not all ranks. The small-rank exceptional range \(D>n\), if needed for a strong adjacent claim, can be handled by full exact rank scans. The verification code evaluates the complete alternating sum at every at-risk label below the cutoff, not just its first two terms. It computes the skew functions by exact Jacobi–Trudi from \(h_k[Z]\), pairs their graded weights with \(P\) or \(P_0\), and extracts highest weights by the adjacent weight difference and Clebsch–Gordan. At and just above the cutoff it also compares the computed patterns (a control on the formula, not a substitute for the stability proof). Outcomes, inputs and effective ranges appear in the receipt.
 
+
+### Two safe profile-specific shortcuts
+
+1. Enumerate the monomial letters of \(Y\) in order of degree, so their degrees are \(d_1=d_2=1,\ d_3=d_4=d_5=2,\ldots\). The minimum degree of \(S_\rho(Y)\) is \(\sum_i\rho_i d_i\) by strict increase down columns, attained by filling each row with its fixed row-indexed letter. The diagrams \(\nu^{\langle k\rangle}\) are nested. Consequently a profile with
+\[
+             \sum_i \tau_i(d_{i+1}-1)>r-j-1
+\]
+already has its first omitted term above \(D\) and needs no computational positivity test. These are counted separately as stable-formula profiles, not as evaluated matrices.
+2. Let \(t=\tau_1\) (or zero), \(E_{\max}=\varepsilon+r+j-s\). The individual cutoff for a profile can use
+\[
+     m_\ast=\max\{r,\ j+t,\ r+t-1,\ j+3E_{\max}-s+2t\}.
+\]
+Indeed \(m\ge r\) removes the pure tail, \(m\ge j+t\) makes the shape valid, and \(m\ge r+t-1\) excludes a third correction. The actual row cut obeys \(\ell\le E-s+k\le E-s+t\). The last inequality in the cutoff therefore enforces \(H-l-k\ge\delta\) and ensures \(H-\ell\ge t\), so the skew determinant and tensor profiles split and stabilize exactly as above. If no such row cut is possible there is no contribution. These shortcuts change the amount computed, not the set of conclusions. The unpruned cutoff check is available as a control.
