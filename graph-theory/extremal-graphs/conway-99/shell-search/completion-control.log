@@ -1,0 +1,1 @@
+{"control": "Petersen (10,3,0,1), reconstructed from an anchor neighborhood", "verification": {"status": "OPTIMAL", "time": 0.0030556040000000004, "possible_remote_edges": 12, "branches": 0, "linear_only": false, "block_checks": {"symmetric": true, "zero_diag": true, "binary": true, "degrees": true, "cross_equation": true, "remote_equation": true}}}

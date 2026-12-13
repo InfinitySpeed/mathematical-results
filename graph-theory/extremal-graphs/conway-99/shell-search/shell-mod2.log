@@ -1,0 +1,5 @@
+{"shell": "connected", "required_parity_in_span": true, "supports_examined": 124296, "basis_so_far": 531}
+{"shell": "one_prism", "required_parity_in_span": true, "supports_examined": 58307, "basis_so_far": 491}
+{"shell": "six_prisms", "required_parity_in_span": true, "supports_examined": 5665, "basis_so_far": 345}
+{"shell": "two_equal_large", "required_parity_in_span": true, "supports_examined": 46509, "basis_so_far": 492}
+{"shell": "two_prisms", "required_parity_in_span": true, "supports_examined": 35209, "basis_so_far": 460}

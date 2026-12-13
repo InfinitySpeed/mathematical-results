@@ -1,0 +1,10 @@
+{"group": "c3", "orbit_sizes": {"3": 1920}, "valid_orbits": 1920, "status": "UNKNOWN", "seconds": 12.000510617000002, "branches": 141150}
+{"group": "sign_s3", "orbit_sizes": {"6": 960}, "valid_orbits": 960, "status": "INFEASIBLE", "seconds": 4.764785519, "branches": 168745}
+{"group": "c3_flip", "orbit_sizes": {"6": 960}, "valid_orbits": 960, "status": "INFEASIBLE", "seconds": 1.67013798, "branches": 106457}
+{"group": "c3_phase5", "orbit_sizes": {"15": 384}, "valid_orbits": 240, "status": "INFEASIBLE", "seconds": 0.041307357, "branches": 0}
+{"group": "c3_pairflip", "orbit_sizes": {"3": 16, "6": 952}, "valid_orbits": 616, "status": "UNKNOWN", "seconds": 12.017154468000001, "branches": 274345}
+{"group": "c3_pairflip_bit", "orbit_sizes": {"6": 952, "3": 16}, "valid_orbits": 616, "status": "INFEASIBLE", "seconds": 1.092382365, "branches": 28998}
+{"group": "c3_flip_code", "orbit_sizes": {"12": 480}, "valid_orbits": 256, "status": "INFEASIBLE", "seconds": 0.0011072920000000002, "branches": 0}
+{"group": "sign_s3_phase2", "orbit_sizes": {"6": 56, "12": 452}, "valid_orbits": 280, "status": "INFEASIBLE", "seconds": 0.22411981700000003, "branches": 2123}
+{"group": "c3_two_cycles", "orbit_sizes": {"9": 632, "3": 24}, "valid_orbits": 528, "status": "INFEASIBLE", "seconds": 0.335105554, "branches": 10351}
+{"group": "c3_rotate6", "orbit_sizes": {"6": 10, "18": 314, "3": 4, "9": 4}, "valid_orbits": 124, "status": "INFEASIBLE", "seconds": 0.024374767000000002, "branches": 0}

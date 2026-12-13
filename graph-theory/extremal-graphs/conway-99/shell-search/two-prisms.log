@@ -1,0 +1,2 @@
+{"name": "two_prisms", "supports": 38600, "triplet_constraints": 5226, "build_s": 0.8687475080000695, "phase": "start"}
+{"name": "two_prisms", "phase": "done", "status": "UNKNOWN", "wall_s": 95.016298092, "conflicts": 0, "branches": 290395, "relaxed": false}
