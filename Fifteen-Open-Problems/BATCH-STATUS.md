@@ -197,3 +197,8 @@ All six proof and replay files from these two occurrences read back byte-for-byt
 ### 23:45 UTC follow-through, 12 December
 
 - **#11:** [Exponential loss of rank alignment in three rows](batches/84-percolation-periodic-alignment-gap.md). Positive exponential crossing-rate limits for concatenated blocks with independently open separators; a fixed periodic width-three construction beats even intra-block-only alignment by an exponential factor, with rate ratio above 1.00199 per four columns. Two scoped assertions; 216 one-block layouts, 216 two-block aligned layouts and 36 separator controls are not extra hypotheses. No change to the infinite-lattice critical threshold or 500-per-problem status.
+
+### 00:45 UTC follow-through, 13 December: end of the initial scheduled window
+
+- **#15:** [Sharp grid-trace Mahler filter](batches/85-lehmer-grid-trace.md). One analytic second-moment envelope with sharp real-coefficient examples. Exact replay: 31,402→31,398 transforms on the same 15,625 degree-12 inputs, two earlier rejections and the same 256 terminal unclassified survivors. No unrestricted Mahler bound.
+- The first scheduled window ended without certifying the goal of 500 independently defined and actually tested hypotheses on each of fifteen topics. Counts of configurations, branches, replay checks, and untested ideas are not credited toward it. The verified scoped results and negative tests in this ledger remain available; the campaign does not claim an unrestricted resolution.
