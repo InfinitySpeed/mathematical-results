@@ -1,0 +1,1 @@
+allowed four-cell edge patterns 19 histogram [((0, 0), 1), ((0, 1), 2), ((0, 2), 1), ((1, 0), 4), ((2, 0), 6), ((3, 0), 4), ((4, 0), 1)] diagonal third-position checks 328
