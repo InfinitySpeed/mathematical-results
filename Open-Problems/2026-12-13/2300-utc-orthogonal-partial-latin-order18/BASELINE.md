@@ -1,0 +1,5 @@
+# Baseline gate (2026-12-13, 23:00 UTC)
+
+The minimum size of a maximal orthogonal partial Latin pair of order 18 is explicitly left in [111,114] by [Aafi Khan Malek, A gap above the n²/3 bound..., §5](https://hexagonmath.org/pdf/2612.00634v1#page=4). The paper excludes 108–110 and realizes 114 by full disjoint blocks of orders 4,7,7. The universal n²/3 lower bound and exact large-order results are [Donovan–Grannell–Yazıcı](https://arxiv.org/abs/2602.09908) and [their November follow-up](https://arxiv.org/abs/2611.13961). The December result about Euler’s officers resolves a different order, six, with optimum 18. Targeted searches did not locate a newer primary closure at order 18.
+
+A pair can be represented as words in [18]^4 agreeing pairwise in at most one coordinate, maximal if every potential word has a coordinate pair already used. Planned routes are frequency/matching inequalities, near-full low/high component rigidity, small exact residual checking, and independent rebuild of the upper witness. No tests yet. Distinct from all indexed rotations, including Rota, Latin diagonal techniques, and the 22:30 tournament X-rays.
