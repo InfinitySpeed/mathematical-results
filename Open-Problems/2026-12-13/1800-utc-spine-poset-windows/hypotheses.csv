@@ -1,0 +1,15 @@
+phase,k,feet,scope,status
+2,3,5,63504 ordered pairs,zero disagreements
+2,4,5,4008004 ordered pairs,zero disagreements
+2,5,4,9363600 ordered pairs,zero disagreements
+2,7,3,16483600 ordered pairs,zero disagreements
+3,arbitrary,arbitrary,top descent support and window equivalence,proof
+4,arbitrary,arbitrary,constructive interval matrix generation and positivity,proof
+5,bounded,bounded,300 seeded path/witness hypotheses,292 nontrivial and 8 identity cases
+5,1,6,1 exact top layer reconstructions,passed
+5,2,5,21 exact top layer reconstructions,passed
+5,3,4,126 exact top layer reconstructions,passed
+5,4,4,715 exact top layer reconstructions,passed
+5,5,4,3060 exact top layer reconstructions,passed
+5,6,3,1771 exact top layer reconstructions,passed
+5,7,3,4060 exact top layer reconstructions,passed
