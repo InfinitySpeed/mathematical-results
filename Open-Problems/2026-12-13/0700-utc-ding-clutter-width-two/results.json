@@ -2845,5 +2845,35 @@
         "twoBacked": 14048
       }
     ]
+  },
+  "immutableOrder7FullReplay": {
+    "counts": {
+      "n": 6,
+      "pairs": 2337841,
+      "candidates": 346055,
+      "passesMinors": 54320,
+      "certified": 54314,
+      "fail2": 6,
+      "fail3": 0,
+      "newWidths": {}
+    },
+    "result": {
+      "n": 7,
+      "groups": 1102,
+      "groupPairs": 5445780,
+      "candidates": 5445780,
+      "proper": 464598,
+      "pass2": 464596,
+      "pass3": 464596,
+      "integral2": 463486,
+      "integral3": 806631,
+      "fractionalPass": 3510,
+      "certifiedDual": 2,
+      "failures": [],
+      "tightComponentTests": 809031
+    }
+  },
+  "order8UniquePairRankThree": {
+    "status": "incomplete at scheduled rotation cutoff; no theorem or count claimed"
   }
 }
