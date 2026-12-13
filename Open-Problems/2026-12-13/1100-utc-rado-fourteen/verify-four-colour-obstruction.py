@@ -135,16 +135,17 @@ def replay(name,blob):
  assert d.ended
  print(json.dumps({'case':name,'V':N,'E':M,'binary':P,'input':IC,'RUP':RC,'propagations':d.props,'decodedSHA256':hashlib.sha256(raw.encode()).hexdigest()}))
 def witness(name,C):
- A=[2,7,14]
- V=smooth(288,[2,3,5,7]) if name=='smooth288' else list(range(1,140 if name=='dense139' else 841))
- assert len(V)==len(C) and set(C)==set(range(4))
+ A=[1,14,2] if name=='targetAugmented1600' else [2,7,14]
+ a,b,c=A
+ V=smooth(288,[2,3,5,7]) if name=='smooth288' else list(range(1,{'dense139':140,'positive840':841,'targetAugmented1600':1601}[name]))
+ assert len(V)==len(C) and set(C)==set(range(5 if name=='targetAugmented1600' else 4))
  f=dict(zip(V,C));checks=0
  X=V if name=='positive840' else [0]+V
  for x in X:
   for z in V:
-   n=14*z-2*x
-   if n<0 or n%7:continue
-   y=n//7
+   n=c*z-a*x
+   if n<0 or n%b:continue
+   y=n//b
    if y not in f and (y>0 or name=='positive840'):continue
    checks+=1
    assert len({f[t] for t in (x,y,z) if t})>=2,(name,x,y,z)
