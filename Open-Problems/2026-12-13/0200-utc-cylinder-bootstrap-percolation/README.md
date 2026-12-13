@@ -6,6 +6,7 @@ Let $f(m,n)$ be the smallest number of initially infected vertices that eventual
 
 - **All circumferences:** $f(m,1)=m$, $f(m,2)=m+[m\text{ odd}]$, $f(m,3)=\lceil3m/2\rceil$, $f(m,4)=\lceil(5m+2[m\text{ odd}])/3\rceil$, and $f(m,5)=2m+[4\nmid m]$.
 - **All lengths:** exact formulas for circumferences 3 through 9 below. Circumference 4 has slope $3/2$, strictly above the elementary counting slope $4/3$; its formula and those for lengths at most three have elementary proofs. The other lines are supported by exact finite certificates.
+- **Two unbounded dimensions:** the ordinary counting lower bound is exact for every circumference divisible by 6 and every even path length. It is also exact for circumferences divisible by 8 when the length is 2 modulo 6, or is 5 or 11.
 - **Every fixed circumference:** the exact sequence of minima is eventually affine-periodic, with an explicit finite algorithm to find a certificate. This is not a single closed formula in both dimensions; arbitrary circumference and length together remain open.
 - **Universal lower bound for $n\ge2$:** $f(m,n)\ge\lceil (m(n+1)+2[m\text{ odd}])/3\rceil$.
 
