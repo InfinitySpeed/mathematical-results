@@ -425,7 +425,7 @@ function saturatedTests(){
   console.log(JSON.stringify({n,saturatedRankProfiles:rc,saturatedEqualizerProfiles:ec,maps,pairs}));
  }
  A.ok(!literal(4,[[0,1],[1,2],[2,3]]).has("3233"));
- console.log('HEIGHT3_COUNTEREXAMPLE_PASS');
+ console.log(JSON.stringify({section:"HEIGHT3_COUNTEREXAMPLE_PASS"}));
 }
 const crypto=require("node:crypto");
 function rawDigest(){
@@ -442,12 +442,12 @@ function rawDigest(){
 }
 
 function main(){
- console.log("HEIGHT_TWO");dagTests();
- console.log("EQUALIZER_SUPPORT");equalizerTests();semigroupEqualizers();
- console.log("REDUCTIONS");setCoverTests();countCoverTests();
- console.log("EXTREMA");extremeTests();clueExtrema();
- console.log("WEIGHTED");weightedTests();
- console.log("SATURATED");saturatedTests();
- console.log("RIGHT_DIGEST");rawDigest();
+ console.log(JSON.stringify({section:"HEIGHT_TWO"}));dagTests();
+ console.log(JSON.stringify({section:"EQUALIZER_SUPPORT"}));equalizerTests();semigroupEqualizers();
+ console.log(JSON.stringify({section:"REDUCTIONS"}));setCoverTests();countCoverTests();
+ console.log(JSON.stringify({section:"EXTREMA"}));extremeTests();clueExtrema();
+ console.log(JSON.stringify({section:"WEIGHTED"}));weightedTests();
+ console.log(JSON.stringify({section:"SATURATED"}));saturatedTests();
+ console.log(JSON.stringify({section:"RIGHT_DIGEST"}));rawDigest();
 }
 main();
