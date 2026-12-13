@@ -137,9 +137,9 @@ function liftSearch(list, n, opts={}){
  const st={n,D:L.length,M:K.length,candidates:0,passesMinors:0,passes2:0,witnesses:[],byPairCount:{},passes2non3:0,limits:0};
  const works=K.filter(M=>M[0]!==0).map(M=>[M,upCode(M,n-2)]),groups=new Map();
  for(const D of L){
-   if(D[0]===0||hasSingleton(D)&&D.includes(1))continue;
+   if(D[0]===0||hasSingleton(D))continue;
    const d=shrink(D,0,false),up=upCode(d,n-2),asSet=new Set(d);
-   const key=d.join(',');if(!groups.has(key))groups.set(key,works.filter(([_,v])=>(v&up)===up));
+   const key=d.join(',');if(!groups.has(key))groups.set(key,works.filter(([M,v])=>{if((v&up)!==up)return false;const split=[...d.map(e=>e<<1),...M.filter(e=>!asSet.has(e)).map(e=>(e<<1)|1)].sort((a,b)=>pop(a)-pop(b)||a-b);return is3.has(split.join(','));}));
    for(const [M,v] of groups.get(key)){
      // Original vertex 0 has the selected pair with original vertex 1.
      const E=[3,...D.map(e=>e<<1),...M.filter(e=>!asSet.has(e)).map(e=>(e<<2)|1)].sort((a,b)=>pop(a)-pop(b)||a-b);
