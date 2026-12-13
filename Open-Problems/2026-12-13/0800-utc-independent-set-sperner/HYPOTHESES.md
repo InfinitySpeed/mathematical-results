@@ -35,7 +35,6 @@ An “exact finite” result below is not an all-orders statement. “Proof” m
 | 29 | Large-girth missing bipartite edges are enough for a different exact width expression. | All d-regular C4-free bipartite deletion patterns with d≥3, proof. |
 | 30 | Projective-plane nonincidence graphs give vertex-transitive witnesses. | Proof for every prime-power q≥3; q=2 negative control; q=2,3 checked literally. |
 | 31 | The order-12 phenomenon extends uniformly to each next order. | Refuted by exact odd-order censuses at 13 and 15; order 14 has one failure. |
-
 | 32 | Endpoint conditioning closes another path or a cycle when the smaller path modal ranks coincide after shifting. | General proof, exact P39, and natural densities of arithmetic alignment (not of unconditional solutions). |
 
 Measured scope is 32 distinct investigations or mathematical implications, not 50. Below are 18 distinct, explicitly unverified extensions, not counted as tests:
