@@ -5270,5 +5270,34 @@
         3213
       ]
     }
+  ],
+  "additionalVerifiedBands": [
+    {
+      "m": 29,
+      "chambers": 13,
+      "phases": 142085,
+      "consistent": true,
+      "notes": "Complete chamber run passed; only phase count checkpoint retained when the later shard was stopped."
+    },
+    {
+      "m": 30,
+      "chambers": 13,
+      "phases": 151033,
+      "consistent": true,
+      "notes": "Complete chamber run passed; only phase count checkpoint retained when the later shard was stopped."
+    },
+    {
+      "m": 31,
+      "chambers": 13,
+      "phases": 160253,
+      "consistent": true,
+      "notes": "Complete chamber run passed; only phase count checkpoint retained when the later shard was stopped."
+    }
+  ],
+  "unfinished": [
+    {
+      "m": 32,
+      "status": "not certified before run cutoff"
+    }
   ]
 }
