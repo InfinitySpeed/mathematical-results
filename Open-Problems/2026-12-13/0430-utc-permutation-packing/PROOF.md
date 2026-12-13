@@ -35,3 +35,7 @@ bounds the absolute value of the product sum by (12 B M/n) binom(n−1,3), using
   + 4 B M * (binom(n-1,3)-binom(n-4,3)).
 ```
 This is a finite table-independent estimate, not an improved nonvanishing asymptotic flag constraint.
+
+### Why this local exchange cannot prove optimality by itself
+
+For integers a,r≥1, take a direct sum of r identical blocks, each the 2413 pattern inflated by four increasing intervals of length a. No simple-pattern occurrence crosses a nontrivial direct-sum cut, by the same interval argument above. Within each block every copy uses four distinct intervals, and every such transversal is a copy. Thus the host has r a⁴ occurrences, while every vertex lies in a³ occurrences. Its exchange gain is therefore −c(u,v)≤0 for every delete-and-clone move, even though at fixed r its density tends to 3/(32r³) as a→∞. These positive limiting densities can be arbitrarily small compared with the known global density at least 0.1047. The statement is about this clone neighborhood, not arbitrary relocation, multiple-exchange stability, or constrained optima of other certified searches.
