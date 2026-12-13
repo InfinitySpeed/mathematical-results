@@ -10,6 +10,8 @@
 4. **Stronger local restrictions in the general one-pair rank-three class.** Every mixed-colour wedge forces its outside-only triple and an uncoloured opposite pair. A three-edge alternating attachment path always yields a six-vertex non-3-ideal deletion minor, so no such path can occur in a minimal instance. The local rules were checked on all 65,536 systems with four outside vertices.
 5. **Explicit unsuccessful construction family.** All twelve basic split-star seeds fail 2-idealness. Restricting new rows to pairs and triples admissible for the fixed positive witness, three five-cycle seeds and one Fano seed were exhaustively searched without completion; the Fano run visited 5,351 nodes. The tested eight-cycle-core split hit a processing cap and remains unresolved under these completion rules.
 
+The order-eight run for one pair and all other edges triples was incomplete at rotation cutoff; it proves no further boundary.
+
 The general question remains open. See [TIGHT-COMPONENTS.md](TIGHT-COMPONENTS.md) for the all-order proofs including the related clean-tangled literature, and [CENSUS-PROOF.md](CENSUS-PROOF.md) for the coverage and exact verification. This is a finite computer-assisted exclusion, not a foundational formalization.
 
 ## Reproduction
