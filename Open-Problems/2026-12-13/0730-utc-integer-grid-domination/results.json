@@ -8092,5 +8092,1259 @@
       "wt": 416,
       "min": 2
     }
+  ],
+  "width9ImmutablePrefix": [
+    0,
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46,
+    50
+  ],
+  "additionalBlockedReplays": [
+    {
+      "h": 4,
+      "k": 7,
+      "start": 55,
+      "period": 7,
+      "gain": 45,
+      "profileKeys": [
+        "1282684780:-1787127025",
+        "-114629300:2095530991",
+        "1343513934:-871594625",
+        "-114629300:2095530991"
+      ],
+      "verified": true
+    },
+    {
+      "h": 4,
+      "k": 8,
+      "start": 61,
+      "period": 18,
+      "gain": 132,
+      "profileKeys": [
+        "-2033270720:-2113913899",
+        "-633565969:2058673736",
+        "-1307597309:556281100",
+        "-633565969:2058673736"
+      ],
+      "verified": true
+    }
+  ],
+  "cylinderAllResidueWitnesses": {
+    "h": 8,
+    "k": 2,
+    "mod": 26,
+    "res": 13,
+    "bound": 13,
+    "pairs": 1242541,
+    "visited": 2608608,
+    "probes": 32366109,
+    "near": 3669198,
+    "loaded": 109872,
+    "out": [
+      {
+        "r": 0,
+        "weight": 0,
+        "length": 0,
+        "cost": 0,
+        "path": []
+      },
+      null,
+      {
+        "r": 2,
+        "weight": 100,
+        "length": 28,
+        "cost": 12,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2928,
+          163,
+          2926,
+          279,
+          2434,
+          2298,
+          759,
+          1000,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 3,
+        "weight": 103,
+        "length": 29,
+        "cost": 5,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          271,
+          2926,
+          171,
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 4,
+        "weight": 107,
+        "length": 30,
+        "cost": 11,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2271,
+          820,
+          739,
+          2541,
+          2433,
+          766,
+          811,
+          2280,
+          2433,
+          298,
+          2926,
+          171
+        ]
+      },
+      null,
+      {
+        "r": 6,
+        "weight": 114,
+        "length": 32,
+        "cost": 10,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2217,
+          1054,
+          2206,
+          2512,
+          759,
+          759,
+          2512,
+          2206,
+          1054,
+          2217,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 7,
+        "weight": 117,
+        "length": 33,
+        "cost": 3,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2271,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      null,
+      null,
+      {
+        "r": 10,
+        "weight": 128,
+        "length": 36,
+        "cost": 8,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171,
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 11,
+        "weight": 39,
+        "length": 11,
+        "cost": 1,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      null,
+      {
+        "r": 13,
+        "weight": 139,
+        "length": 39,
+        "cost": 13,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2271,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2928,
+          163,
+          2926,
+          279,
+          2434,
+          2298,
+          759,
+          1000,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 14,
+        "weight": 142,
+        "length": 40,
+        "cost": 6,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171,
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 15,
+        "weight": 54,
+        "length": 15,
+        "cost": 12,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2514,
+          742,
+          837,
+          2272,
+          2439,
+          280,
+          2926,
+          171
+        ]
+      },
+      null,
+      {
+        "r": 17,
+        "weight": 153,
+        "length": 43,
+        "cost": 11,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2271,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2217,
+          1054,
+          2206,
+          2512,
+          759,
+          759,
+          2512,
+          2206,
+          1054,
+          2217,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 18,
+        "weight": 64,
+        "length": 18,
+        "cost": 4,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      null,
+      null,
+      {
+        "r": 21,
+        "weight": 167,
+        "length": 47,
+        "cost": 9,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          271,
+          2926,
+          171,
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171,
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      {
+        "r": 22,
+        "weight": 78,
+        "length": 22,
+        "cost": 2,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      },
+      null,
+      null,
+      {
+        "r": 25,
+        "weight": 181,
+        "length": 51,
+        "cost": 7,
+        "path": [
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          757,
+          2460,
+          2460,
+          757,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2271,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171,
+          2920,
+          297,
+          2434,
+          2277,
+          820,
+          820,
+          2277,
+          2434,
+          297,
+          2920,
+          171,
+          2926,
+          271,
+          2460,
+          2460,
+          271,
+          2926,
+          171
+        ]
+      }
+    ]
+  },
+  "cylinderAllResidueComposition": [
+    {
+      "r": 0,
+      "cost": 0,
+      "base": 0,
+      "excess": 0,
+      "length": 0,
+      "components": []
+    },
+    {
+      "r": 1,
+      "cost": 19,
+      "base": 6,
+      "excess": 1,
+      "length": 79,
+      "components": [
+        2,
+        25
+      ]
+    },
+    {
+      "r": 2,
+      "cost": 12,
+      "base": 12,
+      "excess": 0,
+      "length": 28,
+      "components": [
+        2
+      ]
+    },
+    {
+      "r": 3,
+      "cost": 5,
+      "base": 5,
+      "excess": 0,
+      "length": 29,
+      "components": [
+        3
+      ]
+    },
+    {
+      "r": 4,
+      "cost": 11,
+      "base": 11,
+      "excess": 0,
+      "length": 30,
+      "components": [
+        4
+      ]
+    },
+    {
+      "r": 5,
+      "cost": 17,
+      "base": 4,
+      "excess": 1,
+      "length": 57,
+      "components": [
+        2,
+        3
+      ]
+    },
+    {
+      "r": 6,
+      "cost": 10,
+      "base": 10,
+      "excess": 0,
+      "length": 32,
+      "components": [
+        6
+      ]
+    },
+    {
+      "r": 7,
+      "cost": 3,
+      "base": 3,
+      "excess": 0,
+      "length": 33,
+      "components": [
+        7
+      ]
+    },
+    {
+      "r": 8,
+      "cost": 22,
+      "base": 9,
+      "excess": 1,
+      "length": 60,
+      "components": [
+        2,
+        6
+      ]
+    },
+    {
+      "r": 9,
+      "cost": 15,
+      "base": 2,
+      "excess": 1,
+      "length": 61,
+      "components": [
+        2,
+        7
+      ]
+    },
+    {
+      "r": 10,
+      "cost": 8,
+      "base": 8,
+      "excess": 0,
+      "length": 36,
+      "components": [
+        10
+      ]
+    },
+    {
+      "r": 11,
+      "cost": 1,
+      "base": 1,
+      "excess": 0,
+      "length": 11,
+      "components": [
+        11
+      ]
+    },
+    {
+      "r": 12,
+      "cost": 20,
+      "base": 7,
+      "excess": 1,
+      "length": 64,
+      "components": [
+        2,
+        10
+      ]
+    },
+    {
+      "r": 13,
+      "cost": 13,
+      "base": 0,
+      "excess": 1,
+      "length": 39,
+      "components": [
+        13
+      ]
+    },
+    {
+      "r": 14,
+      "cost": 6,
+      "base": 6,
+      "excess": 0,
+      "length": 40,
+      "components": [
+        14
+      ]
+    },
+    {
+      "r": 15,
+      "cost": 12,
+      "base": 12,
+      "excess": 0,
+      "length": 15,
+      "components": [
+        15
+      ]
+    },
+    {
+      "r": 16,
+      "cost": 18,
+      "base": 5,
+      "excess": 1,
+      "length": 68,
+      "components": [
+        2,
+        14
+      ]
+    },
+    {
+      "r": 17,
+      "cost": 11,
+      "base": 11,
+      "excess": 0,
+      "length": 43,
+      "components": [
+        17
+      ]
+    },
+    {
+      "r": 18,
+      "cost": 4,
+      "base": 4,
+      "excess": 0,
+      "length": 18,
+      "components": [
+        18
+      ]
+    },
+    {
+      "r": 19,
+      "cost": 23,
+      "base": 10,
+      "excess": 1,
+      "length": 45,
+      "components": [
+        4,
+        15
+      ]
+    },
+    {
+      "r": 20,
+      "cost": 16,
+      "base": 3,
+      "excess": 1,
+      "length": 46,
+      "components": [
+        2,
+        18
+      ]
+    },
+    {
+      "r": 21,
+      "cost": 9,
+      "base": 9,
+      "excess": 0,
+      "length": 47,
+      "components": [
+        21
+      ]
+    },
+    {
+      "r": 22,
+      "cost": 2,
+      "base": 2,
+      "excess": 0,
+      "length": 22,
+      "components": [
+        22
+      ]
+    },
+    {
+      "r": 23,
+      "cost": 21,
+      "base": 8,
+      "excess": 1,
+      "length": 75,
+      "components": [
+        2,
+        21
+      ]
+    },
+    {
+      "r": 24,
+      "cost": 14,
+      "base": 1,
+      "excess": 1,
+      "length": 50,
+      "components": [
+        2,
+        22
+      ]
+    },
+    {
+      "r": 25,
+      "cost": 7,
+      "base": 7,
+      "excess": 0,
+      "length": 51,
+      "components": [
+        25
+      ]
+    }
+  ],
+  "cylinderAllResidueLiteral": [
+    {
+      "residue": 0,
+      "n": 26,
+      "weight": 92,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 0,
+      "n": 52,
+      "weight": 184,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 1,
+      "n": 79,
+      "weight": 281,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 1,
+      "n": 105,
+      "weight": 373,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 2,
+      "n": 28,
+      "weight": 100,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 2,
+      "n": 54,
+      "weight": 192,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 3,
+      "n": 29,
+      "weight": 103,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 3,
+      "n": 55,
+      "weight": 195,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 4,
+      "n": 30,
+      "weight": 107,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 4,
+      "n": 56,
+      "weight": 199,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 5,
+      "n": 57,
+      "weight": 203,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 5,
+      "n": 83,
+      "weight": 295,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 6,
+      "n": 32,
+      "weight": 114,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 6,
+      "n": 58,
+      "weight": 206,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 7,
+      "n": 33,
+      "weight": 117,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 7,
+      "n": 59,
+      "weight": 209,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 8,
+      "n": 60,
+      "weight": 214,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 8,
+      "n": 86,
+      "weight": 306,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 9,
+      "n": 61,
+      "weight": 217,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 9,
+      "n": 87,
+      "weight": 309,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 10,
+      "n": 36,
+      "weight": 128,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 10,
+      "n": 62,
+      "weight": 220,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 11,
+      "n": 11,
+      "weight": 39,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 11,
+      "n": 37,
+      "weight": 131,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 12,
+      "n": 64,
+      "weight": 228,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 12,
+      "n": 90,
+      "weight": 320,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 13,
+      "n": 39,
+      "weight": 139,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 13,
+      "n": 65,
+      "weight": 231,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 14,
+      "n": 40,
+      "weight": 142,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 14,
+      "n": 66,
+      "weight": 234,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 15,
+      "n": 15,
+      "weight": 54,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 15,
+      "n": 41,
+      "weight": 146,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 16,
+      "n": 68,
+      "weight": 242,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 16,
+      "n": 94,
+      "weight": 334,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 17,
+      "n": 43,
+      "weight": 153,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 17,
+      "n": 69,
+      "weight": 245,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 18,
+      "n": 18,
+      "weight": 64,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 18,
+      "n": 44,
+      "weight": 156,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 19,
+      "n": 45,
+      "weight": 161,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 19,
+      "n": 71,
+      "weight": 253,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 20,
+      "n": 46,
+      "weight": 164,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 20,
+      "n": 72,
+      "weight": 256,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 21,
+      "n": 47,
+      "weight": 167,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 21,
+      "n": 73,
+      "weight": 259,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 22,
+      "n": 22,
+      "weight": 78,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 22,
+      "n": 48,
+      "weight": 170,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 23,
+      "n": 75,
+      "weight": 267,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 23,
+      "n": 101,
+      "weight": 359,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 24,
+      "n": 50,
+      "weight": 178,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 24,
+      "n": 76,
+      "weight": 270,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 25,
+      "n": 51,
+      "weight": 181,
+      "minimumNeighborhood": 2
+    },
+    {
+      "residue": 25,
+      "n": 77,
+      "weight": 273,
+      "minimumNeighborhood": 2
+    }
   ]
 }
