@@ -34,3 +34,12 @@ Garner reconstruction determines signed integers uniquely inside \((-Q/2,Q/2)\).
 
 Tested ranks, numbers of classes and pairs, exact zeros, primes and comparison scope appear in the receipt. This is a finite extension and does not prove strong or diagonal log-concavity in unrestricted rank.
 
+
+## Diagonal-only continuation and independent checks
+
+Beyond the last fully scanned rank, the separate program checks only \(a=b\), Gui's original conjecture. Duality reduces these to \(1\le a\le\lfloor M/2\rfloor\). For the larger number of classes it chooses the prime size from the actual \(K\), so the binary64 integer dot-product bound still holds. It limits the memory footprint by moving one prime at a time into row chunks and retaining only the much narrower diagonal residues. These runs are deliberately distinguished from the full strong comparisons.
+
+The signed 64-bit character table is also safe in the continuation: before starting, the program verifies that the largest hook dimension in the tested rank interval is below \(2^{63}\). The sum of dimensions over the partitions reached by deletion of a border strip of any fixed size is bounded by the original dimension; each smaller standard tableau extends to one of the larger shape by some standard ordering of the deleted cells, and the shapes of the smaller tableaux distinguish the choices. Each partial Murnaghan–Nakayama sum therefore has absolute value below \(2^{63}\), since each (smaller) character value is bounded by its dimension.
+
+The independent checker constructs the same border-strip transitions without beads. It chooses the contiguous interval of affected rows and uses the fact that their consecutive skew row segments must overlap in exactly one column. The upper residual row is forced to length one less than the next original row. The total hook size fixes the last residual row; requiring a partition and all positive row removals completes the characterization. It compares all resulting transitions with the beta-set code. For traces it independently builds integer cyclotomic polynomials, then multiplies factors with exponents \(\lfloor n/k\rfloor-\#\{r\in\mu:k\mid r\}\ge0\), restoring the sign \((-1)^{n-\ell(\mu)}\). These checks give transition-by-transition and coefficient-by-coefficient verification of the full-rank input formulas in addition to the signed multiplicity checks.
+
