@@ -16,5 +16,5 @@ This all-order consequence beats the 2018 bound 0.10478046 on normalized finite 
 
 The proof also sharpens exact finite clone-exchange conditions and shows that such local optimality alone can hold for permutations with arbitrarily small positive limiting density.
 
-- [Literature and prior bounds](STATE-OF-THE-ART.md) · [Proofs](PROOF.md) · [18 distinct structural tests](HYPOTHESES.md)
+- [Literature and prior bounds](STATE-OF-THE-ART.md) · [Proofs](PROOF.md) · [21 distinct structural tests](HYPOTHESES.md)
 - Reproduce with `node verify.js`; `node verify.js 16` runs only the paired exhaustive searches and `node verify.js checks` only the smaller audits. Run `node verify-deep.js` for the exhaustive census through length 18.
