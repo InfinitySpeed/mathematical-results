@@ -1,6 +1,6 @@
 # Tested hypotheses and scope
 
-The following are structurally different checks, not inflated counts of prefix states or tested parameter pairs. Four adaptive stages, 15 hypotheses pursued; fewer than 50 strategies were actually pursued.
+The following are structurally different checks, not inflated counts of prefix states or tested parameter pairs. Four adaptive stages, 16 hypotheses pursued; fewer than 50 strategies were actually pursued.
 
 | Stage | Question | Outcome |
 | --- | --- | --- |
@@ -19,5 +19,6 @@ The following are structurally different checks, not inflated counts of prefix s
 | 4 | Can path length four attain the stronger parity-aware bound in all six circumference residues? | Yes, by exact repeatable literal witnesses. |
 | 4 | For length five can the nominally perfect cost 2m hold for every even m? | No; the exact Boolean reachable-state recurrence accepts exactly multiples of four. |
 | 4 | Can length five be covered by one seed above the perfect value otherwise? | Yes, exact witnesses for every circumference class. |
+| 4 | Can the exact edge bound lift to families with both dimensions unbounded? | Yes, the full inverse image under a cyclic covering percolates in the same rounds; widths divisible by 6 and all even lengths give one such family. |
 
 No unrestricted formula is claimed. Other pending fixed path lengths and circumferences are outside the main result; attempted probe values do not count toward a proof for all sizes.
