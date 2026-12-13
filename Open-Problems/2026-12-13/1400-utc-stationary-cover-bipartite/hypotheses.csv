@@ -1,0 +1,256 @@
+id,round,dimensions,variant,verdict
+H1,1,1x1,uniform bound and independent discovery identity,passed
+H2,1,1x2,uniform bound and independent discovery identity,passed
+H3,1,2x2,uniform bound and independent discovery identity,passed
+H4,1,1x3,uniform bound and independent discovery identity,passed
+H5,1,2x3,uniform bound and independent discovery identity,passed
+H6,1,3x3,uniform bound and independent discovery identity,passed
+H7,1,1x4,uniform bound and independent discovery identity,passed
+H8,1,2x4,uniform bound and independent discovery identity,passed
+H9,1,3x4,uniform bound and independent discovery identity,passed
+H10,1,4x4,uniform bound and independent discovery identity,passed
+H11,1,1x5,uniform bound and independent discovery identity,passed
+H12,1,2x5,uniform bound and independent discovery identity,passed
+H13,1,3x5,uniform bound and independent discovery identity,passed
+H14,1,4x5,uniform bound and independent discovery identity,passed
+H15,1,5x5,uniform bound and independent discovery identity,passed
+H16,1,1x6,uniform bound and independent discovery identity,passed
+H17,1,2x6,uniform bound and independent discovery identity,passed
+H18,1,3x6,uniform bound and independent discovery identity,passed
+H19,1,4x6,uniform bound and independent discovery identity,passed
+H20,1,5x6,uniform bound and independent discovery identity,passed
+H21,1,6x6,uniform bound and independent discovery identity,passed
+H22,1,1x7,uniform bound and independent discovery identity,passed
+H23,1,2x7,uniform bound and independent discovery identity,passed
+H24,1,3x7,uniform bound and independent discovery identity,passed
+H25,1,4x7,uniform bound and independent discovery identity,passed
+H26,1,5x7,uniform bound and independent discovery identity,passed
+H27,1,6x7,uniform bound and independent discovery identity,passed
+H28,1,7x7,uniform bound and independent discovery identity,passed
+H29,1,1x8,uniform bound and independent discovery identity,passed
+H30,1,2x8,uniform bound and independent discovery identity,passed
+H31,1,3x8,uniform bound and independent discovery identity,passed
+H32,1,4x8,uniform bound and independent discovery identity,passed
+H33,1,5x8,uniform bound and independent discovery identity,passed
+H34,1,6x8,uniform bound and independent discovery identity,passed
+H35,1,7x8,uniform bound and independent discovery identity,passed
+H36,1,8x8,uniform bound and independent discovery identity,passed
+H37,1,1x9,uniform bound and independent discovery identity,passed
+H38,1,2x9,uniform bound and independent discovery identity,passed
+H39,1,3x9,uniform bound and independent discovery identity,passed
+H40,1,4x9,uniform bound and independent discovery identity,passed
+H41,1,5x9,uniform bound and independent discovery identity,passed
+H42,1,6x9,uniform bound and independent discovery identity,passed
+H43,1,7x9,uniform bound and independent discovery identity,passed
+H44,1,8x9,uniform bound and independent discovery identity,passed
+H45,1,9x9,uniform bound and independent discovery identity,passed
+H46,1,1x10,uniform bound and independent discovery identity,passed
+H47,1,2x10,uniform bound and independent discovery identity,passed
+H48,1,3x10,uniform bound and independent discovery identity,passed
+H49,1,4x10,uniform bound and independent discovery identity,passed
+H50,1,5x10,uniform bound and independent discovery identity,passed
+H51,1,6x10,uniform bound and independent discovery identity,passed
+H52,1,7x10,uniform bound and independent discovery identity,passed
+H53,1,8x10,uniform bound and independent discovery identity,passed
+H54,1,9x10,uniform bound and independent discovery identity,passed
+H55,1,10x10,uniform bound and independent discovery identity,passed
+H56,1,1x11,uniform bound and independent discovery identity,passed
+H57,1,2x11,uniform bound and independent discovery identity,passed
+H58,1,3x11,uniform bound and independent discovery identity,passed
+H59,1,4x11,uniform bound and independent discovery identity,passed
+H60,1,5x11,uniform bound and independent discovery identity,passed
+H61,1,6x11,uniform bound and independent discovery identity,passed
+H62,1,7x11,uniform bound and independent discovery identity,passed
+H63,1,8x11,uniform bound and independent discovery identity,passed
+H64,1,9x11,uniform bound and independent discovery identity,passed
+H65,1,10x11,uniform bound and independent discovery identity,passed
+H66,1,11x11,uniform bound and independent discovery identity,passed
+H67,1,1x12,uniform bound and independent discovery identity,passed
+H68,1,2x12,uniform bound and independent discovery identity,passed
+H69,1,3x12,uniform bound and independent discovery identity,passed
+H70,1,4x12,uniform bound and independent discovery identity,passed
+H71,1,5x12,uniform bound and independent discovery identity,passed
+H72,1,6x12,uniform bound and independent discovery identity,passed
+H73,1,7x12,uniform bound and independent discovery identity,passed
+H74,1,8x12,uniform bound and independent discovery identity,passed
+H75,1,9x12,uniform bound and independent discovery identity,passed
+H76,1,10x12,uniform bound and independent discovery identity,passed
+H77,1,11x12,uniform bound and independent discovery identity,passed
+H78,1,12x12,uniform bound and independent discovery identity,passed
+H79,2,1x1,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H80,2,1x2,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H81,2,2x2,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H82,2,1x3,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H83,2,2x3,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H84,2,3x3,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H85,2,1x4,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H86,2,2x4,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H87,2,3x4,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H88,2,4x4,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H89,2,1x5,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H90,2,2x5,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H91,2,3x5,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H92,2,4x5,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H93,2,5x5,mask-state cross-check of round 1 not counted as new hypothesis,passed
+H94,3,1x2,one big mass 2,passed
+H95,3,1x2,one big mass 3,passed
+H96,3,1x2,one big mass 4,passed
+H97,3,2x2,one big mass 2,passed
+H98,3,2x2,one big mass 3,passed
+H99,3,2x2,one big mass 4,passed
+H100,3,1x3,one big mass 2,passed
+H101,3,1x3,one big mass 3,passed
+H102,3,1x3,one big mass 4,passed
+H103,3,2x3,one big mass 2,passed
+H104,3,2x3,one big mass 3,passed
+H105,3,2x3,one big mass 4,passed
+H106,3,3x3,one big mass 2,passed
+H107,3,3x3,one big mass 3,passed
+H108,3,3x3,one big mass 4,passed
+H109,3,1x4,one big mass 2,passed
+H110,3,1x4,one big mass 3,passed
+H111,3,1x4,one big mass 4,passed
+H112,3,2x4,one big mass 2,passed
+H113,3,2x4,one big mass 3,passed
+H114,3,2x4,one big mass 4,passed
+H115,3,3x4,one big mass 2,passed
+H116,3,3x4,one big mass 3,passed
+H117,3,3x4,one big mass 4,passed
+H118,3,4x4,one big mass 2,passed
+H119,3,4x4,one big mass 3,passed
+H120,3,4x4,one big mass 4,passed
+H121,3,1x5,one big mass 2,passed
+H122,3,1x5,one big mass 3,passed
+H123,3,1x5,one big mass 4,passed
+H124,3,2x5,one big mass 2,passed
+H125,3,2x5,one big mass 3,passed
+H126,3,2x5,one big mass 4,passed
+H127,3,3x5,one big mass 2,passed
+H128,3,3x5,one big mass 3,passed
+H129,3,3x5,one big mass 4,passed
+H130,3,4x5,one big mass 2,passed
+H131,3,4x5,one big mass 3,passed
+H132,3,4x5,one big mass 4,passed
+H133,3,5x5,one big mass 2,passed
+H134,3,5x5,one big mass 3,passed
+H135,3,5x5,one big mass 4,passed
+H136,4,1x1,last big mass 1 and first vertex hold 1,passed
+H137,4,1x1,last big mass 1 and last vertex hold 4,passed
+H138,4,1x1,last big mass 1 and first big vertex hold 8,passed
+H139,4,1x1,last big mass 2 and first vertex hold 1,passed
+H140,4,1x1,last big mass 2 and last vertex hold 4,passed
+H141,4,1x1,last big mass 2 and first big vertex hold 8,passed
+H142,4,1x1,last big mass 3 and first vertex hold 1,passed
+H143,4,1x1,last big mass 3 and last vertex hold 4,passed
+H144,4,1x1,last big mass 3 and first big vertex hold 8,passed
+H145,4,1x1,last big mass 4 and first vertex hold 1,passed
+H146,4,1x1,last big mass 4 and last vertex hold 4,passed
+H147,4,1x1,last big mass 4 and first big vertex hold 8,passed
+H148,4,1x2,last big mass 1 and first vertex hold 1,passed
+H149,4,1x2,last big mass 1 and last vertex hold 4,passed
+H150,4,1x2,last big mass 1 and first big vertex hold 8,passed
+H151,4,1x2,last big mass 2 and first vertex hold 1,passed
+H152,4,1x2,last big mass 2 and last vertex hold 4,passed
+H153,4,1x2,last big mass 2 and first big vertex hold 8,passed
+H154,4,1x2,last big mass 3 and first vertex hold 1,passed
+H155,4,1x2,last big mass 3 and last vertex hold 4,passed
+H156,4,1x2,last big mass 3 and first big vertex hold 8,passed
+H157,4,1x2,last big mass 4 and first vertex hold 1,passed
+H158,4,1x2,last big mass 4 and last vertex hold 4,passed
+H159,4,1x2,last big mass 4 and first big vertex hold 8,passed
+H160,4,2x2,last big mass 1 and first vertex hold 1,passed
+H161,4,2x2,last big mass 1 and last vertex hold 4,passed
+H162,4,2x2,last big mass 1 and first big vertex hold 8,passed
+H163,4,2x2,last big mass 2 and first vertex hold 1,passed
+H164,4,2x2,last big mass 2 and last vertex hold 4,passed
+H165,4,2x2,last big mass 2 and first big vertex hold 8,passed
+H166,4,2x2,last big mass 3 and first vertex hold 1,passed
+H167,4,2x2,last big mass 3 and last vertex hold 4,passed
+H168,4,2x2,last big mass 3 and first big vertex hold 8,passed
+H169,4,2x2,last big mass 4 and first vertex hold 1,passed
+H170,4,2x2,last big mass 4 and last vertex hold 4,passed
+H171,4,2x2,last big mass 4 and first big vertex hold 8,passed
+H172,4,1x3,last big mass 1 and first vertex hold 1,passed
+H173,4,1x3,last big mass 1 and last vertex hold 4,passed
+H174,4,1x3,last big mass 1 and first big vertex hold 8,passed
+H175,4,1x3,last big mass 2 and first vertex hold 1,passed
+H176,4,1x3,last big mass 2 and last vertex hold 4,passed
+H177,4,1x3,last big mass 2 and first big vertex hold 8,passed
+H178,4,1x3,last big mass 3 and first vertex hold 1,passed
+H179,4,1x3,last big mass 3 and last vertex hold 4,passed
+H180,4,1x3,last big mass 3 and first big vertex hold 8,passed
+H181,4,1x3,last big mass 4 and first vertex hold 1,passed
+H182,4,1x3,last big mass 4 and last vertex hold 4,passed
+H183,4,1x3,last big mass 4 and first big vertex hold 8,passed
+H184,4,2x3,last big mass 1 and first vertex hold 1,passed
+H185,4,2x3,last big mass 1 and last vertex hold 4,passed
+H186,4,2x3,last big mass 1 and first big vertex hold 8,passed
+H187,4,2x3,last big mass 2 and first vertex hold 1,passed
+H188,4,2x3,last big mass 2 and last vertex hold 4,passed
+H189,4,2x3,last big mass 2 and first big vertex hold 8,passed
+H190,4,2x3,last big mass 3 and first vertex hold 1,passed
+H191,4,2x3,last big mass 3 and last vertex hold 4,passed
+H192,4,2x3,last big mass 3 and first big vertex hold 8,passed
+H193,4,2x3,last big mass 4 and first vertex hold 1,passed
+H194,4,2x3,last big mass 4 and last vertex hold 4,passed
+H195,4,2x3,last big mass 4 and first big vertex hold 8,passed
+H196,4,3x3,last big mass 1 and first vertex hold 1,passed
+H197,4,3x3,last big mass 1 and last vertex hold 4,passed
+H198,4,3x3,last big mass 1 and first big vertex hold 8,passed
+H199,4,3x3,last big mass 2 and first vertex hold 1,passed
+H200,4,3x3,last big mass 2 and last vertex hold 4,passed
+H201,4,3x3,last big mass 2 and first big vertex hold 8,passed
+H202,4,3x3,last big mass 3 and first vertex hold 1,passed
+H203,4,3x3,last big mass 3 and last vertex hold 4,passed
+H204,4,3x3,last big mass 3 and first big vertex hold 8,passed
+H205,4,3x3,last big mass 4 and first vertex hold 1,passed
+H206,4,3x3,last big mass 4 and last vertex hold 4,passed
+H207,4,3x3,last big mass 4 and first big vertex hold 8,passed
+H208,4,1x4,last big mass 1 and first vertex hold 1,passed
+H209,4,1x4,last big mass 1 and last vertex hold 4,passed
+H210,4,1x4,last big mass 1 and first big vertex hold 8,passed
+H211,4,1x4,last big mass 2 and first vertex hold 1,passed
+H212,4,1x4,last big mass 2 and last vertex hold 4,passed
+H213,4,1x4,last big mass 2 and first big vertex hold 8,passed
+H214,4,1x4,last big mass 3 and first vertex hold 1,passed
+H215,4,1x4,last big mass 3 and last vertex hold 4,passed
+H216,4,1x4,last big mass 3 and first big vertex hold 8,passed
+H217,4,1x4,last big mass 4 and first vertex hold 1,passed
+H218,4,1x4,last big mass 4 and last vertex hold 4,passed
+H219,4,1x4,last big mass 4 and first big vertex hold 8,passed
+H220,4,2x4,last big mass 1 and first vertex hold 1,passed
+H221,4,2x4,last big mass 1 and last vertex hold 4,passed
+H222,4,2x4,last big mass 1 and first big vertex hold 8,passed
+H223,4,2x4,last big mass 2 and first vertex hold 1,passed
+H224,4,2x4,last big mass 2 and last vertex hold 4,passed
+H225,4,2x4,last big mass 2 and first big vertex hold 8,passed
+H226,4,2x4,last big mass 3 and first vertex hold 1,passed
+H227,4,2x4,last big mass 3 and last vertex hold 4,passed
+H228,4,2x4,last big mass 3 and first big vertex hold 8,passed
+H229,4,2x4,last big mass 4 and first vertex hold 1,passed
+H230,4,2x4,last big mass 4 and last vertex hold 4,passed
+H231,4,2x4,last big mass 4 and first big vertex hold 8,passed
+H232,4,3x4,last big mass 1 and first vertex hold 1,passed
+H233,4,3x4,last big mass 1 and last vertex hold 4,passed
+H234,4,3x4,last big mass 1 and first big vertex hold 8,passed
+H235,4,3x4,last big mass 2 and first vertex hold 1,passed
+H236,4,3x4,last big mass 2 and last vertex hold 4,passed
+H237,4,3x4,last big mass 2 and first big vertex hold 8,passed
+H238,4,3x4,last big mass 3 and first vertex hold 1,passed
+H239,4,3x4,last big mass 3 and last vertex hold 4,passed
+H240,4,3x4,last big mass 3 and first big vertex hold 8,passed
+H241,4,3x4,last big mass 4 and first vertex hold 1,passed
+H242,4,3x4,last big mass 4 and last vertex hold 4,passed
+H243,4,3x4,last big mass 4 and first big vertex hold 8,passed
+H244,4,4x4,last big mass 1 and first vertex hold 1,passed
+H245,4,4x4,last big mass 1 and last vertex hold 4,passed
+H246,4,4x4,last big mass 1 and first big vertex hold 8,passed
+H247,4,4x4,last big mass 2 and first vertex hold 1,passed
+H248,4,4x4,last big mass 2 and last vertex hold 4,passed
+H249,4,4x4,last big mass 2 and first big vertex hold 8,passed
+H250,4,4x4,last big mass 3 and first vertex hold 1,passed
+H251,4,4x4,last big mass 3 and last vertex hold 4,passed
+H252,4,4x4,last big mass 3 and first big vertex hold 8,passed
+H253,4,4x4,last big mass 4 and first vertex hold 1,passed
+H254,4,4x4,last big mass 4 and last vertex hold 4,passed
+H255,4,4x4,last big mass 4 and first big vertex hold 8,passed
