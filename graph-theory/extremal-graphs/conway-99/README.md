@@ -5,6 +5,8 @@
 
 [First simultaneous 60-neighborhood search](shell-search/README.md): exact restricted-symmetry exclusions and bounded unrestricted trials; no Conway graph constructed or excluded.
 
+[Fifty quick global tests](global-hypotheses/README.md): G is not an induced subgraph of srg(243,22,1,2); exact two-distance and equitable-partition reformulations; nothing else decided.
+
 [The exterior of a red line](RED-LINE.md): exact reduction of one red line to a 5760-type design with a checked replay; undecided.
 
 [How the bounds went from 120 to 112, and an exact shell reduction for the existence problem](FROM-120-TO-112.md).
