@@ -1,0 +1,12 @@
+# Literature gate: singleton three-rainbow domination of generalized Petersen graphs
+
+Date: 2026-12-13, occurrence 09:00 UTC. In P(6t,t), assign each vertex no color or one color from {1,2,3}; every uncolored vertex must see all three. Minimize colored vertices. Exact target is the last line of Piotr Lange's [Conjecture 26](https://arxiv.org/html/2610.06906v1#S6.SS2): minimum 6t+6 for every t=3 mod 6 and t>=9. The t=3 minimum 22 is a separate finite claim.
+
+* [Erveš–Žerovnik, 2021](https://doi.org/10.3390/sym13101860): exact singleton optima 6t for t=1,5 mod 6, 6t+3 for even t, and 6t<optimum<=6t+6 for t=3 mod 6; 21–23 at t=3. Their related ordinary multicolored-label parameter is not interchangeable.
+* [Rupnik Poklukar–Žerovnik, 2022](https://doi.org/10.3390/sym14102086), Theorems 2–3: wider P(ct,t) family, reiterates the critical missing lower bound and confirms the upper construction for this congruence class.
+* [Lange, 2026](https://arxiv.org/abs/2610.06906), §6.2 and Appendix C Table 2: reports exact integral optimization for t=2,...,51. The exceptional targets verified there by Gurobi are 9,15,21,27,33,39,45,51; no proof for arbitrary t asserted. §6.1 develops a heavy exact strip DP principally exercised for k=2, a separate conjecture.
+* Searches for the exact identifier, title, singleton 3RDF, P(6t,t)/P(6k,k), 6t+6, authors, citations and current references identified no resolution of Conjecture 26; not a guarantee of priority. Prior strips rotation studied integer demand on open grids, not this singleton colored problem or twisted Petersen family.
+
+The test strategy targets deletable stretches using at most five doubly colored spokes. If they can universally shorten an exceptional counterexample to the already computed range, one will still distinguish the transfer proof from the published finite solver premise.
+
+Adjacent negative-control family: P(4t,t) under the same singleton rule. Rupnik Poklukar–Žerovnik Theorem 5 gives the strict lower bound 4t and upper bounds 5t+1 or 5t+2 depending on the residue. Exact-title, parameter and singleton-domination searches did not locate a stronger unrestricted linear lower bound. This is a separate side consequence of the same column mechanism, not the primary conjecture.

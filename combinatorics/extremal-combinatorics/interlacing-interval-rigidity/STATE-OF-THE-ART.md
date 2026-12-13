@@ -1,0 +1,7 @@
+# Dated prior-art check: 2026-12-13 02:30 UTC
+
+**Open target:** John Adrian Newman's [Alternating Bottom Rows in Interlacing Triangles](https://hexagonmath.org/2612.00914v1), 9 December 2026, Conjecture 1.1. For a full triangle with distinct labels 1 through n(n+1)/2, each internal entry lies strictly between the two entries beneath it. Among bottom ascent–descent words, are the two alternating words exactly the most frequent for every n? This is the interlacing-of-distinct-labels problem, not the standard monotone triangle model, ordinary permutation alternation, or the rectangular snake project.
+
+The same paper proves uniform strict suffix-defect improvement for all widths only at strip heights 2–4 (Theorem 1.2), proves that only Fibonacci-many survivor words require comparison (Proposition 3.2), and certifies the full triangle through n=10 (Theorem 8.2). Arbitrary suffix repair already fails at n=9; a failure between survivor words is reported at n=10 (Proposition 9.1). The weaker first-defect conjectural route remains open; pointwise comparison after conditioning on the second row fails by Proposition 9.3. The threshold-set recurrence was previously published, as acknowledged in §8.1; no priority is claimed for that baseline.
+
+Bounded searches by author, title, variant terminology and the exact full-triangle statistic located no subsequent same-scope proof. Planned focus: exact height-five strip comparisons, formulas at bounded distance from the bottom boundary, and honest scope separation from the full conjecture.

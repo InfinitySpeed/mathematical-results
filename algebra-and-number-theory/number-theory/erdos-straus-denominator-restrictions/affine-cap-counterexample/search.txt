@@ -1,0 +1,3 @@
+first failure: 78773209 primes 143313 binary failures 30053
+next A=8 c=31 type=2
+first shift 15 type 2

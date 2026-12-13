@@ -1,0 +1,5303 @@
+{
+  "linear": [
+    {
+      "m": 15,
+      "chambers": 13,
+      "phases": 45373,
+      "mexCells": 141290040,
+      "unattainableMismatches": 1281638,
+      "consistent": true
+    },
+    {
+      "m": 16,
+      "chambers": 13,
+      "phases": 50513,
+      "mexCells": 175831999,
+      "unattainableMismatches": 1509870,
+      "consistent": true
+    },
+    {
+      "m": 17,
+      "chambers": 13,
+      "phases": 55925,
+      "mexCells": 216311642,
+      "unattainableMismatches": 1763674,
+      "consistent": true
+    },
+    {
+      "m": 18,
+      "chambers": 13,
+      "phases": 61609,
+      "mexCells": 263369481,
+      "unattainableMismatches": 2044410,
+      "consistent": true
+    },
+    {
+      "m": 19,
+      "chambers": 13,
+      "phases": 67565,
+      "mexCells": 317678668,
+      "unattainableMismatches": 2353438,
+      "consistent": true
+    },
+    {
+      "m": 20,
+      "chambers": 13,
+      "phases": 73793,
+      "mexCells": 379944995,
+      "unattainableMismatches": 2692118,
+      "consistent": true
+    },
+    {
+      "m": 21,
+      "chambers": 13,
+      "phases": 80293,
+      "mexCells": 450906894,
+      "unattainableMismatches": 3061810,
+      "consistent": true
+    },
+    {
+      "m": 22,
+      "chambers": 13,
+      "phases": 87065,
+      "mexCells": 531335437,
+      "unattainableMismatches": 3463874,
+      "consistent": true
+    },
+    {
+      "m": 23,
+      "chambers": 13,
+      "phases": 94109,
+      "mexCells": 622034336,
+      "unattainableMismatches": 3899670,
+      "consistent": true
+    },
+    {
+      "m": 24,
+      "chambers": 13,
+      "phases": 101425,
+      "mexCells": 723839943,
+      "unattainableMismatches": 4370558,
+      "consistent": true
+    },
+    {
+      "m": 25,
+      "chambers": 13,
+      "phases": 109013,
+      "mexCells": 837621250,
+      "unattainableMismatches": 4877898,
+      "consistent": true
+    },
+    {
+      "m": 26,
+      "chambers": 13,
+      "phases": 116873,
+      "mexCells": 964279889,
+      "unattainableMismatches": 5423050,
+      "consistent": true
+    },
+    {
+      "m": 27,
+      "chambers": 13,
+      "phases": 125005,
+      "mexCells": 1104750132,
+      "unattainableMismatches": 6007374,
+      "consistent": true
+    },
+    {
+      "m": 28,
+      "chambers": 13,
+      "phases": 133409,
+      "mexCells": 1259998891,
+      "unattainableMismatches": 6632230,
+      "consistent": true
+    }
+  ],
+  "linearDetail": [
+    {
+      "m": 15,
+      "K": 100,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              29,
+              1
+            ],
+            "sample": [
+              29,
+              1
+            ]
+          },
+          "breakpoints": [
+            31,
+            31
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 382,
+          "phases": 900,
+          "cells": 2804638,
+          "mis": 26332
+        },
+        {
+          "C": {
+            "l": [
+              29,
+              1
+            ],
+            "r": [
+              117,
+              4
+            ],
+            "sample": [
+              146,
+              5
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12953735,
+          "mis": 117866
+        },
+        {
+          "C": {
+            "point": [
+              117,
+              4
+            ],
+            "sample": [
+              117,
+              4
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12953735,
+          "mis": 117866
+        },
+        {
+          "C": {
+            "l": [
+              117,
+              4
+            ],
+            "r": [
+              88,
+              3
+            ],
+            "sample": [
+              205,
+              7
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12953735,
+          "mis": 117866
+        },
+        {
+          "C": {
+            "point": [
+              88,
+              3
+            ],
+            "sample": [
+              88,
+              3
+            ]
+          },
+          "breakpoints": [
+            92,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 3822,
+          "cells": 11906183,
+          "mis": 108639
+        },
+        {
+          "C": {
+            "l": [
+              88,
+              3
+            ],
+            "r": [
+              59,
+              2
+            ],
+            "sample": [
+              147,
+              5
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12949577,
+          "mis": 117116
+        },
+        {
+          "C": {
+            "point": [
+              59,
+              2
+            ],
+            "sample": [
+              59,
+              2
+            ]
+          },
+          "breakpoints": [
+            62,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 383,
+          "phases": 2562,
+          "cells": 7979007,
+          "mis": 72661
+        },
+        {
+          "C": {
+            "l": [
+              59,
+              2
+            ],
+            "r": [
+              89,
+              3
+            ],
+            "sample": [
+              148,
+              5
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12945419,
+          "mis": 117116
+        },
+        {
+          "C": {
+            "point": [
+              89,
+              3
+            ],
+            "sample": [
+              89,
+              3
+            ]
+          },
+          "breakpoints": [
+            93,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 3864,
+          "cells": 12030838,
+          "mis": 109344
+        },
+        {
+          "C": {
+            "l": [
+              89,
+              3
+            ],
+            "r": [
+              119,
+              4
+            ],
+            "sample": [
+              208,
+              7
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12941261,
+          "mis": 116310
+        },
+        {
+          "C": {
+            "point": [
+              119,
+              4
+            ],
+            "sample": [
+              119,
+              4
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12941261,
+          "mis": 116310
+        },
+        {
+          "C": {
+            "l": [
+              119,
+              4
+            ],
+            "r": [
+              30,
+              1
+            ],
+            "sample": [
+              149,
+              5
+            ]
+          },
+          "breakpoints": [
+            100,
+            43
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 384,
+          "phases": 4158,
+          "cells": 12941261,
+          "mis": 116310
+        },
+        {
+          "C": {
+            "point": [
+              30,
+              1
+            ],
+            "sample": [
+              30,
+              1
+            ]
+          },
+          "breakpoints": [
+            32,
+            32
+          ],
+          "ranges": [
+            90,
+            35
+          ],
+          "queries": 381,
+          "phases": 961,
+          "cells": 2989390,
+          "mis": 27902
+        }
+      ]
+    },
+    {
+      "m": 16,
+      "K": 106,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              31,
+              1
+            ],
+            "sample": [
+              31,
+              1
+            ]
+          },
+          "breakpoints": [
+            33,
+            33
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 406,
+          "phases": 1024,
+          "cells": 3566782,
+          "mis": 31682
+        },
+        {
+          "C": {
+            "l": [
+              31,
+              1
+            ],
+            "r": [
+              125,
+              4
+            ],
+            "sample": [
+              156,
+              5
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16088374,
+          "mis": 138536
+        },
+        {
+          "C": {
+            "point": [
+              125,
+              4
+            ],
+            "sample": [
+              125,
+              4
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16088374,
+          "mis": 138536
+        },
+        {
+          "C": {
+            "l": [
+              125,
+              4
+            ],
+            "r": [
+              94,
+              3
+            ],
+            "sample": [
+              219,
+              7
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16088374,
+          "mis": 138536
+        },
+        {
+          "C": {
+            "point": [
+              94,
+              3
+            ],
+            "sample": [
+              94,
+              3
+            ]
+          },
+          "breakpoints": [
+            98,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4268,
+          "cells": 14861762,
+          "mis": 128337
+        },
+        {
+          "C": {
+            "l": [
+              94,
+              3
+            ],
+            "r": [
+              63,
+              2
+            ],
+            "sample": [
+              157,
+              5
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16083754,
+          "mis": 137704
+        },
+        {
+          "C": {
+            "point": [
+              63,
+              2
+            ],
+            "sample": [
+              63,
+              2
+            ]
+          },
+          "breakpoints": [
+            66,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 407,
+          "phases": 2860,
+          "cells": 9956622,
+          "mis": 85819
+        },
+        {
+          "C": {
+            "l": [
+              63,
+              2
+            ],
+            "r": [
+              95,
+              3
+            ],
+            "sample": [
+              158,
+              5
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16079134,
+          "mis": 137704
+        },
+        {
+          "C": {
+            "point": [
+              95,
+              3
+            ],
+            "sample": [
+              95,
+              3
+            ]
+          },
+          "breakpoints": [
+            99,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4312,
+          "cells": 15008104,
+          "mis": 129120
+        },
+        {
+          "C": {
+            "l": [
+              95,
+              3
+            ],
+            "r": [
+              127,
+              4
+            ],
+            "sample": [
+              222,
+              7
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16074514,
+          "mis": 136814
+        },
+        {
+          "C": {
+            "point": [
+              127,
+              4
+            ],
+            "sample": [
+              127,
+              4
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16074514,
+          "mis": 136814
+        },
+        {
+          "C": {
+            "l": [
+              127,
+              4
+            ],
+            "r": [
+              32,
+              1
+            ],
+            "sample": [
+              159,
+              5
+            ]
+          },
+          "breakpoints": [
+            106,
+            45
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 408,
+          "phases": 4620,
+          "cells": 16074514,
+          "mis": 136814
+        },
+        {
+          "C": {
+            "point": [
+              32,
+              1
+            ],
+            "sample": [
+              32,
+              1
+            ]
+          },
+          "breakpoints": [
+            34,
+            34
+          ],
+          "ranges": [
+            96,
+            37
+          ],
+          "queries": 405,
+          "phases": 1089,
+          "cells": 3787177,
+          "mis": 33454
+        }
+      ]
+    },
+    {
+      "m": 17,
+      "K": 112,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              33,
+              1
+            ],
+            "sample": [
+              33,
+              1
+            ]
+          },
+          "breakpoints": [
+            35,
+            35
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 430,
+          "phases": 1156,
+          "cells": 4473854,
+          "mis": 37708
+        },
+        {
+          "C": {
+            "l": [
+              33,
+              1
+            ],
+            "r": [
+              133,
+              4
+            ],
+            "sample": [
+              166,
+              5
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19756605,
+          "mis": 161490
+        },
+        {
+          "C": {
+            "point": [
+              133,
+              4
+            ],
+            "sample": [
+              133,
+              4
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19756605,
+          "mis": 161490
+        },
+        {
+          "C": {
+            "l": [
+              133,
+              4
+            ],
+            "r": [
+              100,
+              3
+            ],
+            "sample": [
+              233,
+              7
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19756605,
+          "mis": 161490
+        },
+        {
+          "C": {
+            "point": [
+              100,
+              3
+            ],
+            "sample": [
+              100,
+              3
+            ]
+          },
+          "breakpoints": [
+            104,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 4738,
+          "cells": 18331829,
+          "mis": 150271
+        },
+        {
+          "C": {
+            "l": [
+              100,
+              3
+            ],
+            "r": [
+              67,
+              2
+            ],
+            "sample": [
+              167,
+              5
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19751499,
+          "mis": 160572
+        },
+        {
+          "C": {
+            "point": [
+              67,
+              2
+            ],
+            "sample": [
+              67,
+              2
+            ]
+          },
+          "breakpoints": [
+            70,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 431,
+          "phases": 3174,
+          "cells": 12278013,
+          "mis": 100469
+        },
+        {
+          "C": {
+            "l": [
+              67,
+              2
+            ],
+            "r": [
+              101,
+              3
+            ],
+            "sample": [
+              168,
+              5
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19746393,
+          "mis": 160572
+        },
+        {
+          "C": {
+            "point": [
+              101,
+              3
+            ],
+            "sample": [
+              101,
+              3
+            ]
+          },
+          "breakpoints": [
+            105,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 4784,
+          "cells": 18502210,
+          "mis": 151136
+        },
+        {
+          "C": {
+            "l": [
+              101,
+              3
+            ],
+            "r": [
+              135,
+              4
+            ],
+            "sample": [
+              236,
+              7
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19741287,
+          "mis": 159594
+        },
+        {
+          "C": {
+            "point": [
+              135,
+              4
+            ],
+            "sample": [
+              135,
+              4
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19741287,
+          "mis": 159594
+        },
+        {
+          "C": {
+            "l": [
+              135,
+              4
+            ],
+            "r": [
+              34,
+              1
+            ],
+            "sample": [
+              169,
+              5
+            ]
+          },
+          "breakpoints": [
+            112,
+            47
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 432,
+          "phases": 5106,
+          "cells": 19741287,
+          "mis": 159594
+        },
+        {
+          "C": {
+            "point": [
+              34,
+              1
+            ],
+            "sample": [
+              34,
+              1
+            ]
+          },
+          "breakpoints": [
+            36,
+            36
+          ],
+          "ranges": [
+            102,
+            39
+          ],
+          "queries": 429,
+          "phases": 1225,
+          "cells": 4734168,
+          "mis": 39694
+        }
+      ]
+    },
+    {
+      "m": 18,
+      "K": 118,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              35,
+              1
+            ],
+            "sample": [
+              35,
+              1
+            ]
+          },
+          "breakpoints": [
+            37,
+            37
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 454,
+          "phases": 1296,
+          "cells": 5543062,
+          "mis": 44450
+        },
+        {
+          "C": {
+            "l": [
+              35,
+              1
+            ],
+            "r": [
+              141,
+              4
+            ],
+            "sample": [
+              176,
+              5
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 24015452,
+          "mis": 186848
+        },
+        {
+          "C": {
+            "point": [
+              141,
+              4
+            ],
+            "sample": [
+              141,
+              4
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 24015452,
+          "mis": 186848
+        },
+        {
+          "C": {
+            "l": [
+              141,
+              4
+            ],
+            "r": [
+              106,
+              3
+            ],
+            "sample": [
+              247,
+              7
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 24015452,
+          "mis": 186848
+        },
+        {
+          "C": {
+            "point": [
+              106,
+              3
+            ],
+            "sample": [
+              106,
+              3
+            ]
+          },
+          "breakpoints": [
+            110,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5232,
+          "cells": 22372448,
+          "mis": 174561
+        },
+        {
+          "C": {
+            "l": [
+              106,
+              3
+            ],
+            "r": [
+              71,
+              2
+            ],
+            "sample": [
+              177,
+              5
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 24009836,
+          "mis": 185840
+        },
+        {
+          "C": {
+            "point": [
+              71,
+              2
+            ],
+            "sample": [
+              71,
+              2
+            ]
+          },
+          "breakpoints": [
+            74,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 455,
+          "phases": 3504,
+          "cells": 14980596,
+          "mis": 116691
+        },
+        {
+          "C": {
+            "l": [
+              71,
+              2
+            ],
+            "r": [
+              107,
+              3
+            ],
+            "sample": [
+              178,
+              5
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 24004220,
+          "mis": 185840
+        },
+        {
+          "C": {
+            "point": [
+              107,
+              3
+            ],
+            "sample": [
+              107,
+              3
+            ]
+          },
+          "breakpoints": [
+            111,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5280,
+          "cells": 22569340,
+          "mis": 175512
+        },
+        {
+          "C": {
+            "l": [
+              107,
+              3
+            ],
+            "r": [
+              143,
+              4
+            ],
+            "sample": [
+              250,
+              7
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 23998604,
+          "mis": 184770
+        },
+        {
+          "C": {
+            "point": [
+              143,
+              4
+            ],
+            "sample": [
+              143,
+              4
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 23998604,
+          "mis": 184770
+        },
+        {
+          "C": {
+            "l": [
+              143,
+              4
+            ],
+            "r": [
+              36,
+              1
+            ],
+            "sample": [
+              179,
+              5
+            ]
+          },
+          "breakpoints": [
+            118,
+            49
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 456,
+          "phases": 5616,
+          "cells": 23998604,
+          "mis": 184770
+        },
+        {
+          "C": {
+            "point": [
+              36,
+              1
+            ],
+            "sample": [
+              36,
+              1
+            ]
+          },
+          "breakpoints": [
+            38,
+            38
+          ],
+          "ranges": [
+            108,
+            41
+          ],
+          "queries": 453,
+          "phases": 1369,
+          "cells": 5847811,
+          "mis": 46662
+        }
+      ]
+    },
+    {
+      "m": 19,
+      "K": 124,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              37,
+              1
+            ],
+            "sample": [
+              37,
+              1
+            ]
+          },
+          "breakpoints": [
+            39,
+            39
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 478,
+          "phases": 1444,
+          "cells": 6792574,
+          "mis": 51948
+        },
+        {
+          "C": {
+            "l": [
+              37,
+              1
+            ],
+            "r": [
+              149,
+              4
+            ],
+            "sample": [
+              186,
+              5
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28924819,
+          "mis": 214730
+        },
+        {
+          "C": {
+            "point": [
+              149,
+              4
+            ],
+            "sample": [
+              149,
+              4
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28924819,
+          "mis": 214730
+        },
+        {
+          "C": {
+            "l": [
+              149,
+              4
+            ],
+            "r": [
+              112,
+              3
+            ],
+            "sample": [
+              261,
+              7
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28924819,
+          "mis": 214730
+        },
+        {
+          "C": {
+            "point": [
+              112,
+              3
+            ],
+            "sample": [
+              112,
+              3
+            ]
+          },
+          "breakpoints": [
+            116,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 5750,
+          "cells": 27042563,
+          "mis": 201327
+        },
+        {
+          "C": {
+            "l": [
+              112,
+              3
+            ],
+            "r": [
+              75,
+              2
+            ],
+            "sample": [
+              187,
+              5
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28918669,
+          "mis": 213628
+        },
+        {
+          "C": {
+            "point": [
+              75,
+              2
+            ],
+            "sample": [
+              75,
+              2
+            ]
+          },
+          "breakpoints": [
+            78,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 479,
+          "phases": 3850,
+          "cells": 18103707,
+          "mis": 134565
+        },
+        {
+          "C": {
+            "l": [
+              75,
+              2
+            ],
+            "r": [
+              113,
+              3
+            ],
+            "sample": [
+              188,
+              5
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28912519,
+          "mis": 213628
+        },
+        {
+          "C": {
+            "point": [
+              113,
+              3
+            ],
+            "sample": [
+              113,
+              3
+            ]
+          },
+          "breakpoints": [
+            117,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 5800,
+          "cells": 27268558,
+          "mis": 202368
+        },
+        {
+          "C": {
+            "l": [
+              113,
+              3
+            ],
+            "r": [
+              151,
+              4
+            ],
+            "sample": [
+              264,
+              7
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28906369,
+          "mis": 212462
+        },
+        {
+          "C": {
+            "point": [
+              151,
+              4
+            ],
+            "sample": [
+              151,
+              4
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28906369,
+          "mis": 212462
+        },
+        {
+          "C": {
+            "l": [
+              151,
+              4
+            ],
+            "r": [
+              38,
+              1
+            ],
+            "sample": [
+              189,
+              5
+            ]
+          },
+          "breakpoints": [
+            124,
+            51
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 480,
+          "phases": 6150,
+          "cells": 28906369,
+          "mis": 212462
+        },
+        {
+          "C": {
+            "point": [
+              38,
+              1
+            ],
+            "sample": [
+              38,
+              1
+            ]
+          },
+          "breakpoints": [
+            40,
+            40
+          ],
+          "ranges": [
+            114,
+            43
+          ],
+          "queries": 477,
+          "phases": 1521,
+          "cells": 7146514,
+          "mis": 54398
+        }
+      ]
+    },
+    {
+      "m": 20,
+      "K": 130,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              39,
+              1
+            ],
+            "sample": [
+              39,
+              1
+            ]
+          },
+          "breakpoints": [
+            41,
+            41
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 502,
+          "phases": 1600,
+          "cells": 8241518,
+          "mis": 60242
+        },
+        {
+          "C": {
+            "l": [
+              39,
+              1
+            ],
+            "r": [
+              157,
+              4
+            ],
+            "sample": [
+              196,
+              5
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34547490,
+          "mis": 245256
+        },
+        {
+          "C": {
+            "point": [
+              157,
+              4
+            ],
+            "sample": [
+              157,
+              4
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34547490,
+          "mis": 245256
+        },
+        {
+          "C": {
+            "l": [
+              157,
+              4
+            ],
+            "r": [
+              118,
+              3
+            ],
+            "sample": [
+              275,
+              7
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34547490,
+          "mis": 245256
+        },
+        {
+          "C": {
+            "point": [
+              118,
+              3
+            ],
+            "sample": [
+              118,
+              3
+            ]
+          },
+          "breakpoints": [
+            122,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6292,
+          "cells": 32403998,
+          "mis": 230689
+        },
+        {
+          "C": {
+            "l": [
+              118,
+              3
+            ],
+            "r": [
+              79,
+              2
+            ],
+            "sample": [
+              197,
+              5
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34540782,
+          "mis": 244056
+        },
+        {
+          "C": {
+            "point": [
+              79,
+              2
+            ],
+            "sample": [
+              79,
+              2
+            ]
+          },
+          "breakpoints": [
+            82,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 503,
+          "phases": 4212,
+          "cells": 21688602,
+          "mis": 154171
+        },
+        {
+          "C": {
+            "l": [
+              79,
+              2
+            ],
+            "r": [
+              119,
+              3
+            ],
+            "sample": [
+              198,
+              5
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34534074,
+          "mis": 244056
+        },
+        {
+          "C": {
+            "point": [
+              119,
+              3
+            ],
+            "sample": [
+              119,
+              3
+            ]
+          },
+          "breakpoints": [
+            123,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6344,
+          "cells": 32661808,
+          "mis": 231824
+        },
+        {
+          "C": {
+            "l": [
+              119,
+              3
+            ],
+            "r": [
+              159,
+              4
+            ],
+            "sample": [
+              278,
+              7
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34527366,
+          "mis": 242790
+        },
+        {
+          "C": {
+            "point": [
+              159,
+              4
+            ],
+            "sample": [
+              159,
+              4
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34527366,
+          "mis": 242790
+        },
+        {
+          "C": {
+            "l": [
+              159,
+              4
+            ],
+            "r": [
+              40,
+              1
+            ],
+            "sample": [
+              199,
+              5
+            ]
+          },
+          "breakpoints": [
+            130,
+            53
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 504,
+          "phases": 6708,
+          "cells": 34527366,
+          "mis": 242790
+        },
+        {
+          "C": {
+            "point": [
+              40,
+              1
+            ],
+            "sample": [
+              40,
+              1
+            ]
+          },
+          "breakpoints": [
+            42,
+            42
+          ],
+          "ranges": [
+            120,
+            45
+          ],
+          "queries": 501,
+          "phases": 1681,
+          "cells": 8649645,
+          "mis": 62942
+        }
+      ]
+    },
+    {
+      "m": 21,
+      "K": 136,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              41,
+              1
+            ],
+            "sample": [
+              41,
+              1
+            ]
+          },
+          "breakpoints": [
+            43,
+            43
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 526,
+          "phases": 1764,
+          "cells": 9909982,
+          "mis": 69372
+        },
+        {
+          "C": {
+            "l": [
+              41,
+              1
+            ],
+            "r": [
+              165,
+              4
+            ],
+            "sample": [
+              206,
+              5
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40949129,
+          "mis": 278546
+        },
+        {
+          "C": {
+            "point": [
+              165,
+              4
+            ],
+            "sample": [
+              165,
+              4
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40949129,
+          "mis": 278546
+        },
+        {
+          "C": {
+            "l": [
+              165,
+              4
+            ],
+            "r": [
+              124,
+              3
+            ],
+            "sample": [
+              289,
+              7
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40949129,
+          "mis": 278546
+        },
+        {
+          "C": {
+            "point": [
+              124,
+              3
+            ],
+            "sample": [
+              124,
+              3
+            ]
+          },
+          "breakpoints": [
+            128,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 6858,
+          "cells": 38521457,
+          "mis": 262767
+        },
+        {
+          "C": {
+            "l": [
+              124,
+              3
+            ],
+            "r": [
+              83,
+              2
+            ],
+            "sample": [
+              207,
+              5
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40941839,
+          "mis": 277244
+        },
+        {
+          "C": {
+            "point": [
+              83,
+              2
+            ],
+            "sample": [
+              83,
+              2
+            ]
+          },
+          "breakpoints": [
+            86,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 527,
+          "phases": 4590,
+          "cells": 25778457,
+          "mis": 175589
+        },
+        {
+          "C": {
+            "l": [
+              83,
+              2
+            ],
+            "r": [
+              125,
+              3
+            ],
+            "sample": [
+              208,
+              5
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40934549,
+          "mis": 277244
+        },
+        {
+          "C": {
+            "point": [
+              125,
+              3
+            ],
+            "sample": [
+              125,
+              3
+            ]
+          },
+          "breakpoints": [
+            129,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 6912,
+          "cells": 38813914,
+          "mis": 264000
+        },
+        {
+          "C": {
+            "l": [
+              125,
+              3
+            ],
+            "r": [
+              167,
+              4
+            ],
+            "sample": [
+              292,
+              7
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40927259,
+          "mis": 275874
+        },
+        {
+          "C": {
+            "point": [
+              167,
+              4
+            ],
+            "sample": [
+              167,
+              4
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40927259,
+          "mis": 275874
+        },
+        {
+          "C": {
+            "l": [
+              167,
+              4
+            ],
+            "r": [
+              42,
+              1
+            ],
+            "sample": [
+              209,
+              5
+            ]
+          },
+          "breakpoints": [
+            136,
+            55
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 528,
+          "phases": 7290,
+          "cells": 40927259,
+          "mis": 275874
+        },
+        {
+          "C": {
+            "point": [
+              42,
+              1
+            ],
+            "sample": [
+              42,
+              1
+            ]
+          },
+          "breakpoints": [
+            44,
+            44
+          ],
+          "ranges": [
+            126,
+            47
+          ],
+          "queries": 525,
+          "phases": 1849,
+          "cells": 10377532,
+          "mis": 72334
+        }
+      ]
+    },
+    {
+      "m": 22,
+      "K": 142,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              43,
+              1
+            ],
+            "sample": [
+              43,
+              1
+            ]
+          },
+          "breakpoints": [
+            45,
+            45
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 550,
+          "phases": 1936,
+          "cells": 11819014,
+          "mis": 79378
+        },
+        {
+          "C": {
+            "l": [
+              43,
+              1
+            ],
+            "r": [
+              173,
+              4
+            ],
+            "sample": [
+              216,
+              5
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48198280,
+          "mis": 314720
+        },
+        {
+          "C": {
+            "point": [
+              173,
+              4
+            ],
+            "sample": [
+              173,
+              4
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48198280,
+          "mis": 314720
+        },
+        {
+          "C": {
+            "l": [
+              173,
+              4
+            ],
+            "r": [
+              130,
+              3
+            ],
+            "sample": [
+              303,
+              7
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48198280,
+          "mis": 314720
+        },
+        {
+          "C": {
+            "point": [
+              130,
+              3
+            ],
+            "sample": [
+              130,
+              3
+            ]
+          },
+          "breakpoints": [
+            134,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7448,
+          "cells": 45462524,
+          "mis": 297681
+        },
+        {
+          "C": {
+            "l": [
+              130,
+              3
+            ],
+            "r": [
+              87,
+              2
+            ],
+            "sample": [
+              217,
+              5
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48190384,
+          "mis": 313312
+        },
+        {
+          "C": {
+            "point": [
+              87,
+              2
+            ],
+            "sample": [
+              87,
+              2
+            ]
+          },
+          "breakpoints": [
+            90,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 551,
+          "phases": 4984,
+          "cells": 30418368,
+          "mis": 198899
+        },
+        {
+          "C": {
+            "l": [
+              87,
+              2
+            ],
+            "r": [
+              131,
+              3
+            ],
+            "sample": [
+              218,
+              5
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48182488,
+          "mis": 313312
+        },
+        {
+          "C": {
+            "point": [
+              131,
+              3
+            ],
+            "sample": [
+              131,
+              3
+            ]
+          },
+          "breakpoints": [
+            135,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7504,
+          "cells": 45792580,
+          "mis": 299016
+        },
+        {
+          "C": {
+            "l": [
+              131,
+              3
+            ],
+            "r": [
+              175,
+              4
+            ],
+            "sample": [
+              306,
+              7
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48174592,
+          "mis": 311834
+        },
+        {
+          "C": {
+            "point": [
+              175,
+              4
+            ],
+            "sample": [
+              175,
+              4
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48174592,
+          "mis": 311834
+        },
+        {
+          "C": {
+            "l": [
+              175,
+              4
+            ],
+            "r": [
+              44,
+              1
+            ],
+            "sample": [
+              219,
+              5
+            ]
+          },
+          "breakpoints": [
+            142,
+            57
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 552,
+          "phases": 7896,
+          "cells": 48174592,
+          "mis": 311834
+        },
+        {
+          "C": {
+            "point": [
+              44,
+              1
+            ],
+            "sample": [
+              44,
+              1
+            ]
+          },
+          "breakpoints": [
+            46,
+            46
+          ],
+          "ranges": [
+            132,
+            49
+          ],
+          "queries": 549,
+          "phases": 2025,
+          "cells": 12351463,
+          "mis": 82614
+        }
+      ]
+    },
+    {
+      "m": 23,
+      "K": 148,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              45,
+              1
+            ],
+            "sample": [
+              45,
+              1
+            ]
+          },
+          "breakpoints": [
+            47,
+            47
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 574,
+          "phases": 2116,
+          "cells": 13990622,
+          "mis": 90300
+        },
+        {
+          "C": {
+            "l": [
+              45,
+              1
+            ],
+            "r": [
+              181,
+              4
+            ],
+            "sample": [
+              226,
+              5
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56366367,
+          "mis": 353898
+        },
+        {
+          "C": {
+            "point": [
+              181,
+              4
+            ],
+            "sample": [
+              181,
+              4
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56366367,
+          "mis": 353898
+        },
+        {
+          "C": {
+            "l": [
+              181,
+              4
+            ],
+            "r": [
+              136,
+              3
+            ],
+            "sample": [
+              317,
+              7
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56366367,
+          "mis": 353898
+        },
+        {
+          "C": {
+            "point": [
+              136,
+              3
+            ],
+            "sample": [
+              136,
+              3
+            ]
+          },
+          "breakpoints": [
+            140,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8062,
+          "cells": 53297663,
+          "mis": 335551
+        },
+        {
+          "C": {
+            "l": [
+              136,
+              3
+            ],
+            "r": [
+              91,
+              2
+            ],
+            "sample": [
+              227,
+              5
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56357841,
+          "mis": 352380
+        },
+        {
+          "C": {
+            "point": [
+              91,
+              2
+            ],
+            "sample": [
+              91,
+              2
+            ]
+          },
+          "breakpoints": [
+            94,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 575,
+          "phases": 5394,
+          "cells": 35655351,
+          "mis": 224181
+        },
+        {
+          "C": {
+            "l": [
+              91,
+              2
+            ],
+            "r": [
+              137,
+              3
+            ],
+            "sample": [
+              228,
+              5
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56349315,
+          "mis": 352380
+        },
+        {
+          "C": {
+            "point": [
+              137,
+              3
+            ],
+            "sample": [
+              137,
+              3
+            ]
+          },
+          "breakpoints": [
+            141,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8120,
+          "cells": 53668390,
+          "mis": 336992
+        },
+        {
+          "C": {
+            "l": [
+              137,
+              3
+            ],
+            "r": [
+              183,
+              4
+            ],
+            "sample": [
+              320,
+              7
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56340789,
+          "mis": 350790
+        },
+        {
+          "C": {
+            "point": [
+              183,
+              4
+            ],
+            "sample": [
+              183,
+              4
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56340789,
+          "mis": 350790
+        },
+        {
+          "C": {
+            "l": [
+              183,
+              4
+            ],
+            "r": [
+              46,
+              1
+            ],
+            "sample": [
+              229,
+              5
+            ]
+          },
+          "breakpoints": [
+            148,
+            59
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 576,
+          "phases": 8526,
+          "cells": 56340789,
+          "mis": 350790
+        },
+        {
+          "C": {
+            "point": [
+              46,
+              1
+            ],
+            "sample": [
+              46,
+              1
+            ]
+          },
+          "breakpoints": [
+            48,
+            48
+          ],
+          "ranges": [
+            138,
+            51
+          ],
+          "queries": 573,
+          "phases": 2209,
+          "cells": 14593686,
+          "mis": 93822
+        }
+      ]
+    },
+    {
+      "m": 24,
+      "K": 154,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              47,
+              1
+            ],
+            "sample": [
+              47,
+              1
+            ]
+          },
+          "breakpoints": [
+            49,
+            49
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 598,
+          "phases": 2304,
+          "cells": 16447774,
+          "mis": 102178
+        },
+        {
+          "C": {
+            "l": [
+              47,
+              1
+            ],
+            "r": [
+              189,
+              4
+            ],
+            "sample": [
+              236,
+              5
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65527694,
+          "mis": 396200
+        },
+        {
+          "C": {
+            "point": [
+              189,
+              4
+            ],
+            "sample": [
+              189,
+              4
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65527694,
+          "mis": 396200
+        },
+        {
+          "C": {
+            "l": [
+              189,
+              4
+            ],
+            "r": [
+              142,
+              3
+            ],
+            "sample": [
+              331,
+              7
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65527694,
+          "mis": 396200
+        },
+        {
+          "C": {
+            "point": [
+              142,
+              3
+            ],
+            "sample": [
+              142,
+              3
+            ]
+          },
+          "breakpoints": [
+            146,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 8700,
+          "cells": 62100218,
+          "mis": 376497
+        },
+        {
+          "C": {
+            "l": [
+              142,
+              3
+            ],
+            "r": [
+              95,
+              2
+            ],
+            "sample": [
+              237,
+              5
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65518514,
+          "mis": 394568
+        },
+        {
+          "C": {
+            "point": [
+              95,
+              2
+            ],
+            "sample": [
+              95,
+              2
+            ]
+          },
+          "breakpoints": [
+            98,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 599,
+          "phases": 5820,
+          "cells": 41538342,
+          "mis": 251515
+        },
+        {
+          "C": {
+            "l": [
+              95,
+              2
+            ],
+            "r": [
+              143,
+              3
+            ],
+            "sample": [
+              238,
+              5
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65509334,
+          "mis": 394568
+        },
+        {
+          "C": {
+            "point": [
+              143,
+              3
+            ],
+            "sample": [
+              143,
+              3
+            ]
+          },
+          "breakpoints": [
+            147,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 8760,
+          "cells": 62514808,
+          "mis": 378048
+        },
+        {
+          "C": {
+            "l": [
+              143,
+              3
+            ],
+            "r": [
+              191,
+              4
+            ],
+            "sample": [
+              334,
+              7
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65500154,
+          "mis": 392862
+        },
+        {
+          "C": {
+            "point": [
+              191,
+              4
+            ],
+            "sample": [
+              191,
+              4
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65500154,
+          "mis": 392862
+        },
+        {
+          "C": {
+            "l": [
+              191,
+              4
+            ],
+            "r": [
+              48,
+              1
+            ],
+            "sample": [
+              239,
+              5
+            ]
+          },
+          "breakpoints": [
+            154,
+            61
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 600,
+          "phases": 9180,
+          "cells": 65500154,
+          "mis": 392862
+        },
+        {
+          "C": {
+            "point": [
+              48,
+              1
+            ],
+            "sample": [
+              48,
+              1
+            ]
+          },
+          "breakpoints": [
+            50,
+            50
+          ],
+          "ranges": [
+            144,
+            53
+          ],
+          "queries": 597,
+          "phases": 2401,
+          "cells": 17127409,
+          "mis": 105998
+        }
+      ]
+    },
+    {
+      "m": 25,
+      "K": 160,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              49,
+              1
+            ],
+            "sample": [
+              49,
+              1
+            ]
+          },
+          "breakpoints": [
+            51,
+            51
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 622,
+          "phases": 2500,
+          "cells": 19214398,
+          "mis": 115052
+        },
+        {
+          "C": {
+            "l": [
+              49,
+              1
+            ],
+            "r": [
+              197,
+              4
+            ],
+            "sample": [
+              246,
+              5
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75759445,
+          "mis": 441746
+        },
+        {
+          "C": {
+            "point": [
+              197,
+              4
+            ],
+            "sample": [
+              197,
+              4
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75759445,
+          "mis": 441746
+        },
+        {
+          "C": {
+            "l": [
+              197,
+              4
+            ],
+            "r": [
+              148,
+              3
+            ],
+            "sample": [
+              345,
+              7
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75759445,
+          "mis": 441746
+        },
+        {
+          "C": {
+            "point": [
+              148,
+              3
+            ],
+            "sample": [
+              148,
+              3
+            ]
+          },
+          "breakpoints": [
+            152,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9362,
+          "cells": 71946413,
+          "mis": 420639
+        },
+        {
+          "C": {
+            "l": [
+              148,
+              3
+            ],
+            "r": [
+              99,
+              2
+            ],
+            "sample": [
+              247,
+              5
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75749587,
+          "mis": 439996
+        },
+        {
+          "C": {
+            "point": [
+              99,
+              2
+            ],
+            "sample": [
+              99,
+              2
+            ]
+          },
+          "breakpoints": [
+            102,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 623,
+          "phases": 6262,
+          "cells": 48118197,
+          "mis": 280981
+        },
+        {
+          "C": {
+            "l": [
+              99,
+              2
+            ],
+            "r": [
+              149,
+              3
+            ],
+            "sample": [
+              248,
+              5
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75739729,
+          "mis": 439996
+        },
+        {
+          "C": {
+            "point": [
+              149,
+              3
+            ],
+            "sample": [
+              149,
+              3
+            ]
+          },
+          "breakpoints": [
+            153,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9424,
+          "cells": 72408178,
+          "mis": 422304
+        },
+        {
+          "C": {
+            "l": [
+              149,
+              3
+            ],
+            "r": [
+              199,
+              4
+            ],
+            "sample": [
+              348,
+              7
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75729871,
+          "mis": 438170
+        },
+        {
+          "C": {
+            "point": [
+              199,
+              4
+            ],
+            "sample": [
+              199,
+              4
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75729871,
+          "mis": 438170
+        },
+        {
+          "C": {
+            "l": [
+              199,
+              4
+            ],
+            "r": [
+              50,
+              1
+            ],
+            "sample": [
+              249,
+              5
+            ]
+          },
+          "breakpoints": [
+            160,
+            63
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 624,
+          "phases": 9858,
+          "cells": 75729871,
+          "mis": 438170
+        },
+        {
+          "C": {
+            "point": [
+              50,
+              1
+            ],
+            "sample": [
+              50,
+              1
+            ]
+          },
+          "breakpoints": [
+            52,
+            52
+          ],
+          "ranges": [
+            150,
+            55
+          ],
+          "queries": 621,
+          "phases": 2601,
+          "cells": 19976800,
+          "mis": 119182
+        }
+      ]
+    },
+    {
+      "m": 26,
+      "K": 166,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              51,
+              1
+            ],
+            "sample": [
+              51,
+              1
+            ]
+          },
+          "breakpoints": [
+            53,
+            53
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 646,
+          "phases": 2704,
+          "cells": 22315382,
+          "mis": 128962
+        },
+        {
+          "C": {
+            "l": [
+              51,
+              1
+            ],
+            "r": [
+              205,
+              4
+            ],
+            "sample": [
+              256,
+              5
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87141684,
+          "mis": 490656
+        },
+        {
+          "C": {
+            "point": [
+              205,
+              4
+            ],
+            "sample": [
+              205,
+              4
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87141684,
+          "mis": 490656
+        },
+        {
+          "C": {
+            "l": [
+              205,
+              4
+            ],
+            "r": [
+              154,
+              3
+            ],
+            "sample": [
+              359,
+              7
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87141684,
+          "mis": 490656
+        },
+        {
+          "C": {
+            "point": [
+              154,
+              3
+            ],
+            "sample": [
+              154,
+              3
+            ]
+          },
+          "breakpoints": [
+            158,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10048,
+          "cells": 82915352,
+          "mis": 468097
+        },
+        {
+          "C": {
+            "l": [
+              154,
+              3
+            ],
+            "r": [
+              103,
+              2
+            ],
+            "sample": [
+              257,
+              5
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87131124,
+          "mis": 488784
+        },
+        {
+          "C": {
+            "point": [
+              103,
+              2
+            ],
+            "sample": [
+              103,
+              2
+            ]
+          },
+          "breakpoints": [
+            106,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 647,
+          "phases": 6720,
+          "cells": 55447692,
+          "mis": 312659
+        },
+        {
+          "C": {
+            "l": [
+              103,
+              2
+            ],
+            "r": [
+              155,
+              3
+            ],
+            "sample": [
+              258,
+              5
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87120564,
+          "mis": 488784
+        },
+        {
+          "C": {
+            "point": [
+              155,
+              3
+            ],
+            "sample": [
+              155,
+              3
+            ]
+          },
+          "breakpoints": [
+            159,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10112,
+          "cells": 83427724,
+          "mis": 469880
+        },
+        {
+          "C": {
+            "l": [
+              155,
+              3
+            ],
+            "r": [
+              207,
+              4
+            ],
+            "sample": [
+              362,
+              7
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87110004,
+          "mis": 486834
+        },
+        {
+          "C": {
+            "point": [
+              207,
+              4
+            ],
+            "sample": [
+              207,
+              4
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87110004,
+          "mis": 486834
+        },
+        {
+          "C": {
+            "l": [
+              207,
+              4
+            ],
+            "r": [
+              52,
+              1
+            ],
+            "sample": [
+              259,
+              5
+            ]
+          },
+          "breakpoints": [
+            166,
+            65
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 648,
+          "phases": 10560,
+          "cells": 87110004,
+          "mis": 486834
+        },
+        {
+          "C": {
+            "point": [
+              52,
+              1
+            ],
+            "sample": [
+              52,
+              1
+            ]
+          },
+          "breakpoints": [
+            54,
+            54
+          ],
+          "ranges": [
+            156,
+            57
+          ],
+          "queries": 645,
+          "phases": 2809,
+          "cells": 23166987,
+          "mis": 133414
+        }
+      ]
+    },
+    {
+      "m": 27,
+      "K": 172,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              53,
+              1
+            ],
+            "sample": [
+              53,
+              1
+            ]
+          },
+          "breakpoints": [
+            55,
+            55
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 670,
+          "phases": 2916,
+          "cells": 25776574,
+          "mis": 143948
+        },
+        {
+          "C": {
+            "l": [
+              53,
+              1
+            ],
+            "r": [
+              213,
+              4
+            ],
+            "sample": [
+              266,
+              5
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99757355,
+          "mis": 543050
+        },
+        {
+          "C": {
+            "point": [
+              213,
+              4
+            ],
+            "sample": [
+              213,
+              4
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99757355,
+          "mis": 543050
+        },
+        {
+          "C": {
+            "l": [
+              213,
+              4
+            ],
+            "r": [
+              160,
+              3
+            ],
+            "sample": [
+              373,
+              7
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99757355,
+          "mis": 543050
+        },
+        {
+          "C": {
+            "point": [
+              160,
+              3
+            ],
+            "sample": [
+              160,
+              3
+            ]
+          },
+          "breakpoints": [
+            164,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 10758,
+          "cells": 95089019,
+          "mis": 518991
+        },
+        {
+          "C": {
+            "l": [
+              160,
+              3
+            ],
+            "r": [
+              107,
+              2
+            ],
+            "sample": [
+              267,
+              5
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99746069,
+          "mis": 541052
+        },
+        {
+          "C": {
+            "point": [
+              107,
+              2
+            ],
+            "sample": [
+              107,
+              2
+            ]
+          },
+          "breakpoints": [
+            110,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 671,
+          "phases": 7194,
+          "cells": 63581523,
+          "mis": 346629
+        },
+        {
+          "C": {
+            "l": [
+              107,
+              2
+            ],
+            "r": [
+              161,
+              3
+            ],
+            "sample": [
+              268,
+              5
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99734783,
+          "mis": 541052
+        },
+        {
+          "C": {
+            "point": [
+              161,
+              3
+            ],
+            "sample": [
+              161,
+              3
+            ]
+          },
+          "breakpoints": [
+            165,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 10824,
+          "cells": 95655550,
+          "mis": 520896
+        },
+        {
+          "C": {
+            "l": [
+              161,
+              3
+            ],
+            "r": [
+              215,
+              4
+            ],
+            "sample": [
+              376,
+              7
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99723497,
+          "mis": 538974
+        },
+        {
+          "C": {
+            "point": [
+              215,
+              4
+            ],
+            "sample": [
+              215,
+              4
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99723497,
+          "mis": 538974
+        },
+        {
+          "C": {
+            "l": [
+              215,
+              4
+            ],
+            "r": [
+              54,
+              1
+            ],
+            "sample": [
+              269,
+              5
+            ]
+          },
+          "breakpoints": [
+            172,
+            67
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 672,
+          "phases": 11286,
+          "cells": 99723497,
+          "mis": 538974
+        },
+        {
+          "C": {
+            "point": [
+              54,
+              1
+            ],
+            "sample": [
+              54,
+              1
+            ]
+          },
+          "breakpoints": [
+            56,
+            56
+          ],
+          "ranges": [
+            162,
+            59
+          ],
+          "queries": 669,
+          "phases": 3025,
+          "cells": 26724058,
+          "mis": 148734
+        }
+      ]
+    },
+    {
+      "m": 28,
+      "K": 178,
+      "depth": 4,
+      "R": [
+        {
+          "C": {
+            "point": [
+              55,
+              1
+            ],
+            "sample": [
+              55,
+              1
+            ]
+          },
+          "breakpoints": [
+            57,
+            57
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 694,
+          "phases": 3136,
+          "cells": 29624782,
+          "mis": 160050
+        },
+        {
+          "C": {
+            "l": [
+              55,
+              1
+            ],
+            "r": [
+              221,
+              4
+            ],
+            "sample": [
+              276,
+              5
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113692282,
+          "mis": 599048
+        },
+        {
+          "C": {
+            "point": [
+              221,
+              4
+            ],
+            "sample": [
+              221,
+              4
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113692282,
+          "mis": 599048
+        },
+        {
+          "C": {
+            "l": [
+              221,
+              4
+            ],
+            "r": [
+              166,
+              3
+            ],
+            "sample": [
+              387,
+              7
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113692282,
+          "mis": 599048
+        },
+        {
+          "C": {
+            "point": [
+              166,
+              3
+            ],
+            "sample": [
+              166,
+              3
+            ]
+          },
+          "breakpoints": [
+            170,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 11492,
+          "cells": 108552278,
+          "mis": 573441
+        },
+        {
+          "C": {
+            "l": [
+              166,
+              3
+            ],
+            "r": [
+              111,
+              2
+            ],
+            "sample": [
+              277,
+              5
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113680246,
+          "mis": 596920
+        },
+        {
+          "C": {
+            "point": [
+              111,
+              2
+            ],
+            "sample": [
+              111,
+              2
+            ]
+          },
+          "breakpoints": [
+            114,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 695,
+          "phases": 7684,
+          "cells": 72576306,
+          "mis": 382971
+        },
+        {
+          "C": {
+            "l": [
+              111,
+              2
+            ],
+            "r": [
+              167,
+              3
+            ],
+            "sample": [
+              278,
+              5
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113668210,
+          "mis": 596920
+        },
+        {
+          "C": {
+            "point": [
+              167,
+              3
+            ],
+            "sample": [
+              167,
+              3
+            ]
+          },
+          "breakpoints": [
+            171,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 11560,
+          "cells": 109176640,
+          "mis": 575472
+        },
+        {
+          "C": {
+            "l": [
+              167,
+              3
+            ],
+            "r": [
+              223,
+              4
+            ],
+            "sample": [
+              390,
+              7
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113656174,
+          "mis": 594710
+        },
+        {
+          "C": {
+            "point": [
+              223,
+              4
+            ],
+            "sample": [
+              223,
+              4
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113656174,
+          "mis": 594710
+        },
+        {
+          "C": {
+            "l": [
+              223,
+              4
+            ],
+            "r": [
+              56,
+              1
+            ],
+            "sample": [
+              279,
+              5
+            ]
+          },
+          "breakpoints": [
+            178,
+            69
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 696,
+          "phases": 12036,
+          "cells": 113656174,
+          "mis": 594710
+        },
+        {
+          "C": {
+            "point": [
+              56,
+              1
+            ],
+            "sample": [
+              56,
+              1
+            ]
+          },
+          "breakpoints": [
+            58,
+            58
+          ],
+          "ranges": [
+            168,
+            61
+          ],
+          "queries": 693,
+          "phases": 3249,
+          "cells": 30675061,
+          "mis": 165182
+        }
+      ]
+    }
+  ],
+  "sparse": [
+    {
+      "a": 9,
+      "b": 265,
+      "comparedSegments": 9491,
+      "yJumps": 32677,
+      "storedRuns": 978774,
+      "windowSegments": [
+        93,
+        8598,
+        800
+      ],
+      "status": "certified"
+    },
+    {
+      "a": 17,
+      "b": 511,
+      "comparedSegments": null,
+      "yJumps": null,
+      "storedRuns": 2500160,
+      "status": "interval cap"
+    },
+    {
+      "a": 101,
+      "b": 2981,
+      "comparedSegments": 24020,
+      "yJumps": 113736,
+      "storedRuns": 2461046,
+      "windowSegments": [
+        94,
+        20713,
+        3213
+      ],
+      "status": "certified"
+    },
+    {
+      "a": 9,
+      "b": 341,
+      "comparedSegments": 14915,
+      "yJumps": 53196,
+      "storedRuns": 1966603,
+      "windowSegments": [
+        118,
+        13773,
+        1024
+      ],
+      "status": "certified"
+    },
+    {
+      "a": 17,
+      "b": 641,
+      "comparedSegments": null,
+      "yJumps": null,
+      "storedRuns": 2500010,
+      "status": "interval cap"
+    },
+    {
+      "a": 101,
+      "b": 4141,
+      "comparedSegments": 2055,
+      "yJumps": 7771,
+      "storedRuns": 294655,
+      "windowSegments": [
+        42,
+        1889,
+        124
+      ],
+      "status": "certified"
+    },
+    {
+      "a": 11,
+      "b": 593,
+      "comparedSegments": null,
+      "yJumps": null,
+      "storedRuns": 2500019,
+      "status": "interval cap"
+    },
+    {
+      "a": 101,
+      "b": 5554,
+      "comparedSegments": null,
+      "yJumps": null,
+      "storedRuns": null,
+      "status": "breakpoint allocation limit in first exploratory version"
+    }
+  ],
+  "immutableRefinedAndSparseReplay": [
+    {
+      "m": 22,
+      "x": [
+        {
+          "C": {
+            "point": [
+              43,
+              1
+            ],
+            "sample": [
+              43,
+              1
+            ]
+          },
+          "phases": 1936,
+          "cells": 11819014,
+          "queries": 550,
+          "mis": 79378
+        },
+        {
+          "C": {
+            "l": [
+              43,
+              1
+            ],
+            "r": [
+              173,
+              4
+            ],
+            "sample": [
+              216,
+              5
+            ]
+          },
+          "phases": 7896,
+          "cells": 48198280,
+          "queries": 552,
+          "mis": 314720
+        },
+        {
+          "C": {
+            "point": [
+              173,
+              4
+            ],
+            "sample": [
+              173,
+              4
+            ]
+          },
+          "phases": 7896,
+          "cells": 48198280,
+          "queries": 552,
+          "mis": 314720
+        },
+        {
+          "C": {
+            "l": [
+              173,
+              4
+            ],
+            "r": [
+              130,
+              3
+            ],
+            "sample": [
+              303,
+              7
+            ]
+          },
+          "phases": 7896,
+          "cells": 48198280,
+          "queries": 552,
+          "mis": 314720
+        },
+        {
+          "C": {
+            "point": [
+              130,
+              3
+            ],
+            "sample": [
+              130,
+              3
+            ]
+          },
+          "phases": 7448,
+          "cells": 45462524,
+          "queries": 552,
+          "mis": 297681
+        },
+        {
+          "C": {
+            "l": [
+              130,
+              3
+            ],
+            "r": [
+              87,
+              2
+            ],
+            "sample": [
+              217,
+              5
+            ]
+          },
+          "phases": 7896,
+          "cells": 48190384,
+          "queries": 552,
+          "mis": 313312
+        },
+        {
+          "C": {
+            "point": [
+              87,
+              2
+            ],
+            "sample": [
+              87,
+              2
+            ]
+          },
+          "phases": 4984,
+          "cells": 30418368,
+          "queries": 551,
+          "mis": 198899
+        },
+        {
+          "C": {
+            "l": [
+              87,
+              2
+            ],
+            "r": [
+              131,
+              3
+            ],
+            "sample": [
+              218,
+              5
+            ]
+          },
+          "phases": 7896,
+          "cells": 48182488,
+          "queries": 552,
+          "mis": 313312
+        },
+        {
+          "C": {
+            "point": [
+              131,
+              3
+            ],
+            "sample": [
+              131,
+              3
+            ]
+          },
+          "phases": 7504,
+          "cells": 45792580,
+          "queries": 552,
+          "mis": 299016
+        },
+        {
+          "C": {
+            "l": [
+              131,
+              3
+            ],
+            "r": [
+              175,
+              4
+            ],
+            "sample": [
+              306,
+              7
+            ]
+          },
+          "phases": 7896,
+          "cells": 48174592,
+          "queries": 552,
+          "mis": 311834
+        },
+        {
+          "C": {
+            "point": [
+              175,
+              4
+            ],
+            "sample": [
+              175,
+              4
+            ]
+          },
+          "phases": 7896,
+          "cells": 48174592,
+          "queries": 552,
+          "mis": 311834
+        },
+        {
+          "C": {
+            "l": [
+              175,
+              4
+            ],
+            "r": [
+              44,
+              1
+            ],
+            "sample": [
+              219,
+              5
+            ]
+          },
+          "phases": 7896,
+          "cells": 48174592,
+          "queries": 552,
+          "mis": 311834
+        },
+        {
+          "C": {
+            "point": [
+              44,
+              1
+            ],
+            "sample": [
+              44,
+              1
+            ]
+          },
+          "phases": 2025,
+          "cells": 12351463,
+          "queries": 549,
+          "mis": 82614
+        }
+      ]
+    },
+    {
+      "a": 101,
+      "b": 2981,
+      "K": {
+        "a": 101,
+        "b": 2981,
+        "m": 15,
+        "c": 2880,
+        "s": 3082,
+        "linear": true,
+        "p": 6011,
+        "r": 89531,
+        "q": 95542,
+        "W": 83520,
+        "D": 0,
+        "X0": 6011
+      },
+      "total": 2461046,
+      "nRows": 20898,
+      "X": 110646,
+      "Y": 268293,
+      "checked": 24020,
+      "jumps": 113736,
+      "counts": [
+        94,
+        20713,
+        3213
+      ]
+    }
+  ],
+  "additionalVerifiedBands": [
+    {
+      "m": 29,
+      "chambers": 13,
+      "phases": 142085,
+      "consistent": true,
+      "notes": "Complete chamber run passed; only phase count checkpoint retained when the later shard was stopped."
+    },
+    {
+      "m": 30,
+      "chambers": 13,
+      "phases": 151033,
+      "consistent": true,
+      "notes": "Complete chamber run passed; only phase count checkpoint retained when the later shard was stopped."
+    },
+    {
+      "m": 31,
+      "chambers": 13,
+      "phases": 160253,
+      "consistent": true,
+      "notes": "Complete chamber run passed; only phase count checkpoint retained when the later shard was stopped."
+    }
+  ],
+  "unfinished": [
+    {
+      "m": 32,
+      "status": "not certified before run cutoff"
+    }
+  ]
+}

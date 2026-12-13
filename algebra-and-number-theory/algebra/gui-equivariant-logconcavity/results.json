@@ -1,0 +1,1255 @@
+{
+  "typeAFull": [
+    {
+      "rank": 2,
+      "tested": 0
+    },
+    {
+      "rank": 3,
+      "tmax": null,
+      "classes": 3,
+      "comparisons": 2,
+      "tested": 6,
+      "zeros": 2,
+      "negatives": [],
+      "primes": [
+        1048573
+      ],
+      "bounds": {
+        "Q": "1048573",
+        "maxAbs": "12"
+      },
+      "integerCrosschecks": 3,
+      "seconds": 0
+    },
+    {
+      "rank": 4,
+      "tmax": null,
+      "classes": 5,
+      "comparisons": 9,
+      "tested": 45,
+      "zeros": 11,
+      "negatives": [],
+      "primes": [
+        1048573
+      ],
+      "bounds": {
+        "Q": "1048573",
+        "maxAbs": "72"
+      },
+      "integerCrosschecks": 3,
+      "seconds": 0
+    },
+    {
+      "rank": 5,
+      "tmax": null,
+      "classes": 7,
+      "comparisons": 25,
+      "tested": 175,
+      "zeros": 27,
+      "negatives": [],
+      "primes": [
+        1048573
+      ],
+      "bounds": {
+        "Q": "1048573",
+        "maxAbs": "720"
+      },
+      "integerCrosschecks": 3,
+      "seconds": 0
+    },
+    {
+      "rank": 6,
+      "tmax": null,
+      "classes": 11,
+      "comparisons": 56,
+      "tested": 616,
+      "zeros": 78,
+      "negatives": [],
+      "primes": [
+        1048573
+      ],
+      "bounds": {
+        "Q": "1048573",
+        "maxAbs": "11520"
+      },
+      "integerCrosschecks": 3,
+      "seconds": 0
+    },
+    {
+      "rank": 7,
+      "tmax": null,
+      "classes": 15,
+      "comparisons": 110,
+      "tested": 1650,
+      "zeros": 184,
+      "negatives": [],
+      "primes": [
+        1048573
+      ],
+      "bounds": {
+        "Q": "1048573",
+        "maxAbs": "176400"
+      },
+      "integerCrosschecks": 3,
+      "seconds": 0
+    },
+    {
+      "rank": 8,
+      "tmax": null,
+      "classes": 22,
+      "comparisons": 196,
+      "tested": 4312,
+      "zeros": 429,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571
+      ],
+      "bounds": {
+        "Q": "1099503239183",
+        "maxAbs": "3628800"
+      },
+      "integerCrosschecks": 3,
+      "seconds": 0
+    },
+    {
+      "rank": 9,
+      "tmax": null,
+      "classes": 30,
+      "comparisons": 324,
+      "tested": 9720,
+      "zeros": 870,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571
+      ],
+      "bounds": {
+        "Q": "1099503239183",
+        "maxAbs": "78382080"
+      },
+      "integerCrosschecks": 6,
+      "seconds": 0
+    },
+    {
+      "rank": 10,
+      "tmax": null,
+      "classes": 42,
+      "comparisons": 506,
+      "tested": 21252,
+      "zeros": 1729,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571
+      ],
+      "bounds": {
+        "Q": "1099503239183",
+        "maxAbs": "2786918400"
+      },
+      "integerCrosschecks": 6,
+      "seconds": 0
+    },
+    {
+      "rank": 11,
+      "tmax": null,
+      "classes": 56,
+      "comparisons": 756,
+      "tested": 42336,
+      "zeros": 3133,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571
+      ],
+      "bounds": {
+        "Q": "1099503239183",
+        "maxAbs": "92207808000"
+      },
+      "integerCrosschecks": 9,
+      "seconds": 0.01
+    },
+    {
+      "rank": 12,
+      "tmax": null,
+      "classes": 77,
+      "comparisons": 1089,
+      "tested": 83853,
+      "zeros": 5694,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559
+      ],
+      "bounds": {
+        "Q": "1152894016974487297",
+        "maxAbs": "3688312320000"
+      },
+      "integerCrosschecks": 15,
+      "seconds": 0.02
+    },
+    {
+      "rank": 13,
+      "tmax": null,
+      "classes": 101,
+      "comparisons": 1521,
+      "tested": 153621,
+      "zeros": 9592,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559
+      ],
+      "bounds": {
+        "Q": "1152894016974487297",
+        "maxAbs": "133569596160000"
+      },
+      "integerCrosschecks": 18,
+      "seconds": 0.03
+    },
+    {
+      "rank": 14,
+      "tmax": null,
+      "classes": 135,
+      "comparisons": 2070,
+      "tested": 279450,
+      "zeros": 16159,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559
+      ],
+      "bounds": {
+        "Q": "1152894016974487297",
+        "maxAbs": "6058716881817600"
+      },
+      "integerCrosschecks": 27,
+      "seconds": 0.05
+    },
+    {
+      "rank": 15,
+      "tmax": null,
+      "classes": 176,
+      "comparisons": 2756,
+      "tested": 485056,
+      "zeros": 26021,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559
+      ],
+      "bounds": {
+        "Q": "1152894016974487297",
+        "maxAbs": "382970746109952000"
+      },
+      "integerCrosschecks": 33,
+      "seconds": 0.09
+    },
+    {
+      "rank": 16,
+      "tmax": null,
+      "classes": 231,
+      "comparisons": 3600,
+      "tested": 831600,
+      "zeros": 41613,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "bounds": {
+        "Q": "1208865868604581680782053",
+        "maxAbs": "24127157004926976000"
+      },
+      "integerCrosschecks": 45,
+      "seconds": 0.22
+    },
+    {
+      "rank": 17,
+      "tmax": null,
+      "classes": 297,
+      "comparisons": 4624,
+      "tested": 1373328,
+      "zeros": 64227,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "bounds": {
+        "Q": "1208865868604581680782053",
+        "maxAbs": "1733282621483212800000"
+      },
+      "integerCrosschecks": 57,
+      "seconds": 0.32
+    },
+    {
+      "rank": 18,
+      "tmax": null,
+      "classes": 385,
+      "comparisons": 5852,
+      "tested": 2253020,
+      "zeros": 98947,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "bounds": {
+        "Q": "1208865868604581680782053",
+        "maxAbs": "104591225616358440960000"
+      },
+      "integerCrosschecks": 69,
+      "seconds": 0.64
+    },
+    {
+      "rank": 19,
+      "tmax": null,
+      "classes": 490,
+      "comparisons": 7310,
+      "tested": 3581900,
+      "zeros": 147928,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517
+      ],
+      "bounds": {
+        "Q": "1267516413951670170188555865401",
+        "maxAbs": "7866131759896957747200000"
+      },
+      "integerCrosschecks": 87,
+      "seconds": 1.15
+    },
+    {
+      "rank": 20,
+      "tmax": null,
+      "classes": 627,
+      "comparisons": 9025,
+      "tested": 5658675,
+      "zeros": 220597,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517
+      ],
+      "bounds": {
+        "Q": "1267516413951670170188555865401",
+        "maxAbs": "606815878620622454784000000"
+      },
+      "integerCrosschecks": 108,
+      "seconds": 2.08
+    },
+    {
+      "rank": 21,
+      "tmax": null,
+      "classes": 792,
+      "comparisons": 11025,
+      "tested": 8731800,
+      "zeros": 321817,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517
+      ],
+      "bounds": {
+        "Q": "1267516413951670170188555865401",
+        "maxAbs": "57167657143403748678696960000"
+      },
+      "integerCrosschecks": 132,
+      "seconds": 2.47
+    },
+    {
+      "rank": 22,
+      "tmax": null,
+      "classes": 1002,
+      "comparisons": 13340,
+      "tested": 13366680,
+      "zeros": 467154,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507
+      ],
+      "bounds": {
+        "Q": "1328999832643223835133892144764006307",
+        "maxAbs": "6140264694343117712067133440000"
+      },
+      "integerCrosschecks": 159,
+      "seconds": 5.16
+    },
+    {
+      "rank": 23,
+      "tmax": null,
+      "classes": 1255,
+      "comparisons": 16002,
+      "tested": 20082510,
+      "zeros": 666453,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507
+      ],
+      "bounds": {
+        "Q": "1328999832643223835133892144764006307",
+        "maxAbs": "737872361063845254771855851520000"
+      },
+      "integerCrosschecks": 189,
+      "seconds": 8.58
+    },
+    {
+      "rank": 24,
+      "tmax": null,
+      "classes": 1575,
+      "comparisons": 19044,
+      "tested": 29994300,
+      "zeros": 947641,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507
+      ],
+      "bounds": {
+        "Q": "1328999832643223835133892144764006307",
+        "maxAbs": "72894670652926961272897551728640000"
+      },
+      "integerCrosschecks": 225,
+      "seconds": 14.69
+    },
+    {
+      "rank": 25,
+      "tmax": null,
+      "classes": 1958,
+      "comparisons": 22500,
+      "tested": 44055000,
+      "zeros": 1326622,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507,
+        1048447
+      ],
+      "bounds": {
+        "Q": "1393385887535290100274623817501388120555229",
+        "maxAbs": "8493808170451583511246274560000000000"
+      },
+      "integerCrosschecks": 264,
+      "seconds": 29.49
+    },
+    {
+      "rank": 26,
+      "tmax": null,
+      "classes": 2436,
+      "comparisons": 26406,
+      "tested": 64325016,
+      "zeros": 1850341,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507,
+        1048447
+      ],
+      "bounds": {
+        "Q": "1393385887535290100274623817501388120555229",
+        "maxAbs": "998083279889034666502752357580800000000"
+      },
+      "integerCrosschecks": 312,
+      "seconds": 48.21
+    },
+    {
+      "rank": 27,
+      "tmax": null,
+      "classes": 3010,
+      "comparisons": 30800,
+      "tested": 92708000,
+      "zeros": 2550298,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507,
+        1048447
+      ],
+      "bounds": {
+        "Q": "1393385887535290100274623817501388120555229",
+        "maxAbs": "138951906622051544977180054781952000000000"
+      },
+      "integerCrosschecks": 363,
+      "seconds": 81.01
+    },
+    {
+      "rank": 28,
+      "tmax": null,
+      "classes": 3718,
+      "comparisons": 35721,
+      "tested": 132810678,
+      "zeros": 3500249,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507,
+        1048447,
+        1048433
+      ],
+      "bounds": {
+        "Q": "1460871746226286805701224672854432851398080406157",
+        "maxAbs": "17507940234378494667124686902525952000000000"
+      },
+      "integerCrosschecks": 420,
+      "seconds": 157.43
+    },
+    {
+      "rank": 29,
+      "tmax": null,
+      "classes": 4565,
+      "comparisons": 41209,
+      "tested": 188119085,
+      "zeros": 4754862,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507,
+        1048447,
+        1048433
+      ],
+      "bounds": {
+        "Q": "1460871746226286805701224672854432851398080406157",
+        "maxAbs": "2610832554597923731846425344669248389120000000"
+      },
+      "integerCrosschecks": 483,
+      "seconds": 256.96
+    },
+    {
+      "rank": 30,
+      "tmax": null,
+      "classes": 5604,
+      "comparisons": 47306,
+      "tested": 265102824,
+      "zeros": 6436717,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507,
+        1048447,
+        1048433
+      ],
+      "bounds": {
+        "Q": "1460871746226286805701224672854432851398080406157",
+        "maxAbs": "494732371966973750905742552616817341235200000000"
+      },
+      "integerCrosschecks": 555,
+      "seconds": 433.54
+    }
+  ],
+  "typeADiagonalOnly": [
+    {
+      "rank": 31,
+      "diagonalOnly": true,
+      "classes": 6842,
+      "comparisons": 232,
+      "tested": 1587344,
+      "zeros": 130895,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517,
+        1048507,
+        1048447,
+        1048433,
+        1048423
+      ],
+      "crosschecks": 64,
+      "sec": 15.46
+    },
+    {
+      "rank": 32,
+      "diagonalOnly": true,
+      "classes": 8349,
+      "comparisons": 248,
+      "tested": 2070552,
+      "zeros": 167182,
+      "negatives": [],
+      "primes": [
+        1038671,
+        1038643,
+        1038637,
+        1038629,
+        1038623,
+        1038619,
+        1038617,
+        1038601,
+        1038599
+      ],
+      "crosschecks": 64,
+      "sec": 20.42
+    },
+    {
+      "rank": 33,
+      "diagonalOnly": true,
+      "classes": 10143,
+      "comparisons": 264,
+      "tested": 2677752,
+      "zeros": 212197,
+      "negatives": [],
+      "primes": [
+        942341,
+        942317,
+        942313,
+        942311,
+        942301,
+        942269,
+        942257,
+        942247,
+        942223,
+        942217
+      ],
+      "crosschecks": 64,
+      "sec": 28.41
+    },
+    {
+      "rank": 34,
+      "diagonalOnly": true,
+      "classes": 12310,
+      "comparisons": 280,
+      "tested": 3446800,
+      "zeros": 268724,
+      "negatives": [],
+      "primes": [
+        855391,
+        855377,
+        855373,
+        855359,
+        855331,
+        855317,
+        855311,
+        855307,
+        855293,
+        855277
+      ],
+      "crosschecks": 64,
+      "sec": 49.64
+    },
+    {
+      "rank": 35,
+      "diagonalOnly": true,
+      "classes": 14883,
+      "comparisons": 297,
+      "tested": 4420251,
+      "zeros": 338580,
+      "negatives": [],
+      "primes": [
+        777919,
+        777911,
+        777901,
+        777877,
+        777871,
+        777863,
+        777859,
+        777857,
+        777839,
+        777817,
+        777787
+      ],
+      "crosschecks": 64,
+      "sec": 60.34
+    }
+  ],
+  "stableCompressed": [
+    {
+      "gap": 1,
+      "min_n": 23,
+      "profiles": 3,
+      "stableFormulaProfilesSkipped": 0,
+      "labels": 3,
+      "checks": 42,
+      "maxCutoffM": 12,
+      "negatives": [],
+      "sec": 0
+    },
+    {
+      "gap": 2,
+      "min_n": 23,
+      "profiles": 10,
+      "stableFormulaProfilesSkipped": 4,
+      "labels": 12,
+      "checks": 194,
+      "maxCutoffM": 13,
+      "negatives": [],
+      "sec": 0.01
+    },
+    {
+      "gap": 3,
+      "min_n": 23,
+      "profiles": 24,
+      "stableFormulaProfilesSkipped": 21,
+      "labels": 69,
+      "checks": 1274,
+      "maxCutoffM": 20,
+      "negatives": [],
+      "sec": 0.04
+    },
+    {
+      "gap": 4,
+      "min_n": 23,
+      "profiles": 47,
+      "stableFormulaProfilesSkipped": 73,
+      "labels": 271,
+      "checks": 5822,
+      "maxCutoffM": 27,
+      "negatives": [],
+      "sec": 0.21
+    },
+    {
+      "gap": 5,
+      "min_n": 23,
+      "profiles": 85,
+      "stableFormulaProfilesSkipped": 199,
+      "labels": 767,
+      "checks": 18488,
+      "maxCutoffM": 34,
+      "negatives": [],
+      "sec": 0.98
+    },
+    {
+      "gap": 6,
+      "min_n": 23,
+      "profiles": 143,
+      "stableFormulaProfilesSkipped": 475,
+      "labels": 1742,
+      "checks": 46848,
+      "maxCutoffM": 41,
+      "negatives": [],
+      "sec": 4.15
+    },
+    {
+      "gap": 7,
+      "min_n": 23,
+      "profiles": 228,
+      "stableFormulaProfilesSkipped": 1035,
+      "labels": 3469,
+      "checks": 102798,
+      "maxCutoffM": 48,
+      "negatives": [],
+      "sec": 14
+    },
+    {
+      "gap": 8,
+      "min_n": 23,
+      "profiles": 349,
+      "stableFormulaProfilesSkipped": 2106,
+      "labels": 6312,
+      "checks": 204922,
+      "maxCutoffM": 55,
+      "negatives": [],
+      "sec": 40.31
+    },
+    {
+      "gap": 9,
+      "min_n": 23,
+      "profiles": 518,
+      "stableFormulaProfilesSkipped": 4064,
+      "labels": 10778,
+      "checks": 380098,
+      "maxCutoffM": 62,
+      "negatives": [],
+      "sec": 104.81
+    },
+    {
+      "gap": 10,
+      "min_n": 23,
+      "profiles": 747,
+      "stableFormulaProfilesSkipped": 7519,
+      "labels": 17504,
+      "checks": 667384,
+      "maxCutoffM": 69,
+      "negatives": [],
+      "sec": 280.84
+    }
+  ],
+  "stableUnprunedControls": [
+    {
+      "gap": 5,
+      "min_n": 23,
+      "cutoff_m": 34,
+      "labels": 6698,
+      "checks": 199618,
+      "negatives": [],
+      "sec": 1.43
+    },
+    {
+      "gap": 5,
+      "min_n": 23,
+      "cutoff_m": 34,
+      "labels": 6698,
+      "checks": 199618,
+      "negatives": [],
+      "sec": 1.74
+    },
+    {
+      "gap": 6,
+      "min_n": 23,
+      "cutoff_m": 41,
+      "labels": 18839,
+      "checks": 647264,
+      "negatives": [],
+      "sec": 6.78
+    },
+    {
+      "gap": 7,
+      "min_n": 23,
+      "cutoff_m": 48,
+      "labels": 47017,
+      "checks": 1831614,
+      "negatives": [],
+      "sec": 22.02
+    },
+    {
+      "gap": 8,
+      "min_n": 23,
+      "cutoff_m": 55,
+      "labels": 107373,
+      "checks": 4690970,
+      "negatives": [],
+      "sec": 97.11
+    },
+    {
+      "gap": 9,
+      "min_n": 23,
+      "cutoff_m": 62,
+      "labels": 229010,
+      "checks": 11115344,
+      "negatives": [],
+      "sec": 302.63
+    }
+  ],
+  "directCross": {
+    "rank": 29,
+    "stripTransitionsChecked": 581400,
+    "tracePolynomialsChecked": 23024,
+    "crossMethodLabels": 3670,
+    "crossMethodWeights": 54728
+  },
+  "rank30Independent": {
+    "rankOnly": 30,
+    "stripTransitionsChecked": 168120,
+    "tracePolynomialsChecked": 5604
+  },
+  "signedLow": [
+    {
+      "group": "B",
+      "rank": 3,
+      "to": 5,
+      "checks": {
+        "adjacent": 60,
+        "mixed": 120,
+        "shift": 60
+      },
+      "zeros": {
+        "adjacent": 40,
+        "mixed": 82,
+        "shift": 48
+      },
+      "negatives": []
+    },
+    {
+      "group": "B",
+      "rank": 4,
+      "to": 6,
+      "checks": {
+        "adjacent": 180,
+        "mixed": 320,
+        "shift": 180
+      },
+      "zeros": {
+        "adjacent": 121,
+        "mixed": 221,
+        "shift": 131
+      },
+      "negatives": []
+    },
+    {
+      "group": "D",
+      "rank": 4,
+      "to": 6,
+      "checks": {
+        "adjacent": 99,
+        "mixed": 176,
+        "shift": 99
+      },
+      "zeros": {
+        "adjacent": 61,
+        "mixed": 112,
+        "shift": 66
+      },
+      "negatives": []
+    },
+    {
+      "group": "B",
+      "rank": 5,
+      "to": 7,
+      "checks": {
+        "adjacent": 432,
+        "mixed": 720,
+        "shift": 432
+      },
+      "zeros": {
+        "adjacent": 311,
+        "mixed": 543,
+        "shift": 322
+      },
+      "negatives": []
+    },
+    {
+      "group": "D",
+      "rank": 5,
+      "to": 7,
+      "checks": {
+        "adjacent": 216,
+        "mixed": 360,
+        "shift": 216
+      },
+      "zeros": {
+        "adjacent": 94,
+        "mixed": 186,
+        "shift": 105
+      },
+      "negatives": []
+    },
+    {
+      "group": "B",
+      "rank": 6,
+      "to": 8,
+      "checks": {
+        "adjacent": 1040,
+        "mixed": 1625,
+        "shift": 1040
+      },
+      "zeros": {
+        "adjacent": 782,
+        "mixed": 1267,
+        "shift": 796
+      },
+      "negatives": []
+    },
+    {
+      "group": "D",
+      "rank": 6,
+      "to": 8,
+      "checks": {
+        "adjacent": 544,
+        "mixed": 850,
+        "shift": 544
+      },
+      "zeros": {
+        "adjacent": 376,
+        "mixed": 624,
+        "shift": 387
+      },
+      "negatives": []
+    },
+    {
+      "group": "B",
+      "rank": 7,
+      "to": 9,
+      "checks": {
+        "adjacent": 2200,
+        "mixed": 3300,
+        "shift": 2200
+      },
+      "zeros": {
+        "adjacent": 1757,
+        "mixed": 2721,
+        "shift": 1772
+      },
+      "negatives": []
+    },
+    {
+      "group": "D",
+      "rank": 7,
+      "to": 9,
+      "checks": {
+        "adjacent": 1100,
+        "mixed": 1650,
+        "shift": 1100
+      },
+      "zeros": {
+        "adjacent": 656,
+        "mixed": 1074,
+        "shift": 671
+      },
+      "negatives": []
+    },
+    {
+      "group": "B",
+      "rank": 8,
+      "to": 10,
+      "checks": {
+        "adjacent": 4625,
+        "mixed": 6660,
+        "shift": 4625
+      },
+      "zeros": {
+        "adjacent": 3813,
+        "mixed": 5628,
+        "shift": 3832
+      },
+      "negatives": []
+    },
+    {
+      "group": "D",
+      "rank": 8,
+      "to": 10,
+      "checks": {
+        "adjacent": 2375,
+        "mixed": 3420,
+        "shift": 2375
+      },
+      "zeros": {
+        "adjacent": 1831,
+        "mixed": 2739,
+        "shift": 1847
+      },
+      "negatives": []
+    },
+    {
+      "group": "B",
+      "rank": 9,
+      "to": 11,
+      "checks": {
+        "adjacent": 9000,
+        "mixed": 12600,
+        "shift": 9000
+      },
+      "zeros": {
+        "adjacent": 7723,
+        "mixed": 11031,
+        "shift": 7743
+      },
+      "negatives": []
+    },
+    {
+      "group": "D",
+      "rank": 9,
+      "to": 11,
+      "checks": {
+        "adjacent": 4500,
+        "mixed": 6300,
+        "shift": 4500
+      },
+      "zeros": {
+        "adjacent": 3222,
+        "mixed": 4734,
+        "shift": 3242
+      },
+      "negatives": []
+    }
+  ],
+  "signedFull": [
+    {
+      "group": "B",
+      "rank": 13,
+      "rows": 1770,
+      "columns": 1770,
+      "comparisons": 7140,
+      "tested": 12637800,
+      "zeros": 6512596,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "crosschecks": 84,
+      "sec": 6.5
+    },
+    {
+      "group": "D",
+      "rank": 13,
+      "rows": 885,
+      "columns": 885,
+      "comparisons": 6084,
+      "tested": 5384340,
+      "zeros": 193693,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "crosschecks": 72,
+      "sec": 1.93
+    },
+    {
+      "group": "B",
+      "rank": 14,
+      "rows": 2665,
+      "columns": 2665,
+      "comparisons": 9604,
+      "tested": 25594660,
+      "zeros": 13145685,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "crosschecks": 114,
+      "sec": 18.44
+    },
+    {
+      "group": "D",
+      "rank": 14,
+      "rows": 1340,
+      "columns": 1340,
+      "comparisons": 8281,
+      "tested": 11096540,
+      "zeros": 5703665,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "crosschecks": 99,
+      "sec": 5.12
+    },
+    {
+      "group": "B",
+      "rank": 15,
+      "rows": 3956,
+      "columns": 3956,
+      "comparisons": 12656,
+      "tested": 50067136,
+      "zeros": 25686543,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549,
+        1048517
+      ],
+      "crosschecks": 150,
+      "sec": 63.74
+    },
+    {
+      "group": "D",
+      "rank": 15,
+      "rows": 1978,
+      "columns": 1978,
+      "comparisons": 11025,
+      "tested": 21807450,
+      "zeros": 652972,
+      "negatives": [],
+      "primes": [
+        1048573,
+        1048571,
+        1048559,
+        1048549
+      ],
+      "crosschecks": 132,
+      "sec": 13.72
+    }
+  ],
+  "knownDihedralNegative": {
+    "group": "B",
+    "rank": 2,
+    "rows": 5,
+    "columns": 5,
+    "comparisons": 4,
+    "tested": 20,
+    "zeros": 10,
+    "negatives": [
+      [
+        [
+          [],
+          [
+            2
+          ]
+        ],
+        2,
+        2,
+        -1
+      ],
+      [
+        [
+          [
+            1,
+            1
+          ],
+          []
+        ],
+        2,
+        2,
+        -1
+      ]
+    ],
+    "primes": [
+      1048573
+    ],
+    "crosschecks": 3,
+    "sec": 0
+  }
+}
