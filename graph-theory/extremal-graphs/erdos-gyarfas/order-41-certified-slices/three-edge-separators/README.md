@@ -28,3 +28,7 @@ attachments, all other edges remain variables. This has a different color
 partition from the unrestricted global search. With `EG_GLOBAL_CODE` set
 to the directory containing the adjacent auditors, `audit_joint.py` validates
 its graph and symmetry records. The additional search is not an exhaustion receipt.
+
+## Joint quotient constraint
+
+[Disjointness and the four-shore bound](joint-quotient.md) prove that at most four nontriangle smaller shores can coexist. This uses the catalogue above, independent port-path checks, and two exact quotient censuses; it does not close order 41.
