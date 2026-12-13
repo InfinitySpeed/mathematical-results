@@ -61,3 +61,21 @@ It is reached by n−k vertices in the first layer followed by k singleton layer
 Proof. Fix m=n−c non-sinks. Before subtracting m, the non-sink contribution is sum_i a_i 2^(p_i+1). A split into two positive groups improves the sum whenever a new level is available, so use exactly min(h,m) non-sink levels when m>0. To optimize adjacent positive groups of total size r, maximize a+(r−a)2^a for 1≤a<r. The forward difference is 1+(r−a−2)2^a, positive for every a≤r−2. Repeatedly improving adjacent pairs moves all surplus vertices to the first group; all later non-sink groups become singleton. For m fixed its optimum therefore has first size m−min(h,m)+1. The nonsink contribution (after subtracting m) increases strictly in m: add one vertex in the first nonsink group (or create one for m=0), so earlier population and available options never decrease. The sink term c 2^(n−c) is greatest at c=1 and c=2, ties there, and strictly decreases for c≥2. Thus c=1 is optimal. Substituting and summing the geometric series gives the displayed expression.
 
 For S(D), the only labelled nonempty fiber lost at a target t by removing the identity is (t,{t}), and it is lost precisely if every arc touches t. Indeed any word preserving that fiber in a DAG fixes the initial token at t and never sends another token through t. A nonidentity such word must therefore have a nontrivial arc disjoint from t. Conversely a single disjoint arc suffices. For h≥2,n≥3 the extremal saturated shape has a triangle on three distinct layers, and no vertex touches every arc, so the same maximum holds. For h=1,n≥3, the one-sink star loses exactly one fibre and achieves the monoid maximum minus one; every configuration with at least two sinks is already below the monoid optimum by at least one, as shown above. The only other cases are h=0 or n=1 (nonempty semigroup has no maps), and n=2,h≥1 (one possible nonempty labelled preimage at the one-edge extremum).
+
+## 5. Polynomial-time rank and equalizer-size spectra for saturated layers
+
+Write d_v=1 plus the number of vertices strictly later than v in its layer order. Since all maps are obtained by independent row choices, the polynomial enumerating ordered map pairs by equalizer size is
+
+    E_M(z) = |M(D)| · product_v (z+d_v−1).
+
+Indeed a row with d choices has d equal pairs and d(d−1) unequal pairs. For S(D) the polynomial is (|M(D)|−2) product_v(z+d_v−1)+z^n: subtract two identity rows and restore their shared pair. Thus for independently uniform monoid maps the row-equality indicators are independent Bernoulli variables with probabilities 1/d_v, a different notion of clue balance from support size.
+
+For the rank distribution, put A_j=sum over all j-subsets W of the number of maps with image contained in W. Compute A_j without enumerating W. Process layers backwards, maintaining total chosen size m in the already processed suffix. If the next layer has a vertices, selecting k of them contributes the factor
+
+    binom(a,k) (m+1)^k m^(a−k)
+
+and updates size m to m+k. Chosen vertices may map to themselves or any of the m later selected vertices, and unchosen ones only to the latter. Use 0^0=1. Grouping by sizes accounts for every subset exactly once. If C_r counts maps of rank r, then A_j=sum_{r≤j} C_r binom(n−r,j−r); this invertible triangular system computes C_r in polynomial time. This acceleration uses saturated layers. Formulae at height two without saturation remain valid but can be exponential, in agreement with the counting hardness result.
+
+## 6. A boundary of the height-two characterization
+
+On the directed four-vertex path 0→1→2→3, consider f=(3,2,3,3). Each moved input has a path whose internal vertices are all themselves moved, but f is not reachable. Token 0 must pass through vertex 1 after token 1 has left it, since those tokens finish differently. Token 1 must then remain at 2; token 0 cannot traverse 2 without merging into it. This falsifies the most direct evacuated-path-only extension to height three and separates the exact height-two result from an unrestricted membership claim.
