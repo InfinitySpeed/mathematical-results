@@ -1,0 +1,2 @@
+{"model_level": 1, "vars": 67771, "constraints": 185441, "validation": ""}
+{"status": "UNKNOWN", "time": 54.066289536000006, "conflicts": 31, "branches": 133520, "level": 1}
