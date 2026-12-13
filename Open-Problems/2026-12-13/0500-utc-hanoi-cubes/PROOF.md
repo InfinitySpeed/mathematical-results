@@ -1,0 +1,29 @@
+# Constructive odd examples and slice obstructions for Hanoi cubes
+
+A Hanoi cubical tiling consists of axis-aligned cubes of positive integer sides, all smaller than the outer side, and every non-bottom cube's entire lower face is supported by strictly larger cubes. Working with integer coordinates loses no such tilings: take a generic axis-parallel line through the interior of any tile and measure its entry point from the integer outer boundary as a sum of integer tile widths. Do this separately in each coordinate.
+
+## A concrete odd cube and a restricted optimality theorem
+
+Side 945 has a direct construction: use flat layers whose cube sides in descending order are
+```
+315 189 135 105 63 45 35 27 15 9 7.
+```
+Each divides 945 and their sum is 945. A layer of side s consists of a square array with (945/s)^2 cubes, from depth z to z+s; the entire prior layer has larger cubes. The total is 36,003 cubes, and nine cubes are on the floor. Scaling gives infinitely many odd examples. This does not assert that 945 is the least odd side for unrestricted tilings.
+
+In the **divisor-extrusion class**, permit any partition into positive integer-depth slabs along one horizontal coordinate; within a depth-d slab, extrude a two-dimensional Hanoi rectangle using only cube sizes dividing d. A vertical line then crosses cubes with distinct decreasing sizes, each a divisor of d. If the outer side n is odd, some slab depth d is odd. For d<945, the exact proper-divisor sum is <d: the first odd abundant integer is 945, and below 945 there are no odd perfect integers (the finite arithmetic check is included). If an initial side is a proper divisor of d, the line cannot reach total height n≥d, because the sum of all proper divisors is <d. Thus every initial side in such a slab must equal d, which requires d|n along the horizontal boundary. If d<n, then n≥3d for odd n, yet all available side lengths sum to σ(d)<2d. If d=n, the whole cube size n is excluded and proper divisors sum to less than n. Therefore 945 is the smallest odd side *in the divisor-extrusion class*.
+
+## A necessary finite test excluding side 2003 from this class
+
+For each fixed d in [1,n], form the possible list B_d of bottom sides s such that s is a divisor of d with s<n, and n−s is a sum of distinct divisors of d less than s. This is necessary on every vertical line directly above a bottom cube of size s. A horizontal segment along the bottom of the extrusion cross-section has length n and must be a sum, with repetitions allowed, of elements of B_d. We compute the first test with decreasing-divisor subset sums and the second using a one-dimensional additive semigroup recurrence. At n=2003 not even one d passes the joint tests. This excludes all divisor-extrusion slabs at 2003, but not arbitrary cube tilings. An independent implementation uses Boolean arrays instead of integer bitsets for the distinct sums and additive reachability.
+
+## From two-dimensional slices to an unrestricted obstruction
+
+An interior coordinate plane parallel to gravity and either horizontal coordinate axis intersects any alleged cube tiling in a two-dimensional Hanoi square tiling: each cube slice is a square; choose the plane away from the finitely many integer boundary planes, so its lower edge is supported by the horizontal sections of larger cubes. This also holds for the planes immediately inside each of the four exterior vertical faces. The bottom line in each such slice is covered by at least two smaller squares, since a single one would have side n.
+
+Suppose no n-by-n Hanoi square tiling has three or more bottom squares. In the floor of a putative n-cube all four boundary lines of the floor square must therefore have exactly two bottom tiles. If the four corner cubes have sides a,b,c,d (top row a,b and bottom row c,d in the floor picture), then a+b=a+c=b+d=c+d=n. Thus b=c and a=d. For odd n, either a or b is greater than n/2. The opposite pair of corner bases with that side length overlap with positive area, a contradiction. In fact, in any odd cube at least two boundary lines must have at least three floor tiles, and if exactly two do, they cannot be opposite: if three lines are split into two each, adding the corner equalities forces the fourth pair to sum to n too; if only two opposite lines are split, the other two corner sums add to 2n, so they cannot both be <n. These claims concern boundary lines, not counts of all interior bottom cubes.
+
+## Finite square enumeration
+
+Maintain, at each horizontal unit column of a two-dimensional square, the height already filled from below and the side of its topmost supporting square. First enumerate every ordered bottom composition of n with each side smaller than n, and with s(s+1)/2≥n for each side s. The inequality is necessary because any vertical ray through the bottom tile encounters strictly decreasing positive integer sides and starts with s. To complete any partial state, choose a leftmost column of globally minimum height y. A square covering its lowest empty cell must start exactly at that height, and its left edge must be at that column: columns to the left are already filled at that height if they are not also minima. Any admissible square of side s covers exactly s consecutive columns of height y whose support sizes are all greater than s. It must satisfy y+s≤n and s(s+1)/2≥n−y. Try all such sizes; strict support means no other possibility is lost. Once all heights are n a tiling is found. The ordered pair (height, support size) at each column determines future choices, so it is sound to memoize failed states, even across different bottom compositions.
+
+The second implementation uses the rightmost minimum, encodes a column as a single integer and rechecks each involved support directly for every placement. It tests bottom compositions with at least three parts, which is exactly what the obstruction needs. Runs that hit their cap never count as exclusions.
