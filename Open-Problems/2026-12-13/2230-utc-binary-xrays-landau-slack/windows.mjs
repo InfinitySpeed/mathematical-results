@@ -36,6 +36,6 @@ function windows(K,cap=300000){
  return {K,result:'proved',states:B.length,edges,grown:R.size,grownPairs:T.size,subsets:st.size,processed:done,absorbed,replaced,final:F.reduce((s,x)=>s+x.length,0)};
 }
 
-const expected=[[8,128,318,127,191,1],[12,584,1365,582,782,2],[16,2247,4991,2244,2745,3],[17,3080,6779,3077,3700,3]];
+const expected=[[8,128,318,127,191,1],[12,584,1365,582,782,2],[16,2247,4991,2244,2745,3],[17,3080,6779,3077,3700,3],[18,4135,9049,4130,4915,5]];
 function run(ks){for (const K of ks){const r=windows(K),v=[K,r.states,r.edges,r.processed,r.absorbed,r.replaced]; if(r.result!=='proved'||r.final!==r.processed||JSON.stringify(v)!==JSON.stringify(expected.find(a=>a[0]===K)))throw Error(JSON.stringify(r));console.log(JSON.stringify(r));}}
-if(typeof process!=='undefined'&&process.argv[1]?.endsWith('windows.mjs')) run(process.argv.includes('--all')?expected.map(a=>a[0]):[17]);
+if(typeof process!=='undefined'&&process.argv[1]?.endsWith('windows.mjs')) run(process.argv.includes('--all')?expected.map(a=>a[0]):[18]);

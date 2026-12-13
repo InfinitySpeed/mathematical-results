@@ -2,7 +2,7 @@
 
 For a nondecreasing score sequence $d_1,\dots,d_n$, its Landau slack is $g_i=\sum_{j=1}^{i}d_j-\binom{i}{2}$, with $g_0=0$. Landau's conditions are $g_i\ge0$ and $g_n=0$. Monotonicity of the scores says $g_{i+1}\ge2g_i-g_{i-1}-1$. Conversely, these conditions define a tournament score sequence by differences $d_i=i-1+g_i-g_{i-1}$, using Landau's theorem. In particular, the first score is nonnegative, the last is at most $n-1$, and the scores are nondecreasing.
 
-**Theorem.** For every $n$, if $\max_i g_i\le 17$, there is a permutation $\pi$ of $[n]$ whose sums $r+\pi(r)$ are pairwise distinct and equal, as a set, to $\{d_i+i+1:1\le i\le n\}$. The finite proof computation is independent of $n$. The unrestricted conjecture remains open.
+**Theorem.** For every $n$, if $\max_i g_i\le 18$, there is a permutation $\pi$ of $[n]$ whose sums $r+\pi(r)$ are pairwise distinct and equal, as a set, to $\{d_i+i+1:1\le i\le n\}$. The finite proof computation is independent of $n$. The unrestricted conjecture remains open.
 
 ## Exact reduction
 
@@ -24,4 +24,4 @@ The question and priority boundaries are in [BASELINE.md](BASELINE.md). No earli
 
 ## Reproduce
 
-Run `node partitions.mjs` and independently `node windows.mjs`. Each asserts the endpoint counts: 3,080 states enqueued, 3,077 states processed and retained, 6,779 outgoing transfers tested, 3,700 absorptions, and 3 replacements. Node 20+; no dependencies, network, GPU, external solver, or randomness. Use `--all` for the compression controls. The unreduced implementations `partition-full.mjs` and `window-full.mjs` reproduce the complete-reachability agreement for K=0 through K=12 by default and through K=15 with `--medium`. Run `node finite-controls.mjs` for a literal permutation-vs-score-sequence comparison for n=1 through n=10. See [LEDGER.tsv](LEDGER.tsv) for checked cases. Metrics count computational states and transfers, not score sequences of any fixed or unbounded size.
+Run `node partitions.mjs` and independently `node windows.mjs`. Each asserts the endpoint counts: 4,135 states enqueued, 4,130 states processed and retained, 9,049 outgoing transfers tested, 4,915 absorptions, and 5 replacements. Node 20+; no dependencies, network, GPU, external solver, or randomness. Use `--all` for the compression controls. The unreduced implementations `partition-full.mjs` and `window-full.mjs` reproduce the complete-reachability agreement for K=0 through K=12 by default and through K=15 with `--medium`. Run `node finite-controls.mjs` for a literal permutation-vs-score-sequence comparison for n=1 through n=10. See [LEDGER.tsv](LEDGER.tsv) for checked cases. Metrics count computational states and transfers, not score sequences of any fixed or unbounded size.

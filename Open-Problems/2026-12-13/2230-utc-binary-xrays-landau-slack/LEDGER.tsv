@@ -29,3 +29,4 @@ P7	direct finite controls	literal permutations versus independent Landau enumera
 P8	direct finite controls	literal permutations versus independent Landau enumeration at n=8	exact	167 score sequences match; 2113 literal permutations with distinct sums
 P9	direct finite controls	literal permutations versus independent Landau enumeration at n=9	exact	490 score sequences match; 12657 literal permutations with distinct sums
 P10	direct finite controls	literal permutations versus independent Landau enumeration at n=10	exact	1486 score sequences match; 82297 literal permutations with distinct sums
+A18	compression and independent replay	antichain closure K=18	exact dual	4135 queued; 4130 processed; 9049 transfers; 4915 absorptions; 5 replacements
