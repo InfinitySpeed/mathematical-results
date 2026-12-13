@@ -215,7 +215,32 @@ function checkWitness(w){
   }
   for(let A of sample){const S=Array.from({length:A.length*w.n},(_,i)=>!(A[i%A.length]>>(Math.floor(i/A.length))&1));check(literal(A.length,w.n,S));check(S.filter(Boolean).length===fixedPath(w.n,A.length));}
 }
-function run(includeWidth9=true){
+
+const coverWitnesses=[{"w":6,"n":2,"cost":6,"out":[42,21]},{"w":6,"n":4,"cost":10,"out":[42,23,58,21]},{"w":6,"n":6,"cost":14,"out":[42,23,58,23,58,21]},{"w":6,"n":8,"cost":18,"out":[42,23,58,23,58,23,58,21]},{"w":6,"n":10,"cost":22,"out":[42,23,58,23,58,23,58,23,58,21]},{"w":8,"n":2,"cost":8,"out":[170,85]},{"w":8,"n":5,"cost":16,"out":[85,238,85,187,85]},{"w":8,"n":8,"cost":24,"out":[170,117,175,85,254,85,187,85]},{"w":8,"n":11,"cost":32,"out":[85,187,85,239,85,187,85,254,85,187,85]},{"w":8,"n":14,"cost":40,"out":[170,221,170,127,170,245,174,117,175,85,254,85,187,85]}];
+function verifyCoveringControls(covers){
+ function update(w,n,U){
+   return U.map((infected,j)=>{if(infected)return true;const x=j%w,y=(j-x)/w;
+     const around=+U[y*w+(x+1)%w]+(+U[y*w+(x+w-1)%w]);
+     return around+(y>0?+U[j-w]:0)+(y+1<n?+U[j+w]:0)>=3;
+   });
+ }
+ function lift(U,w,d){return Array.from({length:d*U.length},(_,i)=>U[Math.floor(i/(w*d))*w+(i%(w*d))%w]);}
+ const out=[];
+ for(const {w,n,cost,out:rows} of covers){
+   const S=Array.from({length:n*w},(_,i)=>!(rows[Math.floor(i/w)]>>(i%w)&1));
+   check(S.filter(Boolean).length===cost&&cost===w*(n+1)/3);
+   for(let d=2;d<=6;d++){
+     let X=S.slice(),Y=lift(X,w,d),round=0;
+     for(;!X.every(Boolean);round++){
+       const A=update(w,n,X),B=update(w*d,n,Y);check(A.filter(Boolean).length>X.filter(Boolean).length);
+       const L=lift(A,w,d);check(B.every((v,i)=>v===L[i]));X=A;Y=B;
+     }
+     check(Y.every(Boolean));out.push([w,n,d,round,cost*d]);
+   }
+ }
+ return out;
+}
+function run(includeWidth9=false){
   const primary=[],secondary=[];
   for(let w=3;w<=(includeWidth9?9:8);w++){const r=cylinder(w,45);verifyFormula(w,r);check(r.pump!==null||w===9);primary.push(r);}
   for(let w=3;w<=9;w++){const r=compute(w,45);verifyFormula(w,r);check(r.pump!==null);secondary.push(r);}
@@ -228,6 +253,7 @@ function run(includeWidth9=true){
   const perfect=perfectWidth(5);
   check(JSON.stringify(perfect.pump)==="[4,8]");check(JSON.stringify(perfect.rows.map(r=>r[1]))==="[false,true,false,false,false]");
   const h3=heightThree();check(h3.rows.every(([m,x])=>Math.ceil(3*m/2)===x));
-  return {primary,secondary,brute,witnesses,perfect,h3};
+  const covering=verifyCoveringControls(coverWitnesses); check(covering.length===50);
+  return {primary,secondary,brute,witnesses,perfect,h3,covering};
 }
-if(typeof process!=="undefined"&&process.argv[1]?.endsWith("verify.js"))console.log(JSON.stringify(run(),null,2));
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("verify.js"))console.log(JSON.stringify(run(process.argv.includes('--full')),null,2));
