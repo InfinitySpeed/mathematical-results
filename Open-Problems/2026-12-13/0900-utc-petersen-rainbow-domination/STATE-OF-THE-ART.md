@@ -8,3 +8,5 @@ Date: 2026-12-13, occurrence 09:00 UTC. In P(6t,t), assign each vertex no color 
 * Searches for the exact identifier, title, singleton 3RDF, P(6t,t)/P(6k,k), 6t+6, authors, citations and current references identified no resolution of Conjecture 26; not a guarantee of priority. Prior strips rotation studied integer demand on open grids, not this singleton colored problem or twisted Petersen family.
 
 The test strategy targets deletable stretches using at most five doubly colored spokes. If they can universally shorten an exceptional counterexample to the already computed range, one will still distinguish the transfer proof from the published finite solver premise.
+
+Adjacent negative-control family: P(4t,t) under the same singleton rule. Rupnik Poklukar–Žerovnik Theorem 5 gives the strict lower bound 4t and upper bounds 5t+1 or 5t+2 depending on the residue. Exact-title, parameter and singleton-domination searches did not locate a stronger unrestricted linear lower bound. This is a separate side consequence of the same column mechanism, not the primary conjecture.
