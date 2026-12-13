@@ -2514,5 +2514,336 @@
       },
       "maxSeen": 26
     }
-  ]
+  ],
+  "order7IndependentAnchored": {
+    "n": 7,
+    "D": 54314,
+    "M": 1529,
+    "candidates": 5445780,
+    "passesMinors": 464598,
+    "passes2": 464596,
+    "witnesses": [],
+    "byPairCount": {
+      "1": [
+        79549,
+        0
+      ],
+      "2": [
+        113120,
+        0
+      ],
+      "3": [
+        98315,
+        0
+      ],
+      "4": [
+        74080,
+        0
+      ],
+      "5": [
+        44860,
+        0
+      ],
+      "6": [
+        28352,
+        0
+      ],
+      "7": [
+        14210,
+        0
+      ],
+      "8": [
+        7400,
+        0
+      ],
+      "9": [
+        3360,
+        0
+      ],
+      "10": [
+        1110,
+        0
+      ],
+      "11": [
+        220,
+        0
+      ],
+      "12": [
+        20,
+        0
+      ]
+    },
+    "passes2non3": 0,
+    "limits": 0
+  },
+  "immutableSelectedControls": {
+    "literal": [
+      {
+        "n": 5,
+        "total": 6894,
+        "width2": 5443,
+        "ideal2": 915,
+        "ideal23": 915,
+        "minNon3Width2": [],
+        "byPairCount": {
+          "1": [
+            1450,
+            280,
+            280,
+            0
+          ],
+          "2": [
+            1260,
+            255,
+            255,
+            0
+          ],
+          "3": [
+            1020,
+            170,
+            170,
+            0
+          ],
+          "4": [
+            755,
+            140,
+            140,
+            0
+          ],
+          "5": [
+            492,
+            60,
+            60,
+            0
+          ],
+          "6": [
+            280,
+            10,
+            10,
+            0
+          ],
+          "7": [
+            130,
+            0,
+            0,
+            0
+          ],
+          "8": [
+            45,
+            0,
+            0,
+            0
+          ],
+          "9": [
+            10,
+            0,
+            0,
+            0
+          ],
+          "10": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "width3MinNon3": 12,
+        "counts": {
+          "computed": 7058,
+          "pack": 3994,
+          "pairImmediate": 2188,
+          "global2": 1247,
+          "global3": 1235,
+          "mini2": 21,
+          "mini3": 12
+        }
+      }
+    ],
+    "witness6": [
+      {
+        "n": 6,
+        "count": 48,
+        "witness": [
+          {
+            "E": [
+              3,
+              26,
+              28,
+              38,
+              44,
+              50
+            ],
+            "size": 24,
+            "M": [
+              {
+                "i": 0,
+                "c": false,
+                "F": [
+                  13,
+                  14,
+                  19,
+                  22,
+                  25
+                ],
+                "diag": {
+                  "pass": false,
+                  "piv": 6,
+                  "y": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "r": 3,
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "t": 2,
+                  "sy": 5
+                }
+              }
+            ]
+          },
+          {
+            "E": [
+              3,
+              22,
+              26,
+              38,
+              41,
+              44,
+              56
+            ],
+            "size": 24,
+            "M": [
+              {
+                "i": 0,
+                "c": false,
+                "F": [
+                  11,
+                  13,
+                  19,
+                  22,
+                  28
+                ],
+                "diag": {
+                  "pass": false,
+                  "piv": 5,
+                  "y": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "r": 3,
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "t": 2,
+                  "sy": 5
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "centred": [
+      {
+        "k": 0,
+        "examples": 1,
+        "redBlueOverlap": 0,
+        "mixedSupport": 0,
+        "monoOdd": 0,
+        "pass": 1
+      },
+      {
+        "k": 1,
+        "examples": 1,
+        "redBlueOverlap": 0,
+        "mixedSupport": 0,
+        "monoOdd": 0,
+        "pass": 1
+      },
+      {
+        "k": 2,
+        "examples": 4,
+        "redBlueOverlap": 1,
+        "mixedSupport": 0,
+        "monoOdd": 0,
+        "pass": 3
+      },
+      {
+        "k": 3,
+        "examples": 64,
+        "redBlueOverlap": 37,
+        "mixedSupport": 12,
+        "monoOdd": 2,
+        "pass": 13
+      },
+      {
+        "k": 4,
+        "examples": 4096,
+        "redBlueOverlap": 3367,
+        "mixedSupport": 596,
+        "monoOdd": 46,
+        "pass": 87
+      }
+    ],
+    "local": [
+      {
+        "all": 65536,
+        "passes2": 601,
+        "passesRules": 1352,
+        "passRulesButFail2": 751,
+        "failBy": [
+          1352,
+          53872,
+          6916,
+          3294,
+          102
+        ]
+      }
+    ],
+    "quotient": [
+      {
+        "n": 3,
+        "pass2": 1,
+        "partitions": 6,
+        "threeOrMore": 0,
+        "twoBacked": 2
+      },
+      {
+        "n": 4,
+        "pass2": 3,
+        "partitions": 36,
+        "threeOrMore": 24,
+        "twoBacked": 12
+      },
+      {
+        "n": 5,
+        "pass2": 28,
+        "partitions": 672,
+        "threeOrMore": 1224,
+        "twoBacked": 224
+      },
+      {
+        "n": 6,
+        "pass2": 878,
+        "partitions": 42144,
+        "threeOrMore": 140592,
+        "twoBacked": 14048
+      }
+    ]
+  }
 }
