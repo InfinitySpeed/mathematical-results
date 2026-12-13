@@ -8,6 +8,21 @@ function independentCaps(W,H,maxSize,cap=4500000){
   const heights=Array.from(label,h);let y=H,x=-1;
   for(let i=0;i<W;i++)if(heights[i]<H&&heights[i]<=y){y=heights[i];x=i;}
   if(x<0)return true;
+  for(let a=0;a<W;){
+   const z=heights[a];let b=a+1;while(b<W&&heights[b]===z)b++;
+   if(z<H&&(a===0||heights[a-1]>z)&&(b===W||heights[b]>z)){
+    const kmin=Math.ceil((Math.sqrt(8*(H-z)+1)-1)/2),len=b-a;
+    if(len<kmin)return false;
+    const can=new Uint8Array(len+1);can[0]=1;
+    for(let u=0;u<len;u++)if(can[u])for(let sz=kmin;sz<=len-u&&sz<=H-z;sz++){
+      let valid=true;for(let j=0;j<sz;j++)if(t(label[a+u+j])<=sz){valid=false;break;}
+      if(valid)can[u+sz]=1;
+    }
+    if(!can[len])return false;
+   }
+   a=b;
+  }
+
   const r=[];
   for(let i=0;i<W;i++){
    let q=heights[i];if(q===H){r.push(C*q);continue;}
