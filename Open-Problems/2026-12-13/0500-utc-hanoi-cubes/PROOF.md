@@ -36,6 +36,31 @@ Fix distinct integer offsets a_1,…,a_k, a modulus m≥1 and a residue r. Choos
 
 As a small computable example, the first consecutive pair *in the flat-layer construction* is 5775 and 5776. This last restricted minimum was checked by two distinct subset-sum calculations (integer bitsets and a Boolean dynamic program). It is not the first consecutive pair for unrestricted Hanoi cubical tilings.
 
-### Higher-budget negative attempts beyond the verified threshold
+### Faster exact constrained-valley search
 
-A maximal constant-height interval with greater-height neighbors (or exterior boundaries) cannot be crossed at its current level by a square. Its first new row must partition the interval into squares resting only on its current supports. A one-dimensional reachability table therefore tests all ways to fill that row at once, respecting the varying supports at every cell. Among all such local valleys, the extra search chooses one with the fewest available initial positions, rather than insisting on the globally lowest valley. This remains exact if the search completes. The archived special n=63 run of this solver hit its 5,000,000-state cap and supplies no exclusion. It is not part of the bounded theorem through 61.
+A maximal constant-height interval with greater-height neighbors (or exterior boundaries) cannot be crossed at its current level by a square. Its first new row must partition the interval into squares resting only on its current supports. A one-dimensional reachability table therefore tests all ways to fill that row at once, respecting the varying supports at every cell. Among all such local valleys, the extra search chooses one with the fewest available initial positions, rather than insisting on the globally lowest valley. This remains exact if the search completes. The first unclipped run at n=63 reached its cap and was superseded by the successful continuation below.
+
+## Closing the odd sides 63 through 85
+
+### Exact profile and floor reductions
+
+The faster search clips supports only in the *memo key*, not in its transition checks. In a unit column of current filled height y, let L be the number of columns between the nearest already strictly taller columns on either side, or the outside boundaries. Until this column is next used, no future square resting on its present support can have side above min(L,H−y), where H is total height. Already taller boundary columns remain taller because the heights only increase. Hence support sizes exceeding min(L,H−y) have exactly the same future meaning. The key stores min(original support, L+1, H−y+1); completed columns do not need their support size stored. Run-length encoding of that key is injective. We also identify reflected bottom profiles, since reflection preserves every condition. For each subsequent case both profile orientations are allowed in floor calculations.
+
+An arbitrary horizontal floor of a Hanoi box with square width n is itself tiled by squares. Along **each row and column** of unit cells, its one-dimensional profile must be a member of the computed set of possible 2D vertical-slice floor profiles. To apply this exactly, give each row and column a set of still-compatible profiles. If a tile starts at x in a row and has side s, delete any profile without specifically that interval [x,x+s); do likewise for the column intervals. A bottom-left skyline search on the floor then enumerates all tiled squares maintaining these masks, so its rejections are exhaustive. The rectangle solver is used only when every cube of the previously established full layer has the same side, so that the cap has a flat base and a common strict upper bound on its first cube sizes.
+
+There is a separate cheap necessary condition on floor profiles. For each possible row profile P, write r_P for the number of rows of that type, with nonnegative integer r_P and sum n. If m_s(P) is the number of occurrences of side s on the row, then
+```
+sum_P r_P*m_s(P) is divisible by s, for every side s.
+```
+Indeed, each s-square appears once on each of its s unit rows. This does not assert sufficiency. An exact finite integer enumeration can filter profile families or establish that the entire floor is impossible. Reflections do not change any m_s.
+
+### Case conclusions
+
+- Odd sides 65, 67, 71, 73, 79, 83, and 85 have no feasible square slice with at least three floor squares. The boundary argument already excludes them.
+- At 63 the compatible floor is uniquely the uniform grid of side-21 cubes. The only cap profile, up to reflection, is [15,15,15,18]. It requires 18 to divide 63, impossible.
+- At 69 the compatible floor is uniquely the uniform grid of side-23 cubes. The cap profiles [16,16,16,21] and [17,17,17,18] require each row to hit exactly one tile of either side 21 or 18. Thus 21b+18a=69, or 7b+6a=23, impossible over nonnegative integers.
+- At 75 the compatible floor is uniquely uniformly of side 25. Its first cap profiles are [15,15,15,15,15], [17,17,17,24], and [18,19,19,19]. Counts of the second and third types must be multiples of lcm(17,24)=408 and lcm(18,19)=342 respectively, and are at most 75, so all rows have side 15. The next cap (height 35, first sides at most 14) admits only [11,11,11,14,14,14] and [12,12,12,13,13,13]. The first type count is a multiple of lcm(11,14)=154, hence zero. The second type count must be 75 but would be a multiple of lcm(4,13)=52, impossible.
+- At 77 the complete profile mask search rules out every possible floor. It requires just 42 visited states.
+- At 81 the compatible floor is uniquely the uniform grid of side-27 cubes. The cap profiles are [19,19,19,24] and [25,15,15,26]. The first type count would be a multiple of lcm(19,24)=456, and the second a multiple of lcm(25,26)=650. Their sum 81 is impossible.
+
+Together with the independent small computations this proves **no odd side at most 85 has a Hanoi cube**, and likewise in every dimension at least three. The known explicit 945 upper construction is unaffected. For each feasible cap profile used here the archive provides a full two-dimensional tiling witness; it can be checked literally at every integer cell and every lower support. The profile enumerator itself is also audited with a second right-to-left search.
