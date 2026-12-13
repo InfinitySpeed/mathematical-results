@@ -78,21 +78,22 @@ function exactSubsets(S,cap=800000,custom=null){
 }
 
 
+function si(x){ck(Number.isSafeInteger(x));return x}
 function trim(v){while(v.length&&v[v.length-1]===0)v.pop();return v}
 function pcnt(v){return v.reduce((g,x)=>gcd(g,Math.abs(x)),0)}
 function norm(v){v=trim(v);if(!v.length)return [];let g=pcnt(v)*Math.sign(v.at(-1));return v.map(x=>x/g)}
-function add(a,b,k=1){return trim(Array.from({length:Math.max(a.length,b.length)},(_,i)=>(a[i]||0)+k*(b[i]||0)))}
+function add(a,b,k=1){return trim(Array.from({length:Math.max(a.length,b.length)},(_,i)=>si((a[i]||0)+si(k*(b[i]||0)))))}
 function mul(a,b){
  if(!a.length||!b.length)return [];
  let v=Array(a.length+b.length-1).fill(0);
- for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)v[i+j]+=a[i]*b[j];
+ for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)v[i+j]=si(v[i+j]+si(a[i]*b[j]));
  return trim(v)
 }
 function rem(a,b){
  a=norm(a.slice());b=norm(b.slice());
  while(a.length>=b.length&&a.length){
   let d=a.length-b.length,L=a.at(-1),K=b.at(-1), G=gcd(Math.abs(L),Math.abs(K));
-  a=norm(add(a.map(x=>x*K/G),[...Array(d).fill(0),...b],-L/G));
+  a=norm(add(a.map(x=>si(x*(K/G))),[...Array(d).fill(0),...b],-L/G));
   ck(a.every(Number.isSafeInteger));
  }
  return a
@@ -107,12 +108,12 @@ function quot(a,b){
 }
 function rsturm(a){
  // Exact integer signed pseudo-remainder; each step scales the numerator by a positive integer.
- let m=a.slice(),n=a.slice(1).map((x,i)=>x*(i+1)), seq=[m,n];
+ let m=a.slice(),n=a.slice(1).map((x,i)=>si(x*(i+1))), seq=[m,n];
  while(n.length){
    let r=m.slice();
    while(r.length>=n.length){
      let k=r.length-n.length,L=r.at(-1),B=n.at(-1),g=gcd(Math.abs(L),Math.abs(B));
-     r=add(r.map(x=>x*Math.abs(B)/g),[...Array(k).fill(0),...n],-L*Math.sign(B)/g);
+     r=add(r.map(x=>si(x*(Math.abs(B)/g))),[...Array(k).fill(0),...n],-L*Math.sign(B)/g);
      let d=pcnt(r);if(d)r=r.map(x=>x/d);
      ck(r.every(Number.isSafeInteger));
    }
@@ -120,12 +121,12 @@ function rsturm(a){
    r=r.map(x=>-x);seq.push(r);m=n;n=r;
  }
  function variations(P){P=P.filter(x=>x);return P.slice(1).filter((x,i)=>Math.sign(x)!==Math.sign(P[i])).length}
- return variations(seq.map(x=>x.reduce((a,b)=>a+b,0)))-variations(seq.map(x=>x.at(-1)))
+ return variations(seq.map(x=>x.reduce((a,b)=>si(a+b),0)))-variations(seq.map(x=>x.at(-1)))
 }
 function splitBlocks(polys){
  let B=[];
  for(let p of polys){
-  p=quot(p,pgcd(p,p.slice(1).map((x,i)=>x*(i+1))));
+  p=quot(p,pgcd(p,p.slice(1).map((x,i)=>si(x*(i+1)))));
   let next=[];
   for(let b of B){
     let f=pgcd(p,b);
@@ -156,7 +157,7 @@ function getSectors(){
   if(!x.length&&!y.length){permanent.push([i,j]);continue}
   let p=pgcd(x,y);if(p.length<=1)continue;
   while(p.length&&!p[0])p.shift();
-  for(let t of [-1,1])while(p.length>1&&p.reduceRight((s,x)=>s*t+x,0)===0)p=quot(p,[-t,1]);
+  for(let t of [-1,1])while(p.length>1&&p.reduceRight((s,x)=>si(s*t+x),0)===0)p=quot(p,[-t,1]);
   if(p.length>1){let k=p.join(',');if(!by.has(k))by.set(k,{p,edges:[]});by.get(k).edges.push([i,j])}
  }
  const B=splitBlocks([...by.values()].map(x=>x.p)),live=B.map(p=>({p,n:rsturm(p)})).filter(x=>x.n>0);
