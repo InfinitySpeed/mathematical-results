@@ -1,0 +1,16 @@
+round,scope,target,verdict
+1,prior-art,unrestricted four-color threshold,identified range 4..27 before this run
+1,fully-affine case,Bilateral F4 already impossible,prior work
+1,one-sided affine case,21 projective F4 directions on the same six-point blocker,all non-onto
+2,constructive,right F2 affine and left arbitrary with exactly six right,winning explicit algebraic strategy
+2,constructive,262144 joint hat words at six right,all verified
+2,unrestricted five exploratory,12 restarts with 70000 proposed edits each,best leaves 178 failing right words; not a lower bound
+3,two-edge support,35^2 color-multiplicity frame pairs,maximum spoiled choices 16
+3,two-edge support,35^4 four-frame multiplicity tuples,maximum spoiled choices 64
+3,two-edge support,3060 equality-partition multisets,minimum rich words 72; verified independently
+4,product-27,80730 five-sets of balanced binary product maps,all fail
+4,product-27,296010 six-sets of balanced binary product maps,exactly 126 win
+4,product-150,764 explicit blocker constraints and 551300 triples,all five-map families fail
+4,full binary affine,1041 genuine blocker constraints and all ten rank-two orbit representatives,all at-most-five families fail
+5,mismatch blockers,private-cube rank in arbitrary dimensions,sharp upper 2^m
+5,exact census,1874619 anchored inclusion-minimal blockers,global counts verified by transitivity
