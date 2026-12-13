@@ -48,9 +48,10 @@ def solve(k,n,ms,pin=None,rnd=1):
 import json
 for k in map(int,sys.argv[1:]):
  base=2*k+1
- for rnd in (1,19):
-  q=k if rnd==1 else k+4
-  visit=list(range(base,base+q));o,w=solve(k,visit,12000,rnd=rnd)
+ for rnd in ((1,19,213) if k<=10 else (1,19)):
+  q=(5 if rnd==1 else 7) if k<=10 else (10 if rnd==1 else 14) if k<=14 else (k if rnd==1 else k+4)
+  timeout=5000 if k<=10 else 10000 if k<=14 else 12000
+  visit=list(range(base,base+q));o,w=solve(k,visit,timeout,rnd=rnd)
   if not w: print(k,base,o,flush=True);continue
   rows=[[k,n,c] for n,c in zip(visit,w)]
   for n in range(base+q,2*base):
