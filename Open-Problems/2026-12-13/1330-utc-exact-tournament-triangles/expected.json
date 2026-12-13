@@ -1,0 +1,735 @@
+{
+  "census": "ORIENTATION 1 1 1\nORIENTATION 2 2 3\nORIENTATION 3 8 27\nORIENTATION 4 64 729\nORIENTATION 5 1024 59049\nORIENTATION 6 32768 14348907\nORIENTATION-TOTAL 14408716\nLARGER 100\nTABLE1 4:6 5:32 6:176 7:306 8:666 9:1058 10:2516 11:3622 12:6782 13:9396 14:16284 15:19950 16:31586 17:35736 18:49186 19:57354 20:72550 21:71152 22:89402 23:80314 24:94606 25:78924 26:81270 27:65194 28:61494 29:39914 30:33930 31:21134 32:12782 33:6506 34:3524 35:894 36:296 37:34\n",
+  "algorithms": "ALL-ORIENTED-INPUTS [[1, 1, 1, 1], [2, 3, 4, 3], [3, 27, 64, 54], [4, 729, 4096, 2187], [5, 59049, 1048576, 0]]\nFOREST-AND-CYCLE-HISTOGRAMS {0: 1520, 1: 1684, 2: 1456}\nCUBIC-COMPLETIONS-AND-GADGETS [[4, [0, 1, 2], [0, 1, 2], 16, 2, 20], [6, [0, 1, 2, 3, 4, 6], [2, 4, 5, 6, 7, 8], 18, 2, 25], [6, [0, 1, 2, 3, 4], [4, 5, 6, 7, 8], 18, 2, 23], [8, [0, 1, 2, 3, 4, 5, 6, 8], [12, 14, 15, 16, 17, 18, 19, 20], 20, 2, 28], [10, [0, 1, 2, 3, 4, 5, 6, 7], [33, 34, 35, 36, 37, 38, 39, 40], 22, 2, 28], [8, [0, 1, 2, 3, 4], [16, 17, 18, 19, 20], 22, 3, 27]]\nSTRONG-LOWER-CONTROLS {3: (2, 1), 4: (9, 2), 5: (12, 3), 7: (18, 6), 9: (22, 15), 12: (24, 38)}\n",
+  "named": [
+    {
+      "label": "path 2",
+      "vertices": 2,
+      "edges": 1,
+      "spectrum": [
+        2
+      ]
+    },
+    {
+      "label": "path 3",
+      "vertices": 3,
+      "edges": 2,
+      "spectrum": [
+        2,
+        3
+      ]
+    },
+    {
+      "label": "path 4",
+      "vertices": 4,
+      "edges": 3,
+      "spectrum": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "path 5",
+      "vertices": 5,
+      "edges": 4,
+      "spectrum": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "path 6",
+      "vertices": 6,
+      "edges": 5,
+      "spectrum": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "label": "path 7",
+      "vertices": 7,
+      "edges": 6,
+      "spectrum": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "path 8",
+      "vertices": 8,
+      "edges": 7,
+      "spectrum": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "label": "path 9",
+      "vertices": 9,
+      "edges": 8,
+      "spectrum": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "label": "cycle 3",
+      "vertices": 3,
+      "edges": 3,
+      "spectrum": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "cycle 4",
+      "vertices": 4,
+      "edges": 4,
+      "spectrum": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "label": "cycle 5",
+      "vertices": 5,
+      "edges": 5,
+      "spectrum": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "label": "cycle 6",
+      "vertices": 6,
+      "edges": 6,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "label": "cycle 7",
+      "vertices": 7,
+      "edges": 7,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "label": "cycle 8",
+      "vertices": 8,
+      "edges": 8,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "label": "cycle 9",
+      "vertices": 9,
+      "edges": 9,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "label": "cycle 10",
+      "vertices": 10,
+      "edges": 10,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "label": "star 4",
+      "vertices": 4,
+      "edges": 3,
+      "spectrum": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "star 5",
+      "vertices": 5,
+      "edges": 4,
+      "spectrum": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "star 6",
+      "vertices": 6,
+      "edges": 5,
+      "spectrum": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "star 7",
+      "vertices": 7,
+      "edges": 6,
+      "spectrum": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "star 8",
+      "vertices": 8,
+      "edges": 7,
+      "spectrum": [
+        7,
+        8
+      ]
+    },
+    {
+      "label": "star 9",
+      "vertices": 9,
+      "edges": 8,
+      "spectrum": [
+        8,
+        9
+      ]
+    },
+    {
+      "label": "star 10",
+      "vertices": 10,
+      "edges": 9,
+      "spectrum": [
+        9,
+        10
+      ]
+    },
+    {
+      "label": "cycle 3 with a 1-edge tail",
+      "vertices": 4,
+      "edges": 4,
+      "spectrum": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "label": "cycle 3 with a 2-edge tail",
+      "vertices": 5,
+      "edges": 5,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "cycle 3 with a 3-edge tail",
+      "vertices": 6,
+      "edges": 6,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "cycle 4 with a 1-edge tail",
+      "vertices": 5,
+      "edges": 5,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "cycle 4 with a 2-edge tail",
+      "vertices": 6,
+      "edges": 6,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "label": "cycle 4 with a 3-edge tail",
+      "vertices": 7,
+      "edges": 7,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "cycle 5 with a 1-edge tail",
+      "vertices": 6,
+      "edges": 6,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "cycle 5 with a 2-edge tail",
+      "vertices": 7,
+      "edges": 7,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "label": "cycle 5 with a 3-edge tail",
+      "vertices": 8,
+      "edges": 8,
+      "spectrum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "cycles 3 and 3 sharing one vertex",
+      "vertices": 5,
+      "edges": 6,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "cycles 3 and 4 sharing one vertex",
+      "vertices": 6,
+      "edges": 7,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "cycles 3 and 5 sharing one vertex",
+      "vertices": 7,
+      "edges": 8,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "label": "cycles 4 and 4 sharing one vertex",
+      "vertices": 7,
+      "edges": 8,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "cycles 4 and 5 sharing one vertex",
+      "vertices": 8,
+      "edges": 9,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "cycles 4 and 6 sharing one vertex",
+      "vertices": 9,
+      "edges": 10,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "label": "complete bipartite 2+3",
+      "vertices": 5,
+      "edges": 6,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "label": "complete bipartite 2+4",
+      "vertices": 6,
+      "edges": 8,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "label": "complete bipartite 2+5",
+      "vertices": 7,
+      "edges": 10,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "label": "complete bipartite 3+3",
+      "vertices": 6,
+      "edges": 9,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "label": "complete bipartite 3+4",
+      "vertices": 7,
+      "edges": 12,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "label": "clique 4",
+      "vertices": 4,
+      "edges": 6,
+      "spectrum": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "label": "clique 5",
+      "vertices": 5,
+      "edges": 10,
+      "spectrum": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "label": "clique 6",
+      "vertices": 6,
+      "edges": 15,
+      "spectrum": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "label": "wheel 5",
+      "vertices": 5,
+      "edges": 8,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "wheel 6",
+      "vertices": 6,
+      "edges": 10,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "wheel 7",
+      "vertices": 7,
+      "edges": 12,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "label": "wheel 8",
+      "vertices": 8,
+      "edges": 14,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "label": "wheel 9",
+      "vertices": 9,
+      "edges": 16,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "label": "disjoint cycles 3+4",
+      "vertices": 7,
+      "edges": 7,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "label": "disjoint cycles 3+5",
+      "vertices": 8,
+      "edges": 8,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "label": "disjoint cycles 4+4",
+      "vertices": 8,
+      "edges": 8,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "label": "disjoint cycles 4+5",
+      "vertices": 9,
+      "edges": 9,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "label": "disjoint cycles 4+6",
+      "vertices": 10,
+      "edges": 10,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "label": "disjoint cycles 5+5",
+      "vertices": 10,
+      "edges": 10,
+      "spectrum": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "label": "two cycles 4+4 with one bridge",
+      "vertices": 8,
+      "edges": 9,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "label": "two cycles 4+6 with one bridge",
+      "vertices": 10,
+      "edges": 11,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "label": "two cycles 6+6 with one bridge",
+      "vertices": 12,
+      "edges": 13,
+      "spectrum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Exact count is NP-complete, even for connected nonbipartite cubic missing graphs
+
+[Bozóki's December 2026 paper](https://hexagonmath.org/2612.00357v2) proves at-most hardness in a cubic equal-observed-degree class; it expressly does not assert exact-count hardness. [The spectrum theorem](SPECTRUM.md) shows that in its nonbipartite subclass every integer between the endpoints is feasible. We use this and a connected cubic reduction. This is a result on immutable observed arcs, not on arc reversals.
+
+Membership in NP follows by providing the missing directions and checking the triangle count. Reduce from cubic MaxCut, whose NP hardness is classical (e.g. [Alimonti–Kann](https://doi.org/10.1016/S0304-3975(98)00158-3)). If using the subcubic form of the source theorem, first make the source cubic by attaching one one-port cap below per unit of missing degree at each vertex; each adds exactly seven to maximum cut, including its bridge, because independently flipping all colors of the cap makes its attachment edge cross an optimal cut. This preserves simplicity and works even for an isolated source vertex.
+
+## Connectedization with exact cut shift
+
+Given a cubic input G with n vertices and c connected components, in each component replace one edge uv by an odd path u–a–b–v, adding two degree-two ports a,b. MaxCut strictly shifts by exactly two in the resulting component: for any fixed endpoint colors a three-edge path maximizes its cut contribution at 3 for opposite endpoints and 2 for equal endpoints. Re-optimize each component; this relation holds for every coloring of the original vertices.
+
+Take two caps: each is K4 with one edge subdivided once, its subdivision vertex being a port. Each cap has MaxCut 6: color both endpoints of the former edge the same and the other original vertices oppositely to get four crossed remaining original edges and two crossed path edges; seven is impossible because the cap contains a triangle. Chain the c modified components between the caps, using one bridge between consecutive pieces and one previously unused port at each endpoint. Each port now has degree three. The new graph H is simple, connected, nonbipartite and cubic. Its maximum cut is
+`maxcut(H)=maxcut(G)+2c+12+(c+1)=maxcut(G)+3c+13`.
+Indeed, fix optimal colorings of pieces and flip whole pieces successively along the chain so every bridge crosses; the reverse bound is componentwise. The new order is N=n+2c+10.
+
+## Translate the threshold without computing any optimum
+
+For a cubic graph H, `b(H)=maxcut(H)−N/2`. This is the known identity between maximum induced bipartite order and MaxCut in the cubic case, also used in Bozóki's reduction and the [Kelk–Pardi et al. appendix](https://doi.org/10.1007/s00285-018-1282-2). Here is a short proof: in a maximum cut the non-crossing edges form a matching (otherwise moving an endpoint improves the cut), so deleting one endpoint for each gives a bipartite induced subgraph. Conversely, after deleting q vertices to become bipartite, put them back one at a time in the side giving the most crossing edges. With at most three already placed neighbors, each insertion leaves at most one new non-crossing edge. Therefore the minimum number of deleted vertices equals |E(H)|−maxcut(H), giving the identity.
+
+If the cubic source MaxCut threshold is L, set `p0=L+3c+13−N/2`. By the shift, the source is yes exactly when b(H)≥p0. Give the observed tournament input exactly the edges of the complement of H, oriented along Euler tours in each component of that complement. The complement is (N−4)-regular of even degree, so all observed outdegrees are (N−4)/2.
+
+Since H is nonbipartite, its pure spectrum is all integers from 0 to b(H). Thus the source is yes iff there is a completion with exactly `N(N²−4)/24−p0` directed triangles. Out-of-range trivially yes/no p0 can use fixed instances within the same subclass. For example take H=K4, so D has no arcs and feasible triangle counts are 0,1,2; targets 0 and 3 give fixed yes and no instances. The reduction never needs a maximum cut or b(H) as input to its output, just L and the component count.
+
+## Counting is hard even with fixed K
+
+At K=0, take any input poset and direct all precedence arcs forward, leaving incomparable pairs missing. A zero-triangle tournament is transitive, hence determines a unique total order; its linear extensions correspond one-to-one to admissible zero-triangle completions. [Brightwell and Winkler](https://doi.org/10.1007/BF00383444) therefore give #P-completeness (under the same polynomial-time counting reductions) for counting exact-zero completions. For any other fixed nonnegative K, append K fully observed directed triangles, entirely ordered as blocks after the poset, with all cross-block arcs observed and pointing forward. There are exactly K extra internal cycles and no cross-block cycles, transferring the bijection. This is a counting statement on the unrestricted observation model, not on the cubic/equal-outdegree subclass.
