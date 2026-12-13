@@ -224,6 +224,21 @@ function independentlyCheck(){
 function boxes(){const out=[];for(const M of [[2,2,2],[2,2,3],[2,2,4],[2,2,5],[2,3,3],[2,3,4],[3,3,3]]){const S=[];for(let i=0;i<M[0];i++)for(let j=0;j<M[1];j++)for(let k=0;k<M[2];k++)S.push([i,j,k]);try{const R=exactSubsets(S,8e5);out.push({M,nodes:R.nodes,sol:R.solutions.map(v=>v.length),spanning:R.spanning.map(v=>v.length)});}catch(e){if(e.message!=="node cap")throw e;out.push({M,cap:8e5});}}return out;}
 
 
+function rationalAudit(){
+ const g=getSectors(),canon=C=>C.map(c=>c.groups.map(v=>v.join(',')).sort().join(';')).sort().join('|');
+ const by=new Map(g.live.map(x=>[x.p.join(','),canon(groupConstraints(g.eds,g.permanent.concat(x.edges)))]));
+ const generic=canon(groupConstraints(g.eds,g.permanent));let visits=0,zeros=0,good=0;
+ for(let a=2;a<=23;a++)for(let b=1;b<a;b++)if(gcd(a,b)===1){
+ const S=lift([-a*a,-b*b,b*b,a*b,a*a]),hit=g.live.filter(x=>!x.p.reduce((sum,c,i)=>sum+c*a**i*b**(x.p.length-1-i),0));
+ ck(hit.length<=1);const E=constraints(S);
+ ck(canon(E)===(hit.length?by.get(hit[0].p.join(',')):generic));
+ const R=exactSubsets(S,30000,E),bad=literal(S),valid=R.solutions.filter(v=>v.length===40);
+ ck(R.solutions.filter(v=>v.length===8).length===5 && R.solutions.length===6+valid.length && valid.length===+(bad.length===0));
+ visits++;zeros+=!!hit.length;good+=!!valid.length;
+ }
+ return {visits,zeros,good};
+}
+function alternate(){const out=[];for(const r of [2,3,4]){let p=r,q=r-1;for(const M of [[-p*p,-q*q,p*q,p*p],[-p*p,-q*q,p*q,p*p,p*q+1],[-p*p,-p*q,-q*q,p*q,p*p],[-p*p,-p*q,-q*q,q*q,p*q,p*p]]){const S=lift(M);try{const R=exactSubsets(S,8000);out.push({M,nodes:R.nodes,spanning:R.spanning.map(v=>v.length),small:R.spanning.filter(v=>v.length<40)});}catch(e){if(e.message!=="node cap")throw e;out.push({M,cap:8000});}}}return out;}
 function run(){
  const s=sectorAudit(),i=independentlyCheck();
  ck(JSON.stringify(s.counts)===JSON.stringify([313,254,51,51]));
