@@ -28,10 +28,10 @@ Four adaptive rounds. These are structural ideas, not counts inflated by differe
 | H22 | Prove all fixed-height/demand profiles eventually translate | Exact finite alphabet via the connector; qualitative and prior min-plus context acknowledged. |
 | H23 | Reduce optimal bulk classification to a zero reduced-cost graph | Certified scaled potential and cyclic SCCs; literal cycle checks recorded for completed cases. |
 | H24 | Exploit addition of an admissible demand | Proved monotonicity of the asymptotic gap along progressions of step q; not a formula for the positive gap. |
-| H25 | Push the fixed-demand-two width frontier beyond eight | Bounded blocked run; see final receipt for exact or unfinished status. |
-| H26 | Find a closed formula for the positive gap in all demand classes. | Untested in this run. |
-| H27 | Prove the gap tends to zero along an inadmissible demand residue. | Untested in this run. |
-| H28 | Determine the exact finite open-grid correction in all zero-gap cases. | Untested in this run. |
+| H25 | Push the fixed-demand-two width frontier beyond eight | Height nine complete-vector recurrence proved, period 3 and gain 12 from width 38; auxiliary higher-demand run incomplete. |
+| H26 | Can the strict-gap width-eight cylinder attain its integer bulk coefficient on odd multiples of 13? | No; unique critical period 26. Exact one-unit defect via a 39-column cycle, pumping, and a distinct literal 13-column witness. |
+| H27 | Can a fixed-weight local search find a cylinder witness at the independent lower bound at circumference 13? | Yes; weight 47 verified in all 104 original neighbourhoods. |
+| H28 | Decide all residues of the strict-gap eight-row cylinder eventually. | Complete reduced-cost product search and literal concatenation certificates yield the exact formula in all 26 residue classes beyond an explicit cutoff. |
 | H29 | Always reduce the finite optimum recurrence period from P to the row-average denominator. | Untested in this run. |
 | H30 | Compute the exact leading coefficient of the count of equality laws in arbitrary heights. | Untested in this run. |
 | H31 | Count labelled equality laws through a closed piecewise quasi-polynomial formula. | Untested in this run. |
