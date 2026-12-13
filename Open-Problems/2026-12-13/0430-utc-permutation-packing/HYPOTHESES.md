@@ -1,0 +1,11 @@
+# Adaptive test ledger
+
+**A. Gate and candidate generation.** (H01) The asymptotic conjecture was still unresolved: verified via primary sources and focused searches. (H02) Public finite maxima already include order 16: not found; the OEIS table ends at 15. (H03) A positive order-16 witness at 283 could be found: yes, using a fixed-seed swap walk. (H04) The same heuristic finds lower witnesses at 17–23: yes; heuristic frequency or absence of a better candidate was never treated as proof.
+
+**B. Exact finite search.** (H05) Averaging deletions supplies an integer threshold for at least one parent: proved. (H06) Recursing on thresholded parents preserves all relevant children: proved by all-slot insertion. (H07) A quarter-turn stabilizer compresses the parents without omissions: proved and checked. (H08) Counting only new copies through the new slot agrees with direct four-subset counting: checked exhaustively on all small permutations. (H09) A symmetry-free search with parent-triple rather than child-slot conditions recovers the order-16 result: checked independently. (H10) Six maximizing orbit representatives have a common interval contraction: verified with an explicit deletion rule.
+
+**C. Quantitative transfer.** (H11) Copies meeting multiple blocks of a blow-up must meet four distinct ones: proved by simplicity. (H12) Iterated self-inflation bounds every finite order directly from the asymptotic certificate: proved and cross-checked. (H13) Cross-multiplying without floating point gives an exact finite threshold for the resulting normalized bound versus 0.10478046: verified, threshold 140,959. (H14) This transfer alone lowers the asymptotic certificate: no.
+
+**D. Stationarity.** (H15) Removing and duplicating has an exact codegree correction, not only a crude error bound: proved and exhaustively tested through order 7. (H16) Pairwise codegrees sharpen the rooted defect and finite zero-sum weighted bound: proved. (H17) A positive clone-local optimum is necessarily a global maximum: false at order 6 and refuted by an unbounded family. (H18) These bounded tests resolve the Presutti–Stromquist equality: no. No further hypotheses were represented by simply varying a size, random seed, or bias.
+
+18 structural tests and attempts in four stages; individual candidates and checks are reported separately.
