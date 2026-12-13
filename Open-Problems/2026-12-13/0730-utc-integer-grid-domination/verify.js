@@ -486,6 +486,120 @@ function patchHalf(z){
  }
  const best=Math.min(...output.map(x=>x.min));return {h,k,p,best,output};
 }
+
+function search13(bulk,defect,attempts=72,iters=180000){
+ const h=8,n=13,k=2,N=h*n,goal=47,q=setup(h,k),neigh=Array.from({length:N},(_,v)=>{
+  const j=Math.floor(v/h),i=v%h;return [v,((j+1)%n)*h+i,((j+n-1)%n)*h+i,...(i?[v-1]:[]),...(i+1<h?[v+1]:[])];
+ });
+ const X=new Uint8Array(N),D=new Uint8Array(N),def=a=>a<2?2-a:0,seeds=[];
+ for(const w of [bulk,defect])for(let a=0;a<w.length;a++){
+  const z=[];for(let j=0;j<n;j++)for(let i=0;i<h;i++)z.push(q.D[w[(a+j)%w.length]*h+i]);seeds.push(z);
+ }
+ let rng=378926451,best=999,arg=null,done=0,steps=0;
+ function rand(){rng^=rng<<13;rng^=rng>>>17;rng^=rng<<5;return (rng>>>0)/4294967296;}
+ function pick(n){return Math.floor(rand()*n);}
+ function init(s){
+  X.set(s);let tot=X.reduce((a,b)=>a+b,0);while(tot!==goal){const i=pick(N);if(tot<goal&&X[i]<2){X[i]++;tot++;}else if(tot>goal&&X[i]){X[i]--;tot--;}}
+  for(let i=0;i<N;i++){D[i]=neigh[i].reduce((a,v)=>a+X[v],0);}
+  return D.reduce((a,b)=>a+def(b),0);
+ }
+ function change(a,b){
+  let delta=0;for(const x of neigh[a]){delta+=def(D[x]-1)-def(D[x]);D[x]--;}
+  for(const x of neigh[b]){delta+=def(D[x]+1)-def(D[x]);D[x]++;}
+  X[a]--;X[b]++;return delta;
+ }
+ for(let r=0;r<attempts;r++){
+   const initSeed=(r<seeds.length||arg===null)?seeds[r%seeds.length]:arg;
+   let f=init(initSeed);done++;
+   for(let z=0;z<iters;z++){
+    steps++;
+    if(f<best){best=f;arg=[...X];if(!best)return {attempts:done,steps,best,witness:arg};}
+    let b=pick(N);
+    if(f&&rand()<0.83){let t=pick(N);while(D[t]>=2)t=(t+1)%N;const A=neigh[t];b=A[pick(A.length)];}
+    if(X[b]>=2)continue;
+    let a=pick(N);while(X[a]===0||a===b)a=pick(N);
+    const m=change(a,b);
+    const phase=(z%60000)/60000,T=1.05*(1-phase)+0.15; 
+    if(m<=0||rand()<Math.exp(-m/T))f+=m;else change(b,a);
+   }
+ }
+ return{attempts:done,steps,best,witness:null,near:arg};
+}
+
+function allResidueDefects(z,word,bound=26,mod=26,res=13,cap=180000000){
+ const {h,k,start,period:p,gain:g}=z,q=setup(h,k),T=blockSetup(q);
+ let A=initial(q),J=new Int32Array(q.S).fill(INF);
+ for(let n=1;n<start+p;n++){if(n>=start)for(let i=0;i<A.length;i++)if(A[i]<INF)J[i]=Math.min(J[i],p*A[i]-g*n);if(n+1<start+p)A=blockAdvance(q,T,A);}
+ const {C,S,V,H,D,W,U}=q,{cols,rows,rad}=T,[r0,r1,r2]=rad;
+ const colOf=v=>{let a=0,b=C;while(a+1<b){const m=(a+b)>>>1;if(V[m]<=v)a=m;else b=m;}return a;};
+ const guards=Array.from({length:h},(_,i)=>4<<(3*i)).reduce((a,b)=>a|b,0),pack=new Uint32Array(C);
+ for(let c=0;c<C;c++)for(let i=0;i<h;i++)pack[c]|=D[c*h+i]<<(3*i);
+ function successor(b,c){return V[c]+cols[0][c*r0+b%r0]+cols[1][c*r1+Math.floor(b/r0)%r1]+cols[2][c*r2+Math.floor(b/(r0*r1))];}
+ let b=word[0],a=word.at(-1),s=V[b];for(let i=0;i<h;i++)s+=Math.max(0,H[b*h+i]-D[a*h+i])*U[b*h+i];
+ for(let i=0,t=s;i<word.length;i++){
+  const b=word[i],c=word[(i+1)%word.length],v=successor(b,c);
+  if(p*W[c]-g+J[t]-J[v]!==0)throw Error("base is not critical");t=v;
+ }
+
+ const P=J.slice();prefix(q,P);
+ const nearB=Array.from({length:C},()=>[]);let pairs=0;
+ for(let c=0;c<C;c++){
+   const A0=(c%r0)*C,A1=(Math.floor(c/r0)%r1)*C,A2=Math.floor(c/(r0*r1))*C,t=p*W[c]-g;
+   const cols0=c*r0,cols1=c*r1,cols2=c*r2,start=V[c];
+   let b=0;
+   for(let z=0;z<r2;z++){
+    const a=start+cols[2][cols2+z];
+    for(let y=0;y<r1;y++){
+     const x=a+cols[1][cols1+y];
+     for(let v=0;v<r0;v++,b++){
+      const target=x+cols[0][cols0+v],m=P[rows[0][A0+b]+rows[1][A1+b]+rows[2][A2+b]];
+      const cost=t+m-J[target];if(cost<0)throw Error("negative reduced cost at pair filter");
+      if(cost<=bound){nearB[b].push(c,target);pairs++;}
+     }
+    }
+   }
+ }
+ const INF8=255,dd=new Uint8Array(S*mod).fill(INF8),pre=new Int32Array(S*mod).fill(-1),startID=s*mod,target=startID+res,lists=Array.from({length:bound+1},()=>[]);
+ const M=new Map();let visited=0,probes=0,near=0,loaded=0;dd[startID]=0;lists[0].push(startID);
+ function loads(t){
+  if(M.has(t))return M.get(t);
+  const c0=colOf(t);let d=0,j=t-V[c0];for(let i=h-1;i>=0;i--){const a=Math.floor(j/U[c0*h+i]);j-=a*U[c0*h+i];d|=a<<(3*i);}
+  const L=[],B=nearB[c0];loaded++;
+  for(let j=0;j<B.length;j+=2){const c=B[j];
+   if((((pack[c]+guards-d)&guards)>>>0)!==(guards>>>0))continue;
+   if(++probes>cap)throw Error("defect adjacency budget");
+   const v=B[j+1],r=p*W[c]-g+J[t]-J[v];
+   if(r<0)throw Error("negative reduced cost");if(r<=bound){L.push(v,r);near++;}
+  }
+  M.set(t,L);return L;
+ }
+ const answer=Array(mod).fill(null);let todo=mod;
+ outer:for(let cost0=0;cost0<=bound;cost0++){
+  const L=lists[cost0];
+  for(let i=0;i<L.length;i++){
+   const x=L[i];if(dd[x]!==cost0)continue;visited++;
+   if(Math.floor(x/mod)===s&&!answer[x%mod]){answer[x%mod]={cost:cost0,id:x};if(--todo===0)break outer;}
+   const b=Math.floor(x/mod),res=(x%mod+1)%mod,R=loads(b);
+   for(let j=0;j<R.length;j+=2){
+    const y=R[j]*mod+res,cost1=cost0+R[j+1];
+    if(cost1<=bound&&cost1<dd[y]){dd[y]=cost1;pre[y]=x;lists[cost1].push(y);}
+   }
+  }
+ }
+
+ const out=answer.map((a,r)=>{
+  if(!a)return null;const path=[];let v=a.id;while(v!==startID){path.push(colOf(Math.floor(v/mod)));v=pre[v];if(v<0)throw Error("broken path");}
+  path.reverse();const n=path.length,total=path.reduce((a,x)=>a+W[x],0);
+  if(n%mod!==r||p*total-g*n!==a.cost)throw Error("cycle deficient");
+  for(let j=0;j<n;j++)for(let i=0;i<h;i++){
+     const a=path[(j+n-1)%n]*h,b=path[j]*h,c=path[(j+1)%n]*h;
+     if(D[a+i]+D[b+i]+D[c+i]+(i?D[b+i-1]:0)+(i+1<h?D[b+i+1]:0)<k)throw Error("literal repair infeasible");
+  }
+  return {r,weight:total,length:n,cost:a.cost,path};
+ });
+ return {h,k,mod,res,bound,pairs,visited,probes,near,loaded,out};
+}
+
 const mode=process.argv[2],args=process.argv.slice(3).map(Number);
 function send(z){console.log(JSON.stringify(z));}
 if(mode==="lucas"){send(lucasControls(args[0]??300));}
@@ -496,10 +610,10 @@ else if(mode==="width9"){
  if(z.start!==38||z.period!==3||z.gain!==12||z.states!==450410||z.values.length!==42||z.values[10]!==42||z.values[20]!==82||z.values[30]!==122||z.values[40]!==162)throw Error("height-nine immutable checkpoint mismatch");
  send({...z,scalar:scalar(z)});
 }
-else if(["bulk","defect","patch"].includes(mode)){
+else if(["bulk","defect","patch","search13","allres"].includes(mode)){
  const fs=require("node:fs"),path=require("node:path"),R=JSON.parse(fs.readFileSync(path.join(__dirname,"results.json"),"utf8"));
  if(mode==="bulk"){const [h,k]=args,z=R.profiles.find(r=>r.h===h&&r.k===k);if(!z||!z.period)throw Error("missing fixed-pair receipt");send(critical(z));}
- else{const z=R.profiles.find(r=>r.h===8&&r.k===2),b=R.bulkCriticalComponents.find(r=>r.h===8&&r.k===2);if(mode==="patch")send(patchHalf(b));else send(minResidueDefect(z,b.cyclic[0].word,13,26,13,450000000));}
+ else{const z=R.profiles.find(r=>r.h===8&&r.k===2),b=R.bulkCriticalComponents.find(r=>r.h===8&&r.k===2);if(mode==="patch")send(patchHalf(b));else if(mode==="search13")send(search13(b.cyclic[0].word,R.cylinderOddDefect.path));else if(mode==="allres") send(allResidueDefects(z,b.cyclic[0].word,13,26,13,450000000));else send(minResidueDefect(z,b.cyclic[0].word,13,26,13,450000000));}
 }
 else if(["dense","blocked","pair"].includes(mode)){
  const [h,k,max=300]=args;if(![h,k,max].every(Number.isSafeInteger)||h<1||k<1||max<1||(k+1)**h>25000)throw Error("positive integers and a bounded state alphabet required");
@@ -511,4 +625,4 @@ else if(["dense","blocked","pair"].includes(mode)){
   send(pairReference(h,k,z.period,z.start,z.gain,z.values,args.length>=3?max:null));
  }
 }
-else throw Error("usage: node verify.js dense|blocked|pair h k [max] | lucas [maxHeight] | resonance [height period] | brute | bulk h k | patch | defect | width9");
+else throw Error("usage: node verify.js dense|blocked|pair h k [max] | lucas [maxHeight] | resonance [height period] | brute | bulk h k | patch | defect | search13 | allres | width9");
