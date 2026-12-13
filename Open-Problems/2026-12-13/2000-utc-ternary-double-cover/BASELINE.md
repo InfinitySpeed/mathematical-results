@@ -1,0 +1,7 @@
+# Baseline frozen before testing — 2026-12-13 20:00 UTC occurrence
+
+For a fixed dimension d, let f(d) be the minimum number of occurrences in a multiset of products of nonempty proper subsets of {0,1,2}, covering each point of the d-cube exactly twice. Repeated boxes count separately. This is the ternary specialization of Leader–Milićević–Tan Question 4 ([journal paper](https://doi.org/10.1016/j.jcta.2017.08.010)) and [PatternBoost, Question 4.1](https://arxiv.org/abs/2411.00566), not the single-cover partition problem.
+
+Primary prior [White, arXiv:2607.09014v1](https://arxiv.org/html/2607.09014v1) gives f(3)=11, 19≤f(4)≤21, 33≤f(5)≤41, 60≤f(6)≤81, and 103≤f(7)≤159 using the appendix's bootstrap. Primary follow-up [TrureTuring](https://www.trureturing.org/research/white-2026-ternary-six-cube-double-covers/) formally raises f(6) to at least 64 but does not state f(4) or settle d≥7. Its strengthened input f(6)≥64 should be used in any fair d≥7 slicing comparison; White's 103 by itself is not necessarily the strongest implied baseline. Recent exact-name searches did not locate a newer f(4) endpoint; the exact four-dimensional value and higher-dimensional question remain open in the checked sources.
+
+Planned tests: profile reduction from exact slicing, symmetry-normalized pointwise covering search or stronger plane/line overlap equations, independent certificate or solver recheck, and propagate any proven low-dimensional improvement. No testing has been run before this checkpoint.
