@@ -9,7 +9,7 @@ ORIENTATION 6 32768 14348907
 ORIENTATION-TOTAL 14408716
 LARGER 100
 TABLE1 4:6 5:32 6:176 7:306 8:666 9:1058 10:2516 11:3622 12:6782 13:9396 14:16284 15:19950 16:31586 17:35736 18:49186 19:57354 20:72550 21:71152 22:89402 23:80314 24:94606 25:78924 26:81270 27:65194 28:61494 29:39914 30:33930 31:21134 32:12782 33:6506 34:3524 35:894 36:296 37:34
-ALL-ORIENTED-INPUTS [[1, 1, 1, 1], [2, 3, 4, 3], [3, 27, 64, 54], [4, 729, 4096, 2187], [5, 59049, 1048576, 0]]
+ALL-ORIENTED-INPUTS [[1, 1, 1, 1, [0, 1, null]], [2, 3, 4, 3, [0, 1, null]], [3, 27, 64, 54, [3, 1, [0, 0, 0]]], [4, 729, 4096, 2187, [6, 2, [0, 0, 0, 0, 0, 0]]], [5, 59049, 1048576, 0, [6, 2, [0, 0, 0, 1, 0, 0, 1, 0, 1, 1]]]]
 FOREST-AND-CYCLE-HISTOGRAMS {0: 1520, 1: 1684, 2: 1456}
 CUBIC-COMPLETIONS-AND-GADGETS [[4, [0, 1, 2], [0, 1, 2], 16, 2, 20], [6, [0, 1, 2, 3, 4, 6], [2, 4, 5, 6, 7, 8], 18, 2, 25], [6, [0, 1, 2, 3, 4], [4, 5, 6, 7, 8], 18, 2, 23], [8, [0, 1, 2, 3, 4, 5, 6, 8], [12, 14, 15, 16, 17, 18, 19, 20], 20, 2, 28], [10, [0, 1, 2, 3, 4, 5, 6, 7], [33, 34, 35, 36, 37, 38, 39, 40], 22, 2, 28], [8, [0, 1, 2, 3, 4], [16, 17, 18, 19, 20], 22, 3, 27]]
 STRONG-LOWER-CONTROLS {3: (2, 1), 4: (9, 2), 5: (12, 3), 7: (18, 6), 9: (22, 15), 12: (24, 38)}
@@ -17,3 +17,5 @@ STRONG-LOWER-CONTROLS {3: (2, 1), 4: (9, 2), 5: (12, 3), 7: (18, 6), 9: (22, 15)
 Named graph spectra checked: 60
 
 All arithmetic is integral. Primary Table 1 input is attributed to Bozóki; the copied data are the observed versus missing comparisons, not paper prose.
+
+Width-parameter exact histogram and sharp 3W activity bound independently checked on all 59,809 observed inputs. Largest active-edge/width ratio in the checked corpus is 3, attained by the empty observed triangle.

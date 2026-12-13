@@ -27,9 +27,14 @@ def all_small():
     L=[]
     for n in range(1,6):
         E,H=masks(n);ncase=ncomp=0;ranked=0
+        best=(0,1,None)
         for t in product(range(3),repeat=len(E)):
             D,M,F=code(E,t)
             h=brute(H,M,F)
+            got,active=exact_hist_width(n,D)
+            width=max(h)-min(h)
+            assert got==h and active<=3*width,(D,got,h,active,width)
+            if width and active*best[1]>best[0]*width:best=(active,width,t)
             g=minimum(n,D)
             assert g==min(h),(D,h,g)
             assert minimum(n,D,g)==g
@@ -39,7 +44,7 @@ def all_small():
                     assert exact_xp(n,D,k)==(k in h),(n,D,k,h)
                     ranked+=1
             ncase+=1;ncomp+=1<<M.bit_count()
-        L.append((n,ncase,ncomp,ranked))
+        L.append((n,ncase,ncomp,ranked,best))
     print("ALL-ORIENTED-INPUTS",json.dumps(L),flush=True)
 
 def forests():

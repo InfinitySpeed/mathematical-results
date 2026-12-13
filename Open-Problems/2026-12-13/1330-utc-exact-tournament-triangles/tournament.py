@@ -218,3 +218,27 @@ def equal_observed_complement(n,edges):
             else:walk.append(Q.pop())
         a.extend(zip(walk,walk[1:]))
     return a
+
+def exact_hist_width(n,arcs):
+    """Complete histogram in O(2^(3w) poly(n)) where w is the attainable range."""
+    aset=set(arcs);obs=[0]*n
+    for u,v in arcs:obs[u]+=1
+    miss=[(u,v) for u,v in combinations(range(n),2) if (u,v) not in aset and (v,u) not in aset]
+    total=Counter({0:1});active=0
+    for C in components(n,miss):
+        ix={u:i for i,u in enumerate(C)};s=len(C)
+        local=[(ix[u],ix[v]) for u,v in miss if u in ix and v in ix]
+        d=[obs[u] for u in C]
+        if len(local)==1 and d[0]==d[1]:
+            piece=Counter({c2(d[0]+1)+c2(d[1]):2})
+        else:
+            active+=len(local);piece=Counter()
+            def visit(i):
+                if i==len(local):
+                    piece[sum(c2(a) for a in d)]+=1
+                    return
+                for u in local[i]:
+                    d[u]+=1;visit(i+1);d[u]-=1
+            visit(0)
+        total=_merge(total,piece)
+    return Counter({comb(n,3)-score:c for score,c in total.items()}),active
