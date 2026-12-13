@@ -46,3 +46,20 @@ node verify-finite.js rotation 31 34
 
 The last two commands use the same gap coordinate system but different orbit groups. For high orders allow several GB of temporary process memory. Accepted scopes and the detailed machine receipts are listed separately in the directory. All finite checks are exact integer calculations, not a statistical test or a proof for all orders.
 
+
+## An exact transfer without enumerating the next order
+
+Denote a rank that realizes a largest layer in \(P_j\) by a modal rank. If \(P_{n-1}\) and \(P_{n-2}\) satisfy the conjecture and their modal ranks can be chosen as \(r\) and \(r-1\), respectively, then \(P_n\) satisfies it, with width \(w(P_{n-1})+w(P_{n-2})\). Split an antichain by absence or presence of the last vertex of \(P_n\): the two inclusion posets are a copy of \(P_{n-1}\)'s independence poset and a copy of \(P_{n-2}\)'s shifted up one rank. Each part of the antichain meets its own width bound. The union of the two identified modal layers lies at the same ambient rank \(r\), so achieves the bound. Identically, split a cycle at any single vertex: the two path sizes are \(n-1\) and \(n-3\) (both neighbors of the chosen vertex are unavailable when it is included). The same alignment gives an exact cycle result from the corresponding two established path results.
+
+In particular, \(P_{38}\)'s modal rank is 11 with width 21,474,180, and \(P_{37}\)'s is 10 with width 13,123,110. Their proved equalities yield
+\[
+  w(P_{39})=21{,}474{,}180+13{,}123{,}110=34{,}597{,}290.
+\]
+The complete rank-11 layer of \(P_{39}\) has this size. The literal \(P_{39}\) matching run was stopped by its time cap; the transfer, not that run, proves the order.
+
+The set of orders where the two path modes align in the first criterion has natural density \(\rho=(5-\sqrt5)/10\), and the corresponding cycle alignment has density \(2\rho\). Indeed, solving for where the successive path-rank ratio crosses 1 gives
+\[
+ \theta_j=\frac{5j+2-\sqrt{5j^2+20j+24}}{10}=\rho j+\frac{1-\sqrt5}{5}+O(j^{-1}).
+\]
+Except for an integral tie, the modal rank is \(\lceil\theta_j\rceil\). The two arguments being rounded differ by \(1-\rho+O(n^{-1})\) in the path test and \(1-2\rho+O(n^{-1})\) in the cycle test. The fractional parts of \(\theta_{n-1}\) are equidistributed modulo 1: the corresponding linear sequence with irrational slope \(\rho\) is equidistributed by geometric sums (Weyl's criterion), and adding a term tending to zero preserves this. Rounding then gives the stated densities, since the endpoints and ties affect a density-zero set. These are densities of **arithmetic mode alignment**, not of unconditional conjecture solutions; each transfer still requires its two premise widths.
+
