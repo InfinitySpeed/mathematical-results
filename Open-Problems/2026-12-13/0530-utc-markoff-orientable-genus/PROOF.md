@@ -56,3 +56,19 @@ The associated genera 10,9,8,7,6,5,4 all occur.
 ## Symmetry of minimum-genus orientable embeddings
 
 Exact distance-preserving backtracking finds 24 automorphisms of the connected graph. A complete bijection preserving all distances preserves adjacency and conversely; the partial checks therefore do not alter the automorphism group. Predecessor ties in the maximization DP enumerate all optimum labeled rotation systems. Transport orientations by these automorphisms, changing a local orientation if the induced order permutation is odd. There are 3,432 orbits under graph automorphisms (sizes 8, 12, 24 with frequencies 16, 128, 3,288). Allowing simultaneous reversal of all local orientations yields 1,740 orbits (sizes 8, 16, 24, 48 with frequencies 2, 7, 110, 1,621). These are embedding counts only for the specified graph, not general Markoff genus formulas.
+
+## Robustness under all single deletions
+
+The coordinate permutations and sign changes in two coordinates generate 24 exhibited automorphisms and immediately partition the vertices into three orbits and the edges into four. Verify a representative deletion by deleting the indicated vertex or edge, leaving each surviving local port order restricted to its remaining incident edges. Every resulting graph is connected. The orientable and signed frontier recurrences apply unchanged at degree two (there is a single cyclic order); literal witness checking and alternate reverse-order solvers give the same maxima.
+
+| Deletion representative | Orbit size | Orientable genus | Non-orientable genus |
+|---|---:|---:|---:|
+| vertex 012 | 24 | 3 | 4 |
+| vertex 122 | 12 | 3 | 4 |
+| vertex 223 | 4 | 4 | 4 |
+| edge 012–212 | 24 | 3 | 4 |
+| edge 012–042 | 12 | 3 | 4 |
+| edge 012–013 | 12 | 4 | 4 |
+| edge 122–322 | 12 | 4 | 4 |
+
+In every case the minimum Euler genus 4 is strictly smaller than twice the orientable genus, and an actual signed witness has that Euler genus. Thus the minimum Euler genus is the non-orientable one. No single edge or vertex deletion can repair the three-crosscap claim.
