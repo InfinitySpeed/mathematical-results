@@ -1,0 +1,163 @@
+[
+  {
+    "w": 2,
+    "p": 5,
+    "h": 12,
+    "nodes": 126,
+    "trials": 6284,
+    "rchecks": 149,
+    "result": false,
+    "anchors": [
+      81,
+      44
+    ]
+  },
+  {
+    "w": 2,
+    "p": 5,
+    "h": 8,
+    "nodes": 82,
+    "trials": 4046,
+    "rchecks": 8,
+    "result": false,
+    "anchors": [
+      81,
+      44
+    ]
+  },
+  {
+    "w": 3,
+    "p": 5,
+    "h": 12,
+    "nodes": 816,
+    "trials": 281586,
+    "rchecks": 4890,
+    "result": false,
+    "anchors": [
+      405,
+      396,
+      169
+    ]
+  },
+  {
+    "w": 3,
+    "p": 5,
+    "h": 8,
+    "nodes": 711,
+    "trials": 218102,
+    "rchecks": 3390,
+    "result": false,
+    "anchors": [
+      405,
+      396,
+      169
+    ]
+  },
+  {
+    "w": 4,
+    "p": 5,
+    "h": 12,
+    "nodes": 7183,
+    "trials": 5337629,
+    "rchecks": 76935,
+    "result": false,
+    "anchors": [
+      803,
+      995,
+      757,
+      287
+    ]
+  },
+  {
+    "w": 4,
+    "p": 4,
+    "h": 4,
+    "nodes": 461,
+    "trials": 117636,
+    "rchecks": 70,
+    "result": false,
+    "anchors": [
+      803,
+      995,
+      757,
+      287
+    ]
+  },
+  {
+    "w": 4,
+    "p": 5,
+    "h": 6,
+    "nodes": 2534,
+    "trials": 1539687,
+    "rchecks": 24742,
+    "result": false,
+    "anchors": [
+      803,
+      995,
+      757,
+      287
+    ]
+  },
+  {
+    "w": 4,
+    "p": 5,
+    "h": 8,
+    "nodes": 5970,
+    "trials": 4408404,
+    "rchecks": 67382,
+    "result": false,
+    "anchors": [
+      803,
+      995,
+      757,
+      287
+    ]
+  },
+  {
+    "w": 4,
+    "p": 5,
+    "h": 10,
+    "nodes": 7183,
+    "trials": 5337627,
+    "rchecks": 76935,
+    "result": false,
+    "anchors": [
+      803,
+      995,
+      757,
+      287
+    ]
+  },
+  {
+    "w": 5,
+    "p": 4,
+    "h": 11,
+    "nodes": 70351,
+    "trials": 80144621,
+    "rchecks": 885937,
+    "result": false,
+    "anchors": [
+      1050,
+      1517,
+      1465,
+      979,
+      341
+    ]
+  },
+  {
+    "w": 5,
+    "p": 5,
+    "h": 8,
+    "nodes": 64208,
+    "trials": 71019840,
+    "rchecks": 815577,
+    "result": false,
+    "anchors": [
+      1050,
+      1517,
+      1465,
+      979,
+      341
+    ]
+  }
+]
