@@ -16,9 +16,9 @@ Four adaptive rounds: small exact census; structural component/selector proofs; 
 | H10 | Exact antichain enumeration with arbitrary higher edge size through order six | 4,043,864 labelled width-two families at n=6 and no relevant minimal obstruction. |
 | H11 | Does 2-idealness alone force 3-idealness when a pair is present? | Refuted at order six; 720 labelled witnesses in two orbits, all retaining a proper width-three obstruction. |
 | H12 | Can deletion and contraction reconstruct the original clutter without guessing surviving edges? | Yes; proved upward-containment equivalence and exact reconstruction. |
-| H13 | Can the reconstructed fixed-pair search certify full order seven? | See final order-seven receipts; all edge sizes included. |
+| H13 | Can the reconstructed fixed-pair search certify full order seven? | Complete through order seven; both generators agree on 5,445,780 anchored clutters and all aggregate counts. |
 | H14 | Can independent split gluing and integral covers audit the larger search? | See final alternate generator and exact dual certificate counts. |
-| H15 | Can the same finite search handle order eight with exactly one pair and all other edges triples? | See separately scoped status and receipts; do not infer general order-eight closure. |
+| H15 | Can the same finite search handle order eight with exactly one pair and all other edges triples? | Attempted but incomplete at the rotation cutoff; no conclusion. |
 | H16 | Can a pendant pair be essential to any r-obstruction? | No. Augment its neighbour's selection and add the pendant when that neighbour is missing; the pair inequality gives the exact remaining capacity. |
 | H17 | Does a mixed selector wedge remain possible with outside-only triples? | Only with its base triple present and uncoloured opposite pair; full 65,536 finite controls. |
 | H18 | Can an alternating three-edge attachment path occur in a rank-three unique-pair minimum counterexample? | No; it gives a witnessed proper six-vertex non-3-ideal deletion minor. |
