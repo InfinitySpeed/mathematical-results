@@ -1,6 +1,6 @@
 # Hypothesis ledger
 
-Four adaptive rounds: literal control; normalize and bound; sharpen the quotient; check fixed quadratic instances and independent replay. H01–H10 are distinct tested/proved mathematical ideas; H11 is a discarded inference, and H12 is a verification protocol. Neither is counted as a tested structural hypothesis. Separate values of m, tested boards, phase cells and recomputation are not counted as distinct structural hypotheses. The remaining proposals are not tested.
+Four adaptive rounds: literal control; normalize and bound; sharpen the quotient; check fixed quadratic instances and independent replay. H01–H11 are distinct tested/proved mathematical ideas; H12 is a verification protocol and is not counted separately. Separate values of m, tested boards, phase cells and recomputation are not counted as distinct structural hypotheses. The remaining proposals are not tested.
 
 | ID | Idea and dependency | Result and scope | Evidence |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Four adaptive rounds: literal control; normalize and bound; sharpen the quotient
 | H08 | Crop the dependency table to a coordinate rectangle after projecting queried index points into the full phase box. | Proved crop sound; m=15 still passes, with far fewer cells than in the uncropped run. | PROOF.md §3; verify.js; controls.json |
 | H09 | Use the earlier saturation witness y=4m theta−1 and then reduce the negative depth from five to four. | Proved and executed the resulting 13-chamber verifier over the certified bands. | PROOF.md §4; verify-refined.js; results.json |
 | H10 | Use the oblique basis in the quadratic regime, where shifts have two growing integer lattice components, but retain the exact positive margin and later diagonal onset. | Implemented the singleton-slope certificate and independently rechecked five new primitive pairs using the original coordinates. | PROOF.md §5; verify.js; controls.json |
-| H11 | Verify the weaker upper/lower slope endpoints only and infer the whole interval. | Not used as proof; interior is separately certified by all chambers. Direct checks confirm selected boundary and interior boards as controls. | controls.json |
+| H11 | Independently use original-coordinate step functions, propagating their breakpoints instead of filling a dense rectangle or enumerating phases. | Succeeded on primitive parameter values above the primary baseline's cutoff a≤8; larger jobs may hit the explicit interval-count cap. This compares full certificate windows rather than sampled coordinates. | verify-sparse.js; results.json |
 | H12 | Independently reproduce selected results from the immutable archived source, not workspace state. | Retrieved exact code by commit SHA; reran whole m=15, one phase-quadratic instance and two dense boards. | controls.json |
 | H13 | Remove the explicit recurrence calculation by finding a closed formula on phase cells. | Untested in this run; no claim. | — |
 | H14 | Use fewer than 13 slope chambers by proving five specific slope cuts redundant, rather than merely merging equal sample outputs. | Untested in this run; no claim. | — |
