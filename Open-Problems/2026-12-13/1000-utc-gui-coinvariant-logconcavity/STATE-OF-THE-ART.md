@@ -1,0 +1,5 @@
+# State of the art — 2026-12-13 10:00 UTC
+
+[Gui, arXiv:2205.05408, Conjecture 1](https://arxiv.org/abs/2205.05408) asks ordinary (diagonal) equivariant log-concavity for the type-A coinvariant algebra of S_n, on which the group acts by permuting variables. The stronger adjacent claim tests every pair of degrees a≥b≥1, not just a=b. [Gui and Xiong](https://arxiv.org/search/?query=Gui+Xiong+equivariant+log-concavity&searchtype=all) connect the question to equivariant Lefschetz operators. The recent [Alderliefste archive, §§1,6,7](https://hexagonmath.org/2612.00476v1) reports strong effectivity through total degree ceil(n/2)+1, through total degree 20 for all n, and in all degrees for n≤22 by exact finite calculation. Its experiments also show outright failures in exceptional reflection types; they do not settle type A.
+
+This pass tests a higher full-rank range in type A, individual rows and structural cutoffs, with independent character formulas and exact sign reconstruction. No claim is made for all symmetric-group ranks. Public finite range and computer evidence are described separately from the original conjecture.
