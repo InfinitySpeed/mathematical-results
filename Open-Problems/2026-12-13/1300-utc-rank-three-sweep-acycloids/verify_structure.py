@@ -19,10 +19,19 @@ def rank(S,t):
             if len({x&d for x in S})==2**k:break
         else:return k-1
     return t
-def check_n4():
-    E,W,F=permdata(4);rep=sorted(w for w in W if w<(w^F))
+def check_small(n):
+    E,W,F=permdata(n);rep=sorted(w for w in W if w<(w^F))
     index={k:i for i,k in enumerate(E)}
-    count=Counter()
+    count=Counter(); shapes=set()
+    for w in W.values():
+        for cuts in range(1<<(n-1)):
+            block={};s=0
+            for i,a in enumerate(w):
+                block[a]=s
+                if cuts>>i&1:s+=1
+            d=sum(1<<j for j,(a,b) in enumerate(E) if block[a]!=block[b])
+            x=sum(1<<j for j,(a,b) in enumerate(E) if block[a]>block[b])
+            shapes.add((x,d))
     for b in range(1,1<<len(rep)):
         S=[w for i,r in enumerate(rep) if b>>i&1 for w in (r,r^F)]
         groups={}
@@ -31,7 +40,7 @@ def check_n4():
             v=tuple(x^v[0] for x in v)
             groups[v]=groups.get(v,0)|(1<<i)
         G=tuple(groups.values());kclass={i:j for j,d in enumerate(G) for i in range(len(E)) if d>>i&1}
-        if any(len({kclass[index[e]] for e in I.combinations(t,2)})==2 for t in I.combinations(range(4),3)):continue
+        if any(len({kclass[index[e]] for e in I.combinations(t,2)})==2 for t in I.combinations(range(n),3)):continue
         X=set(S)
         adj={a:[d for d in G if a^d in X] for a in X}
         # Geodesics are checked independently by graph distances in the simple class quotient.
@@ -43,10 +52,19 @@ def check_n4():
                     v=u^d
                     if v not in dist:front.append(v);dist[v]=dist[u]+1
             if any(dist.get(v,-1)!=sum(bool(d&(a^v)) for d in G) for v in X):okay=False;break
-        if okay:count[rank(S,len(E)),len(G),len(S)]+=1
-    expect={tuple(map(int,k.split(","))):v for k,v in RECEIPT["n4"].items()}
-    assert count==expect
-    print("Four-letter BFS census:",sum(count.values()),"allowable families out of",2**12-1)
+
+        if okay:
+            count[rank(S,len(E)),len(G),len(S)]+=1
+            for x,d in shapes:
+                inface={z for z in X if z&d==x}
+                if not inface or any(z^(F^d) not in inface for z in inface):continue
+                assert all(x|(z&~d) in X for z in X),(n,S,x,d)
+    assert sum(count.values())=={2:1,3:4,4:56}[n]
+    if n==4:
+        expect={tuple(map(int,k.split(","))):v for k,v in RECEIPT["n4"].items()}
+        assert count==expect
+    print(n,"letters: exhaustive BFS, all potential sweeps checked;",sum(count.values()),"allowable families out of",2**len(rep)-1)
+
 def local(F,U):
     for a in F:
         if not (all(a^k in F for k in range(1,U+1) if k&(k-1)==0 and a&k)
@@ -104,7 +122,7 @@ def check_w6():
     assert isosimple(S,F)
     check_failure(S,F,*RECEIPT["w6"][4])
     print("Known Hughes upper witness: 240 words, rank 4, explicit nonsweep potential.")
-check_n4()
+for n in (2,3,4):check_small(n)
 check_star()
 check_windows()
 check_w6()

@@ -84,7 +84,9 @@
 
 # Positive direct witnesses and baseline census
 
-Four-letter BFS census: 56 allowable families out of 4095.
+2 letters: exhaustive BFS, all potential sweeps checked; 1 allowable families out of 1
+3 letters: exhaustive BFS, all potential sweeps checked; 4 allowable families out of 7
+4 letters: exhaustive BFS, all potential sweeps checked; 56 allowable families out of 4095
 One-marker exact counts (allowable, matroidal, nonmatroidal): {2: (1, 1, 0), 3: (2, 2, 0), 4: (6, 6, 0), 5: (43, 17, 26)}
 Seven-letter three-position windows: 60
 Known Hughes upper witness: 240 words, rank 4, explicit nonsweep potential.
