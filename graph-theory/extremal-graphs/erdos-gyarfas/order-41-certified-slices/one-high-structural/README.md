@@ -143,5 +143,7 @@ case remains open in this computation.
 more profiles with hub degree and matching count (12,1), (12,2),
 and (14,5). It includes explicit contradictory path pairs and
 seven standalone LRAT rechecks of the last fixed-U profiles.
-Only matching sizes 6 and 7 remain at hub degree 14;
-the full one-high-vertex case is not closed.
+[Unused-neighbor reservation](degree-14-witness-reservation.md) analytically
+excludes the final matching sizes 6 and 7. The unique-high-vertex
+case with hub degree 14 is therefore closed. The full one-high-vertex
+case and the unrestricted order-41 problem remain open.
