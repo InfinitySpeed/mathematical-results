@@ -36,9 +36,10 @@ An “exact finite” result below is not an all-orders statement. “Proof” m
 | 30 | Projective-plane nonincidence graphs give vertex-transitive witnesses. | Proof for every prime-power q≥3; q=2 negative control; q=2,3 checked literally. |
 | 31 | The order-12 phenomenon extends uniformly to each next order. | Refuted by exact odd-order censuses at 13 and 15; order 14 has one failure. |
 
-Measured scope is 31 distinct investigations or mathematical implications, not 50. Below are 19 distinct, explicitly unverified extensions, not counted as tests:
+| 32 | Endpoint conditioning closes another path or a cycle when the smaller path modal ranks coincide after shifting. | General proof, exact P39, and natural densities of arithmetic alignment (not of unconditional solutions). |
 
-32. All-order upward normalized matching only below the modal valley cutoff.
+Measured scope is 32 distinct investigations or mathematical implications, not 50. Below are 18 distinct, explicitly unverified extensions, not counted as tests:
+
 33. Monotone transportation across two consecutive rank gaps in one coupled scheme.
 34. A finite-state canonical insertion map independent of n.
 35. Gap-local weights depending on radius-one neighboring gaps.
