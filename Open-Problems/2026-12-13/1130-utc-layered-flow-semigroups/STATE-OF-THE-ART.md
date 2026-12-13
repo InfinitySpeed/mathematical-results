@@ -9,3 +9,5 @@ Checked 13 December 2026 UTC, before new computations. Each oriented arc u→v i
 - Focused searches for arc-generated height-two digraphs, diamond/multiple-sink formulae, exact clue spectra, and the complexity of minimum word length found no exact match in the indexed accessible sources. Later results or non-indexed overlap cannot be ruled out.
 
 Proposed path: compare literal closure with support-local reachability on height-at-most-two DAGs, then derive exact transformation counts, clue spectra and minimum word lengths. Distinguish the vague unrestricted design criterion “richest” from well-defined reachable maps and labelled clue multiplicities.
+
+Retrospective check for the decision-boundary extension: [Kozen's original general transformation-model hardness](https://www.cs.cornell.edu/kozen/Papers/LowerBounds.pdf) uses unrestricted generators, while Cameron et al. give general acyclic word-length results conditional on membership. No indexed primary result located for the strict height-three, one-sink, max-outdegree-three elementary-arc model. Broader priority is not asserted.
