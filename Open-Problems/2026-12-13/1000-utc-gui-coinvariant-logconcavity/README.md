@@ -8,7 +8,7 @@
 | Original type-A diagonal, all degrees | All degrees for \(n\le22\) | All degrees for \(n\le35\) |
 | Type-A fixed total degree, every rank | \(a+b\le20\) | \(a+b\le26\) |
 | Type-A rank-dependent total degree | \(a+b\le\lceil n/2\rceil+1\) | Direct proof \(a+b\le\lceil n/2\rceil+2\) for \(n\ge4\), and exact finite-to-rank-uniform certificate \(a+b\le\lceil n/2\rceil+10\) for every \(n\ge23\) |
-| Type-B and type-D full strong ranks | All degrees through rank 12 | All degrees through rank 15 |
+| Type-B and type-D full strong ranks | All degrees for B3–12 and D4–12 | All degrees for B3–15 and D4–15 |
 | Type-B and type-D analytical degree ranges | \(n+1\) | \(n+2\) for \(B_n\), \(n\ge3\), and \(D_n\), \(n\ge4\), including the mixed corner and shifted adjacent monotonicity |
 
 See [primary-source gate](STATE-OF-THE-ART.md) for precise scope (especially the recent [Alderliefste report](https://hexagonmath.org/pdf/2612.00476v1)). Priority checks were bounded. The degree column is the **sum** \(a+b\), not a bound on each degree separately.
@@ -33,4 +33,4 @@ python verify-signed.py 3 9 range
 python verify-signed.py 13 15 full
 ~~~
 
-An unpruned fixed-gap control is also archived as verify-unpruned.py. NumPy only accelerates exact bounded-integer matrix products in the full-rank and orthogonality checks; the dot-product bound and centred CRT proof rule out numerical sign errors.
+The optional gap 11 search was not used for a claim; the certified endpoint is gap 10. An unpruned fixed-gap control is also archived as verify-unpruned.py. NumPy only accelerates exact bounded-integer matrix products in the full-rank and orthogonality checks; the dot-product bound and centred CRT proof rule out numerical sign errors.
