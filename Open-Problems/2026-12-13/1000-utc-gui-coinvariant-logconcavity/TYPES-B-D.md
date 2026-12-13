@@ -52,3 +52,12 @@ For the mixed-corner form \(K(c,b)\), exchange factors to assume \(c\ge b\), and
 
 These retained highest terms contain both weights \(q^n t^2\) and \(q^{n+1}t\), when requested, proving the mixed-corner claim at each endpoint. Restriction then concludes the type-D result.
 
+
+## Signed character scans
+
+The optional independent full-rank scans index conjugacy classes of \(B_n\) by signed cycle partitions \((\mu^+,\mu^-)\). Their centralizer order is \(2^{\ell(\mu^+)+\ell(\mu^-)}z_{\mu^+}z_{\mu^-}\). In the signed Murnaghan–Nakayama recursion a cycle can remove its rim strip from either half of the irreducible bipartition. Removing it in the second colour multiplies the usual rim sign by the cycle sign; removing in the first colour does not. This follows by assigning the cycle to a colour in the standard induced wreath-product construction. Class-column orthogonality, tableau dimensions multiplied by the colour-binomial factor, and sign twist interchanging the colours are verified as controls.
+
+Signed cycles contribute factors \(1-q^j\) or \(1+q^j\) to the denominator of the coinvariant trace formula. In type B the basic degrees are \(2,4,\ldots,2n\); in type D they are \(2,4,\ldots,2n-2,n\). For type D keep exactly the classes with an even number of negative cycles, and double their type-B class weight in the inner product. The two restrictions of a colour-swapped pair coincide; for a split pair the two multiplicities are equal because the type-D graded pieces extend to type B. Thus one representative of each unordered bipartition suffices, and a combined multiplicity is an exact sign certificate for each split constituent. Arithmetic and Poincaré-duality reduction are as in FINITE.md.
+
+The low-range command checks the three comparisons through \(n+2\) by direct cleared-denominator integer sums. The known dihedral \(B_2\) counterexample is a negative control: the scanner finds ordinary differences \(-1\) at \(a=b=2\), for the two indicated bipartitions in the receipt. Higher signed-rank finite checks are not claimed to prove an unrestricted classical conjecture.
+
