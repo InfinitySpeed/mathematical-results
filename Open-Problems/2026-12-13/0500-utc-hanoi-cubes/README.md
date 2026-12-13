@@ -1,0 +1,11 @@
+# Odd Hanoi cubes, unrestricted exclusions, and arithmetic progressions
+
+An explicit odd **945×945×945** cube partitions into 36,003 cubes arranged in eleven uniform horizontal layers. Every part of each upper cube's lower face rests on strictly larger cubes. The layer sizes and literal verifier are included.
+
+For the unrestricted axis-aligned model, the least odd admissible side is **between 63 and 945**, inclusive: through 61, direct and independent searches on two-dimensional vertical sections exclude three or more floor squares, which would be necessary on at least two boundary sections of an odd cube. The lower endpoint is a bound, not a claim of tilability at 63.
+
+**Arithmetic result.** Every arithmetic progression of sizes contains infinitely many admissible sizes, and every residue class contains starts of arbitrarily long consecutive admissible blocks. More generally, any finite pattern of offsets can be realized on an infinite arithmetic progression of starting points, in every dimension at least two. The argument uses Graham's unit-fraction theorem and the Chinese remainder theorem; it does not give eventual tilability.
+
+**What 2003 still requires.** Two exact arithmetic checks reject every possible slab depth for a construction made by parallel divisor-extrusions of Hanoi square tilings. In that class, 945 is the smallest odd side. Also 5775 and 5776 are the smallest consecutive pair in the narrower class of uniform full horizontal layers. These are restrictions on specific construction classes; the unrestricted side 2003 and eventual existence questions posed by Friedman in 2003 stay open.
+
+[Prior-art check](STATE-OF-THE-ART.md) · [Proofs](PROOF.md).
