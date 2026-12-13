@@ -12,7 +12,7 @@ function degreeTwo(nmax){
   function visit(Q,x){by[pc[x]].push(x);L.push(x);while(Q){let b=Q&-Q;Q^=b;visit(Q&~A[31-Math.clz32(b)],x|b);}}
   visit(F,0);
   let u=new Int32Array(1<<n),vis=new Int32Array(1<<n),stamp=0;
-  let peak=Math.max(...by.map(x=>x.length));
+  let peak=Math.max(...by.map(x=>x.length)); const mode=by.findIndex(x=>x.length===peak); if(by.some((x,k)=>k<mode?x.length>by[k+1].length:k>mode&&x.length>by[k-1].length))throw Error('rank unimodality check failed');
   if(!A.some(x=>x))return;
   function check(k){
    u.fill(-1);let count=0;
