@@ -5,6 +5,8 @@
 
 [First simultaneous 60-neighborhood search](shell-search/README.md): exact restricted-symmetry exclusions and bounded unrestricted trials; no Conway graph constructed or excluded.
 
+[The exterior of a red line](RED-LINE.md): exact reduction of one red line to a 5760-type design with a checked replay; undecided.
+
 [How the bounds went from 120 to 112, and an exact shell reduction for the existence problem](FROM-120-TO-112.md).
 
 **Global bound of 112.** [The direct spectral proof](BOUND-112.md) rules out anticomplete red triangles and then bounds their total matching count. Combining this with the earlier zero-red budget gives at most 112 grids, with no case split at 114. Existence and attainability remain open.
