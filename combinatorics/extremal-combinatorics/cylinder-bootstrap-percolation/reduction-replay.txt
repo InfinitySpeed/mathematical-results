@@ -1,0 +1,17 @@
+26 tiny boards: exact unrestricted enumeration
+106 direct cap-zero decisions; positive witnesses: 38 literal lifts to larger odd lengths: 76
+n = 5 : positive even m in [6,60] [8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60]
+n = 7 : positive even m in [6,60] []
+n = 9 : positive even m in [6,60] [12, 24, 36, 48, 60]
+n = 11 : positive even m in [6,60] [8, 16, 24, 32, 40, 48, 56]
+n = 13 : positive even m in [6,60] [12, 24, 36, 48, 60]
+n = 15 : positive even m in [6,60] []
+n = 17 : positive even m in [6,60] [12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60]
+n = 19 : positive even m in [6,60] [24, 48]
+n = 21 : positive even m in [6,60] [12, 24, 36, 48, 60]
+n = 23 : positive even m in [6,60] [16, 32, 48]
+n = 25 : positive even m in [6,60] [12, 24, 36, 48, 60]
+n = 27 : positive even m in [6,60] [24, 48]
+n = 29 : positive even m in [6,60] [12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60]
+n = 31 : positive even m in [6,60] []
+n = 33 : positive even m in [6,60] [12, 24, 36, 48, 60]
