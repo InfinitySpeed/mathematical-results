@@ -13,8 +13,8 @@ The following are structurally different checks, not inflated counts of prefix s
 | 2 | Does keeping the exact minimum cost of every raw partial frontier reveal a short affine period? | Not in the raw pilot for most tested widths; some never-useful cost gaps keep growing. |
 | 2 | Is there a safe one-state domination that bounds all relevant gaps? | Yes, by using the all-seed frontier. |
 | 2 | Is an affine recurrence guaranteed for every fixed circumference? | Yes, by finiteness and additively invariant updates. |
-| 3 | Are the optima or periods artifacts of using union–find or dropping cost ties? | No; contraction graphs with BFS, retaining ties, independently confirm all claimed formulas. |
-| 3 | Does actual synchronous infection give different small optima? | No in 17 brute-force controls with at most 21 vertices. |
+| 3 | Are the optima or periods artifacts of using union–find or dropping cost ties? | No; contraction graphs with BFS, retaining ties, give independent all-length certification through circumference 8; circumference 9 repeats in the BFS engine and was cross-checked by unpruned geometric transfer at lengths 2–45. |
+| 3 | Does actual synchronous infection give different small optima? | No in 18 brute-force controls (3,526,801 tested seed subsets) with at most 21 vertices. |
 | 4 | Does path length three reach the parity-aware edge bound uniformly? | No, it needs ceil(3m/2), with direct sharp construction. |
 | 4 | Can path length four attain the stronger parity-aware bound in all six circumference residues? | Yes, by exact repeatable literal witnesses. |
 | 4 | For length five can the nominally perfect cost 2m hold for every even m? | No; the exact Boolean reachable-state recurrence accepts exactly multiples of four. |
