@@ -8,7 +8,7 @@ Let m be an integer from 15 through **28** and let a,b be any positive integers 
 - G(x+p,y+r)=G(x,y) for every y≥x;
 - G(x+q,y+q)=G(x,y) whenever p≤x≤y<x+W.
 
-The complete receipt in [results.json](results.json) contains 14 certified linear bands, 1,478,834 phase pairs and 11,546,283,917 mex evaluations in the refined runs, with no feasible mismatch.
+The complete receipt in [results.json](results.json) contains 14 certified linear bands, 1,201,970 phase pairs and 7,989,193,597 mex evaluations in the refined runs, with no feasible mismatch.
 
 These two rules, symmetry and the standard saturation bound reduce every position to a finite window (cf. [Chakrawar, Corollary 14](https://hexagonmath.org/pdf/2611.01142v1#page=10)). Each listed m covers all a, all integer b in its band and infinitely many distinct primitive ratios; it is not a collection of bounded-a examples. The right edge of the consecutive all-a linear bands moves from b/a=28 to b/a=56. This is not a statement about the intervening quadratic ranges. The eventual full conjecture, for all m, remains open. No claim is made about the least periods beyond what follows from the displayed translation invariances.
 
