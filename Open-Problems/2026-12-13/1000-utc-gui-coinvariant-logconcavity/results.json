@@ -686,6 +686,30 @@
       ],
       "crosschecks": 64,
       "sec": 49.64
+    },
+    {
+      "rank": 35,
+      "diagonalOnly": true,
+      "classes": 14883,
+      "comparisons": 297,
+      "tested": 4420251,
+      "zeros": 338580,
+      "negatives": [],
+      "primes": [
+        777919,
+        777911,
+        777901,
+        777877,
+        777871,
+        777863,
+        777859,
+        777857,
+        777839,
+        777817,
+        777787
+      ],
+      "crosschecks": 64,
+      "sec": 60.34
     }
   ],
   "stableCompressed": [
