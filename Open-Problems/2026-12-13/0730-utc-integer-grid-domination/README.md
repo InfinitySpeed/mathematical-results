@@ -26,7 +26,9 @@ For all n≥1:
 - **Eight rows, demand two:** floor((46n+44)/13), minus one at n=2,3,4,5,7,9,16,18.
 - **Five rows, demand three:** floor((10n+8)/3), with no exceptions.
 
-The [complete machine-readable table](results.json) gives all certified fixed pairs. Each scalar entry gives every initial value up to the onset, a complete period of values at and beyond onset, and the gain per period. To evaluate at n≥onset, write n=onset+period·a+b with 0≤b<period, then use tail[b]+gain·a. This is exact for every integer length, not an extrapolation from small lengths.
+The [complete machine-readable table](results.json) gives 18 new certified fixed pairs, plus four reproduced public controls. It includes demand-two heights six through eight, demand-three heights four through six, and additional larger demands through height five. Each scalar entry gives every initial value up to the onset, a complete period of values at and beyond onset, and the gain per period. To evaluate at n≥onset, write n=onset+period·a+b with 0≤b<period, then use tail[b]+gain·a. This is exact for every integer length, not an extrapolation from small lengths.
+
+The bulk optimum may require a longer cyclic word than the open recurrence. At height eight and demand two the open formula has period 13, but the unique optimal cyclic word has length 26. Hence a cylinder attains 46n/13 exactly when 26 divides n. At height seven and demand two the corresponding unique cycle has length 11; at height six the two branching components yield exactly 30·2^m labelled cylinder optima at circumference 15m.
 
 The [certificate explanation](TRANSFER-PROOF.md) distinguishes the compressed recurrence, its reflection/blocked implementation, and an independent two-column representation. The archive includes a literal small-board check as well.
 
