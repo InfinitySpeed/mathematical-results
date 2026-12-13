@@ -45,4 +45,4 @@ The map from the cylinder of circumference $dm$ to that of circumference $m$, by
 
 ## Running
 
-Run `node verify.js` without third-party libraries. The two algorithms use finite integer graph operations; there is no floating-point tolerance or asymptotic fitting in an exact claim.
+Run `node verify.js` without third-party libraries (`--full` also searches for a second pumped certificate at circumference 9). The replay checks 50 optimal cyclic covers round by round across ten base instances and cover degrees 2 through 6 (290 rounds). The two algorithms use finite integer graph operations; there is no floating-point tolerance or asymptotic fitting in an exact claim.
