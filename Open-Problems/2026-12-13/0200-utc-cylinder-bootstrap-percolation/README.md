@@ -19,7 +19,7 @@ Brackets indicate 0 or 1. The following table is for $n\ge2$; $n=1$ is the trivi
 | 5 | $\lceil(5(n+1)+2)/3\rceil$ |
 | 6 | $2n+2+[n\text{ odd}]$ |
 | 7 | $\lceil(7(n+1)+2)/3\rceil+[n=3]$ |
-| 8 | (\lceil8(n+1)/3\rceil+[n=3]+[n\ge17\text{ and }n\equiv5\pmod6]) |
+| 8 | $\lceil8(n+1)/3\rceil+[n=3]+[n\ge17\text{ and }n\equiv5\pmod6]$ |
 | 9 | $3n+4+[n=3]$ |
 
 Scope and prior art: [dated literature check](STATE-OF-THE-ART.md), [hypothesis ledger](HYPOTHESES.md). The comparison is against the open question and the elementary counting baseline, not a claim about registered publication priority.
