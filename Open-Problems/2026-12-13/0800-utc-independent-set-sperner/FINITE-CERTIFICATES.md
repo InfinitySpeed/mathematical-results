@@ -39,8 +39,8 @@ Similarly, demanding normalized matching at *every* step is stronger than needed
 
 ~~~sh
 node verify-finite.js small
-node verify-finite.js path 31 37
-node verify-finite.js cycle 31 41
+node --expose-gc --max-old-space-size=3500 verify-finite.js path 31 38
+node --expose-gc --max-old-space-size=3500 verify-finite.js cycle 31 42
 node verify-finite.js rotation 31 34
 ~~~
 
