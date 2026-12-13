@@ -18,7 +18,7 @@ For width **9**, the repair `DDDUDDUU → DDDUDUDD` is strictly improving at hei
 - before: **23929076493197616995989273136**;
 - after: **22440864872698382623003532608**.
 
-That is a drop of about 6.22%. [Newman, Proposition 9.1](https://hexagonmath.org/pdf/2612.00914v1#page=11) gives the failure at full height 9 for this pair; the top row is not necessary. The source word is not a survivor, and the repaired defect is neither first nor last. Neither the alternating-maximum conjecture nor the first-defect conjecture is refuted. No global minimal failing strip height is asserted.
+That is a drop of about 6.22%. The second pair in the same published proposition, `DDUDDUUD → DDUDUDDU`, likewise begins decreasing at height eight among heights 5–8: **254965936696640684816119505728 → 252949379112937403182527778752**. The strip midpoint counter verifies this second pair; the principal example above has both midpoint and independent descending verification. [Newman, Proposition 9.1](https://hexagonmath.org/pdf/2612.00914v1#page=11) gives the failure at full height 9 for this pair; the top row is not necessary. The source word is not a survivor, and the repaired defect is neither first nor last. Neither the alternating-maximum conjecture nor the first-defect conjecture is refuted. No global minimal failing strip height is asserted.
 
 ## Exact counting method
 
