@@ -1,0 +1,7 @@
+# Dated literature gate: 2026-12-13 05:30 UTC
+
+**Exact target.** The orientable genus of the mod-5 Markoff graph, with 40 nonzero field triples solving x²+y²+z²=xyz modulo 5 and edges changing x to yz−x or its two counterparts. No self edges occur for p=5. The target is the minimum genus of an orientable closed surface supporting an embedding, not the non-orientable genus, vertex connectivity, or the asymptotic expander problem.
+
+[Matthew de Courcy-Ireland, Non-planarity of Markoff graphs mod p (Commentarii Mathematici Helvetici, 2024)](https://ems.press/journals/cmh/articles/14215701), Section 13 (PDF pp. 32–33), records 40 vertices, 60 edges, six squares, six hexagons, non-orientable genus 3, and a lower bound 2 for the orientable genus. The paper says the orientable lower bound does not appear attainable but does not give the minimum. Its asymptotic Euler-characteristic theorem in Section 3 already gives the near-linear genus lower scale, which is not an advance sought here. [Ma–Yang–Yang, Sharp vertex connectivity](https://arxiv.org/abs/2608.07880) addresses a different invariant. [De Courcy-Ireland–Magee's spectral law](https://doi.org/10.5802/ahl.71) is also not a determination of the finite genus.
+
+Bounded searches by exact graph, prime, embedding and reported genus found the above source and no primary exact orientable determination. We will use the simple cubic graph convention. For exploratory larger primes loops can be deleted with no change of orientable genus, but prime 5 is the primary gate and there they do not occur.
