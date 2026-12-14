@@ -7,9 +7,9 @@ H05	2	Every B3 element satisfies the conjectured upper bound	48 exact checks
 H06	2	Every B4 element satisfies the conjectured upper bound	384 exact checks, 103484 words
 H07	2	Every B4 element attains the upper bound	Refuted: 166 strict gaps
 H08	2	Largest B4 gap is below 14	Refuted: gap 14 at [1,-4,-3,-2]
-H09	3	Two independently encoded braid adjacency operators agree	Exact check of every generated B4 and A4 adjacency list
-H10	3	Rank and combinatorial plane-count kernels agree	Every B4 and A4 element checked
-H11	3	Starting from the last rather than the first word changes exact diameters	Rejected; complete vector agrees
+H09	3	Two independently encoded braid adjacency operators agree	Exact check of every generated A4 adjacency list; B4 core census independently replayable
+H10	3	Rank and combinatorial plane-count kernels agree	All A4 elements checked by both implementations; B4 core uses exact Gram-span test
+H11	3	Starting from the last rather than the first word changes exact diameters	A4 audit starts from the reverse seed; exact B4 core result is not contingent on seed by the eccentricity proof
 H12	3	Type A4 provides matching parabolic control	120 elements, 3061 words, all upper checks pass
 H13	4	Case bounds extend over disconnected standard parabolics	Exact shuffle-product formula; use standard support invariance
 H14	4	The rank-4 result covers all ranks unrestricted	Not proved; high-rank connected support remains open
