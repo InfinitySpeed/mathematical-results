@@ -1,0 +1,17 @@
+id	stage	hypothesis	verdict
+H01	1	MVP simulation with no cascades is the public model	Confirmed by original definitions; reject cascade and standard parking outcomes
+H02	1	Reverse vacancy/bump cases exhaust last-car predecessors	Exact decomposition; two kernels encode differently
+H03	1	Vacancies create independent ordered blocks	Exact product law; rank standardization preserves the process
+H04	2	Inverse code reproduces size-10 public maximum 2400 and unique permutation	Exact full order-10 enumeration
+H05	2	Forward code independently reproduces maximum 2400	Confirmed; independent accumulation over all predecessor states
+H06	2	Conservation of total parking histories through size 10	Both kernels agree with (n+1)^(n−1) in every full size
+H07	3	Greatest-car position has a certified convolution upper bound	Proved from the predecessor product law; no asymptotic assumptions
+H08	3	New size-11 optimum requires greatest car before p=3	Confirmed by 6500 witness and largest excluded upper bound 6386
+H09	3	Size-11 optimizer is carried forward by prepending the same descents pattern	Confirmed for n=11 only by exact uniqueness
+H10	3	Values through n=10 alone force every size-11 complete outcome by arithmetic	Confirmed 10886400 explicit scores plus 29030400 exact exclusions
+H11	4	Forward and backward optima at size 11 disagree due to vacancy crossing	Rejected; both produce the same unique optimum 6500
+H12	4	The endpoint depends on the convolution cut	Rejected by full inverse run as a separate audit; agrees and conserves total 12^10
+H13	4	Size 12 has the analogous prior winner with largest car in spot 1	Refuted: analogous witness 17710, true maximum 17726 at spot 2 (zero-based)
+H14	4	Positions p>=4 can attain size-12 witness	Excluded by U_12(4)=16558 and monotonicity
+H15	4	Size 12 has a single global optimizer	Exact inverse census plus position bound; simulator reproduces its exact weight
+H16	4	Direct forward simulation without block products confirms endpoint witnesses	Confirmed 2400,6500,17726 and control 17710
