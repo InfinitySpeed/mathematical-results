@@ -22,6 +22,18 @@ For any pair word $e_i+e_j\in C$ with at least one of its rows in $J$, one has $
 
 Take a full-rank parity-check matrix for $C$. All columns are nonzero since $C$ has no unit vector. If there are at most two rows, the four columns indexed by $J$ (which sum to zero) come in equal pairs: the set of column classes of odd multiplicity has even size, and a nonempty even subset of at most three distinct nonzero binary vectors cannot sum to zero. Each equal pair gives a codeword of weight two supported on $J$. Their sum is $\mathbf 1_J$, so the linear functional $f_x$ vanishes on $\mathbf 1_J$, although this is the image of the nonzero word at $x$. This contradiction proves the $+3$ version.
 
+## 3. A logarithmic gap when there are many degree-four vertices
+
+Let $h_4$ count the degree-four vertices of $A$. Use the repetition code at **all** such vertices and the same shortened codes elsewhere. Put $\rho=|B|-\sum_{a\in A}c(d(a))$, and use a rank-$\rho$ check matrix for $C$. The previous pair argument applies to each degree-four vertex independently. For a degree-four vertex $x$, every even word supported in one of the check-column classes met by $J_x$ is annihilated by $f_x$: choose one anchor in $J_x$ in that class and express the even word as a sum of pairs meeting the anchor.
+
+The four labels on $J_x$ are distinct. If a repetition occurred, their zero sum would make them two equal pairs, contradicting $f_x(\mathbf 1_{J_x})=1$. They are also nonzero, and hence form a two-dimensional affine plane $P_x$ not containing zero. Moreover $P_x\ne P_y$ for distinct degree-four vertices $x,y$. If the planes agreed, then $\mathbf 1_{J_x}+\mathbf 1_{J_y}$ would have even weight within each of those four label classes (also when some rows coincide). The anchor argument would give its $f_x$-value zero, whereas injectivity and the distinct local coordinates give value one.
+
+There are $(2^\rho-1)(2^\rho-2)/6$ linear two-spaces and $2^{\rho-2}-1$ nonzero cosets of each. Thus, for $h_4>0$,
+\[
+\boxed{h_4\ \le\ \frac{(2^\rho-1)(2^\rho-2)}6\, (2^{\rho-2}-1)\ <\ \frac{2^{3\rho}}{24}.}
+\]
+For example, redundancy three allows at most seven degree-four branch vertices, and redundancy four at most 105. In general the required gap grows at least logarithmically with $h_4$, rather than merely increasing by one. This count uses the ordinary affine-space count, not a threshold-dependent graph enumeration.
+
 ## Consequences and comparison
 
 Since $c(3)=c(4)=1$ and $c(d)\ge2$ for $d\ge5$, a nearly balanced subgraph with at most two more row vertices than branch vertices must have all branch degrees three. At equality the two-row parity-check matrix has three nonzero column classes, and each branch vertex meets each class exactly once: its three columns sum to zero and cannot repeat. In particular, if an independent set contains every high-degree vertex and at least one exists, its complement must have at least three more vertices. Each outside vertex is cubic, so the hypothesis on row degree holds.
