@@ -10,3 +10,7 @@ Let V consist of eight distinct positive integers. Write ML(V) = max over real t
 - Searches for the exact conjecture number, the Schur-triple formulation and the eight-speed comparator produced no independent resolution beyond this baseline. This is not a priority guarantee.
 
 Planned target: exact obstructions for separated speed scales, followed by direct checks above 256 in an explicitly specified family. The unrestricted conjecture and the exact census frontier must be reported separately.
+
+## Outcome
+
+A primitive counterexample must have Euclidean norm below **4,604,787**, versus **3,898,150,815** in current Corollary 15.11. The proof transfers the sharp seven-speed gap to planes and uses the parity of the final primitive normal. It leaves the conjecture open and does not change the fully censused height of 256. See the [proof](proofs/height-reduction.md), [hypotheses ledger](hypotheses.md), and [standalone exact replay](verification/replay.js).
