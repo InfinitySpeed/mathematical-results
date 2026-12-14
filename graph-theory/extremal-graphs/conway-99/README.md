@@ -3,7 +3,7 @@
 
 ## Outcome
 
-**Current global bound: 111.** [The proof](BOUND-111.md) bounds the number of six-grid triangles by 21 and uses this to exclude 112. It also implies at least 2,160 percolating nonedges. The graph’s existence remains open.
+**Repository upper bound: 111.** [The proof](BOUND-111.md) bounds the number of six-grid triangles by 21 and uses this to exclude 112. It also implies at least 2,160 percolating nonedges. The graph’s existence remains open. [Davis’s public PR #3](https://github.com/1337isnot1337/conway-99/pull/3) reports a stronger computer-assisted bound of 104; that proof has not been independently replayed here.
 
 [First simultaneous 60-neighborhood search](shell-search/README.md): exact restricted-symmetry exclusions and bounded unrestricted trials; no Conway graph constructed or excluded.
 
