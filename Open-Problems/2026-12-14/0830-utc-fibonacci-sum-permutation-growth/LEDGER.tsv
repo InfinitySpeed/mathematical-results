@@ -1,0 +1,39 @@
+ID	Hypothesis	Status	Evidence
+1	Lucas_1	exact	independent literal count and weighted recurrence
+2	Lucas_2	exact	independent literal count and weighted recurrence
+3	Lucas_3	exact	independent literal count and weighted recurrence
+4	Lucas_4	exact	independent literal count and weighted recurrence
+5	Lucas_5	exact	independent literal count and weighted recurrence
+6	Lucas_6	exact	independent literal count and weighted recurrence
+7	Lucas_7	exact	independent literal count and weighted recurrence
+8	Lucas_8	exact	independent literal count and weighted recurrence
+9	Lucas_10	exact	independent literal count and weighted recurrence
+10	Lucas_14	exact	independent literal count and weighted recurrence
+11	Lucas_23	exact	independent literal count and weighted recurrence
+12	Scale_3	proved + bounded audit	one unique u_j and no others on its scale
+13	Scale_4	proved + bounded audit	one unique u_j and no others on its scale
+14	Scale_5	proved + bounded audit	one unique u_j and no others on its scale
+15	Scale_6	proved + bounded audit	one unique u_j and no others on its scale
+16	Scale_7	proved + bounded audit	one unique u_j and no others on its scale
+17	Scale_8	proved + bounded audit	one unique u_j and no others on its scale
+18	Scale_9	proved + bounded audit	one unique u_j and no others on its scale
+19	Scale_10	proved + bounded audit	one unique u_j and no others on its scale
+20	Scale_11	proved + bounded audit	one unique u_j and no others on its scale
+21	Scale_12	proved + bounded audit	one unique u_j and no others on its scale
+22	Fibonacci strict record 54	exact finite	certified integer rate ordering through 4000
+23	Fibonacci strict record 88	exact finite	certified integer rate ordering through 4000
+24	Fibonacci strict record 143	exact finite	certified integer rate ordering through 4000
+25	Fibonacci strict record 232	exact finite	certified integer rate ordering through 4000
+26	Fibonacci strict record 376	exact finite	certified integer rate ordering through 4000
+27	Fibonacci strict record 609	exact finite	certified integer rate ordering through 4000
+28	Fibonacci strict record 986	exact finite	certified integer rate ordering through 4000
+29	Fibonacci strict record 1596	exact finite	certified integer rate ordering through 4000
+30	Fibonacci strict record 2583	exact finite	certified integer rate ordering through 4000
+31	All Lucas uniqueness lengths	proved	explicit formula and induction
+32	Avoidance of prior Lucas target	proved	weighted detour reduction
+33	False j=6 predecessor	refuted	explicit row swap n14
+34	False j=7 predecessor	refuted	explicit row swap n23
+35	Full Fibonacci strict records conjecture	not established	4000 finite endpoint
+36	Generic sequence classification (Hughes §6 (3))	not established	weighted reduction needs hypotheses
+37	Lucas cycle certificate through 6000	exact independent	topological elimination
+38	Distinction with earlier Fibonacci uniqueness	baseline	existing theorem not claimed
