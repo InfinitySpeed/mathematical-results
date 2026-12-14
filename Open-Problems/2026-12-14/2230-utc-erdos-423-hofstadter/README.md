@@ -1,0 +1,12 @@
+# Erdős #423: Hofstadter's consecutive-sum sequence
+
+Dated literature gate: 2026-12-14 22:30 UTC.
+
+Start with 1, 2 and repeatedly append the least greater integer representable as a sum of two or more consecutive earlier terms. The unresolved target is whether the resulting set has natural density 1, equivalently whether its nth term is asymptotic to n. Omitting infinitely many integers is a different question and is solved.
+
+- [Erdős #423](https://www.erdosproblems.com/423) and [Formal Conjectures](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB423%C2%BB/) track the exact recurrence, alternate formulations, and original references including Erdős–Graham (1980), p. 83.
+- [Tang, Journal of Integer Sequences 29 (2026), 26.6.1, arXiv v3](https://arxiv.org/abs/2603.09939v3) proves infinitely many omissions and a quantitative logarithmic-logarithmic excess; his proof of the polynomial upper bound uses convex prefix sums. [Bolan's independent note](https://github.com/mjtb49/HofstaderUlam/blob/main/HofstaderUlamSequence.pdf) also proves infinitely many omissions. Neither proves positive density of the holes.
+- [Davis, December 2026 omission bound](https://itsdavis.com/solved-conjectures/results/erdos-423-hofstadter/omissions/): announced unconditional uniform lower bound of order log X / log log X for the number of omissions. [Growth bound](https://itsdavis.com/solved-conjectures/results/erdos-423-hofstadter/growth/): announced a_n << n^((5+sqrt(517))/20+epsilon); the growth proof uses local difference estimates and [Bloom's convex energy bound](https://arxiv.org/abs/2501.09470). Davis explicitly labels these as written partial proofs, not a resolution or formalized work. [Cushman et al.](https://arxiv.org/abs/2608.12316) give improved general convex difference-set bounds, a different input not by itself surpassing Davis's claimed local exponent.
+- [OEIS A005243](https://oeis.org/A005243) and [Tang's computation](https://github.com/QuanyuTang/erdos-problem-423) are finite observations, not a uniform density estimate. Searches under the recurrence, catalogue number and sequence identifier found no resolution of density one.
+
+Scope for this run: seek a sharper uniform omission or local growth theorem; report finite computations and failed or conditional ideas separately. No prior run on this sequence was found in the rotation index; the earlier consecutive-sums distinctness problem #357 is distinct.
