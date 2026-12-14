@@ -85,7 +85,10 @@ function brief(){
  const G=[0,37,-339,987,-985,388,-35,1],J=G.map((q,i)=>Number(cv(7,i))-q),K=39846051917n;
  let high=[check(A,N),check(B,N),check(G,K),check(J,K)],lo=[check(B,N-1n),check(G,K-1n)];
  if(high.some(a=>"j"in a)||lo[0].j!==39250n||lo[0].val!==-492685733619885701016000n||lo[1].j!==8189461013n||lo[1].val!==-461103058076145144338240256573777804602709095610119040n)throw Error("literal receipt mismatch");
- return {high,lo:lo.map(r=>({...r,j:String(r.j),val:String(r.val)}))};
+ const C=[0,18,-7,27,8,28,-11,1],D=C.slice().reverse(),S=28415296n;
+ let fast=[check(C,S),check(D,S)],negative=check(C,S-1n);
+ if(fast.some(x=>"j"in x)||negative.j!==24210726n||negative.val!==-28010411479485105810460765471400118480n)throw Error("complement-reflection witness");
+ return {fast,negative:{...negative,j:String(negative.j),val:String(negative.val)},high,lo:lo.map(r=>({...r,j:String(r.j),val:String(r.val)}))};
 }
 function run(arg){
  const v=brief();
