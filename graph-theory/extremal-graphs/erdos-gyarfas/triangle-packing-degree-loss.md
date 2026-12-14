@@ -30,7 +30,7 @@ There is also a separate all-packing-independent strengthening of the additive c
 \[
 h\le\lfloor(n-10)/3\rfloor
 \]
-(the case $h\le18$ is immediate there). This improves the additive constant, not the asymptotic $2/3$ coefficient for the number of cubic vertices.
+(the case $h\le18$ is immediate there). This improves the elementary additive constant, not the asymptotic $2/3$ coefficient. The earlier [research-branch parity and bounded-degree auxiliary census](https://github.com/InfinitySpeed/mathematical-results/blob/f40967d697453e54aa2e64f607dcd7816d3ef57b/Fifteen-Open-Problems/batches/66-erdos-gyarfas-100-hypotheses/structure/structural-proof.md) already gives the stronger $|L|-2h\ge11$ for $h\ge21$. The main contribution of this note is the separate arbitrary-triangle-packing restriction above.
 
 ## 3. Recombining the one-defect and two-defect tests
 
