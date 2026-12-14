@@ -1,0 +1,35 @@
+ID	pass	test	status	evidence
+G0	gap quotient	cutoff 0	refuted	1:1:3:3:4:5 -> 0 vs 1:1:3:3:4:7 -> 1
+G1	gap quotient	cutoff 1	refuted	1:3:3:5:5:5 -> 1 vs 1:3:3:7:7:7 -> 0
+G2	gap quotient	cutoff 2	refuted	1:4:5:5:6:6 -> 0 vs 1:6:7:7:8:8 -> 1
+G3	gap quotient	cutoff 3	refuted	1:5:5:5:7:7 -> 0 vs 1:7:7:7:9:9 -> 1
+G4	gap quotient	cutoff 4	refuted	2:7:7:8:9:9 -> 1 vs 2:9:9:10:11:11 -> 0
+G5	gap quotient	cutoff 5	refuted	3:9:9:9:9:9 -> 1 vs 3:11:11:11:11:11 -> 0
+G6	gap quotient	cutoff 6	refuted	3:10:11:11:16:17 -> 1 vs 3:12:13:13:18:19 -> 0
+A1	outcome recurrence	uniform period two after 2S	proved	Boolean forcing lemma and sum induction
+A2	nim-value recurrence	uniform period two after 3S	proved	two-value mex maps compose to identity or constant
+A3	game correspondence	exact two-removal dummy-pile embedding	proved	auxiliary size remains at least actual total
+C1	independent exact replay	0:0	exact	11 literal; 9 SG comparisons; 9 outcome comparisons
+C2	independent exact replay	1:1	exact	48 literal; 48 SG comparisons; 52 outcome comparisons
+C3	independent exact replay	2:2	exact	108 literal; 135 SG comparisons; 153 outcome comparisons
+C4	independent exact replay	0:2:3	exact	144 literal; 198 SG comparisons; 228 outcome comparisons
+C5	independent exact replay	1:1:1	exact	96 literal; 108 SG comparisons; 120 outcome comparisons
+C6	independent exact replay	1:3:4	exact	480 literal; 840 SG comparisons; 1000 outcome comparisons
+C7	independent exact replay	2:3:4:5	exact	4320 literal; 10800 SG comparisons; 13320 outcome comparisons
+C8	independent exact replay	0:0:1:2	exact	72 literal; 81 SG comparisons; 90 outcome comparisons
+C9	independent exact replay	1:2:3:4	exact	1440 literal; 2880 SG comparisons; 3480 outcome comparisons
+C10	independent exact replay	1:1:3:3:4	exact	3840 literal; 8640 SG comparisons; 10560 outcome comparisons
+C11	independent exact replay	1:3:4:4:5	exact	14400 literal; 41400 SG comparisons; 51600 outcome comparisons
+C12	independent exact replay	2:3:3:4:5	exact	17280 literal; 49680 SG comparisons; 61920 outcome comparisons
+C13	independent exact replay	0:1:1:2:3	exact	576 literal; 936 SG comparisons; 1104 outcome comparisons
+C14	independent exact replay	1:1:1:1:1	exact	384 literal; 528 SG comparisons; 608 outcome comparisons
+C15	independent exact replay	1:2:3:4:5	exact	8640 literal; 22680 SG comparisons; 28080 outcome comparisons
+C16	independent exact replay	4:4:4:4:4	exact	37500 literal; 121875 SG comparisons; 153125 outcome comparisons
+C17	independent exact replay	1:0:2:0:3:1	exact	576 literal; 936 SG comparisons; 1104 outcome comparisons
+C18	independent exact replay	2:2:2:2:2:2	exact	8748 literal; 19683 SG comparisons; 24057 outcome comparisons
+C19	independent exact replay	2:3:1:0:2:1	exact	1728 literal; 3240 SG comparisons; 3888 outcome comparisons
+C20	independent exact replay	0:1:2:3:4:5	exact	8640 literal; 22680 SG comparisons; 28080 outcome comparisons
+C21	independent exact replay	1:1:1:1:1:1:1	exact	1536 literal; 2496 SG comparisons; 2944 outcome comparisons
+C22	independent exact replay	0:0:1:2:3:4:5	exact	8640 literal; 22680 SG comparisons; 28080 outcome comparisons
+C23	independent exact replay	1:2:1:2:1:2:1	exact	5184 literal; 10368 SG comparisons; 12528 outcome comparisons
+C24	independent exact replay	2:2:2:2:2:2:2	exact	26244 literal; 65610 SG comparisons; 80919 outcome comparisons
