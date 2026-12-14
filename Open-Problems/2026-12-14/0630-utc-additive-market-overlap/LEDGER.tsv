@@ -1,0 +1,29 @@
+ID	Hypothesis	Status	Evidence
+1	Literal core-price witness	exact finite	2,009 core price/allocation witnesses verified
+2	Strict two-sided extension	proved + exact finite	3,802 full lifts
+3	Strict restriction	proved + exact finite	all 3,802 lifts restrict back
+4	Pareto product order	proved + exact finite	26,486 frontier splits
+5	Same-fiber weak overlap	proved	25,902 adjacency controls for frontier identity; actual prices proved symbolically
+6	All cross-fiber boundaries occur	proved + exact finite	467 boundaries
+7	Weak overlap equivalence	proved	constructive lift plus restriction; 467 boundary identity checks, not interval computation
+8	Recipient with nonempty core	proved + exact finite	3,586 lift controls
+9	Recipient with empty core	proved + exact finite	216 lift controls
+10	Only agent 2 core-dominant	proved + exact finite	1,901 synthetic controls
+11	Only agent 1 core-dominant	proved + exact finite	1,901 synthetic controls
+12	Tail length 1–2 transfer	exact finite	1,012 controls
+13	Tail length 3–4 transfer	exact finite	1,106 controls
+14	Tail length 5–6 transfer	exact finite	1,172 controls
+15	Tail length 7–8 transfer	exact finite	488 controls
+16	Tail length 9 transfer	exact finite	24 controls
+17	Dominant nonrecipient budget threshold	proved	kB≥C implies a nonempty core bundle; strict price sum
+18	At most one item in recipient core	exact finite	2,243 controls
+19	Total goods 10	exact finite	586 lift controls
+20	One-sided necessity	refuted	two goods, equal budgets; full equilibrium but no core equilibrium
+21	Many agents with all nonrecipients nonempty and dominant	proved	all strict margins remain positive under common ε
+22	Common dominant core through five goods	corollary	Atashbar Theorem 19 and fixed-budget lift
+23	General Conjecture 6	not established	precisely isolated to cores without such a decomposition
+24	General Conjecture 7	not established	arbitrary many fundamentally nondominant goods remain
+25	Exhaustive six-commodity orders	not tested	public 124,187 sorted single-agent types; no pair census
+26	Fractional-packing dual route	screened	aggregate valuation inequalities already inconclusive in source; no new result
+27	No common prices on all items	known, numerically reproduced	Atashbar nine-good shared-price counterexample
+28	Half-shared G1 and G2 on source markets	numerical control only	two primary one-good-move controls agree with feasibility; no novelty
