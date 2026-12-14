@@ -1,0 +1,1 @@
+[{"exact_state_visits": 51, "formulas": 4, "n": 1, "satisfiable": 3}, {"exact_state_visits": 354763, "formulas": 256, "n": 2, "satisfiable": 95}, {"exact_state_visits": 4608770, "exhaustive_sample": 225, "formulas": 2951, "n": 3, "sample_satisfiable": 186, "satisfiable": 2852}]

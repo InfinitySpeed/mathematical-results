@@ -1,0 +1,17 @@
+id	stage	hypothesis	verdict
+H01	1	Demand-1 three-row controls have an affine state period	Confirmed p=4,D=3
+H02	1	Demand-2 controls match Lee–Liu	Confirmed p=4,D=6 plus exact prefix
+H03	1	Demand-3 controls match Fang	Confirmed p=5,D=11 plus exact prefix
+H04	2	Demand 4 stabilizes	Two exact kernels: s=18,p=9,D=26
+H05	2	Demand 5 stabilizes	Two exact kernels: s=28,p=15,D=54
+H06	2	Demand 6 stabilizes	Two exact kernels: s=35,p=6,D=26
+H07	2	Demand 7 stabilizes	Two exact kernels: s=36,p=3,D=15
+H08	2	Demand 8 stabilizes	Two exact kernels: s=33,p=12,D=69
+H09	2	Demand 9 stabilizes	Two exact kernels: s=39,p=9,D=58
+H10	3	States compressed to last column and exact residual preserve optimum	Exact recurrence proof and independently replayed vectors
+H11	3	All demands simply scale the unit-demand density	Refuted by demand 3 (11/5 != 9/4)
+H12	3	All tested demands attain the fractional bulk density eventually	Refuted by demand 4 (26/9 > 20/7) and many others
+H13	4	Positive tridiagonal row profile gives exact fractional cylinder optimum for all heights	Exact contraction/duality proof
+H14	4	Denominator-clearing demands attain this optimum integrally for all heights and circumferences	Exact constant-column construction
+H15	4	At height three fractional equality is possible for some demand not divisible by seven	Refuted by the exact symmetric-mode argument
+H16	4	Three-row optima at fractional equality are always unique	Refuted at circumferences divisible by three; exactly 12h²+6h+1 labelled optima for demand 7h, otherwise unique

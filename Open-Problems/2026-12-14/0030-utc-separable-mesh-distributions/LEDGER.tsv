@@ -1,0 +1,20 @@
+id	adaptive_pass	scope	status	evidence
+S3	analytic classification	mask 341	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S4	analytic classification	mask 170	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S6	analytic classification	mask 325	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S7	analytic classification	mask 16	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S8	analytic classification	mask 0	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S15	analytic classification	mask 130	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S81	analytic classification	mask 149	proved	algebraic, new closed scalar identity
+S85	analytic classification	mask 21	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S89	analytic classification	mask 133	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S93	analytic classification	mask 5	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S97	analytic classification	mask 58	proved	algebraic, new closed scalar identity
+S101	analytic classification	mask 42	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+S105	analytic classification	mask 18	proved	algebraic, known record identity
+S109	analytic classification	mask 2	proved	non-D-finite in size over Q(t), monotone direct-sum witness
+T1	signed transfer	canonical least-cut and local quadrant-product recurrence	proved	all 512 shadings; separate recurrence already in prior literature
+T2	finite independent literal replay	all masks n≤6 and fourteen frames n≤8	exact	3,184 joint distribution coefficients compared
+T3	three exceptional recurrences	verified through n=10	exact	30 all-t marginal comparisons
+T4	scalar coefficient specialization	S81 and S97	exact	165 coefficient/evaluation comparisons
+T5	quadratic degree obstruction	eleven witnesses for m=1,2,3,5,8,12,16,24	exact	88 direct literal controls, argument valid all m

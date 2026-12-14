@@ -1,0 +1,41 @@
+ID	pass	tested assertion	status	evidence
+a1	analytic contraction	Nonnegative cone Gram estimate implies signed ball	proved	convex hull projection and Cauchy-Schwarz
+a2	block and width	Orthogonal blocks give 2^(k-1) distinct sign pairs	proved	whole-block switching
+a3	block and width	Concentrating width on one zone maximizes sine squared sum	proved	pairwise trigonometric identity
+a4	block and width	Ratio sin((N-1)r)/sin(r) decreases in the needed interval	proved	x cot x decreases
+a5	block and width	Uniform all-width theorem for five and six zones	proved	exact cotangent square, stated block requirements
+a6	cross-block margin	Small nonzero interblock products suffice	proved	positive-cone row margin
+a7	cross-block margin	Rational margin 1/16 at n=5	proved	exact radical comparison
+a8	cross-block margin	Rational margin 1/32 at n=6	proved	exact radical comparison
+a9	cross-block margin	Full-rank connected-Gram family inside the margin	proved	explicit rational pole coordinates
+a10	limit	Uniform proof relaxation automatically wins at k=3,n=7	refuted	7 sin^2(pi/8)>1 at zero or sufficiently small positive widths; not a conjecture counterexample
+c1	dual exact controls	3+1+1; orthogonal, duplicate poles	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c2	dual exact controls	3+1+1; correlated, rank three, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c3	dual exact controls	3+1+1; correlated, rank three, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c4	dual exact controls	3+1+1; correlated, full rank, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c5	dual exact controls	3+1+1; correlated, full rank, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c6	dual exact controls	2+2+1; orthogonal, duplicate poles	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c7	dual exact controls	2+2+1; correlated, rank three, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c8	dual exact controls	2+2+1; correlated, rank three, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c9	dual exact controls	2+2+1; correlated, full rank, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c10	dual exact controls	2+2+1; correlated, full rank, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c11	dual exact controls	4+1+1; orthogonal, duplicate poles	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c12	dual exact controls	4+1+1; correlated, rank three, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c13	dual exact controls	4+1+1; correlated, rank three, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c14	dual exact controls	4+1+1; correlated, full rank, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c15	dual exact controls	4+1+1; correlated, full rank, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c16	dual exact controls	3+2+1; orthogonal, duplicate poles	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c17	dual exact controls	3+2+1; correlated, rank three, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c18	dual exact controls	3+2+1; correlated, rank three, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c19	dual exact controls	3+2+1; correlated, full rank, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c20	dual exact controls	3+2+1; correlated, full rank, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c21	dual exact controls	2+2+2; orthogonal, duplicate poles	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c22	dual exact controls	2+2+2; correlated, rank three, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c23	dual exact controls	2+2+2; correlated, rank three, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c24	dual exact controls	2+2+2; correlated, full rank, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c25	dual exact controls	2+2+2; correlated, full rank, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c26	dual exact controls	5+1+1; orthogonal, duplicate poles	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c27	dual exact controls	5+1+1; correlated, rank three, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c28	dual exact controls	5+1+1; correlated, rank three, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c29	dual exact controls	5+1+1; correlated, full rank, t=1/30	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree
+c30	dual exact controls	5+1+1; correlated, full rank, t=1/50	exact	4 threshold vectors × 4 consistent sign pairs; both exact implementations agree

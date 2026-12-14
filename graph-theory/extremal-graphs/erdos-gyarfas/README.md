@@ -5,3 +5,8 @@
 - [Degree refinement 5 over 13](degree-refinement-5-over-13.md)
 - [Degree refinement](degree-refinement.md)
 - [Density](density/)
+
+## Structural reductions
+
+- [Pentagon-cap removal and packing in triangle-poor counterexamples](pentagon-cap-reduction.md)
+- [Weighted lifting through triangle-tree quotients](triangle-tree-port-lifting.md)

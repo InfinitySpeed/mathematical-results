@@ -1,0 +1,2 @@
+# Baseline
+[Aleksandr Gaifi, December 11, Hexagon 2612.01277v1](https://hexagonmath.org/pdf/2612.01277v1) gives a Latin square of order 10 and determinant 36,990,043,200, and universal upper estimate 37,160,294,985. The exact maximum is open in this primary source; targeted search located no newer improvement. Test admissible local Latin trades and refined Gram moment bounds. This is distinct from maximal orthogonal partial Latin pairs and all prior rotations. Pre-test archive.

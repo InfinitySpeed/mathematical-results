@@ -1,0 +1,23 @@
+{
+  "right_map_length_rows": 554340,
+  "dag_spectra_pairs": 485872,
+  "arbitrary_pairs": 71961201,
+  "semigroup_pairs": 71145032,
+  "weighted_graphs": 3582,
+  "weighted_maps": 30903,
+  "zero_cost_arcs": 1037,
+  "diameter_explicit": 528,
+  "set_cover_cases": 441,
+  "cover_graphs": 1099,
+  "layer_profiles": 245149,
+  "clue_profiles": 116272,
+  "rank_profiles": 127,
+  "rank_maps": 110234,
+  "arbitrary_graphs": 4165,
+  "arbitrary_fiber_supports": 170638,
+  "preimage_cells": 128850,
+  "equality_and_image_cells": 25226,
+  "height_three_exact_formula_controls": 485,
+  "height_three_state_visits": 4963584,
+  "height_three_additional_small_clause_controls": 2951
+}

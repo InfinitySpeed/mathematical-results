@@ -1,0 +1,19 @@
+# Contracting trees of triangles in the Erdős–Gyárfás problem
+
+Let G be a finite simple graph of minimum degree at least three. Assume vertices are on at most two triangles; vertices on one triangle have degree three, and vertices on two triangles have degree four. Let U denote the vertices on no triangles. Assume G is power-free, meaning it has no cycle of length a power of two.
+
+## When the quotient lifts dyadic cycles
+
+Use the [triangle-forest quotient](order-41-certified-slices/triangle-forest-quotient.md): contract each connected component of the triangle-edge subgraph, retaining every other edge. The cited proof establishes that the quotient is simple with minimum degree at least three. Under the degree assumptions above, a component with t triangles is a tree of triangular blocks, with 2t+1 original vertices and t+2 external edges at distinct ports. A passage between ports whose triangles are distance d apart uses exactly d+1 triangles.
+
+A simple quotient cycle of length r lifts to every length in [r+T, r+2T], where T is the sum of the numbers of triangles traversed. Thus any quotient cycle satisfying r/2≤T≤r lifts to length 2r. In particular, if U is independent, no edge directly joins different triangle trees, and each tree has size one or two, R is bipartite and this condition holds for every cycle: it visits exactly r/2 tree vertices. So every dyadic cycle found in R lifts to a dyadic cycle in G.
+
+For all-pair blocks and cubic U there are 3m blocks and 4m vertices of U, since each block has four ports. Then |V(G)|=19m and |V(R)|=7m. The [Ducoffe–Dumitru bipartite bound of 66](https://arxiv.org/abs/2609.28594) excludes this class below order 190. For a mixture of singleton and pair blocks, write b for the number of blocks and t for the total number of triangles. Then 3|U|≤t+2b, since that is the number of ports, and t≥b. Hence |V(G)|=2t+b+|U|≥2(b+|U|); the same published bound excludes orders up to 133 in that class.
+
+## A weighted sufficient condition
+
+Suppose U is independent. Assign each external half-edge at a tree vertex a nonnegative weight. At each tree, require that weights on two distinct ports sum to at least the tree distance between their triangles. Require weights to be zero at both ends of a direct inter-tree edge, and the sum of the two largest weights reaching any vertex of U to be at most one. For a quotient cycle visiting k trees and u vertices of U, the triangle count is at least k and at most k+u: the sum of the tree distances is charged to the vertices of U and is at most u. Independence gives u≤k, so r/2≤T≤r and each dyadic cycle lifts to length 2r.
+
+There is also a structural restriction with no size bound on the trees: **no two full triangle trees admit three distinct links**, each a direct edge or a two-edge path through a distinct member of U. Two direct edges are already impossible. Otherwise the three link lengths are (2,2,2) or (1,2,2). For any pair let e be the sum of its lengths and T the total number of triangles traversed. Its cycle-length interval is [T+e,2T+e]. If this misses all powers of two, then T+e=P+1 for a power of two P: the next power would otherwise lie at most 2(T+e)−4≤2T+e (e is 3 or 4). Thus T is odd when e=4 and even when e=3. In either triple of link types the three T values would have odd sum. But in each tree the three pairwise distances sum to twice the number of edges in the minimal subtree spanning the three port triangles, even if some of those triangles coincide. Adding one per pair gives an odd total in each tree, hence an even total over the two. This contradiction proves the restriction.
+
+Related prior triangle-lifting arguments: [Fang, Sections 4 and 7](https://hexagonmath.org/pdf/2612.01080v1). The conditions above are sufficient for the indicated reductions; the general conjecture is not resolved.
