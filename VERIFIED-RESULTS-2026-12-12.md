@@ -1,5 +1,7 @@
 # Verified results archive, 12 December 2026
 
+[Browse the results catalogue by status](results/)
+
 This index distinguishes constructive bounds from exclusions in restricted
 families. It is not a priority claim and does not replace the earlier
 research branches.

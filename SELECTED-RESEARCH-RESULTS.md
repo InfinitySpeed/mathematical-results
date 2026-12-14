@@ -1,5 +1,7 @@
 # Selected verified research results
 
+[Browse the results catalogue by status](results/)
+
 The research branches retain the complete experiment logs. These are selected proof or construction dossiers, copied into the topical catalogue with reproducibility files. A result is only as broad as its stated scope. No journal submission or acceptance is implied.
 
 | Result | Verified scope | Research source |

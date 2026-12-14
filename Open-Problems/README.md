@@ -1,5 +1,7 @@
 # Selected verified results, December 13–14, 2026
 
+[Browse the results catalogue by status](../results/)
+
 This index promotes selected proofs and reproducible certificates from `research/open-problems`. Each report states whether it resolves the stated question, proves a restricted result, improves a bound, or certifies finite cases. No closure of the general Erdős–Gyárfás, Erdős–Straus, or Conway 99 problems is claimed.
 
 | Date (UTC) | Verified result | Pinned research archive |

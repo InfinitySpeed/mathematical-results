@@ -1,0 +1,26 @@
+# Research and open problems
+
+[← Results catalogue](README.md)
+
+This page separates completed reductions from conjectures that are still open. Follow the dossier for precise hypotheses, what a failed test actually excludes, and reproducibility instructions.
+
+| Campaign | What is proved here | What remains |
+| :--- | :--- | :--- |
+| [Erdős–Gyárfás](../graph-theory/extremal-graphs/erdos-gyarfas/) | Degree restrictions, reductions for specified graph structures and certified order-41 slices | Unrestricted conjecture and the full order-41 case. |
+| [Erdős–Straus](../algebra-and-number-theory/number-theory/erdos-straus-denominator-restrictions/) | Denominator restrictions and exact obstructions to selected search recipes | Three unit fractions for every denominator. |
+| [Conway’s 99-graph](../graph-theory/extremal-graphs/conway-99/) | At most 112 rook grids and structural restrictions on a hypothetical graph | Existence or nonexistence of the graph. |
+| [Archdeacon–Jaeger](../graph-theory/colouring/archdeacon-jaeger/boundary-gluing/) | Gluing theorems and exact covers for specified families; [cutwidth-six case](../graph-theory/colouring/archdeacon-jaeger/cutwidth-six/) | Existence of an orientable five-colour cycle double cover in general. |
+| [Lonely Runner](../algebra-and-number-theory/number-theory/lonely-runner-two-deletions/) | Exact two-deletion spectrum and a terminal replacement regime | The unrestricted conjecture and unrestricted two-entry replacement classification. |
+| [Gui’s equivariant log-concavity](../algebra-and-number-theory/algebra/gui-equivariant-logconcavity/) | Higher ranks and an expanded stable range | The general conjecture. |
+| [Lehmer](../algebra-and-number-theory/number-theory/lehmer-reciprocal-filters/) | Exact filters for reciprocal-polynomial searches | A uniform positive gap above Mahler measure one. |
+| [Hadamard order 2676](../algebra-and-number-theory/algebra/hadamard-2676/) | Rigidity and lift restrictions in specified construction classes | Existence at order 2676 is not decided by these restrictions. |
+| [Snake polyominoes](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/) | Exact width-13 results | A formula for arbitrary rectangles. |
+
+## Explore the working archives
+
+- [Chronological reports and pinned research sources](../Open-Problems/README.md)
+- [Selected results promoted to topical dossiers](../SELECTED-RESEARCH-RESULTS.md)
+- [Fifteen-problem batch files](../Fifteen-Open-Problems/batches/)
+- [Open-problem research branch](https://github.com/InfinitySpeed/mathematical-results/tree/research/open-problems) · [Fifteen-problem research branch](https://github.com/InfinitySpeed/mathematical-results/tree/research/fifteen-open-problems) · [Jaeger research branch](https://github.com/InfinitySpeed/mathematical-results/tree/research/archdeacon-jaeger)
+
+Branch logs include unproved hypotheses and failed approaches. They are not listed as solved results or records.

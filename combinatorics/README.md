@@ -1,5 +1,7 @@
 # Combinatorics
 
+**Navigation:** [By status](../results/) · [All subject folders](../results/by-topic.md) · [Home](../README.md)
+
 | Open | What is inside |
 | :--- | :--- |
 | [**Binary orientable sequences**](codes-and-testing/binary-orientable-sequences/) | Exact maxima, witnesses and upper certificates |

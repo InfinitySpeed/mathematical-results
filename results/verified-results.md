@@ -1,0 +1,20 @@
+# Verified mathematical results
+
+[← Results catalogue](README.md)
+
+These results have a written proof, a checkable certificate, or both. This page emphasizes the conclusions and their limits. [Solved questions and exact endpoints](solved-questions.md) are separated from progress on unrestricted conjectures.
+
+| Dossier | Verified conclusion | Scope |
+| :--- | :--- | :--- |
+| [Metabelian Cayley graphs](../preprints/metabelian-cayley-cycles/manuscript.pdf) | Sharp uniform guarantees for cycles whose lengths are powers of two | The stated Cayley class and valences, not arbitrary graphs. |
+| [Ordered Cayley towers](../preprints/ordered-cayley-towers/manuscript.pdf) | Cycle lifting and sharp torsion-free nilpotent bounds in classes one through five | Tower assumptions and the specified nilpotent classes. |
+| [Reachability for DAG transformations](../combinatorics/boolean-complexity/arc-generated-dag-transformations/) | Polynomial-time decision at height at most two; NP-completeness already at height three | The stated map-composition system, not a separation of complexity classes. |
+| [Context-free additive bases](../algebra-and-number-theory/number-theory/context-free-additive-bases/) | Power-law growth of maximum representation counts for the stated language class | A special class of Erdős–Turán, not all sets of integers. |
+| [Integer domination](../graph-theory/domination/integer-grid-domination/) | An exact Lucas-number criterion for when strip and cylinder weights match a continuous bound, plus exact strip formulas | The stated strip/cylinder settings; arbitrary finite rectangles are not classified. |
+| [Tuza on forest cores](../graph-theory/extremal-graphs/tuza-irregular-spokes/) | An exact packing–covering theorem for arbitrary selected triangle lists on forest cores | Not general Tuza. |
+| [Lonely Runner](../algebra-and-number-theory/number-theory/lonely-runner-two-deletions/) | Exact spectrum after removing two speeds from an initial interval | This family only. |
+| [Rank-one bipartite walks](../graph-theory/random-walks/bipartite-rank-one-cover-time/) | Stationary cover-time theorem | Rank-one model, not unrestricted Aldous–Fill. |
+| [Truncated simplices](../graph-theory/graph-invariants/truncated-simplex-treewidth/) | Exact maximum treewidth **⌊d²/4⌋+d−1** | Graphs obtained by vertex truncation of a simplex, not general polytopes. |
+| [Robust AND](../Open-Problems/2026-12-14/1430-utc-robust-and-polynomials/) | Explicit continuous robust approximation of square-root degree | A direct construction matching the asymptotic order, not an exact finite-degree optimum or priority claim. |
+
+For the complete set of indexed reports, follow the [topical proof catalogue](../SELECTED-RESEARCH-RESULTS.md), [dated certified dossiers](../VERIFIED-RESULTS-2026-12-12.md), and [chronological open-problem index](../Open-Problems/).

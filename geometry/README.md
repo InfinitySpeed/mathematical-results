@@ -1,5 +1,7 @@
 # Geometry
 
+**Navigation:** [By status](../results/) · [All subject folders](../results/by-topic.md) · [Home](../README.md)
+
 | Open | What is inside |
 | :--- | :--- |
 | [**Circle packing**](packing/packomania/) | Packomania instances and coordinates |
