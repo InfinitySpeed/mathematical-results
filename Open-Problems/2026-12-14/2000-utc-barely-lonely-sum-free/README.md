@@ -5,7 +5,7 @@ Let V consist of eight distinct positive integers. Write ML(V) = max over real t
 ## State of the art before experiments
 
 - [Yi–Gill–Kim–Bu, arXiv:2610.40694v3](https://arxiv.org/html/2610.40694v3): Conjecture 1.20 states the question for every n >= 4; Proposition 20.2 and Table 4 check max V <= 256 for eight speeds. Theorem 15.9 handles seven speeds for all maxima at threshold 1/7. For n=4 the equality comparator without a triple is explicit; Proposition 20.3 rules out equality without a triple for n=5 and n=6. Their Corollary 18.7 explains a Fourier support restriction, not a general impossibility result.
-- Corollary 15.6(iii) supplies a conditional absolute norm bound of 12,065,804,452,964 for primitive eight-speed counterexamples, based on their hypothesis (M), the three-template seven-speed tight classification attributed to Marshall. Thus the finite census does not settle the unbounded question.
+- Corollaries 15.10–15.11 and Theorem B9.1 supersede the conditional estimate in Corollary 15.6: seven-speed tight instances are fully classified, and any primitive eight-speed counterexample has Euclidean norm strictly below 3,898,150,815. The general question is therefore finite, but its residual range is not resolved.
 - [Rosenfeld, nine runners including the stationary runner](https://arxiv.org/abs/2512.01912) concerns the weaker classical threshold 1/9. Later higher-runner existence results at the classical threshold are not comparable.
 - Searches for the exact conjecture number, the Schur-triple formulation and the eight-speed comparator produced no independent resolution beyond this baseline. This is not a priority guarantee.
 
