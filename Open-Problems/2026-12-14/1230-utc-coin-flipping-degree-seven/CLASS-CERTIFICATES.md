@@ -4,6 +4,7 @@
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Invariant | 12 | 218,501 | 172,014 | 152,093 | 19,921 |
 | Complement-reflection | 12 | 2,752,104 | 1,780,934 | 1,469,102 | 311,832 |
+| Complement-reflection independent Newton | 14 | 2,405,896 | 1,780,934 | 1,469,102 | 311,832 |
 | Invariant alternate | 16 | 205,856 | 172,014 | not accelerated | 172,014 |
 | Invariant independent Newton | 14 | 211,241 | 172,014 | not accelerated | 172,014 |
 
@@ -14,3 +15,5 @@ A second fast path precomputes each degree-192 coefficient as a linear function 
 The unaccelerated, independently checked invariant class has a single normalized polynomial below the required sign bounds at n=479,955, namely (30, -267, 597), so the vertex-level claim is uniqueness only up to the stated output complement.
 
 Witness complement-reflection numerator at n=28,415,295, j=24,210,726 is -28010411479485105810460765471400118480. Invariant witness complementary numerator at n=479,955, j=39,250 is -492685733619885701016000.
+
+The independent complement-reflection upper replay checks all of the hard cases by the integer Newton difference method and visits 12,228,682 exact intervals; the primary Bernstein route visited 4,993,437. Admissibility counts, slope counts and checksum agree on both distinct sample overcovers. Uniqueness is not claimed in this class.

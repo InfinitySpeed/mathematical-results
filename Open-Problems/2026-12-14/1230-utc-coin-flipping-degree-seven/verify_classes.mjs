@@ -100,14 +100,15 @@ for(let c=-cap;c<=cap;c++){
  let low=target,high=target*2n;while(!pass(high)){high*=2n;if(high>1n<<70n)throw Error(`bad strict admissibility: ${[A,B,C]}`)}while(high-low>1n){let m=(low+high)/2n;if(pass(m))high=m;else low=m}
  target=high;best=high;records.push({abc:[A,B,C],H,n:`${best}`})
  }
- if(independent){let n=target-1n;if(!pass(n))witnesses.push([A,B,C])}
+ if(independent){let n=target-1n;if(!anti&&!pass(n))witnesses.push([A,B,C])}
  }
  }
 }
 return {anti,M,cap:Number(cap),good,tested,basis,records,groups,checksum,witnesses,quick,sturmCalls,hard,target:`${target}`,totalNodes};
 }
 function replay(which){
- const anti=which==="complement";
+ const anti=which==="complement"||which==="complement-dual";
+ if(which==="complement-dual"){ const z=symmetry(14,true,28415296),expected={"target":"28415296","good":1780934,"tested":2405896,"basis":538361,"quick":1469102,"hard":311832,"totalNodes":12228682,"checksum":626046533}; for(let k of Object.keys(expected))if(z[k]!==expected[k])throw Error("dual receipt mismatch "+k); return z; }
  const z=symmetry(12,anti,false),exp=anti?{"target":"28415296","good":1780934,"tested":2752104,"basis":625317,"quick":1469102,"hard":311832,"totalNodes":4993437,"checksum":626046533}:{"target":"479956","good":172014,"tested":218501,"basis":111392,"quick":152093,"hard":19921,"totalNodes":665867,"checksum":493704352};
  for(const k of Object.keys(exp))if(exp[k]!==z[k])throw Error("census mismatch "+k+" "+z[k]);
  return z;
