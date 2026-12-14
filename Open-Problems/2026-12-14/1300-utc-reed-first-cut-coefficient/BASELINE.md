@@ -1,0 +1,7 @@
+# Baseline — 2026-12-14 13:00 UTC
+
+Target: sharp universal first-cut coefficient c_cut for orientations with no directed triangles, not Reed's already refuted claim c_cut≤1/2, and not the distinct global Chudnovsky–Seymour–Sullivan feedback conjecture. For each nontrivial directed cut take the forward arcs divided by missing pairs (0/0=0, positive/0=∞); minimize over all proper vertex sets and take the supremum over eligible graphs.
+
+Peng and Wu, [11 December 2026 primary paper, Theorem 1.3](https://hexagonmath.org/2612.01193v1), prove sqrt((3+sqrt(3))/18)≤c_cut≤20000/23213; their symmetric five-clique construction is sharp **within its three-parameter family**, not universally. The original half-cut problem is Reed's question as cited there. Inspected full recursive upstream GitHub tree [b97f4d418ae6a82ea61f6774e2718e9f0ad422e5](https://github.com/zxcipo753/disproof-reed-partition-conjecture-css/tree/b97f4d418ae6a82ea61f6774e2718e9f0ad422e5), all three commits and structural artifact names; no later determination found. Alternate terms: Reed first-cut/partition coefficient, 3-free digraph partition, triangle-free orientation min directed cut versus holes, CSS local half-bound. Do not confuse the cut coefficient with the conjectural global feedback coefficient.
+
+Plan: test exact weighted interface calculus around the prior seven-class templates, then try independent larger or more asymmetric 3-free templates, with rational cut verification. No experiment was run before this archived baseline.
