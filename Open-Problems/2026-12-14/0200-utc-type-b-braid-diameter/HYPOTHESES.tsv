@@ -1,0 +1,15 @@
+id	stage	hypothesis	verdict
+H01	1	Length-increasing weak-order paths enumerate reduced words exactly	Exact definition and independent per-element size/count controls
+H02	1	Integer span Gram test identifies support of every rank-two flat	Proved determinant test
+H03	1	Coordinate, signed triple, and disjoint-root plane classification matches span computation	Confirmed in independent audit
+H04	2	B2 is an upper-bound control	Every element attains upper bound
+H05	2	Every B3 element satisfies the conjectured upper bound	48 exact checks
+H06	2	Every B4 element satisfies the conjectured upper bound	384 exact checks, 103484 words
+H07	2	Every B4 element attains the upper bound	Refuted: 166 strict gaps
+H08	2	Largest B4 gap is below 14	Refuted: gap 14 at [1,-4,-3,-2]
+H09	3	Two independently encoded braid adjacency operators agree	Exact check of every generated B4 and A4 adjacency list
+H10	3	Rank and combinatorial plane-count kernels agree	Every B4 and A4 element checked
+H11	3	Starting from the last rather than the first word changes exact diameters	Rejected; complete vector agrees
+H12	3	Type A4 provides matching parabolic control	120 elements, 3061 words, all upper checks pass
+H13	4	Case bounds extend over disconnected standard parabolics	Exact shuffle-product formula; use standard support invariance
+H14	4	The rank-4 result covers all ranks unrestricted	Not proved; high-rank connected support remains open
