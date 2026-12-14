@@ -1,0 +1,36 @@
+ID	pass	test	status	evidence
+A1	threshold projection	rank gap bound	proved	regular simplex and strictly obtuse residual block
+A2	independent rank	rank gap bound	proved	Perron–Frobenius multiplicity
+A3	rank-two geometry	positive within-axis relation	proved	no mixed signs; omitted vector gives contradiction
+A4	rank-two geometry	ordered rank-three level contingency	proved	both residual triples span the plane; centered contingency has rank two
+A5	rank-two geometry	diagonal uniquely reconstructed	proved	positive relation and covariance formula
+A6	rank-two geometry	two singleton levels cannot coexist in a saturated axis	proved	proportional rows contradict strict ordered kernel
+C1	fixed-margin controls	4:4:4:5 vs 4:4:4:5	exact	13450 tables, 0 ordered, 0 residual fits
+C2	fixed-margin controls	4:4:4:5 vs 1:5:5:6	exact	4945 tables, 0 ordered, 0 residual fits
+C3	fixed-margin controls	4:4:4:5 vs 1:1:7:8	exact	1069 tables, 0 ordered, 0 residual fits
+C4	fixed-margin controls	4:4:4:5 vs 2:5:5:5	exact	9057 tables, 1 ordered, 0 residual fits
+C5	fixed-margin controls	4:4:4:5 vs 3:4:5:5	exact	11932 tables, 2 ordered, 0 residual fits
+C6	fixed-margin controls	4:4:4:5 vs 1:7:8:1	exact	1069 tables, 0 ordered, 0 residual fits
+C7	fixed-margin controls	4:4:4:5 vs 1:4:8:4	exact	3346 tables, 1 ordered, 0 residual fits
+C8	fixed-margin controls	4:4:4:5 vs 5:4:4:4	exact	13450 tables, 0 ordered, 0 residual fits
+C9	fixed-margin controls	4:4:4:5 vs 3:5:5:4	exact	11932 tables, 0 ordered, 0 residual fits
+C10	fixed-margin controls	4:4:4:5 vs 3:6:6:2	exact	6687 tables, 2 ordered, 0 residual fits
+C11	fixed-margin controls	1:5:5:6 vs 1:5:5:6	exact	2117 tables, 0 ordered, 0 residual fits
+C12	fixed-margin controls	1:5:5:6 vs 1:1:7:8	exact	569 tables, 0 ordered, 0 residual fits
+C13	fixed-margin controls	1:5:5:6 vs 2:5:5:5	exact	3576 tables, 0 ordered, 0 residual fits
+C14	fixed-margin controls	1:5:5:6 vs 3:4:5:5	exact	4489 tables, 1 ordered, 0 residual fits
+C15	fixed-margin controls	1:5:5:6 vs 1:7:8:1	exact	569 tables, 0 ordered, 0 residual fits
+C16	fixed-margin controls	1:5:5:6 vs 1:4:8:4	exact	1496 tables, 0 ordered, 0 residual fits
+C17	fixed-margin controls	1:5:5:6 vs 5:4:4:4	exact	4945 tables, 0 ordered, 0 residual fits
+C18	fixed-margin controls	1:5:5:6 vs 3:5:5:4	exact	4489 tables, 0 ordered, 0 residual fits
+C19	fixed-margin controls	1:5:5:6 vs 3:6:6:2	exact	2757 tables, 0 ordered, 0 residual fits
+C20	fixed-margin controls	2:5:5:5 vs 2:5:5:5	exact	6351 tables, 1 ordered, 0 residual fits
+C21	fixed-margin controls	2:5:5:5 vs 3:4:5:5	exact	8148 tables, 2 ordered, 0 residual fits
+C22	fixed-margin controls	2:5:5:5 vs 1:4:8:4	exact	2457 tables, 0 ordered, 0 residual fits
+C23	fixed-margin controls	3:4:5:5 vs 3:4:5:5	exact	10652 tables, 1 ordered, 0 residual fits
+C24	fixed-margin controls	3:4:5:5 vs 1:4:8:4	exact	3061 tables, 1 ordered, 0 residual fits
+C25	fixed-margin controls	1:4:8:4 vs 1:4:8:4	exact	1189 tables, 0 ordered, 0 residual fits
+C26	fixed-margin controls	5:4:4:4 vs 5:4:4:4	exact	13450 tables, 0 ordered, 0 residual fits
+C27	fixed-margin controls	3:5:5:4 vs 3:5:5:4	exact	10652 tables, 1 ordered, 0 residual fits
+C28	fixed-margin controls	3:6:6:2 vs 3:6:6:2	exact	3776 tables, 1 ordered, 0 residual fits
+E1	global exact scan	all ordered 4x4 total-17 tables required by rank-two geometry	exact dual	26121508 prefixes; 994434 ordered right; 24536 ordered both; 0 fit
