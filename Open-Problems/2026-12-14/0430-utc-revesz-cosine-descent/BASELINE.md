@@ -1,0 +1,5 @@
+# Pre-test literature gate, 2026-12-14 04:30 UTC
+
+Target: Révész's finite-degree extremal first cosine coefficient, and specifically whether there is strict improvement at each degree. For f(x)=1+sum b_j cos(jx) nonnegative everywhere with b_j>=0 for j>=2, let A_n be the smallest possible first coefficient in degree at most n. [Mingon Kim, Finite endpoints and strict descent, Hexagon 2612.01435v1 (11 December 2026)](https://hexagonmath.org/2612.01435v1), references Révész Question 4 (2007), certifies all individual steps from degree 6 through degree 280, and gives less local inequalities at arbitrary degrees. It explicitly leaves every single step beyond 280 open. [Kim, the Dec 13 companion](https://hexagonmath.org/2612.01522v1) concerns unrestricted endpoint nonattainment and a limiting interval, not exact comparison of the next finite degrees. No later same-scope extension beyond 280 was located. Planned approach: primal/dual fixed-degree bounds with certified continuous positivity. Earlier rotation on coalitional game and circulant weighing matrix orbits are distinct.
+
+This ledger was frozen before mathematical tests for the occurrence.
