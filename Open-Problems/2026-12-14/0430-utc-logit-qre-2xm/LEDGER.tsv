@@ -1,0 +1,51 @@
+ID	stage	test	status	evidence
+A1	scalar elimination	equilibrium roots uniquely determine second response	proved	softmax elimination
+A2	scalar elimination	equal slopes merge and effective distinct count r controls bounds	proved	positive coefficient aggregation
+A3	scalar elimination	simple scalar root equals regular logit equilibrium	proved	Jacobian Schur complement
+A4	root variation	multiplicity-counting Laplace sign variation, interpolation proof	proved	Chebyshev system and orthogonality
+A5	root variation	independent multiplicity argument by differential sign stripping	proved	polynomial multipliers and weighted Rolle
+A6	kernel construction	Frullani transformation and analytic domination	proved	integral differentiation and opposing variable substitutions
+A7	kernel construction	r−1 signs after cancelling poles	proved	strict between-pole derivative and nonzero product limits
+A8	sharpness	2r−1 universal bound counting multiplicity	proved	annihilator and sign-variation lemma
+A9	sharpness	explicit all-m staircase achieves bound regularly	proved	uniform margin and alternating signs
+A10	extension	positive logarithmic mixtures retain exact scalar bound	proved	translated poles and independent concentrated centers
+S2	independent staircase replay	m=2	exact	4 rational enclosed endpoint signs
+S3	independent staircase replay	m=3	exact	6 rational enclosed endpoint signs
+S4	independent staircase replay	m=4	exact	8 rational enclosed endpoint signs
+S5	independent staircase replay	m=5	exact	10 rational enclosed endpoint signs
+S6	independent staircase replay	m=6	exact	12 rational enclosed endpoint signs
+S7	independent staircase replay	m=7	exact	14 rational enclosed endpoint signs
+S8	independent staircase replay	m=8	exact	16 rational enclosed endpoint signs
+S9	independent staircase replay	m=9	exact	18 rational enclosed endpoint signs
+S10	independent staircase replay	m=10	exact	20 rational enclosed endpoint signs
+S11	independent staircase replay	m=11	exact	22 rational enclosed endpoint signs
+S12	independent staircase replay	m=12	exact	24 rational enclosed endpoint signs
+S13	independent staircase replay	m=13	exact	26 rational enclosed endpoint signs
+S14	independent staircase replay	m=14	exact	28 rational enclosed endpoint signs
+S15	independent staircase replay	m=15	exact	30 rational enclosed endpoint signs
+S16	independent staircase replay	m=16	exact	32 rational enclosed endpoint signs
+S17	independent staircase replay	m=17	exact	34 rational enclosed endpoint signs
+K1	kernel signs	r=2	exact	1 slope gaps with exact signed brackets
+K2	kernel signs	r=3	exact	2 slope gaps with exact signed brackets
+K3	kernel signs	r=4	exact	3 slope gaps with exact signed brackets
+K4	kernel signs	r=5	exact	4 slope gaps with exact signed brackets
+K5	kernel signs	r=6	exact	5 slope gaps with exact signed brackets
+K6	kernel signs	r=7	exact	6 slope gaps with exact signed brackets
+K7	kernel signs	r=8	exact	7 slope gaps with exact signed brackets
+K8	kernel signs	r=9	exact	8 slope gaps with exact signed brackets
+K9	kernel signs	r=10	exact	9 slope gaps with exact signed brackets
+K10	kernel signs	r=11	exact	10 slope gaps with exact signed brackets
+K11	kernel signs	r=12	exact	11 slope gaps with exact signed brackets
+K12	kernel signs	r=13	exact	12 slope gaps with exact signed brackets
+M1	slope merging	unmerged length 1	exact	independent rational coefficient totals
+M2	slope merging	unmerged length 2	exact	independent rational coefficient totals
+M3	slope merging	unmerged length 3	exact	independent rational coefficient totals
+M4	slope merging	unmerged length 4	exact	independent rational coefficient totals
+M5	slope merging	unmerged length 5	exact	independent rational coefficient totals
+M6	slope merging	unmerged length 6	exact	independent rational coefficient totals
+M7	slope merging	unmerged length 7	exact	independent rational coefficient totals
+M8	slope merging	unmerged length 8	exact	independent rational coefficient totals
+M9	slope merging	unmerged length 9	exact	independent rational coefficient totals
+M10	slope merging	unmerged length 10	exact	independent rational coefficient totals
+M11	slope merging	unmerged length 11	exact	independent rational coefficient totals
+M12	slope merging	unmerged length 12	exact	independent rational coefficient totals
