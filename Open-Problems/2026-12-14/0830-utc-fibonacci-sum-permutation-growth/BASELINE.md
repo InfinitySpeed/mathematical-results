@@ -1,0 +1,5 @@
+# Literature gate — 2026-12-14 08:30 UTC
+
+Target: Tyler B. Hughes's [Dec 3 Hexagon 2612.00280v1](https://hexagonmath.org/2612.00280v1), Conjecture 8: writing a(k) for the number of permutations of 1,...,k whose i+π(i) are Fibonacci numbers, are the strict records of a(k)^(1/k) exactly k=F_j−1 (j≥5)? Figure 3 provides exact evidence through k=40, not an all-order proof. The same paper §6 asks for the uniqueness locus of the analogous Lucas count including L0=2. These are distinct from the known Fibonacci uniqueness result proved in that source and from prior rotation's unrelated distinct multiplication-table products.
+
+[Zhi-Wei Sun, 1811.10503](https://arxiv.org/abs/1811.10503) gives both involution existence statements and early counts. [OEIS A097082](https://oeis.org/A097082) records Layman's Fibonacci count, so do not equate any finite tabulation with new values or global truth. Exact-title and conjecture search did not locate a superseding primary proof. Try structural recurrences from the bipartite graph, then exact replay.
