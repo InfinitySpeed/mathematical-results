@@ -46,6 +46,8 @@ For `jobs/n41-h11.cnf` and `jobs/n41-h12.cnf`, omit `--no-SMS` and append
 
 Any **minimum-edge** order-41 counterexample has [at most 72 edges](72-edge-minimal-cap/). At exactly 72 edges it also has [at most six high vertices](72-edge-seven-high-excluded/). The order-41 conjecture remains open.
 
+In the six-high 72-edge case the cubic-induced graph [must have two or three branches](72-edge-six-high-zero-one-branch-excluded/).
+
 ## Fixed-auxiliary continuation
 
 The [follow-up dossier](fixed-auxiliary/) gives the full native replays
