@@ -1,0 +1,5 @@
+# Pre-test literature gate, 2026-12-14 04:30 UTC
+
+Target: the maximum number of regular logit quantal response equilibria for 2-by-m bimatrix games. [Exceeding Universal Nash Equilibrium Bounds with Logit Quantal Response Equilibria, Hexagon 2612.00565v1](https://hexagonmath.org/2612.00565v1), Theorem 3.2 and Conjecture 3.4, proves 2m−1 as a lower bound, a polynomial upper bound, and conjectures exact 2m−1 (in particular five for m=3). It explicitly leaves exact 2-by-3 and higher open. [McKelvey–Palfrey 1995, Quantal Response Equilibria for Normal Form Games](https://doi.org/10.1006/game.1995.1023) is the original model. No later proof for 2-by-3 or general sharp comparison was located. Planned route: one-variable softmax elimination, Rolle/variation arguments, exact sign test only for any explicit construction. No overlap with 04:00 circulant weighing matrix or earlier rotations; an accidentally started duplicate Révész screen was withdrawn before any test and is not this occurrence's target.
+
+This ledger was frozen before mathematical tests for this occurrence.
