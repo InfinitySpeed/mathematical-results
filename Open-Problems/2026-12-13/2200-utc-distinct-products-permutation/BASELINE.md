@@ -1,0 +1,5 @@
+# Baseline gate (2026-12-13, 22:00 UTC)
+
+In an n by n multiplication table, select one cell per row and column while minimizing the number M(n) of distinct integers selected. [Daniel Pereira de Melo, How few distinct products can a permutation produce?, December 12, 2026](https://hexagonmath.org/2612.01463v1) reports exact solver optima through n=44 (M(43)=M(44)=11), with a certificate attached for 44. Its Question 1 asks whether log(n/M(n))/log log n converges; the reported interval for limiting exponents is [1/2, 2-sqrt(2)]. No later primary exact table found in targeted searches of that title/parameter. This differs from counting all products of a multiplication table and from the prior permutation-pattern or distinct-subset-sum rotations.
+
+Planned progression: exact cover relaxation and independent optimum replay; inspect its gaps to the perfect-matching requirement; exploit structural or numerical gaps to extend the finite public frontier; independently verify witnesses, bounds and scope. No asymptotic result presupposed. Recorded before experiments.

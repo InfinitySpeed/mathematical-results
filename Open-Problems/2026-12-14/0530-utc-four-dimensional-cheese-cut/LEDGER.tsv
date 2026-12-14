@@ -1,0 +1,51 @@
+id	stage	test	status	evidence
+T1	analytic	diagonal-ray interval reduction	proved	n^4−(n−1)^4 chains
+T2	analytic	normal cone matching upper	proved	chain cover by disjoint offset intervals
+T3	analytic	determinant leaf proof	proved	positive cone section vertices
+T4	analytic	explicit all-n tilted witness	proved	8n^3+3n²−26n+21 over 3
+T5	analytic	exact gain over best diagonal	proved	(n−2)^2
+T6	analytic	d-dimensional constructive transfer	proved	two extra coefficient layers
+N2	exact finite	side 2	known/control	15 cells; 1 cone nodes, 1 leaves, 4 determinant vertices, 0 links
+N3	exact finite	side 3	known/control	63 cells; 1 cone nodes, 1 leaves, 4 determinant vertices, 2 links
+N4	exact finite	side 4	exact new endpoint	159 cells; 43 cone nodes, 22 leaves, 137 determinant vertices, 352 links
+N5	exact finite	side 5	exact new endpoint	322 cells; 55 cone nodes, 28 leaves, 177 determinant vertices, 1316 links
+N6	exact finite	side 6	exact new endpoint	567 cells; 67 cone nodes, 34 leaves, 209 determinant vertices, 3536 links
+N7	exact finite	side 7	exact new endpoint	910 cells; 95 cone nodes, 48 leaves, 313 determinant vertices, 9360 links
+N8	exact finite	side 8	exact new endpoint	1367 cells; 99 cone nodes, 50 leaves, 293 determinant vertices, 16400 links
+D2N2	dimension control	2 dimensions, side 2	exact	3 literal cells; diagonal 3; gain 0
+D2N3	dimension control	2 dimensions, side 3	exact	5 literal cells; diagonal 5; gain 0
+D2N4	dimension control	2 dimensions, side 4	exact	7 literal cells; diagonal 7; gain 0
+D2N5	dimension control	2 dimensions, side 5	exact	9 literal cells; diagonal 9; gain 0
+D2N6	dimension control	2 dimensions, side 6	exact	11 literal cells; diagonal 11; gain 0
+D3N2	dimension control	3 dimensions, side 2	exact	7 literal cells; diagonal 7; gain 0
+D3N3	dimension control	3 dimensions, side 3	exact	19 literal cells; diagonal 19; gain 0
+D3N4	dimension control	3 dimensions, side 4	exact	35 literal cells; diagonal 34; gain 1
+D3N5	dimension control	3 dimensions, side 5	exact	57 literal cells; diagonal 55; gain 2
+D3N6	dimension control	3 dimensions, side 6	exact	82 literal cells; diagonal 79; gain 3
+D4N2	dimension control	4 dimensions, side 2	exact	15 literal cells; diagonal 15; gain 0
+D4N3	dimension control	4 dimensions, side 3	exact	62 literal cells; diagonal 61; gain 1
+D4N4	dimension control	4 dimensions, side 4	exact	159 literal cells; diagonal 155; gain 4
+D4N5	dimension control	4 dimensions, side 5	exact	322 literal cells; diagonal 313; gain 9
+D4N6	dimension control	4 dimensions, side 6	exact	567 literal cells; diagonal 551; gain 16
+D5N2	dimension control	5 dimensions, side 2	exact	31 literal cells; diagonal 31; gain 0
+D5N3	dimension control	5 dimensions, side 3	exact	203 literal cells; diagonal 201; gain 2
+D5N4	dimension control	5 dimensions, side 4	exact	695 literal cells; diagonal 681; gain 14
+D5N5	dimension control	5 dimensions, side 5	exact	1791 literal cells; diagonal 1751; gain 40
+D5N6	dimension control	5 dimensions, side 6	exact	3772 literal cells; diagonal 3681; gain 91
+D6N2	dimension control	6 dimensions, side 2	exact	63 literal cells; diagonal 63; gain 0
+D6N3	dimension control	6 dimensions, side 3	exact	629 literal cells; diagonal 623; gain 6
+D6N4	dimension control	6 dimensions, side 4	exact	2970 literal cells; diagonal 2920; gain 50
+D6N5	dimension control	6 dimensions, side 5	exact	9572 literal cells; diagonal 9381; gain 191
+D6N6	dimension control	6 dimensions, side 6	exact	24527 literal cells; diagonal 24017; gain 510
+H2	tilt formula control	side 2..5	exact	literal strict cube intersections
+H6	tilt formula control	side 6..9	exact	literal strict cube intersections
+H10	tilt formula control	side 10..13	exact	literal strict cube intersections
+H14	tilt formula control	side 14..17	exact	literal strict cube intersections
+H18	tilt formula control	side 18..21	exact	literal strict cube intersections
+H22	tilt formula control	side 22..25	exact	literal strict cube intersections
+H26	tilt formula control	side 26..29	exact	literal strict cube intersections
+H30	tilt formula control	side 30..33	exact	literal strict cube intersections
+H34	tilt formula control	side 34..37	exact	literal strict cube intersections
+H38	tilt formula control	side 38..40	exact	literal strict cube intersections
+B1	bounded exploration	18,127 primitive sorted normals through 24 for sides 2..12	exact bounded	not used for unrestricted upper and no exact order claimed above 8
+B2	priority control	Hughes 4D n=3 Prop. 11	known	63 reproduced; not a new order

@@ -1,0 +1,27 @@
+# Binary X-rays at bounded Landau slack
+
+For a nondecreasing score sequence $d_1,\dots,d_n$, its Landau slack is $g_i=\sum_{j=1}^{i}d_j-\binom{i}{2}$, with $g_0=0$. Landau's conditions are $g_i\ge0$ and $g_n=0$. Monotonicity of the scores says $g_{i+1}\ge2g_i-g_{i-1}-1$. Conversely, these conditions define a tournament score sequence by differences $d_i=i-1+g_i-g_{i-1}$, using Landau's theorem. In particular, the first score is nonnegative, the last is at most $n-1$, and the scores are nondecreasing.
+
+**Theorem.** For every $n$, if $\max_i g_i\le 18$, there is a permutation $\pi$ of $[n]$ whose sums $r+\pi(r)$ are pairwise distinct and equal, as a set, to $\{d_i+i+1:1\le i\le n\}$. The finite proof computation is independent of $n$. The unrestricted conjecture remains open.
+
+## Exact reduction
+
+Let $R_i,C_i$ be the row and column indices used by the first $i$ sums in increasing order; both sets have size $i$. For such a set $U$, define $e(U)=\sum_{u\in U}u-i(i+1)/2$. The necessary equation $e(R_i)+e(C_i)=g_i$ follows by summing the first $i$ prescribed sums. Conversely, if both sets grow by one index and satisfy that equation throughout, subtracting successive equations gives exactly the desired new sum. A return to $g_n=0$ forces both terminal sets to equal $[n]$, since an $n$-set of positive indices has excess zero only for $[n]$. Therefore no right boundary for indices is needed while building the sets.
+
+Encode $U=\{u_1<\cdots<u_i\}$ by the descending partition $\lambda=(u_i-i,u_{i-1}-(i-1),\ldots)$ after dropping zeros. Its weight is $e(U)$. Relative to cut $i$, its exceptional occupied positions are $\lambda_j-(j-1)$ for $1\le j\le\ell(\lambda)$. All positions at most $-\ell(\lambda)$ are occupied if we include permanently occupied phantom indices at most zero. Choose an unoccupied position $v$ from $1-\ell(\lambda)$ through $K+1$ for the next positive index. Any larger position alone contributes more than $K$ to the next excess. Insert it, sort the exceptional list in decreasing order, subtract $1,0,-1,\ldots$, and omit zeros. This yields exactly the successor partitions of weight at most $K$. The pair of partitions has combined weight $g_i$; an exchange of the two axes is immaterial.
+
+An independent representation encodes occupied indices in the $2K$ positions $1-K,\ldots,K$ relative to $i$. Positions at most $-K$ are occupied and positions above $K$ are vacant: missing an index at most $i-K$ forces excess at least $K+1$, and occupying an index greater than $i+K$ forces the same. The initial mask has its low $K$ bits set because of the phantoms. Insert an unoccupied bit $j$ between $0$ and $2K$ (the extra high bit is initially unoccupied). The low bit must now be occupied because it leaves the window. Shift down by one bit; the excess changes by $j-K$. This generates successors directly without enumerating partitions.
+
+## Automaton closure
+
+A state consists of the previous and current heights and the feasible subset of the pair states. Each legal next height uses the second-difference inequality, with initial previous height artificially zero, which permits all possible first heights. For each new height apply the matching transfer to the feasible subset. Failure at a return to zero means the subset is empty; a nonempty return must give the empty pair of partitions, equivalently two initial masks.
+
+Both replay implementations use an exact compression. For fixed two heights, a smaller feasible subset is stronger: all transfers preserve inclusion. Keep minimal subsets, discard new supersets, and deactivate old supersets when replaced. Upon completion each remaining representative was expanded; every successor under an allowed height contains some remaining representative at the next heights, since subsequent absorptions and deletions only move downward. This finite check plus induction excludes a failing terminal word, even if an actual reachable feasible subset was omitted. A second exact cut: with new slope $u>0$, the slope decreases by at most one per step, so $g+u(u-1)/2>K$ precludes eventual return within the slab and is omitted.
+
+The class has arbitrary lengths even among score sequences with no internal zero slack: take $g_i=1$ for $1\le i<n$, then zero at both endpoints, for $n\ge3$. At any fixed height $K\ge1$, the path that increases by ones to $K$, remains there for any positive number of steps, and decreases by ones to zero is a further example. No inference is made for general higher slack.
+
+The question and priority boundaries are in [BASELINE.md](BASELINE.md). No earlier theorem for this exact arbitrary-order bounded-slack class was located, but no proof of priority is claimed.
+
+## Reproduce
+
+Run `node partitions.mjs` and independently `node windows.mjs`. Each asserts the endpoint counts: 4,135 states enqueued, 4,130 states processed and retained, 9,049 outgoing transfers tested, 4,915 absorptions, and 5 replacements. Node 20+; no dependencies, network, GPU, external solver, or randomness. Use `--all` for the compression controls. The unreduced implementations `partition-full.mjs` and `window-full.mjs` reproduce the complete-reachability agreement for K=0 through K=12 by default and through K=15 with `--medium`. Run `node finite-controls.mjs` for a literal permutation-vs-score-sequence comparison for n=1 through n=10. See [LEDGER.tsv](LEDGER.tsv) for checked cases. Metrics count computational states and transfers, not score sequences of any fixed or unbounded size.

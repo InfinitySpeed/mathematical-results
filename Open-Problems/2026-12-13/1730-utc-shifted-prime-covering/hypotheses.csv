@@ -1,0 +1,16 @@
+round,target,result,details
+1,public-range-56000,exact-reproduced,42636 states and historical exact rational minimum
+2,range-65000,proved,2328 states
+2,range-67000,proved,19992 states
+2,range-68000,proved,26184 states
+3,range-69000,proved,16474 orbit residuals with modulus 162 split
+3,range-70000,proved,17242 orbit residuals
+3,range-72000,proved,33946 orbit residuals
+3,range-above-documented-endpoint,incomplete,exploratory capped searches not evidence of failure of theorem
+4,maximum-factor-7,proved,baseline unbounded smoothness reproduced
+4,maximum-factor-11,proved,integer grid and exact infinite tail
+4,maximum-factor-13,proved,integer grid and exact infinite tail
+4,maximum-factor-17,proved,192 orbits and all infinite tail accounted
+4,maximum-factor-19,incomplete,19-smooth range remains open here
+4,maximum-factor-23,incomplete,large surviving families
+5,toy-projection-sweep,77 exact scoped controls,see TOY-CASES.csv

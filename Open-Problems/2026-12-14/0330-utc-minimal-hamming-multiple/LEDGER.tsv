@@ -1,0 +1,49 @@
+id	pass	tested scope	status	evidence
+A1	analytic	unit-power residue characterization	proved	README
+A2	analytic	cyclic-carry finite Mersenne divisor reduction	proved	README
+A3	analytic	density zero for weights 1 and 2	proved	README
+A4	analytic	finite lower-tail weighted contribution	proved	README
+C4095	bounded modulus scan	odd moduli <= 4095	exact	3.34289314031523826419 with Mersenne baseline through exponent 18
+C16383	bounded modulus scan	odd moduli <= 16383	exact	3.35356228625019804600 with Mersenne baseline through exponent 18
+C32767	bounded modulus scan	odd moduli <= 32767	exact	3.35744320365591812683 with Mersenne baseline through exponent 18
+C65535	bounded modulus scan	odd moduli <= 65535	exact	3.36056534525300455476 with Mersenne baseline through exponent 18
+J18	Mersenne supplement	divisors beyond cutoff through exponent 18	exact dual	3.36056534525300455476; 3 candidate divisors
+J20	Mersenne supplement	divisors beyond cutoff through exponent 20	exact dual	3.36060469749746019774; 9 candidate divisors
+J22	Mersenne supplement	divisors beyond cutoff through exponent 22	exact dual	3.36061394693145407530; 14 candidate divisors
+J24	Mersenne supplement	divisors beyond cutoff through exponent 24	exact dual	3.36068527556480488766; 41 candidate divisors
+J26	Mersenne supplement	divisors beyond cutoff through exponent 26	exact dual	3.36068597368181637556; 45 candidate divisors
+D4	finite tail	subset of minimum weight >= 4	exact dual	569 antichain moduli; truncated density 0.223415083218
+D5	finite tail	subset of minimum weight >= 5	exact dual	114 antichain moduli; truncated density 0.070261957536
+D6	finite tail	subset of minimum weight >= 6	exact dual	51 antichain moduli; truncated density 0.034663403860
+D7	finite tail	subset of minimum weight >= 7	exact dual	27 antichain moduli; truncated density 0.016221596957
+D8	finite tail	subset of minimum weight >= 8	exact dual	24 antichain moduli; truncated density 0.008242120720
+D9	finite tail	subset of minimum weight >= 9	exact dual	16 antichain moduli; truncated density 0.003936367870
+D10	finite tail	subset of minimum weight >= 10	exact dual	16 antichain moduli; truncated density 0.001984833218
+D11	finite tail	subset of minimum weight >= 11	exact dual	15 antichain moduli; truncated density 0.000980321735
+D12	finite tail	subset of minimum weight >= 12	exact dual	15 antichain moduli; truncated density 0.000492280467
+D13	finite tail	subset of minimum weight >= 13	exact dual	13 antichain moduli; truncated density 0.000244102392
+D14	finite tail	subset of minimum weight >= 14	exact dual	13 antichain moduli; truncated density 0.000122046972
+D15	finite tail	subset of minimum weight >= 15	exact dual	12 antichain moduli; truncated density 0.000061017963
+D16	finite tail	subset of minimum weight >= 16	exact dual	11 antichain moduli; truncated density 0.000030502082
+D17	finite tail	subset of minimum weight >= 17	exact dual	10 antichain moduli; truncated density 0.000015243851
+D18	finite tail	subset of minimum weight >= 18	exact dual	9 antichain moduli; truncated density 0.000007614456
+D19	finite tail	subset of minimum weight >= 19	exact dual	8 antichain moduli; truncated density 0.000003799793
+D20	finite tail	subset of minimum weight >= 20	exact dual	7 antichain moduli; truncated density 0.000001892445
+D21	finite tail	subset of minimum weight >= 21	exact dual	6 antichain moduli; truncated density 0.000000938772
+D22	finite tail	subset of minimum weight >= 22	exact dual	5 antichain moduli; truncated density 0.000000461935
+D23	finite tail	subset of minimum weight >= 23	exact dual	4 antichain moduli; truncated density 0.000000223517
+D24	finite tail	subset of minimum weight >= 24	exact dual	3 antichain moduli; truncated density 0.000000104308
+D25	finite tail	subset of minimum weight >= 25	exact dual	2 antichain moduli; truncated density 0.000000044703
+D26	finite tail	subset of minimum weight >= 26	exact dual	1 antichain moduli; truncated density 0.000000014901
+T1	CRT control	3/7/9	exact	literal residue count
+T2	CRT control	9/15/21/35	exact	literal residue count
+T3	CRT control	27/45/75	exact	literal residue count
+T4	CRT control	25/49/121	exact	literal residue count
+T5	CRT control	9/25/27/45	exact	literal residue count
+T6	CRT control	35/55/77	exact	literal residue count
+T7	CRT control	3/15/33/99	exact	literal residue count
+T8	CRT control	81/105/143	exact	literal residue count
+T9	CRT control	39/57/95	exact	literal residue count
+P1	prior baseline	Mersenne through 18	exact	whole-divisor conditional reproduction
+P2	method control	census cutoff 4095	exact	whole-divisor conditional reproduction
+V1	bitset control	all small-modulus obstructions	exact	783 certified obstructions and 1275 threshold controls

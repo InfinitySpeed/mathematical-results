@@ -1,0 +1,5 @@
+# Pre-test gate: maximum fiber of MVP parking
+
+Harris–Kamau–Martínez Mori–Tian posed the maximal-fiber question. [Selig–Zhu (2024), Conjecture 6.1 and Table 6](https://www.dmlett.com/archive/v14/DML24_v14_pp77-84.pdf) proposed the split permutation. [Peter Graham, December 12, 2026](https://hexagonmath.org/pdf/2612.01467v1), Sections 2 and 4 and explicit abstract, refuted split maximality for every size >=10 and determined maxima through 10; at 10 the unique maximizer is (8,9,7,5,6,4,3,2,1,0) with 2400 histories. The abstract explicitly leaves global maximizers at sizes >=11 open. The old split conjecture is not open and is not the target. Searches for Selig–Zhu, Graham, exact largest MVP fiber, and sizes 11 and 12 did not expose a newer exact census.
+
+Target: solve new unrestricted finite orders or certified pruning reductions. MVP uses one bump to the first free spot to the right, with no cascade. Numbering starts at zero. This is unrelated to prior multiplication-table permutation or separable mesh rotation. Gate archived before computations.

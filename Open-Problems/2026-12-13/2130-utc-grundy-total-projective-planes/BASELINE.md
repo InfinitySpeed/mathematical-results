@@ -1,0 +1,9 @@
+# Pre-test literature gate, 2026-12-13 21:30 UTC occurrence
+
+[Brešar–Henning–Rall, Total dominating sequences in graphs](https://arxiv.org/pdf/1601.07525#page=12), Discrete Mathematics 339 (2016), DOI [10.1016/j.disc.2016.01.017](https://doi.org/10.1016/j.disc.2016.01.017), Section 9 Question 1 asks whether there is an absolute c>0 such that the Grundy total domination number is at least c times the order for every C4-free bipartite graph of minimum degree at least two. This concerns open neighborhoods and maximum legal sequences, not indicated or closed-neighborhood domination.
+
+[Gologranc–Jakovac–Kos–Marc](https://arxiv.org/abs/1906.12235), Theorem 2.2, recall the incidence-graph equality between Grundy total domination and twice either of the two dual hypergraph Grundy numbers. Their later projective-plane characterization of Grundy value 6 concerns the bipartite complement of the incidence graph, not the sparse incidence graph.
+
+[Stinson, Nonincident points and blocks in designs](https://doi.org/10.1016/j.disc.2012.11.016) establishes an exact upper bound for balanced point/line nonincidence: at most 1+(q+1)(sqrt(q)-1) of each in an order-q projective plane. His result concerns rectangles of zero incidences, not legal Grundy sequences. [Scheffler's recent journal publication](https://www.sciencedirect.com/science/article/pii/S0022000026001212) treats parameterized complexity. Searches for the named Question 1, sublinear Grundy total domination and projective-plane incidence found no primary explicit resolution. It is an old question and no priority guarantee is made.
+
+Planned test path: check ordinary projective incidence as a candidate, exploit the spectral/point-line avoidance bound or explicit witnesses, and independently test the incidence and legal-sequence identities in small finite fields. No computational tests completed before this file was frozen.

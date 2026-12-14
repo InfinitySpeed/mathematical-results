@@ -1,0 +1,21 @@
+ID	Hypothesis	Status	Evidence
+1	Literal partition-product replay	exact finite	82 cases
+2	Coordinate formula F	dual exact	64 c15 + 324 c5/c9 matrix entries
+3	c15 seeds	dual exact	394 coefficients through k=8
+4	c15 invariant lattice	proved	24 finite inequalities and generic tail
+5	c15 closed mod16 quotient	proved	degrees 2 to 9, all higher spill-in zero
+6	c15 quotient orbit	exact	48 steps, starts and ends at same vector
+7	c15 exponents k=5,6,7	proved	full seed parity
+8	c15 exponent at every higher scale	proved	12-phase output and exact periodic orbit
+9	c15 complete original failure set	proved	k=6,7,9 and n odd
+10	All positive arguments	proved	absorb v2(n) into scale
+11	5-color phase lattices	proved	explicit weights and exact tail bound
+12	9-color phase lattices	proved	explicit weights and exact tail bound
+13	5-color quotient orbit	exact	8 steps
+14	9-color quotient orbit	exact	8 steps
+15	5-color valuations	proved	all k+v2(n)≥4
+16	9-color valuations	proved	all k+v2(n)≥5
+17	c31 same 3-slope template	not established	preliminary observed scale growth differs
+18	Uniform odd-color formula	not established	no extension claimed
+19	c7 known control	baseline	Kapre Theorem 2
+20	c1 known control	baseline	classical Rødseth–Sellers consequence

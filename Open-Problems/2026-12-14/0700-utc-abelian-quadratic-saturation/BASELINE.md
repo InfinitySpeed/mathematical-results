@@ -1,0 +1,2 @@
+# Baseline
+[Fici and Puzynina, arXiv:2207.09937v2](https://arxiv.org/abs/2207.09937v2) Problem 99 asks for an abelian quadratically saturated infinite word. [Peter Graham, December 11](https://hexagonmath.org/pdf/2612.01689v1), Theorem 1 and §§2–4, gives a construction on an alphabet of 1025 and explicitly leaves cardinalities 3 to 1024 open. The binary impossibility is prior. Test whether a revised separation range and optimized sparse scales reduce the alphabet rigorously. Gate frozen before parameter experiments.
