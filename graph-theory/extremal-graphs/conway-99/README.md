@@ -1,7 +1,9 @@
-# Conway’s 99-graph: at most 112 rook grids
+# Conway’s 99-graph: at most 111 rook grids
 12 December 2026 · Research dossier · Unrefereed
 
 ## Outcome
+
+**Current global bound: 111.** [The proof](BOUND-111.md) bounds the number of six-grid triangles by 21 and uses this to exclude 112. It also implies at least 2,160 percolating nonedges. The graph’s existence remains open.
 
 [First simultaneous 60-neighborhood search](shell-search/README.md): exact restricted-symmetry exclusions and bounded unrestricted trials; no Conway graph constructed or excluded.
 
@@ -11,7 +13,7 @@
 
 [How the bounds went from 120 to 112, and an exact shell reduction for the existence problem](FROM-120-TO-112.md).
 
-**Global bound of 112.** [The direct spectral proof](BOUND-112.md) rules out anticomplete red triangles and then bounds their total matching count. Combining this with the earlier zero-red budget gives at most 112 grids, with no case split at 114. Existence and attainability remain open.
+**Previous global bound of 112.** [The direct spectral proof](BOUND-112.md) rules out anticomplete red triangles and then bounds their total matching count. Combining this with the earlier zero-red budget gives at most 112 grids, with no case split at 114. Existence and attainability remain open.
 
 **Integer eigenvectors.** [Two shell identities](NORM-28.md) force at least 557 antipodal pairs of signed unit eigenvectors with 9, 12, 13 or 14 vertices of each sign. They also force at least 119 antipodal pairs of squared norm 28 with all pairings divisible by seven. The [coefficient check](norm28_check.py) uses two binary forms and integer arithmetic.
 

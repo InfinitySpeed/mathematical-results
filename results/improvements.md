@@ -8,7 +8,8 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
-| [Conway 99](../graph-theory/extremal-graphs/conway-99/BOUND-112.md) | Maximum number of rook grids: **120 → 112** | Graph existence and attainability remain open. |
+| [Abelian quadratic saturation](../Open-Problems/2026-12-14/0700-utc-abelian-quadratic-saturation/BOUND-20.md) | Sufficient alphabet: **1,025 → 66 → 20 letters** | The minimum alphabet is unknown; quadratic growth is uniform over all windows. |
+| [Conway 99](../graph-theory/extremal-graphs/conway-99/BOUND-111.md) | Maximum number of rook grids: **120 → 112 → 111** | Graph existence and attainability remain open. |
 | [Binary non-overlapping codes](../combinatorics/codes-and-testing/binary-non-overlapping-codes/) | At length 30, upper bound **13,390,727 → 8,966,400**, about 33% tighter | The published lower bound is not changed; not a new optimum. |
 | [Euclidean colouring, dimension 10](../graph-theory/colouring/euclidean-10-colouring/) | Certified upper bound **45,619 → 21,609** | Seed construction credited in the dossier; no optimality. |
 | [Zarankiewicz 21 × 24](../graph-theory/extremal-graphs/zarankiewicz/21x24/) | Avoiding all-ones 3 × 3 submatrices: construction **210 → 212** ones | Upper bound **216** unchanged. |

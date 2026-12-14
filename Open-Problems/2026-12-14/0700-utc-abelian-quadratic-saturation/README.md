@@ -1,5 +1,7 @@
 # Abelian quadratic saturation on 66 letters
 
+**Update (14 December 2026):** [A balanced-layer construction lowers the bound to 20 letters](BOUND-20.md). The 66-letter argument below remains as the earlier proof.
+
 **Theorem.** There is an infinite word on at most 66 letters and a constant C>0 such that every length-n window contains at least Cn² distinct Parikh vectors of nonempty factors. More explicitly take T0=130·1300^66 and D=T0^32; C=1/(16D+4164) suffices. This improves the 1,025-letter existence bound of [Peter Graham, December 11, 2026](https://hexagonmath.org/pdf/2612.01689v1), using his separation framework, optimized scales, and a local dependency bound in place of a global union bound. The original [Fici–Puzynina Problem 99](https://arxiv.org/abs/2207.09937v2) existence question above the binary alphabet was already answered by Graham; this reduces the smallest known sufficient alphabet, not its exact minimum. See [gate](BASELINE.md).
 
 ### A separation condition
