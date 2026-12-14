@@ -28,7 +28,7 @@ function sig(f,u,k){
 function intervals(f,r){
  if(!r.ok)throw Error("root isolation didn't finish: "+JSON.stringify({d:f.length-1,depth:r.depth,ns:r.segments.length,np:r.points?.length}));
  const cmp=(u,k,v,l)=> k>=l?u-(v<<BigInt(k-l)):(u<<BigInt(l-k))-v;
- let a=r.segments.concat((r.points||[]).map(([u,k])=>[u,k,0])).sort((x,y)=>Number(cmp(x[0],x[1],y[0],y[1])));for(let j=0;j<a.length;j++){let [u,k,s]=a[j];if(sig(f,u,k)!==s||(s&&sig(f,u+1n,k)!==-s))throw Error("endpoint");if(j&&cmp(a[j-1][0]+(a[j-1][2]?1n:0n),a[j-1][1],u,k)>0n)throw Error("overlap")}return a;
+ let a=r.segments.concat((r.points||[]).map(([u,k])=>[u,k,0])).sort((x,y)=>Number(cmp(x[0],x[1],y[0],y[1])));for(let j=0;j<a.length;j++){let [u,k,s]=a[j];if(u<0n||u+(s?1n:0n)>(1n<<BigInt(k))||(!s&&(u===0n||u===(1n<<BigInt(k)))))throw Error("nonnegative argument endpoint");if(j&&!s&&!a[j-1][2]&&cmp(a[j-1][0],a[j-1][1],u,k)===0n)throw Error("repeated root point");if(sig(f,u,k)!==s||(s&&sig(f,u+1n,k)!==-s))throw Error("endpoint");if(j&&cmp(a[j-1][0]+(a[j-1][2]?1n:0n),a[j-1][1],u,k)>0n)throw Error("overlap")}return a;
 }
 function order(f,u,g,v){
  // Return -1 for u-root first, +1 for v-root first, guarded if endpoint coincidence.
