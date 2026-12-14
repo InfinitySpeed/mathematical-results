@@ -1,0 +1,2 @@
+# Baseline
+[Mohit Dutta, Dec 10 2026](https://hexagonmath.org/pdf/2612.01038v1), Theorem 1 and §7, proves support reduction at order pq under a primitive-root condition and discusses classical Arasu–Ma reductions. This does not decide the general existence problem for circulant weighing matrices of prime-product order. Test whether a nontransitive common Frobenius subgroup, with explicit orbit arithmetic, yields a useful support restriction outside the primitive-root hypothesis. No computation before gate. No claim to supersede the classical numerical multiplier theorem.
