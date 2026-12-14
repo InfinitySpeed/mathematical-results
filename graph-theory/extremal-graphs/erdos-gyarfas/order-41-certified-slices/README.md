@@ -42,6 +42,10 @@ For `jobs/n41-h11.cnf` and `jobs/n41-h12.cnf`, omit `--no-SMS` and append
 `--initial-partition 11 30 --connected` or
 `--initial-partition 12 29 --connected`, respectively.
 
+## Current global edge reduction
+
+Any **minimum-edge** order-41 counterexample has [at most 72 edges](72-edge-minimal-cap/). The order-41 conjecture remains open.
+
 ## Fixed-auxiliary continuation
 
 The [follow-up dossier](fixed-auxiliary/) gives the full native replays
