@@ -16,6 +16,6 @@ ID	Hypothesis	Status	Evidence
 15	c=ab−5 exact	proved	delete two unique-column points
 16	Small wide controls	exact finite	48 complete exact counts; four capped
 17	G cubic baseline 1–5	reproduced	literature table
-18	G(6)=14	exact finite	witness and two clique traversals
-19	G(7)≥18	exact witness	153 literal pairs; upper capped
+18	G(6)=14	reproduced exact	witness and two clique traversals
+19	Capped G(7) search	exploratory only	18-point witness checked; public optimum 19
 20	Improve Sato growth lower exponent	not established	G6 and witness do not improve exponent
