@@ -23,3 +23,5 @@ ID	Hypothesis	Status	Evidence
 22	Full triangle above 10	not tested	public theorem already through 10
 23	Every cancellation layer maximal	not tested	different Newman Question 10.2
 24	Compare symmetrized gap polynomials	not tested	different Newman Question 10.4
+25	Height eight, width nine, all repairs increase	refuted; dual exact	DDDUDDUU to DDDUDUDD loses 1488211620499234372985740528
+26	Same word pair at height seven	exact forward only control	Strict increase; not an all-word or all-width result

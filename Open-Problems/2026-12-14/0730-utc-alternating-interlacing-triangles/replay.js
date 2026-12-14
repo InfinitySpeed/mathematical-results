@@ -78,4 +78,17 @@ function verify(expected){
  }
  return report;
 }
-if(typeof process!=="undefined"&&process.argv[1])console.log(JSON.stringify(verify(require('./counts.json'))));
+function testH8(){
+ const u="DDDUDDUU",v="DDDUDUDD",j=4,n=9,h=8;
+ function encode(w){return Array.from(w, (ch,i)=>ch==="D"?2**i:0).reduce((a,b)=>a+b,0)}
+ const a=encode(u),b=encode(v);if(u[j]!==u[j+1]||(a^((1<<(n-1))-1)^((1<<(j+1))-1))!==b)throw Error('not a repair');
+ const wanted=["23929076493197616995989273136","22440864872698382623003532608"],report=[];
+ for(const [i,s] of [a,b].entries()){
+   const x=fast(n,h,s).map(String),y=down(n,h,s).map(String);
+   if(x[0]!==wanted[i]||x.join()!=y.join())throw Error('height 8 disagreement');
+   report.push(x);
+ }
+ if(BigInt(report[0][0])-BigInt(report[1][0])!==1488211620499234372985740528n)throw Error('bad difference');
+ return report;
+}
+if(typeof process!=="undefined"&&process.argv[1])console.log(JSON.stringify(process.argv.includes('--height8')?testH8():verify(require('./counts.json'))));
