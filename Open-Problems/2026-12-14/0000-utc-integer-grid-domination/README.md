@@ -1,6 +1,10 @@
 # Exact integer domination on three-row strips and fractional-tight cylinders
 
-The demand-`k` closed-neighborhood domination number is the least total of nonnegative integer labels such that every closed neighborhood sums to at least `k`. Labels may be capped at `k`: increasing a label above demand is never necessary. The full problem includes arbitrary height, width and demand; see [dated baseline](BASELINE.md). This package establishes exact numbers on three-row open strips for six additional demand values, and an exact infinite family at all heights on cylinders. The two graph models are not interchangeable.
+The demand-`k` closed-neighborhood domination number is the least total of nonnegative integer labels such that every closed neighborhood sums to at least `k`. Labels may be capped at `k`: increasing a label above demand is never necessary. The full problem includes arbitrary height, width and demand; see [dated baseline](BASELINE.md). This package establishes an exact all-width answer for demand 9 on three-row open strips and independently replays demands 4–8 already archived in the previous rotation. It gives a short alternative proof for a cylinder family and an explicit three-row minimizer count. The two graph models are not interchangeable.
+
+## Priority correction
+
+The project's [13 December 07:30 archive](https://github.com/InfinitySpeed/mathematical-results/tree/94920c3ae178c61afc06313da741d6b908ebbe7d/Open-Problems/2026-12-13/0730-utc-integer-grid-domination) already contains all-width answers for three-row demands 4–8 and a stronger all-height cylinder criterion for fractional tightness, including demands not clearing the row denominators when harmonic corrections apply. Those are not new here. The exact demand-9 recurrence and the explicit labelled count of all three-row cylinder minimizers at demands divisible by seven are the incremental conclusions; the paired transfer and positive-dual computation supply independent checks and a shorter proof of a restricted prior cylinder result.
 
 ## Three-row open strips
 
@@ -15,7 +19,7 @@ Let `F_k(n)` be the optimum on `P_3 × P_n`. The table specifies every positive 
 | 8 | 33 | 12 | 69 | 23/4 |
 | 9 | 39 | 9 | 58 | 58/9 |
 
-These are certified starts and periods, not assertions that they are least. For example, the demand-7 output and recurrence simplify to `F_7(n)=5n+4` for every `n≥12`. Fang previously gives the same model for demand 3; Lee–Liu covers demand 2. We use Fang's finite-state translation principle, not as novelty in itself: the increment is in the additional exact demands and independent compressed replay. The correctness of both finite searches is given below.
+These are certified starts and periods, not assertions that they are least. For example, the demand-7 output and recurrence simplify to `F_7(n)=5n+4` for every `n≥12`. Fang previously gives the same model for demand 3; Lee–Liu covers demand 2. We use Fang's finite-state translation principle, not as novelty in itself: the increment is demand 9 and independent compressed replay of the preceding demands. The correctness of both finite searches is given below.
 
 A column is a triple `b∈{0,…,k}³`, with weight `w(b)`. Let `Vb=(b_0+b_1,b_0+b_1+b_2,b_1+b_2)` and `R(a,b)=max(0,k·1−a−Vb)` componentwise. The pair-state vector stores, for each ordered pair `(a,b)` of final columns, the least cost of a sequence of length `n` ending at that pair that satisfies every actual column except possibly the last. At `n=1` the left column `a` is the fictitious zero vector. Append `c` exactly when `c≥R(a,b)`, pay `w(c)`, and replace the state by `(b,c)`. The right edge is valid exactly at states with `R(a,b)=0`. These statements include width 1 and follow directly by expanding the three closed-neighborhood inequalities.
 
