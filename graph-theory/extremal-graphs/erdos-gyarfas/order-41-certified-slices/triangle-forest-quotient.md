@@ -7,7 +7,7 @@ A graph is **power-free** if it has no simple cycle of length $2^k$ for any $k\g
 Let $G$ be power-free with minimum degree at least three. Let $T$ be the spanning subgraph formed by all edges of $G$ contained in triangles, and let $t$ be the number of triangles of $G$. Then:
 
 1. The bipartite incidence graph of vertices and triangles is a forest.
-2. Contracting every component of $T$, retaining every edge not in $T$, gives a **simple** graph $Q$ with minimum degree at least three and (|V$Q$|=|V$G$|-2t). No edge not in $T$ is discarded or identified with another edge.
+2. Contracting every component of $T$, retaining every edge not in $T$, gives a **simple** graph $Q$ with minimum degree at least three and $|V(Q)|=|V(G)|-2t$. No edge not in $T$ is discarded or identified with another edge.
 3. For any simple cycle of $Q$ of length $r$, fix the two incident edge ports at each component it visits. Let $d$ be the sum of the numbers of triangles on the incidence paths between the port pairs (zero for coinciding ports). Its simple lifts that use only $T$-edges inside the components have precisely the integer lengths in $[r+d,r+2d]$.
 
 ### Proof
