@@ -1,0 +1,15 @@
+id	stage	hypothesis	verdict
+H01	1	Published 49 theorem is a lower-bound starting point only for large order	Confirmed: hold finite exact status at 49 separate
+H02	1	The classic four-region geometry can be represented by four line predicates	Prior Davies line-colouring equivalence, adapted with exact affine parameters
+H03	1	Counting four-predicate cells can avoid a full board scan	Confirmed by row-clipped interval formula
+H04	2	Three-offset grid produces balanced floor-attaining even representatives	Confirmed all twelve even residues at t=5
+H05	2	The same simple offset grid gives floor-attaining odd representatives	Fails in sampled window; no unrestricted exclusion
+H06	2	Wider multi-start interval-only local search reliably removes odd deficit	Not found in explored 12 odd classes; not an optimization proof
+H07	3	One or two exceptional difference diagonals give useful odd profiles	Confirmed by exact count search around all twelve odd residues
+H08	3	Some post-49 odd witnesses already meet the floor	Confirmed at 101 and 105 by literal replay
+H09	3	Two diagonals with odd affine slope remove recurring odd deficit	No success in the scoped sampled search; not an obstruction proof
+H10	4	Affine floor-intersection breakpoints give an eventual exact quadratic count	Proved by fixed ordered row ranges and summing an affine width
+H11	4	All needed breakpoints are stable already for t>=2	Verified sign, slope and ordering for every selected template
+H12	4	Every even template interpolates the floor throughout its residue	Exact symbolic identities; no numerical interpolation assumption
+H13	4	Every odd template has equal leading coefficient and offset linear terms	Exact quadratic identities and explicit min formula
+H14	4	Direct literal-board counts are consistent with symbolic proof	168 exact boards, 3300220 board cells, verified line-disjoint colors
