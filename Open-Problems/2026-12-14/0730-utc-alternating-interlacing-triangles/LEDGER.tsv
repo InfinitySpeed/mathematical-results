@@ -1,0 +1,25 @@
+ID	Hypothesis	Status	Evidence
+1	Width 5, maximal class	dual exact	DUDU/UDUD, 425816
+2	Width 5, every suffix repair	dual exact	24 comparisons, minimum gain 13742
+3	Width 5, smallest gain at ends only	dual exact	exactly four source/defect pairs
+4	Width 5, independent replay	triple exact	literal validity, forward and reverse
+5	Width 6, maximal class	dual exact	UDUDU/DUDUD, 1933146288
+6	Width 6, every suffix repair	dual exact	64 comparisons, minimum gain 1477472
+7	Width 6, smallest gain at ends only	dual exact	exactly four source/defect pairs
+8	Width 6, independent replay	triple exact	literal validity, forward and reverse
+9	Width 7, maximal class	dual exact	DUDUDU/UDUDUD, 29493707210528
+10	Width 7, every suffix repair	dual exact	160 comparisons, minimum gain 126629632
+11	Width 7, smallest gain at ends only	dual exact	exactly four source/defect pairs
+12	Width 7, independent replay	triple exact	literal validity, forward and reverse
+13	Width 8, maximal class	dual exact	UDUDUDU/DUDUDUD, 1217107476867120240
+14	Width 8, every suffix repair	dual exact	384 comparisons, minimum gain 8565574240
+15	Width 8, smallest gain at ends only	dual exact	exactly four source/defect pairs
+16	Width 8, independent replay	triple exact	literal validity, forward and reverse
+17	Width 9, maximal class	dual exact	DUDUDUDU/UDUDUDUD, 114410364773272639560704
+18	Width 9, every suffix repair	dual exact	896 comparisons, minimum gain 482323353920
+19	Width 9, smallest gain at ends only	dual exact	exactly four source/defect pairs
+20	Width 9, independent replay	dual exact	both bit-parallel directions; full literal not run
+21	Height five, all widths	not established	maximum width 9 tested
+22	Full triangle above 10	not tested	public theorem already through 10
+23	Every cancellation layer maximal	not tested	different Newman Question 10.2
+24	Compare symmetrized gap polynomials	not tested	different Newman Question 10.4
