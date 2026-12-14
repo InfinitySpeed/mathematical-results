@@ -1,0 +1,2 @@
+# Baseline
+[Atashbar, Dec. 4, Hexagon 2612.00383v1](https://hexagonmath.org/pdf/2612.00383v1), gives 1854 at n=11 and 420 at n=9. This concerns maximizing the number of stable matchings of strict complete preferences, not existence of cyclic weakly stable matchings. The arbitrary-order exact extremum remains open. Test a bounded neighborhood of the n=11 witness, with independent counting; separate comparison against this named witness from an absolute public record. No experiments before this gate.
