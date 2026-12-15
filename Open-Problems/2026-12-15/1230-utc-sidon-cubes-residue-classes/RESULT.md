@@ -24,7 +24,7 @@ Define A=x+y, C=z+t, B=x-y, D=z-t, k=(A-C)/6=4vm(v²-1)L>0, U=B²+12k². Let d=U
 All are integers. Expansion, or coefficient comparison of quartics, gives
 (v+1)U=C(αL²-βL+γ). Thus K=(αL²+βL+γ)/(αL²-βL+γ). Put h=β²/(2α), a positive integer. Since H=2(v²-1)(v^4+v²+1), one checks
 
-    4αγ-β² = 48m²(v+1)^4(v-1)^4 > 0.
+    4αγ-β² = 48m²(v+1)^6(v-1)^4 > 0.
 
 The product of numerator and denominator of K (even if not reduced) is S²+R, where S=αL²+γ−h and R=h(2γ−h)>0. For sufficiently large L≡1 mod m we have 0<R<2S+1. The product is strictly between consecutive integer squares, so K is not a rational square.
 
