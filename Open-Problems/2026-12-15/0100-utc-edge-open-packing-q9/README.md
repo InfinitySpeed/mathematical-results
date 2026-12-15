@@ -7,3 +7,7 @@ Literature gate, 2026-12-15 01:00 UTC occurrence. The target is the maximum size
 - No later source closing the 224–254 interval was located in the scoped searches. An improved independent edge witness or a provably lower upper bound would count; reproducing 224 alone would not.
 
 No experiment has been counted at baseline time.
+
+## Result of this pass
+
+[Proof and exact replays](RESULT.md): upper bound 227, hence 224–227. [Adaptive ledger](hypotheses.md): 14 scoped checks in four stages; 36 not tested.
