@@ -9,4 +9,9 @@ Literature gate, 2026-12-15 UTC. For integer k≥2, r(k,3,p) is the smallest pos
 
 The target here is uniform lower growth in the odd exponent, not reproving the cubic case, improving a fixed small case by random trials, or claiming finiteness. Novelty is limited to comparison with the sources identified; none of those sources states the proposed growth result. No previous #436 rotation was located in the earlier rotation index.
 
-- [Cinna Davis, December research package](https://itsdavis.com/solved-conjectures/results/erdos-436-power-residue-triples/) and its linked [scales](https://itsdavis.com/solved-conjectures/results/erdos-436-power-residue-triples/dec-scales/) and [review](https://itsdavis.com/solved-conjectures/results/erdos-436-power-residue-triples/dec-review/): partial work, especially conditional finiteness, not a basis for saying the odd-k question is closed.
+- [Cinna Davis, December research package](https://itsdavis.com/solved-conjectures/results/erdos-436-power-residue-triples/) and its linked [scales](https://itsdavis.com/solved-conjectures/results/erdos-436-power-residue-triples/dec-scales/) and [review](https://itsdavis.com/solved-conjectures/results/erdos-436-power-residue-triples/dec-review/): partial work, especially a prime-density dichotomy and correlation criteria, not a basis for saying the odd-k question is closed.
+
+## Outcome
+[Proof and exact scope](RESULT.md) | [Hypothesis ledger](hypotheses.md) | [Iterations](iterations/summary.md) | [Replay](verification/check.js)
+
+Proved a lower bound growing faster than every constant-base exponential, all large odd k, and avoidance simultaneously for an increasing range of odd differences. Fixed-k finiteness stays open. Gate commit: 0e685cc192412b8da9d0b7cc8c0cd03d95923de4.
