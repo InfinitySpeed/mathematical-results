@@ -1,0 +1,1 @@
+Four rounds: finite reduction and baseline; exact shallow census plus literal control; adapt to higher depths and change evaluation to direct membership; extract two sharp witness families, then prove the multiplicity-five theorem by bounding its unique decomposable residue. See the [ledger](../hypotheses.md) for what did and did not run.
