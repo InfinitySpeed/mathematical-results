@@ -1,0 +1,9 @@
+C3 masks=4 first=4 eventual=4 residue_endpoints=3,1,2 maximizing_masks=3,1,1 hash=d93456d94524a076
+C5 masks=16 first=8 eventual=8 residue_endpoints=6,7,5 maximizing_masks=2,6,3 hash=d83b946c33aeb406
+C7 masks=64 first=17 eventual=17 residue_endpoints=15,16,14 maximizing_masks=11,10,4 hash=ec00660d0a3d0649
+C9 masks=256 first=37 eventual=37 residue_endpoints=36,34,35 maximizing_masks=20,149,21 hash=939be81c178d1b88
+C11 masks=1024 first=77 eventual=77 residue_endpoints=75,76,74 maximizing_masks=41,40,553 hash=8c2f84b8feb9c449
+C13 masks=4096 first=157 eventual=157 residue_endpoints=156,154,155 maximizing_masks=80,2129,81 hash=d7bd8c3bb194de64
+C15 masks=16384 first=317 eventual=317 residue_endpoints=315,316,314 maximizing_masks=161,160,8353 hash=7ac57110b086ce99
+C17 masks=65536 first=637 eventual=637 residue_endpoints=636,634,635 maximizing_masks=320,33089,321 hash=10bf87314fc2f764
+C19 masks=262144 first=1277 eventual=1277 residue_endpoints=1275,1276,1274 maximizing_masks=641,640,131713 hash=74baf4036fc17d75
