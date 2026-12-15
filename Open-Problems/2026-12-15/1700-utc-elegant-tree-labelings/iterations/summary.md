@@ -1,0 +1,6 @@
+# Adaptive iterations
+
+1. **Literature and small controls.** Separate three conventions. Normalize the hubs and enumerate cyclic subsets; this produces the one-translation condition and reproduces the P4 obstruction.
+2. **Obstruction and attribution.** Inspect the exceptional balanced case and test each possible hub separation. Follow the synonym *bistar* in the 2026 survey: the cyclic zero-omission obstruction is from 1997. Record the correction and move the target to an exact spectrum/count, rather than reporting a conjecture refutation as novel.
+3. **All groups and all omissions.** Decompose the single translation into cosets. Count choices by whole cosets and one terminal run. Derive cyclic type classification and the group order criterion for balanced bistars.
+4. **Independent checks.** Literal edge-sum enumerators: 2,097,153 sets, 1,630,376 vertex permutations, 281,593 balanced product-group assignments; 1,915 exact count checks. Witness construction: 10,000 cyclic parameter pairs, 9,950 positive zero-omission constructions checked modulo translations, 5,050 blocked-case hub-difference checks. Run node verification/verify.js. These are control counts, not counts of distinct mathematical hypotheses.
