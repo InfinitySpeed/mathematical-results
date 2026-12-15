@@ -2,7 +2,7 @@
 
 **Scope.** These bounds concern one fixed 236-point cap C in F_3^7, reconstructed from Edel–Bierbrauer's published tables. They do not determine the maximum size of a cap in the whole space or improve the global [236,284] best recent reported range.
 
-For deletion budgets **22, 23 and 24**, the maximum number of outsiders that can be jointly inserted is **five**. At budget **25** it is **six**. At budget **26** there is a literal seven-insertion witness, and the first exact search excludes eight. At budget 26 a second search also excludes eight, so the exact maximum is seven there. The independently replayed no-improvement radius is at least 26, up from the existing 21-result. The primary search additionally excludes eight insertions at 27 and gives an upper bound of eight at 28; the independent replay of these larger scopes was not completed for this report. Earlier public radius 21 and the published five-insertion threshold 22 are credited in STATE-OF-THE-ART.md.
+For deletion budgets **22, 23 and 24**, the maximum number of outsiders that can be jointly inserted is **five**. At budget **25** it is **six**. At budget **26** there is a literal seven-insertion witness, and the first exact search excludes eight. At budget 26 a second search also excludes eight, so the exact maximum is seven there. Both exact searches also exclude eight at budget 27, so the exact maximum is seven there as well. The independently replayed no-improvement radius is at least 27, up from the existing 21-result. The primary search gives an upper bound of eight at 28; the independent replay of that larger budget was not completed for this report. Earlier public radius 21 and the published five-insertion threshold 22 are credited in STATE-OF-THE-ART.md.
 
 ## Certificate model
 Every outsider z determines a matching E(z) on the 236 seed vertices: a pair xy is in E(z) when x+y+z=0. For a selected cap T of outsiders, the old deletion set must cover the union of those matchings and additionally delete every old point that is the third point of a pair of outsiders in T. These conditions are also sufficient, because each forbidden line would otherwise contain zero, one, two or three members of T; the cases zero and three are ruled out by the two starting cap conditions.
@@ -21,6 +21,6 @@ Compile verification/primary.cpp, verification/independent.cpp, verification/exa
 - primary 22 28 2000000
 - independent 22 26 3000000
 - exact 22 24 2000000 6; exact 25 25 2000000 7; exact 26 27 2000000 8
-- exact-alt 22 24 2000000 6; exact-alt 25 25 2000000 7; exact-alt 26 26 2000000 8
+- exact-alt 22 24 2000000 6; exact-alt 25 25 2000000 7; exact-alt 26 27 2000000 8
 - node verification/witnesses.js
 For exact mode the field after vertex-cover node count is the actual verdict (0 means no feasible tuple if uncapped). The preceding largest relaxed depth is not a witness. In matching-only mode uncapped and strictly below target certifies a rejection; success only produces a relaxation candidate. The chronological ledger counts 17 scoped investigations in five phases, 33 not tested.
