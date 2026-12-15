@@ -40,6 +40,11 @@ Iterate this powered unit. Then B'≡B mod 2mf, D'≡D mod 2m, and C'=g(B'²+12k
 
 For x≡a mod m, take a fixed positive multiplier in class a; scaling preserves the collision and the square-root order along an infinite subsequence. For all sufficiently large N, choose a seed minimum M of the lifted 1-class family between N^(2/3) and C_m N^(2/3) using the bounded multiplicative gaps. Choose the smallest positive multiplier ℓ≡a mod m with ℓM≥N. The excess at the minimum is less than mM, and the full spread is O_m(ℓ sqrt(M)) = O_m(N/sqrt(M)+m sqrt(M)). Both are O_m(N^(2/3)). This establishes the every-N statement, without asserting a uniform-in-m constant.
 
+## A residue-sensitive obstruction at the lower end
+
+Let H0 be the diameter, M the minimum root, and assume without loss A>C (equal sums and equal pair sums would make the unordered pairs coincide). Since n³≡n modulo 6, 6 divides A−C. Writing all roots as a+mr, the identity modulo m² after dividing by m gives m | 3a²((A−C)/m). Thus A−C is a multiple of Δ=lcm(6,m²/gcd(m,3a²)), including gcd(m,0)=m. Finally
+C D²=A B²+(A³−C³)/3≥(A−C)C², so H0²≥D²≥2ΔM. In particular for gcd(m,6a)=1 one cannot take a square-root coefficient smaller than sqrt(12)m, regardless of how late the interval starts. This does not claim the displayed constant is sharp.
+
 ## Checks and boundaries
 
 See verify.mjs for exact BigInt replay. The symbolic tangent and Pell proofs are independent of finite tests. These are collision constructions, not bounds on how large an arbitrary Sidon subset may be. In particular there is no implication that every positive-density root set contains one of the constructed quadruples.
