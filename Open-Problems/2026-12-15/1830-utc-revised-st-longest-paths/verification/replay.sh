@@ -15,10 +15,13 @@ for n in {2..15}; do
   "$work/check" small "$n" 100000000 3 chord
 done
 "$work/fastsmall" 16 1 pair 100000
+"$work/fastsmall" 19 1 pair 120000
 for n in {16..19}; do
   "$work/fastsmall" "$n" 35000000
   "$work/fastsmall" "$n" 35000000 pair
 done
+"$work/few" 8 10000000 chord
 "$work/check" upgrade
 "$work/check" merge
-for d in {1..4}; do "$work/shrink" "$d"; "$work/repair" "$d"; done
+for d in {1..4}; do "$work/shrink" "$d"; done
+for d in {1..4}; do "$work/repair" "$d"; done
