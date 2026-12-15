@@ -42,7 +42,7 @@ For x≡a mod m, take a fixed positive multiplier in class a; scaling preserves 
 
 ## A residue-sensitive obstruction at the lower end
 
-Let H0 be the diameter, M the minimum root, and assume without loss A>C (equal sums and equal pair sums would make the unordered pairs coincide). Since n³≡n modulo 6, 6 divides A−C. Writing all roots as a+mr, the identity modulo m² after dividing by m gives m | 3a²((A−C)/m). Thus A−C is a multiple of Δ=lcm(6,m²/gcd(m,3a²)), including gcd(m,0)=m. Finally
+Let H0 be the diameter, M the minimum root, and assume without loss A>C (equal sums and equal pair sums would make the unordered pairs coincide). Since n³≡n modulo 6, 6 divides A−C. Writing all roots as a+mr, reduce the identity modulo m² and divide by m to obtain m | 3a²((A−C)/m). Thus A−C is a multiple of Δ=lcm(6,m²/gcd(m,3a²)), including gcd(m,0)=m. Finally
 C D²=A B²+(A³−C³)/3≥(A−C)C², so H0²≥D²≥2ΔM. In particular for gcd(m,6a)=1 one cannot take a square-root coefficient smaller than sqrt(12)m, regardless of how late the interval starts. This does not claim the displayed constant is sharp.
 
 ## Checks and boundaries
