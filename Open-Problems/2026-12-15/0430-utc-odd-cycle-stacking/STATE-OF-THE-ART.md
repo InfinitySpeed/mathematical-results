@@ -12,3 +12,7 @@ For the undirected cycle C_{2h+1}, determine the least t such that every configu
 
 ## Advancement gate
 A general formula requires matching unconditional bounds. A certified new exact cycle length, or a provable improvement for all sufficiently large odd lengths, counts separately. An explicit independently verified nonstackable configuration gives a lower bound (even without claiming a sharp threshold); testing only almost-stacked distributions gives at most a conditional threshold unless every genuine obstruction is proved almost stacked. No experiment was used to set this baseline.
+
+## Follow-up cross-check before archiving results
+- Fairfax-Ball, [critical stacking ASH counterexample, S015](https://github.com/jfairfaxball-348/Almost-Stacked-Proof/blob/5f0900c17995362155bff0e8aecd7fa67e0d8363/research/S015_G9_COUNTEREXAMPLE.md), and [pinned Lean verification record](https://github.com/jfairfaxball-348/Almost-Stacked-Proof/blob/358729c65c198db3a6a6973c666d3d9de4009bb7/formalization.yaml): the general critical ASH fails on a nine-vertex graph that is **not** a cycle. The paper's printed pointwise ASH differs from the critical variant. Neither form for odd cycles is taken as known. S015 §5 also already uses tree representations of pebbling sequences; this is prior context for any ancestry argument.
+- [Sjöstrand's cover pebbling theorem](https://arxiv.org/abs/math/0410129) is a classical tool for deriving an upper bound via full coverage and one spare, not a novelty claim about cover pebbling.
