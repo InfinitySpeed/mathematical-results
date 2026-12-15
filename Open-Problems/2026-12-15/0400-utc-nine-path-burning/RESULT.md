@@ -37,7 +37,7 @@ Reproduce with `bash verification/run-all.sh 2` from this folder. Mode 1 uses th
 
 ## Supplemental fixed-total thresholds
 
-This argument also gives T(25)=70, T(26)=72, T(27)=74, T(28)=76 and T(29)=78, where T(m) is the corresponding threshold when m is fixed. At m=25,26,27 the counting criterion is sufficient throughout minimum 68: all 92, 195,478 and 9,467,843 rows passing it respectively were certified.
+This argument also gives T(25)=70, T(26)=72, T(27)=74, T(28)=76, T(29)=78 and T(30)=78, where T(m) is the corresponding threshold when m is fixed. At m=25,26,27 the counting criterion is sufficient throughout minimum 68: all 92, 195,478 and 9,467,843 rows passing it respectively were certified.
 
 Exact negative controls for each fixed total:
 
@@ -51,6 +51,7 @@ Let F_m(t)=t(2m−t), the sum of the largest t odd pieces, and B_m(x) be the lea
 |27|73^7, 106, 112|29|
 |28|75^6, 110, 110, 114|30|
 |29|77^5, 114^4|31|
+|30|77^4, 118^4, 120|32|
 
 
 The complete supplemental runs are in the machine output. The largest minimum of a counting obstruction can be computed independently by exact-capacity bitset classification, as in the census script.
