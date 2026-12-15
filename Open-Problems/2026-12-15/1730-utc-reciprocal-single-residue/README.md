@@ -8,3 +8,5 @@
 - [Dec 3 sublinear extension](https://aixiv.online/abs/2612.01309) adds a selected family of even candidates to Cambie via number theory. No novelty is claimed for the idea of trying evens or for eventual sublinear gains.
 
 Target: a deterministic exact finite optimization rule for completing the Cambie construction in one fixed lower residue class, and explicit verification of the rule, rather than a potentially misleading density improvement claim. Search terms included reciprocal-sum-free, unit-fraction triple, Cambie even candidates, and fixed 2-adic residue. The located public baselines do not supply a priority guarantee for the scoped optimization.
+
+[Result](RESULT.md) · [Verification](verification/verify.js)
