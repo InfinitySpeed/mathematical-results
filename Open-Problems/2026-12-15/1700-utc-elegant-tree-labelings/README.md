@@ -1,0 +1,10 @@
+# Literature gate: elegant labelings of trees (2026-12-15, 17:00 UTC)
+
+For an n-vertex tree the strong question asks for a bijection to Z/n such that its n-1 edge sums are precisely the nonzero residues. We target the genuinely separate asymptotic question: does this hold for every sufficiently large n and every n-vertex tree? The all-n formulation already has a known small exception and is not our target. The weaker rainbow question allows any missing color, and the original harmonious question instead uses Z/(n-1), with one repeated vertex label.
+
+- Graham–Sloane, *On additive bases and harmonious graphs*, SIAM J. Alg. Disc. Meth. 1 (1980), 382–404, [author PDF](https://neilsloane.com/doc/RLG/073.pdf): original harmonious statement.
+- Chang–Hsu–Rogers, *Additive variations on a graceful theme*, Congr. Numer. 32 (1981), 181–197, formulation as quoted in [Müyesser–Pokrovskiy, §§1.1.1 and 2, Theorem 2.4](https://arxiv.org/html/2509.05280v2). Theorem 2.4 proves the zero-omission version for sufficiently large trees of each fixed maximum degree, not uniformly in that degree. Conjectures 1.1 and 1.3 are distinct.
+- Cahit, *Elegant valuation of the paths*, [Ars Combinatoria 16 (1983)](https://combinatorialpress.com/ars/vol16/); P4 is the known path exception, as also indexed in Gallian's [2026 graph-labeling survey §4.4](https://www.combinatorics.org/files/Surveys/ds6/ds6v29-2026.pdf). P4 alone says nothing about the asymptotic question.
+- [Hovey, 1991](https://www.sciencedirect.com/science/article/pii/0012365X9190254Y): cyclic k-cordiality of trees at small k does not prescribe which color is unused when k=n.
+
+Searches covered elegant or zero-omission labellings, balanced and unbalanced double stars, P4 exceptions, and work citing arXiv:2509.05280. No located source settled the asymptotic unrestricted zero-omission question; this is not a priority guarantee. The target is an infinite obstruction or a proof, starting with growing degree and two adjacent hubs. A finite counterexample alone is not sufficient.
