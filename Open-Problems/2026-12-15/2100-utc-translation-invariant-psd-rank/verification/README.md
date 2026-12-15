@@ -1,0 +1,2 @@
+# Replay
+Run `node Open-Problems/2026-12-15/2100-utc-translation-invariant-psd-rank/verification/replay.js` from the repository root. No dependencies or network. Expected core counts: real exact=55, complex exact=51, support tests=35570, construction sweeps=170, phase check count=33686, nonsplit cyclic modular checks=601, and cyclic rank-two structural cases=354. The catalogue is a finite cross-check, not the proof. Phase comparisons are exact modular integer computations.

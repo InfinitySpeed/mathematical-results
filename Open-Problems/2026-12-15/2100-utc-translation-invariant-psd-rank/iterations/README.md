@@ -1,0 +1,6 @@
+# Four iterations
+
+1. **Geometry.** Classify the rank-two domain via orthogonal lines and recover the complement coset intrinsically. Exhaust cyclic patterns through order 14 as a control. This converted the search to one specified zero coset.
+2. **Complex invariant ranks.** A frequency-difference lower bound replaced an absolute-frequency bound. Generate the dual of the quotient using only generators negative on the chosen involution; exact complex small support searches checked it. This left the real inverse-pair bottleneck.
+3. **Real invariant ranks.** Binary reduction initially left a one-unit gap when odd primary rank dominated. Simultaneous odd-order phases give an extra forced zero at the boundary, ruling it out. A primary-wise joint generating list and generic exact coefficient feasibility give the matching construction. Alternate finite supports check it exactly, not numerically.
+4. **Compare split and nonsplit actions.** Principal restriction transfers the real formula to split quotients; cyclic nonsplit rank two instead depends on whether a difference generator is a double. Tested 601 cyclic parameter pairs. The elementary abelian and odd-dominant series give independent controls and an unbounded family. The general noncyclic nonsplit real regime and rank ≥3 remain open here.

@@ -1,17 +1,6 @@
 # Open-problem research log
 
-This branch records exploratory work on distinct open mathematical problems. The working goal for each problem is **50 distinct hypotheses tested across 3–5 adaptive iterations**; counts below reflect tests actually performed, not the target. An open problem stays open unless a complete proof or a counterexample is supplied and verified.
-
-## Browse the runs
-
-Each problem has a dated directory: `YYYY-MM-DD/HHMM-utc-problem-slug/`.
-
-- `README.md`: precise question, public baseline, primary references, outcome, and remaining gaps.
-- `hypotheses.csv` or `hypotheses.md`: ledger of actual tests, negative results, and proposals not yet tested.
-- `iterations/`: what each round found and how it changed the next one.
-- `proofs/` and `verification/`: proofs, certificates, and replay tools when available.
-
-Status labels distinguish **verified proof**, **certified finite result**, **conditional result**, **experiment**, **refuted**, **timeout**, and **untested**. Finite evidence does not settle the unrestricted problem.
+Independent research rotations, targeting 50 distinct hypotheses in 3–5 adaptive rounds per problem. Below are actual tests. Each dated folder records its public baseline, proof status, experiment ledger, and reproducibility where available. Finite tests do not settle an unrestricted problem.
 
 ## Run index
 
@@ -199,3 +188,4 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | 2026-12-15 18:30 | [Revised ST longest paths](2026-12-15/1830-utc-revised-st-longest-paths/RESULT.md) | 4 | 44 finished, 1 capped, 5 pending | Counterexample order at least 28; unrestricted conjecture open |
 | 2026-12-15 19:00 | [Exact independent-fiber domination](2026-12-15/1900-utc-vizing-independent-fibers/RESULT.md) | 4 | 15 tested, 35 pending | Exact profile and scaling formulas, sharp one-sided threshold; unrestricted Vizing open |
 | 2026-12-15 20:00 | [Weighted burning of rooted expansions](2026-12-15/2000-utc-weighted-burning-extremal/RESULT.md) | 4 | 12 tested, 38 pending | Exact bands and two-tier formula; corrected general bound open |
+| 2026-12-15 21:00 | [Exact PSD rank cost of translations](2026-12-15/2100-utc-translation-invariant-psd-rank/RESULT.md) | 4 | 16 investigated, 34 pending | Rank-two circulant equality, exact abelian formulas and growing field-dependent gaps; higher-rank question open |
