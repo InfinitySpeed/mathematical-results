@@ -1,0 +1,2 @@
+{"literalFeasiblePlacements":1098,"forcedControls":625,"literalCells":60393,"independentOptima":257,"feasibleTypes":41426,"nonincreasingRepairs":1125,"balancedKtt":25,"strictGap":{"G":[2,1],"H":[2,1],"m":[1,1],"n":[2,2],"z":{"all":2,"reduced":2,"free":4,"count":69}},"strictPath":{"ordinary":4,"total":6}}
+{"bipartiteByCliqueOracle":73,"sharpThresholdArithmetic":120}
