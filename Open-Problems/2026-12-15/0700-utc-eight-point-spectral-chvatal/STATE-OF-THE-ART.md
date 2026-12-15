@@ -1,0 +1,10 @@
+# State of the art: eight-point spectral Chvátal gap (2026-12-15, 07:00 UTC)
+
+For a finite downset F on at most eight labels, use the graph on its nonempty faces with adjacency defined by disjointness. Let t be the largest point-star size. The question is whether ordinary Lovász theta can exceed t; a stricter lower certificate requires Schrijver theta-prime. This is not the ordinary Chvátal theorem or the separate inertia conjecture.
+
+* Ellis, Filmus and Friedgut, [arXiv:2609.28404](https://arxiv.org/abs/2609.28404), Section 5, formulate the optimized weighted Hoffman question (Conjecture H).
+* LaPierre, [Hexagon 2612.00756v2](https://hexagonmath.org/pdf/2612.00756v2), Theorems 1 and 4 and Section 4, refutes the unrestricted statement with two 21-label examples and gives exact upper certificates for every family on at most 7 labels. For both parameters the minimum possible counterexample size lies in [8,21]. Their eight-label supplement excludes a reduced gap with fewer than four tied largest stars and the rank-three complete-pair class.
+* The same Section 4 gives a valid extremal normalization: among gaps minimize t, then maximize the number of faces. All subsets of the untied labels must be present, complementary faces cannot coexist, and disjoint maximal faces cannot cover the tied labels.
+* [The separate inertia preprint, Hexagon 2612.01265v1](https://hexagonmath.org/2612.01265v1), concerns a different bound, not a resolution of the eight-label theta question. [The versioned LaPierre verification supplement](https://github.com/Hatsuwr/spectral-chvatal-counterexample/tree/0d257885099e856db1c8e9dad6220acc40c0fafa/paper/v2) accompanies the published exact gate. Searches by title, numerical endpoint and theta/minimum-counterexample wording did not locate a later primary resolution of order eight.
+
+This run targets the largest-face and incidence constraints on a reduced eight-label counterexample. An analytic exclusion may narrow the search without changing either global endpoint; only exhaustive coverage of the remaining eight-label families would move the lower endpoint to nine.
