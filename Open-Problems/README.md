@@ -11,7 +11,7 @@ Each problem has a dated directory: `YYYY-MM-DD/HHMM-utc-problem-slug/`.
 - `iterations/`: what each round found and how it changed the next one.
 - `proofs/` and `verification/`: proofs, certificates, and replay tools when available.
 
-Status labels distinguish **verified proof**, **certified finite result**, **conditional result**, **experiment**, **refuted**, **timeout**, and **untested**. A finite experiment is not a proof of an unrestricted conjecture.
+Status labels distinguish **verified proof**, **certified finite result**, **conditional result**, **experiment**, **refuted**, **timeout**, and **untested**. Finite evidence does not settle the unrestricted problem.
 
 ## Run index
 
@@ -34,15 +34,15 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | 2026-12-12 08:00 | [Tuza: irregular spokes over forests and cycles](2026-12-12/0800-utc-tuza-irregular-spokes/) | 5 | 14 tested, 36 untested | Forest exact min-max for arbitrary selected triangle lists; sharp additive cycle-rank defect |
 | 2026-12-12 08:30 | [Stanley: rooted markers and cut-depth transfer](2026-12-12/0830-utc-stanley-tree-cut-depth/) | 5 | 11 tested, 39 untested | Exact transfer depth and constructive rooted-prefix decoder; sparse-marking obstruction only on formal profiles |
 | 2026-12-12 09:00 | [Perfect cuboid: prime-local obstructions](2026-12-12/0900-utc-perfect-cuboid-local-obstructions/) | 5 | 12 tested, 38 untested | Complete prime exception list for all-distinct unit squares; sharp local collisions at 23 and 31; no rational cuboid |
-| 2026-12-12 10:00 | [Conway 99: triangle-boundary projections](2026-12-12/1000-utc-conway-99-triangle-boundary/) | 5 | 14 tested, 36 untested | Exact core spectral and small-cycle transfers; all 24 four-row catalog classes survive six-factor projection; no global elimination |
-| 2026-12-12 12:30 | [Finite Zarankiewicz: quadratic pencils and norm-graph repair](2026-12-12/1230-utc-zarankiewicz-norm-pencils/) | 5 | 13 tested, 37 untested | Exact ceiling in an anisotropic pencil family; any insertion at the 2,400-edge norm witness needs nine deletions; general finite bound unchanged |
-| 2026-12-12 13:00 | [Tree packing: localized star-completion cuts and cactus counting](2026-12-12/1300-utc-tree-packing-star-completion/) | 5 | 17 tested, 33 untested | Sharp fixed-cardinality quota band; exact cactus count; valid fixed-placement counterexamples; no unrestricted advance |
-| 2026-12-12 13:30 | [Van der Waerden W(2,7): local boundary repairs](2026-12-12/1330-utc-van-der-waerden-boundary/) | 5 | 12 tested, 38 untested | Any extension of the exact 3703-point witness needs at least 30 prior flips across six residue classes; global bound unchanged |
+| 2026-12-12 10:00 | [Conway 99: triangle boundaries](2026-12-12/1000-utc-conway-99-triangle-boundary/) | 5 | 14 tested, 36 untested | Exact spectral/cycle transfers; 24 four-row classes survive; global open |
+| 2026-12-12 12:30 | [Zarankiewicz: norm pencils](2026-12-12/1230-utc-zarankiewicz-norm-pencils/) | 5 | 13 tested, 37 untested | Sharp anisotropic ceiling; 2,400-edge witness needs nine deletions before insertion |
+| 2026-12-12 13:00 | [Tree packing and cacti](2026-12-12/1300-utc-tree-packing-star-completion/) | 5 | 17 tested, 33 untested | Sharp quota band, cactus count, fixed-placement obstructions; global open |
+| 2026-12-12 13:30 | [Van der Waerden W(2,7)](2026-12-12/1330-utc-van-der-waerden-boundary/) | 5 | 12 tested, 38 untested | Extending the 3703-point witness needs 30 flips; global bound unchanged |
 | 2026-12-12 14:00 | [Ideal Prouhet–Tarry–Escott: residue tries and terminal units](2026-12-12/1400-utc-prouhet-residue-tries/) | 5 | 12 tested, 38 untested | Universal constant divisibility: 16 exponents improve the named Table 1 comparator; existence unchanged |
 | 2026-12-12 14:30 | [Finite-field unit distances: integer spectral moments](2026-12-12/1430-utc-unit-distance-finite-field/) | 5 | 12 tested, 38 untested | U₁₉ independence upper bound 99→98; exact obstruction for two 17-point lines; Euclidean coloring unchanged |
 | 2026-12-12 15:00 | [Rota's basis conjecture: completion around a common basis](2026-12-12/1500-utc-rota-common-basis/) | 5 | 12 tested, 38 untested | Exact one-edit completion; an acyclic preplacement handles arbitrary final bases in the stated regimes |
-| 2026-12-12 15:30 | [Borsuk in four dimensions: anchored spherical partitions and critical joins](2026-12-12/1530-utc-borsuk-four-critical-joins/) | 5 | 13 tested, 37 untested | Four-part spherical anchor rule; every set of at most ten points needs at most five parts; unrestricted b(4) unchanged |
-| 2026-12-12 16:00 | [Erdős–Turán: context-free and automatic additive representations](2026-12-12/1600-utc-erdos-turan-automatic-bases/) | 5 | 16 tested, 34 untested | Any context-free finite-order basis has power-law two-sum maxima; sharp automatic refinements; unrestricted conjecture open |
+| 2026-12-12 15:30 | [Four-dimensional Borsuk](2026-12-12/1530-utc-borsuk-four-critical-joins/) | 5 | 13 tested, 37 untested | Four-part anchor rule; at most five parts for ≤10 points; b(4) unchanged |
+| 2026-12-12 16:00 | [Erdős–Turán automatic bases](2026-12-12/1600-utc-erdos-turan-automatic-bases/) | 5 | 16 tested, 34 untested | Power-law two-sum maxima for context-free bases; sharp automatic refinements |
 | 2026-12-12 18:30 | [Sixth Schur number: repair distances from 538](2026-12-12/1830-utc-sixth-schur/) | 4 | 48 tested, 2 untested | Exact local repair lower bounds 48 and 50; no global advance |
 
 - **2026-12-12 19:00 UTC — [Ramsey R(5,5), cyclic multiplicity](2026-12-12/1900-utc-ramsey-55-cyclic-multiplicity/).** Four stages, 11 scoped tests. Catalogue of the first three defect levels up to affine maps and colour exchange; unique Exoo optimum and gap to 172. No unrestricted bound change.
@@ -196,3 +196,4 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | 2026-12-15 17:00 | [Exact omitted colors for double stars](2026-12-15/1700-utc-elegant-tree-labelings/RESULT.md) | 4 | 15 investigated, 35 untested | Exact spectrum and labeling counts over finite abelian groups; known cyclic obstruction credited |
 | 2026-12-15 17:30 | [Reciprocal triple augmentation](2026-12-15/1730-utc-reciprocal-single-residue/RESULT.md) | 4 | 12 tested, 38 deferred | Two residue strips solved by matching; unrestricted Erdős #302 open |
 | 2026-12-15 18:00 | [Exact grid covers](2026-12-15/1800-utc-exact-grid-covers/RESULT.md) | 4 | 15 tested, 35 pending | (11,10) excluded on the infinite grid; three small cases remain |
+| 2026-12-15 18:30 | [Revised ST longest paths](2026-12-15/1830-utc-revised-st-longest-paths/RESULT.md) | 4 | 44 finished, 1 capped, 5 pending | Counterexample order at least 28; unrestricted conjecture open |
