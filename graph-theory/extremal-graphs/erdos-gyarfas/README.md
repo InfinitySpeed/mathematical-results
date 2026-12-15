@@ -13,3 +13,4 @@
 - [Splitting bipartite hexagon factors: 4-, 8-, and 16-cycle lifts](hexagon-factor-split.md)
 
 - [Six-to-one reduction for bipartite hexagon cores](hexagon-core-reduction.md)
+- [Parity-safe fragment completion and a two-edge-cut obstruction](parity-safe-fragments/)
