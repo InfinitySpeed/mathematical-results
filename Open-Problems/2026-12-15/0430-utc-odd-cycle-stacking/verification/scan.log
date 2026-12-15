@@ -1,0 +1,24 @@
+3 3 0 0
+5 7 3 1 5 0 1 1 0
+7 15 9 4 12 1 1 0 1 0 0
+7 16 8 2 14 0 1 0 1 0 0
+7 20 1 0
+9 34 21 0
+9 35 13 0
+9 40 6 0
+9 44 1 0
+11 73 40 0
+11 75 32 0
+11 80 10 0
+11 85 10 0
+11 86 4 0
+13 145 144 0
+13 150 116 0
+13 155 68 0
+13 160 52 0
+13 165 40 0
+13 170 24 0
+13 171 25 0
+
+At C9 mass 36: 11 cut failures, zero rejected by the full-cycle balance relaxation.
+At C7 mass 20: the only cut failure is (18,0,0,1,1,0,0), a legal cycle win.
