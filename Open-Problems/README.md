@@ -198,3 +198,4 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | 2026-12-15 18:00 | [Exact grid covers](2026-12-15/1800-utc-exact-grid-covers/RESULT.md) | 4 | 15 tested, 35 pending | (11,10) excluded on the infinite grid; three small cases remain |
 | 2026-12-15 18:30 | [Revised ST longest paths](2026-12-15/1830-utc-revised-st-longest-paths/RESULT.md) | 4 | 44 finished, 1 capped, 5 pending | Counterexample order at least 28; unrestricted conjecture open |
 | 2026-12-15 19:00 | [Exact independent-fiber domination](2026-12-15/1900-utc-vizing-independent-fibers/RESULT.md) | 4 | 15 tested, 35 pending | Exact profile and scaling formulas, sharp one-sided threshold; unrestricted Vizing open |
+| 2026-12-15 20:00 | [Weighted burning of rooted expansions](2026-12-15/2000-utc-weighted-burning-extremal/RESULT.md) | 4 | 12 tested, 38 pending | Exact bands and two-tier formula; corrected general bound open |
