@@ -8,3 +8,6 @@ Literature gate, 2026-12-15 UTC. A block graph has clique blocks. Let L(G)=max{o
 - Follow-up searches using “multiplicative”, “ratio”, “4/3”, “Lauri”, and the lower-bound parameters did not locate a later general resolution. No equivalent study was found in the prior rotation index. No worldwide priority claim is intended.
 
 The working target is a sharper lower obstruction and a constructive, exact spectrum for larger central-clique attachment families; a stronger lower obstruction is not an upper bound or a solution of the universal question.
+
+## Outcome
+[Theorem and proofs](RESULT.md), [hypotheses](hypotheses.md), [four iterations](iterations/summary.md), [replay](verification/check.js). Proved a sharp 4/3 limiting factor in the central attachment class when L and n/L both grow. This strengthens the asymptotic lower family for the unrestricted question but does not close it. Baseline posted before experimentation at d66294de6fe768ca729d80922087461495eb7384.
