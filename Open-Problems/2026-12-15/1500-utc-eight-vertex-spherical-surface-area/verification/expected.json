@@ -1,0 +1,58 @@
+{
+  "units": "1000000000000000000",
+  "witness": [
+    "8122235350294681996",
+    "8122235350294682008"
+  ],
+  "tight_witness": [
+    "8122235502138457164",
+    "8122235502138457176"
+  ],
+  "literal_controls": 3115,
+  "confinement": {
+    "dist": 1857,
+    "banned": 33,
+    "capped": 884,
+    "local": 12,
+    "pending": 0
+  },
+  "global_upper": {
+    "dist": 4347,
+    "banned": 33,
+    "capped": 2141,
+    "local": 0,
+    "pending": 0
+  },
+  "old_low_angle": {
+    "dist": 27479,
+    "banned": 8394,
+    "capped": 5346,
+    "local": 0,
+    "pending": 0
+  },
+  "old_high_angle": {
+    "dist": 145,
+    "banned": 55,
+    "capped": 18,
+    "local": 0,
+    "pending": 0
+  },
+  "hessian": {
+    "cells": 64,
+    "entry_intervals": [
+      [
+        "-25688767299351038204",
+        "-25364302369844162036"
+      ],
+      [
+        "-14508446492705531924",
+        "-14242787040792748920"
+      ],
+      [
+        "-24489280061577358236",
+        "-24171323804376055816"
+      ]
+    ],
+    "determinant_lower": "402593746021906748615"
+  }
+}
