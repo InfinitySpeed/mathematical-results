@@ -1,0 +1,8 @@
+# Four iterations
+
+1. **Literal witness geometry.** Writing out the two sorts of moves characterized every uncovered cell by a Cartesian rectangle. Instead of testing arbitrary domination counts first, the experiment then reconstructed exact prescribed profiles and checked the result directly vertex by vertex.
+2. **Large rectangle repair.** The product in the cost formula made exact scaling nonlinear. Removing the smaller uncovered side after adding a single neighboring type label reduces enough compulsory selections to pay for the change. The correction that an initially empty opposite activation must receive one label is incorporated; neither of two active counts rises by more than the repair size. Literal exact-cover minimization cross-checks the size and the no-large-rectangle restriction. A 4-path product is the negative control against dropping all rectangles at no cost.
+3. **Scaling.** Nonempty rectangles are linear once one side is a singleton. Finite LPs with blockwise zero deficits give the real slope, integer histogram rounding realizes it within a graph-size constant, and semilinearity proves eventual periodicity. This is a proof, not a numerically inferred period.
+4. **Sharp one-sided boundary.** Full and nonfull fibers give the one-sided threshold; complete bipartite × clique provides a closed formula and shows sharpness. Equal-size bipartite products supply independent two-sided literal constructions.
+
+The general coefficient-one conjecture remains open. Untested extensions stay explicitly deferred in the hypothesis ledger. No raw test-count claim is made for interrupted sessions.
