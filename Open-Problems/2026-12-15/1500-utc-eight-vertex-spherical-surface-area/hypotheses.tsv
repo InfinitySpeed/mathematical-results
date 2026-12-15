@@ -1,0 +1,51 @@
+id	stage	hypothesis	method	outcome	scope
+1	1	Published angle gives the stated comparison	floating literal supporting-triple enumeration	8.119783203450378, matches printed approximation	numerical baseline reproduction
+2	1	Changing only the angle improves the fixed published point	floating coordinate search on b=3a	8.120057923821465 near a=0.616379	numerical
+3	1	Freeing both angles improves the one-angle candidate	floating coordinate search from published seed	8.122235502138462	numerical
+4	1	Unconstrained perturbation from symmetric approximate maximum exposes a gain	coordinate search in 16 spherical variables	no gain beyond floating precision	numerical only
+5	2	Two facet orbits cover the normalized interior	sign proof and literal determinant controls	8+4 exhaustive	analytic
+6	2	Simple rational witness beats the published comparator	all 56 triples and unit norms by exact integers	area >8.12223535029468199	unconditional witness
+7	2	Formula agrees with literal facet sum throughout test grid	independent square-root enclosures on rational points	3,115 exact agreements	exact finite controls
+8	3	Tighter rational witness permits near-machine-precision lower bound	literal support and BigInt root enclosures	area >8.12223550213845716	unconditional witness
+9	3	Direct-plus-segment interval upper bounds close symmetric gap	outward integer branch subdivisions	4,347 nodes establish upper 8.1222355021385	whole two-angle family
+10	3	Every family maximizer lies in one narrow rectangle	separate exact exclusion at sub-witness threshold	1,857 nodes	whole two-angle family
+11	3	Hessian is negative definite on confinement rectangle	outward second derivatives on 64 subboxes	determinant >402.5	unique within family
+12	4	Entire old low-angle ray remains below new witness	polynomial-zero pruning with outward interval bounds	27,479 nodes; upper 8.12005793	one-angle family
+13	4	Entire old reflected ray remains below new witness	separate cleared polynomial and exact bounds	145 nodes; same bound	one-angle family
+14	deferred	Global reflection symmetry	not run	not tested	proposed
+15	deferred	Second variation in all 13 non-rotation directions	not run	not tested	proposed
+16	deferred	Every global optimizer has snub-disphenoid graph	not run	not tested	proposed
+17	deferred	Maximum without antipodal vertices	not run	not tested	proposed
+18	deferred	Exclude 3-valent vertices by cap replacement	not run	not tested	proposed
+19	deferred	Exclude 6-valent vertices	not run	not tested	proposed
+20	deferred	Exclude 7-valent vertices	not run	not tested	proposed
+21	deferred	Sharp all-type tangent-plane bound	not run	not tested	proposed
+22	deferred	One-edge cap flattening	not run	not tested	proposed
+23	deferred	Two-edge cap flattening	not run	not tested	proposed
+24	deferred	Global polynomial certificate in the Gram matrix	not run	not tested	proposed
+25	deferred	Low-rank Gram relaxation	not run	not tested	proposed
+26	deferred	Three-point marginal relaxation	not run	not tested	proposed
+27	deferred	Four-point marginal relaxation	not run	not tested	proposed
+28	deferred	Face-area Jensen with dihedral corrections	not run	not tested	proposed
+29	deferred	Spherical solid-angle plus area defect	not run	not tested	proposed
+30	deferred	Classwise face defect inequality	not run	not tested	proposed
+31	deferred	Exact area upper bound for stacked types	not run	not tested	proposed
+32	deferred	Exact bound for a one-vertex octahedral augmentation	not run	not tested	proposed
+33	deferred	Triangle separator cap inequality	not run	not tested	proposed
+34	deferred	Four-cycle separator cap inequality	not run	not tested	proposed
+35	deferred	Vertex split with quantitative cost	not run	not tested	proposed
+36	deferred	Mixed-volume substitution	not run	not tested	proposed
+37	deferred	Mean-width certificate with sharp weights	not run	not tested	proposed
+38	deferred	Class-specific directed stress	not run	not tested	proposed
+39	deferred	Spherical Delaunay empty-disk obstruction	not run	not tested	proposed
+40	deferred	Delaunay flip area monotonicity	not run	not tested	proposed
+41	deferred	Rational interval proof in all angle coordinates	not run	not tested	proposed
+42	deferred	Expansion about a 7-vertex bipyramid	not run	not tested	proposed
+43	deferred	Central projection to planar crossings	not run	not tested	proposed
+44	deferred	Facet spectral bound by dual graph	not run	not tested	proposed
+45	deferred	Uniqueness for asymmetric two-plane rings	not run	not tested	proposed
+46	deferred	Arbitrary angle between two great circles	not run	not tested	proposed
+47	deferred	Arbitrary shared-axis alignment	not run	not tested	proposed
+48	deferred	Positive-distance error bound from optimum	not run	not tested	proposed
+49	deferred	Radical elimination of stationary system	not run	not tested	proposed
+50	deferred	Certified comparison with all older numerical unpublished tables	not run	not tested	proposed
