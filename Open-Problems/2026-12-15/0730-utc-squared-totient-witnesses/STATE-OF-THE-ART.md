@@ -1,0 +1,7 @@
+# State of the art: squared-totient witnesses (2026-12-15, 07:30 UTC)
+
+For each positive integer n, ask whether there exists a positive integer m such that n+m divides phi(n)^2+phi(m)^2, and write a(n) for the least such m when it exists. Zhi-Wei Sun proposed this existence question and an additional quadratic upper bound in [OEIS A248035](https://oeis.org/A248035).
+
+Ashtekar and Kapre, [Hexagon 2612.02248v1](https://hexagonmath.org/pdf/2612.02248v1), Theorem 1 and Sections 2–3, give witnesses for every n through 482,254 and show that the extra bound a(n)≤n² fails exactly at 33 and 482,254 in that interval. The certified values at the exceptions are a(33)=1,523 and a(482254)=249,278,581,071. No minimality is asserted for the other earlier witness-table entries. The authors explicitly leave the existence problem open. Their [pinned code and witness tables](https://github.com/sunidhiashtekar/discoveries/tree/060b1d4928f8099e62b6949ee28c52606ad0f4f8/manuscripts/squared-totients/minimum) supply the computational baseline.
+
+Searches for the sequence identifier, conjecturer, divisibility wording and both exceptional values did not locate a later primary resolution of existence or a longer certified contiguous range. This run targets provable infinite witness families and/or extensions of contiguous existence. A witness is not a minimality certificate; a bounded search that finds none is not an existence counterexample. Novelty is limited to the exact new scope and is not guaranteed by a keyword search.
