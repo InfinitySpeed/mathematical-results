@@ -1,0 +1,3 @@
+84 graph records, 1680 exact distribution checks, 1568 exact commute identities, 784 geodesic checks
+12038 degree-constrained joint-construction controls
+27 exact killed two-walker systems and 1080 reservoir escape checks
