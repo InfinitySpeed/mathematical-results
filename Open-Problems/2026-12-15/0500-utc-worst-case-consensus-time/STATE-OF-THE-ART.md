@@ -1,0 +1,13 @@
+# Worst-case consensus time for two unbiased copying rules on graphs
+
+Baseline, 2026-12-15 05:00 UTC. This is purely a finite graph and random-walk problem.
+
+## Exact open question
+On a connected finite simple undirected graph with N vertices, give every vertex a distinct initial label. At each discrete step copy one label along an oriented edge. Under push (birth–death in the reference), choose the source uniformly, then one of its neighbors uniformly as target. Under pull (death–birth), choose the target uniformly, then one of its neighbors uniformly as source. Let T be the first time only one label remains. Determine the asymptotic order of the maximum of E[T] over all such graphs, separately for both rules, in elementary copying steps.
+
+## Current primary baseline
+- Brewster, Svoboda, Roscow, Chatterjee, Tkadlec and Nowak, [PNAS Nexus 4 (2025), pgaf252](https://doi.org/10.1093/pnasnexus/pgaf252), [free full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12363668/), and [v2, discussion and supplementary §§7–9](https://arxiv.org/html/2503.09841v2). The discussion explicitly leaves two gaps: push double stars give order N^4 against a general O(N^6 log N) bound; pull barbells give a lower bound of order N^4 against general O(N^5 log N). There is no claim in that paper that these examples are exact maximizers. Its graph update units are individual copy attempts, not synchronous rounds or time per vertex.
+- Oliveira, [On the coalescence time of reversible random walks, Theorem 1.1](https://arxiv.org/abs/1009.0664), bounds continuous-time coalescence by a universal constant times the maximum continuous-time hitting time for any finite irreducible reversible generator. Cooper et al., [Coalescing random walks and voting on connected graphs](https://arxiv.org/abs/1204.4106), give related voting dualities (check clock conventions). An application to the exact push and pull generators and a suitably sharp hitting-time bound would close the two exponent gaps.
+- The distinct star-graph formula has an existing proof claim, [The exact time to consensus on a star](https://aixiv.online/abs/2612.03681); it was rejected as this run's target. Searches for the two worst-case exponents under alternate names (voter consensus, neutral Moran updates and asynchronous coalescence), including follow-up references to Brewster et al., did not identify a source that states both sharp results for this measurement convention. This is a bounded literature check, not a claim of priority.
+
+Progress criteria: a matching upper bound in elementary steps closes the corresponding asymptotic gap; the leading constant, exact extremal graphs, synchronous-time variants and directed graphs are different questions.
