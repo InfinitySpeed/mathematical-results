@@ -11,3 +11,5 @@
 - [Pentagon-cap removal and packing in triangle-poor counterexamples](pentagon-cap-reduction.md)
 - [Weighted lifting through triangle-tree quotients](triangle-tree-port-lifting.md)
 - [Splitting bipartite hexagon factors: 4-, 8-, and 16-cycle lifts](hexagon-factor-split.md)
+
+- [Six-to-one reduction for bipartite hexagon cores](hexagon-core-reduction.md)
