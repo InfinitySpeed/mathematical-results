@@ -8,3 +8,5 @@ Literature gate, 2026-12-15 UTC. The bounded-width question asks whether every p
 - Searches for the bounded-width conjecture, width three, lexicographic sums, and spine transfers did not locate a later general resolution or the exact absorption criterion below. No world-priority claim is made.
 
 Working target: a reduction for countable modular substitutions across even an unsolved quotient, treating finite and infinite fibers separately and giving an explicit class outside the cited vacillation and N-free hypotheses. Do not equate this with the finite-width conjecture itself.
+
+[Proof](RESULT.md) | [Ledger](hypotheses.md) | [Iterations](iterations/summary.md) | [Replay](verification/check.js). The bounded-width question remains open. Initial baseline commit: b296581c1704627359141b839e55d6385074ad63.
