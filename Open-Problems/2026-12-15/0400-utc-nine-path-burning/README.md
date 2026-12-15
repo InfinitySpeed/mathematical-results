@@ -1,5 +1,7 @@
 # Nine-path burning: state of the art (2026-12-15, 04:00 UTC)
 
+**Outcome of this pass:** [the nine-path threshold is exactly 78](RESULT.md), verified by a complete finite census. The text below records the public starting point, before this pass's computation.
+
 Let L_n be the least L such that every forest of n positive path lengths with sum m² and minimum at least L burns in at most m rounds. At this square total the problem is exactly partitioning the first m odd integers into groups of those lengths: each ignition can cover at most its odd capacity, and equality forces disjoint full intervals. Conversely tile each path with its blocks and place sources at their centers at the corresponding rounds.
 
 - [Tan and Teh (2024), DMTCS](https://dmtcs.episciences.org/articles/13943), [full paper](https://arxiv.org/html/2312.10914v3), give L_1 through L_7 = 1,3,18,26,36,46,56, and Theorem 1.3 gives the maximum minimum length of counting-obstruction examples. For n=9 that maximum is 77. Conjecture 2.7 asserts counting is sufficient once the shortest path is at least L_(n−1); Conjecture 3.1 gives the weaker general upper 12n. Their Appendix and Remark 2.6 distinguish known no-partition examples invisible to that counting test at smaller minima.
