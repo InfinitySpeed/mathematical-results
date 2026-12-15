@@ -1,14 +1,46 @@
-# Exact nine-path thresholds for 25 through 29 rounds
+# The nine-path burning threshold is 78
 
-Fix the number of paths to nine. For each m, let T(m) be the least L such that every nine-path forest of total m² and minimum path length at least L is m-burnable. The exact values are
+Let L_9 be the least L such that every forest with nine path components of order at least L and a total of m² vertices is m-burnable. **Theorem (computer-assisted): L_9=78.** This settles the specific threshold for nine paths, not the general Tan–Teh conjectures for arbitrary numbers of paths, nor the stronger claim that their counting obstruction is the only one at minimum 68 for nine paths. See the [dated literature baseline](README.md). The same guarantee gives burning in at most ceil(sqrt(N)) rounds at non-square total N by padding one path to the next square: restriction to the original path forest does not increase covering radii, since centers can be projected to its subpaths.
 
-| m | 25 | 26 | 27 | 28 | 29 |
-|---:|---:|---:|---:|---:|---:|
-| T(m) | 70 | 72 | 74 | 76 | 78 |
+## Lower bound 78
 
-These are fixed-total thresholds, not a proof of the global L_9=78. For m=25,26,27 the stronger Tan–Teh counting-criterion implication holds throughout minimum ≥68, including below the thresholds. At minimum 78 all capped rows at m=34,35,36 also admit exact partitions. In particular, if global L_9>78, the least-round counterexample must have m∈{30,31,32,33}. See [the dated public baseline](README.md) for what was already known.
+At m=29 take five paths of order 77 and four of order 114; their sum is 841=29². A burn in 29 rounds would partition the deck 1,3,…,57 into groups of those sizes. Each 77 group has odd cardinality and needs at least three pieces (a single piece is at most 57); each 114 group has even cardinality and needs at least four (the largest pair is 57+55=112). This would require at least 31 pieces, more than the 29 available. This is the extremal counting family from Tan and Teh's theorem, not a new lower-bound method.
 
-### Exact lower bounds
+## Upper bound: only ten finite layers
+
+For paths of total m², burning in m rounds is equivalent to partitioning 1,3,…,2m−1 into nine groups of the required sums. A burn cannot exceed any of those individual ball capacities. Equality in the total forces disjoint full-size intervals. Conversely tile each path with blocks of the chosen sizes, ignite the centers at their corresponding rounds, and observe that an earlier center cannot reach a later center before its ignition: within a path their distance is at least the sum of the two final radii plus one.
+
+If one path has order at least 78+2m−1, remove an end interval of length 2m−1. The remainder still has nine paths of lengths at least 78 and total (m−1)². A cover of the remainder extends by adding back the interval as the largest odd piece. Thus any least-round counterexample has longest path at most 2m+76. For all m≥37, m²>9(2m+76), so no capped case occurs. For m≤26, there cannot be nine paths each of order at least 78. It remains to check 27≤m≤36.
+
+| m | Longest allowed after the reduction | Sorted tuples checked | Failed or undecided |
+|---:|---:|---:|---:|
+|27|130|1,845|0|
+|28|132|904,956|0|
+|29|134|24,738,265|0|
+|30|136|163,334,059|0|
+|31|138|388,882,334|0|
+|32|140|389,423,593|0|
+|33|142|169,428,167|0|
+|34|144|29,547,867|0|
+|35|146|1,544,620|0|
+|36|148|7,657|0|
+|**Total**||**1,167,813,363**|**0**|
+
+## What the proof generator actually verifies
+
+A recursive generator lists each nondecreasing nine-tuple exactly once. For the next x, with residual total S and r bins remaining, it takes all x from max(previous x, S−(r−1)H) to floor(S/r) (also capped at H). An independent generating-function recurrence counts these same tuples; the census agrees with the published project totals. The generator verifies each tuple by one of two positive certificates:
+
+1. Nine pairwise disjoint masks whose union is the full deck and whose individual sums equal the desired path lengths. The verifier checks the masks by literal set bits and recomputes all nine sums. Search can branch either on the currently largest available piece or on the bin with the shortest mask list. It can reuse valid fixed bins from the previous tuple, but a failed warm start falls back to fresh search. If the short search hits its cap, a separate exact search first fixes the individual bin cardinalities and then branches on the bin with fewest compatible masks. A cap cannot be counted as success.
+2. With the first seven bins unchanged, reuse the verified allocation to those bins. For the last two bins, the remaining mask has their required combined total. The exact Boolean subset-sum update D←D ∪ (D+w) for each remaining piece computes every possible sum of the next-to-last bin. A queried total in D completes the next-to-last bin, and its complement completes the last. Reuse across distinct earlier allocations takes the union of certified suffix totals. The engine verifies the allocation and total before using the bitset. Required queried sums are below 256, so bitset truncation discards no needed state.
+
+Reproduce with `bash verification/run-all.sh 2` from this folder. Mode 1 uses the alternate branching order. `verification/exact.cpp` uses cardinality-first branching from the outset; it independently verified all 12,000 ranked controls (1,200 in each capped layer). See [full machine output](verification/run-output.txt), [baseline](README.md), and the [research ledger](hypotheses.md). Solving the layer problem does not settle the stronger possible sufficient criterion or the corresponding thresholds for ten or more paths.
+
+## Supplemental fixed-total thresholds
+
+This argument also gives T(25)=70, T(26)=72, T(27)=74, T(28)=76 and T(29)=78, where T(m) is the corresponding threshold when m is fixed. At m=25,26,27 the counting criterion is sufficient throughout minimum 68: all 92, 195,478 and 9,467,843 rows passing it respectively were certified.
+
+Exact negative controls for each fixed total:
+
 
 Let F_m(t)=t(2m−t), the sum of the largest t odd pieces, and B_m(x) be the least t of the parity of x with F_m(t)≥x (Tan and Teh, Definition 2.3). The following sorted path lengths have squared total and Σ B_m(x)>m.
 
@@ -20,27 +52,5 @@ Let F_m(t)=t(2m−t), the sum of the largest t odd pieces, and B_m(x) be the lea
 |28|75^6, 110, 110, 114|30|
 |29|77^5, 114^4|31|
 
-### Complete upper tests and the reduction to four sizes
 
-Each row here has the precise sorted input domain specified by its minimum and maximum. The proof generator returned an exact partition for every row except the explicit counting obstructions, and reported no genuine exhaustion or timeout in these domains. The independent census script counts capped tuples with an unbounded-multiplicity integer partition recurrence, regardless of search.
-
-| m | Minimum | Maximum | Sorted tuples | Valid partitions | Excluded by Σ B_m |
-|---:|---:|---:|---:|---:|---:|
-|25|68|81|94|92|2|
-|26|68|132|195,666|195,478|188|
-|27|68|185|9,470,200|9,467,843|2,357|
-|28|76|176|3,314,203|3,314,203|0|
-|29|78|134|24,738,265|24,738,265|0|
-|34|78|144|29,547,867|29,547,867|0|
-|35|78|146|1,544,620|1,544,620|0|
-|36|78|148|7,657|7,657|0|
-
-For m≤28 the maxima in the table are implied by the total and minimum. The independent bitset lattice calculation in the census script finds the largest shortest path among counting obstructions: 69,71,73,75,77 respectively. Thus the proven success of all rows passing the count test proves the first three thresholds; the m=28 upper bound does not require that counting claim below 76.
-
-If a forest of total m² has a path of length ≥78+2m−1, remove an interval of length 2m−1 from that path. Its remainder has length ≥78, and total (m−1)². A partition of the smaller forest extends by taking the removed interval as the largest odd piece. Hence it suffices to check capped cases with maximum ≤2m+76. For every m≥37 the average path length m²/9 exceeds that cap. At m=29 the uncapped cases reduce to m=28, where the minimum 78 already suffices. At m=34–36 the tested capped rows cannot be minimal counterexamples, and all larger m must reduce. The four capped layers 30–33 retain exactly 1,111,068,153 sorted rows before any central-layer progress or further filtering; the total ten-layer census is 1,167,813,363.
-
-### Reproduce the certificates
-
-Compile `g++ -std=c++20 -O3 verification/combined.cpp -o verify`; invoke `./verify m minimum maximum 2 512` for each table row. Recursively place the currently largest available piece into a bin, and instantiate that bin with an enumerated set of odd pieces of the required sum. A short-node budget switches to a separate exact search, not an exclusion: split by number of pieces per bin (at least the minimum attainable count, necessarily of the same parity), then use disjoint candidate masks and branch on the bin with fewest compatible choices. Completed witnesses are checked by reading their set bits: total sum per bin, disjointness, and use of the whole deck.
-
-For fixed first seven lengths, an accepted partition leaves an exactly specified residual deck for the last two. Its subset sums are exactly generated by the bitset update D←D ∪ (D+w) for each residual piece w. Any other next-to-last length in D works with the same first seven parts, the complement giving the last sum. Thus adjacent suffixes certified by this step are positive cases, not guesses. A prior partition can also propose intact bins for a new tuple; a failed warm start falls back to fresh search. Mode 1 branches instead on the bin with the smallest initial mask list. On initial hard residuals an independent cardinality-first executable (`exact.cpp`) solved all 705 deferred m=27 rows and all three deferred m=28 rows. A straightforward anchor-only replay (`scan.cpp`) independently checks selected ranges without caching.
+The complete supplemental runs are in the machine output. The largest minimum of a counting obstruction can be computed independently by exact-capacity bitset classification, as in the census script.
