@@ -16,5 +16,9 @@ These results have a written proof, a checkable certificate, or both. This page 
 | [Rank-one bipartite walks](../graph-theory/random-walks/bipartite-rank-one-cover-time/) | Stationary cover-time theorem | Rank-one model, not unrestricted Aldous–Fill. |
 | [Truncated simplices](../graph-theory/graph-invariants/truncated-simplex-treewidth/) | Exact maximum treewidth **⌊d²/4⌋+d−1** | Graphs obtained by vertex truncation of a simplex, not general polytopes. |
 | [Robust AND](../Open-Problems/2026-12-14/1430-utc-robust-and-polynomials/) | Explicit continuous robust approximation of square-root degree | A direct construction matching the asymptotic order, not an exact finite-degree optimum or priority claim. |
+| [Four-support Davenport constant](../Open-Problems/2026-12-15/0230-utc-spatial-box-davenport/) | Exact maximum and unique extremizers at every radius in dimension three | Exactly four support points; not the unrestricted problem. |
+| [Burning nine disjoint paths](../Open-Problems/2026-12-15/0400-utc-nine-path-burning/) | Exact shortest-path threshold **78** | Nine path components and square total size; computer-assisted. |
+| [Worst-case consensus time](../Open-Problems/2026-12-15/0500-utc-worst-case-consensus-time/) | Sharp order `N³ Δ^abs(2α−1)` across the full degree-interpolated copying family | Neutral graph copying; leading constants and exact maximizers not determined. |
+| [Sixteen-point binary tiles](../Open-Problems/2026-12-15/0530-utc-fuglede-binary-ten/) | Every such tile has a subspace complement, in any dimension | Exactly sixteen points; not the general Fuglede conjecture. |
 
 For the complete set of indexed reports, follow the [topical proof catalogue](../SELECTED-RESEARCH-RESULTS.md), [dated certified dossiers](../VERIFIED-RESULTS-2026-12-12.md), and [chronological open-problem index](../Open-Problems/).

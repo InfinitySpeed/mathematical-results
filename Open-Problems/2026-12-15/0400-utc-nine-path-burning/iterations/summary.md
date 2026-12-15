@@ -1,0 +1,1 @@
+Five stages: public gate and arithmetic reduction; low-end exact thresholds and counterexample controls; deferred-row recovery with cardinality-constrained exact cover; prefix/suffix batching and independent checks; exhaustive certification of both middle layers. See the [ledger](../hypotheses.md) for all 50 questions, 18 checked and 32 remaining.

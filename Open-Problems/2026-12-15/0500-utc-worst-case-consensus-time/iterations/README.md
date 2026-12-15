@@ -1,0 +1,7 @@
+# How the investigation changed
+
+1. **Literature gate.** Identified two seemingly unresolved but ineligible targets (tree-packing saturation and the exact star formula). Switched to the two explicitly stated worst-case exponent gaps. Checked the clock and prior conventional voter bounds separately.
+2. **Copying maps and rates.** Reversed the actual events, not a sampled single-site random walk. Found two different stationary laws. Exact forward distribution controls and independently grounded electrical networks matched the dual normalization.
+3. **Uniform upper.** The naive diameter times maximum edge resistance wastes a degree factor. Bounding the degree sum on a geodesic solved this, permitting the full interpolation with a sharp upper exponent. Proved the probability normalization for idle marks.
+4. **Sharp simultaneous lower.** The literature examples suffice at the endpoints without a degree cap, but not for all degrees or for one shared family. A stationary-conditioned escape estimate let us put complementary reservoirs and serial bottlenecks in the same graph rather than argue about label-specific trajectories. Checked the explicit construction and direct killed-walker controls.
+5. **Scope and audit.** Fixed-quantile consequence uses discrete clock bounds, not a mistaken equality with Poissonized distributions. Rechecked the lower construction near small degree and floor boundaries, the prior 2014 result and oldest current sources. Did not assert exact extremizers, constants, or any result for directed or synchronous rules.

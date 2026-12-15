@@ -30,3 +30,4 @@
 | [Cylinder bootstrap percolation](../preprints/cylinder-bootstrap-percolation/) | Exact threshold-three minimum in the cylinder model of the paper. |
 | [Liminal burning on square paths](../Open-Problems/2026-12-14/1600-utc-liminal-burning-square-paths/) | Seven exact persistent thresholds in the instances proved. |
 | [Vector subtraction games](../combinatorics/games/vector-subtraction-periods/) | Seventeen new infinite bands with exact linear periods; the unrestricted conjectures remain open. |
+| [Nine-path burning](../Open-Problems/2026-12-15/0400-utc-nine-path-burning/) | **78** is the exact shortest-path threshold for nine path components at square total size. |
