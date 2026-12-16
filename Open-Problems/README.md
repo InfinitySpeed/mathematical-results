@@ -208,3 +208,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-16 11:00 UTC – Discrete Steinitz constants and the eight-vector obstruction](2026-12-16/1100-utc-steinitz-sign-cubes/): exact sign-cube constants through dimension five, ternary-three dichotomy, and unique dimension-seven obstruction for exactly eight vectors. Four stages; 14 examined, 36 untested; real cube unchanged.
 
 - [2026-12-16 11:30 UTC – Exact isolation-game values for six mixed arm-tree families](2026-12-16/1130-utc-isolation-game-arm-trees/): exact duration for arbitrary disjoint mixtures, settling the values of the published forest examples without improving the unrestricted asymptotic constants. Four stages; 15 verdicts, 35 without a verdict.
+
+- [2026-12-16 12:00 UTC – Forest Rayleigh for 76 cubic cores and their subdivisions](2026-12-16/1200-utc-forest-rayleigh-small-cycle-rank/): exact pairwise correlation sign with a common background activity and one exception; unrestricted weighted conjecture open. Four stages; 16 examined, 34 untested.
