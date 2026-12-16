@@ -1,0 +1,2 @@
+# Independent replay and arbitrary subdivisions
+Count using simple cycles rather than union-find, and use inclusion probabilities without eliminating tested activities. Matching coefficient digests. Completeness of the core lists follows from matching construction and triangle-or-smoothing inverses. Conditional covariance gives arbitrary subdivisions. Two-free coefficient positivity was not automatic.
