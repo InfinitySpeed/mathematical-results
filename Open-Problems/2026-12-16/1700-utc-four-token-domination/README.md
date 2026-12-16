@@ -1,0 +1,25 @@
+# Four-token domination on K(2,9): 40–45
+
+The [pre-experiment baseline](STATE-OF-THE-ART.md) was 30–46. This pass proves **40 <= gamma(F_4(K_{2,9})) <= 45**. The upper endpoint is an explicit set, independently checked against all 330 configurations. The lower endpoint uses exact finite counting; the minimum, any other new exact m, and the general leading constant remain open.
+
+## Normal form
+
+Write A for selected quadruples of ordinary vertices, F for the projected triples used by at least one of the two single-special-vertex copies, and P for ordinary pairs selected together with both special vertices. Let H be the graph of pairs outside P; put a=|A|, f=|F|, p=|P|. Write R for triples of H not contained in any member of A and r=|R|.
+
+Every four-set lacking a triple of F must be in A. Every pair of H must occur in a triple of F, since its two-special configuration is not in the set. Both single-special copies of every triple of R must be selected, since that triple is dominated by no selected configurations in either even layer. Conversely these conditions suffice if both copies of R and one arbitrary copy of each other triple of F are selected. Thus the exact minimum is the minimum of a+f+p+r over such A,F,P. Neither a choice of hub for the single copies nor a duplicated already dominated triple is needed.
+
+This also gives an all-m obstruction. Put T3=T(m,4,3), T2=T(m,3,2), and let a4 count those members of A inducing complete graphs in H. Completing each uncovered four-set gives f+a>=T3. Delete one edge for each member of R, and for each A member delete a triangle edge transversal of its induced four-vertex graph. The latter uses at most one edge unless that graph is complete (all its triangles otherwise share an edge), and can use two opposite edges if complete. The remaining graph is triangle-free, so p+r+a+a4>=T2. In particular with A empty the optimum is exactly T3+T2 for m>=6 by Suvagiya's construction. If f>=T3 and no member of A induces a clique in H, there is no improvement over that baseline. A general improvement by d positions requires a+a4>=d. These are restrictions on improving configurations, not an unconditional improvement in the asymptotic constant.
+
+## Lower certificate for m=9
+
+The sources give T3=30 for m=9 and T(8,4,3)=20. Deleting a leaf label in each of the nine ways and completing any surviving uncovered four-sets gives 6f+5a>=180. Also 3f>=36-p. The 126 ordinary four-sets receive 6f triple incidences. If t of the four-set's triples are selected, the excess over one is max(0,t-1), at least half the number of unordered pairs of those t triples. Across four-sets the latter counts pairs of F triples sharing a pair. It is at least max(0,3f-36) by taking shared-pair multiplicities. Therefore 6f+a>=126+ceil(max(0,3f-36)/2).
+
+Any triangle of H lies in A or R, so 4a+r>=tr(H). Crude triangle bounds used in the initial enumeration are 84-7p, as well as the Nordhaus–Stewart and small-excess Lovász–Simonovits bounds stated in [the baseline paper, Lemma 3.6](https://arxiv.org/html/2611.15124v1). These optional bounds can be omitted from the cap-39 census without affecting its completeness, then candidates can be removed by literal counts. Separately, a+r+4p>=25: every deleted pair can have all seven triples containing it covered by four added quadruples, and adding one quadruple per uncovered triple gives an ordinary triple cover. The iterated degree lower bound for such a cover is ceil(9/4 * ceil(8/3 * ceil(7/2)))=25.
+
+For each edge xy of H let t_xy count its common neighbors, and set c_xy=ceil(t_xy/2). Each A block using xy covers at most two of these triangles and each R triangle using it covers one. The number of these A and R incidences is at least c_xy. Summing over edges gives 6a+3r>=sum c_xy. Summing locally at v, each A incident to v contributes at most 3 and each R triangle at most 2, yielding 4a+3r>=sum_v ceil((sum_y c_vy)/3). Finally the number of F incidences at v is at least ceil(deg_H(v)/2).
+
+Enumerate the nonnegative integer profiles with a+f+p+r<=40 and the preceding necessary bounds. For each nonempty P use leaf symmetry to fix any one edge to {0,1}; enumeration of the other edges is labeled. Two programs obtain identical counts, one from neighbor intersections, one from literal triangles. There are 8,731,847 labeled P masks across the seven p values. Nothing survives at total <=39. At 40 only the three profiles (a,f,p,r)=(10,22,8,0),(11,22,7,0),(12,22,6,0) remain after these tests, with 59,804, 2,352 and 210 masks respectively. An exploratory exact cover of triangles of H using A (not yet a complete model for F) reduces these to 3 canonical P patterns across the tested profiles, which do admit bottom covers. They are **not** known dominating sets.
+
+## Replay
+
+Run the Javascript count, the independent C++17 count, and either standalone witness verifier. The C++ layer using canonical P and triangle cover is separate; its positive bottom covers do not prove any upper beyond 45. All attempted generic optimization capped at 43 or 44 produced no verdict. See the [experiment ledger](hypotheses.md).
