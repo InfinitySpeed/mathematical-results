@@ -26,7 +26,7 @@ Let p_(2i) be the sum of the (2i)th powers of the zeros of the usual signed matc
 ```
 [x^i] log F_G = (-1)^(i+1) p_(2i)/(2i).
 ```
-Use the path-tree identity (Godsil; see [Wanless](https://doi.org/10.1017/S0963548309990678)): p_(2i) counts closed walks of length 2i from roots of the trees of simple paths in G. The baseline p*_(2i) is the corresponding count in n copies of the rooted d-regular tree. Wanless's bipartite moment deficits, reproduced in [Pernici, Appendix B](https://arxiv.org/pdf/1607.00885#page=7), are
+Use the path-tree identity (Godsil; see [Wanless](https://doi.org/10.1017/S0963548309990678)): p_(2i) counts closed walks of length 2i from roots of the trees of simple paths in G. The baseline p*_(2i) is the corresponding count in n copies of the rooted d-regular tree. Wanless's bipartite moment deficits, reproduced in [Federbush, Appendix B, equation (46)](https://arxiv.org/html/1607.00885v8), are
 ```
 i=4: 8 C4
 i=5: 80 a C4
