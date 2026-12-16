@@ -1,0 +1,38 @@
+# A one-degree improvement for cyclic four-partite digraphs
+
+**Theorem.** Let k≥3 and let A,B,C,D be four nonempty independent parts. All arcs between consecutive parts are present and oriented A→B→C→D→A. Across both opposite pairs orient each edge arbitrarily. If the minimum out-degree is at least 2k−2, there exist k vertex-disjoint directed cycles, each of length three or four. The conclusion also holds if all cross edges between A and C may be absent provided the minimum-sized part lies in {A,C} and the opposite pair B,D is still a bipartite tournament.
+
+This improves the conjectured universal degree threshold by one on the stated family, with equality of the resulting threshold for k=3. It does not settle general four-partite tournaments or the open conjecture. The exact general public asymptotic is credited in [the baseline](README.md).
+
+### Two arc matching facts
+In an oriented bipartite graph with at least two out-neighbors at every vertex, there are disjoint arcs in opposite directions: choose an arc in one direction, and a remaining vertex on the other side has an outgoing neighbor outside the chosen endpoints. In a **bipartite tournament** with that degree condition, one can also find two disjoint arcs in a prescribed direction, both disjoint from a third arc in the opposite direction. Encode the prescribed direction by a 1 in a matrix with rows and columns the two sides. Each row has at least two ones, each column at least two zeroes. Choose a zero (i,j). Delete its row and column; every remaining row still has a one and there are at least two remaining rows. Absent a matching of two ones, their union of neighbors must be a single column. But then all remaining rows had a one in column j before deletion, because each originally had at least two ones. That contradicts the two zeros in column j. The opposite arc plus the two matching ones proves the claim.
+
+### Proof of the theorem
+A base 4-cycle consumes one vertex in every part. A D→B arc can be turned into a triangle using any available C, and a B→D arc into a triangle using any available A. If all parts have size at least k, pack k base cycles. Otherwise rotate the labels so that a smallest part is A, of size a<k, and let c=|C|.
+
+**An adjacent part is small.** If the sizes of two consecutive parts are both below k, they must both be k−1. Every vertex of the immediately preceding part must then send an arc to every vertex of both small parts: its only possible outgoing neighbors are in those two parts, whose combined size is at most 2k−2.
+
+* If B is small, this forces every D→B. In particular B now has outgoing neighbors only in C, giving c≥2k−2. D is not small: if it were, the consecutive small pair D,A would force all C→A, leaving A with only k−1 possible outgoing neighbors in B, a contradiction. Each vertex of A has at least k−1 out-neighbors in C. Take one triangle A→C→D→A, then k−1 disjoint triangles B→C→D→B using the other vertices of B,C,D.
+* If D is small, all C→A are forced and hence |B|≥2k−2. C is not small: if C,D were both small, B→D would be forced, leaving D with only k−1 possible outgoing neighbors in A. Every D vertex has at least k−1 out-neighbors in B. Greedily match the k−1 D vertices to distinct out-neighbors in B, obtaining k−1 disjoint triangles using distinct C vertices. Add A→B→C→A on the available vertices.
+
+From now on B,D each have size at least k, and we have a≤c. The initial minimum D→B out-degree is at least 2k−2−a≥k−1. Thus any required first batch of at most k−1 D→B triangles can be chosen greedily, as long as it uses at most c vertices in C: fewer than k−1 B vertices have been used at each choice, and D has at least k vertices.
+
+**The opposite part is large (c≥k).** Choose k−a D→B triangles first, then a base cycles. These counts do not exhaust B or D too early, and there are enough vertices in C.
+
+**The opposite part is small, with t=k−c≥2.** Choose c−a D→B triangles and then a−1 base cycles, leaving at least one A and one C. Each remaining B,D vertex has at least 2k−2−c−(c−1)=2t−1 out-neighbors in the opposite large part: at most c outgoing arcs originally went to A or C, and exactly c−1 vertices have been taken in each of B,D. Use a pair of opposite disjoint arcs, making one triangle through A and the other through C. This costs a further two vertices on each side and leaves bipartite out-degree at least 2t−3. Apply [Bai–Li–Li, 2015](https://doi.org/10.1016/j.disc.2015.02.012) with parameter t−1 to obtain t−1 directed 4-cycles (when t−1=1, positive minimum out-degree in a bipartite tournament already gives a shortest directed cycle of length 4). The total is (c−1)+2+(t−1)=k. In particular no post-reservation part-size condition for a bipartite 2t−2 theorem is needed.
+
+**The opposite part is small, with t=1.** Choose k−3 cycles initially using m=min(a−1,k−3) base cycles after k−3−m D→B triangles. This leaves at least one A and two C vertices, because c=k−1. The bipartite restriction B,D has out-degree at least 2k−2−(k−1)−(k−3)=2. Use the 2:1 arc matching fact with prescribed direction D→B. The three resulting triangles use the three reserved A,C vertices. Total: k.
+
+If A–C has missing edges in the extension stated above, choose A as a smallest part and keep the same argument. The only step that needs any arcs there is an adjacent-small case, where degree counting forces exactly the arcs used or enough actual neighbors; the bipartite completion step always takes place on B,D. □
+
+### Threshold controls
+For k=3 the four parts can each have size two, with both opposite pairs oriented as directed 4-cycles. Then every vertex has out-degree 3, but eight vertices cannot contain three directed cycles in an orientation. The threshold 4 is therefore exact for k=3. For k=2, sizes (1,2,1,2) and a directed 4-cycle on B,D give a counterexample at out-degree 2 (either orientation of A–C). Two cycles would have to be triangles by total size. A triangle containing both A,C cannot leave another triangle; disjoint triangles using one of A,C each would require disjoint opposite-direction arcs in the 2×2 directed 4-cycle, which do not exist. The general known k=2 result gives threshold 3 in this family. No optimality claim for k≥4.
+
+### Four adaptive passes
+1. Compare exact small examples and isolate the tightness at k=2 and k=3; the analogous lower bound for k≥4 remains open.
+2. Use degree constraints for adjacent small parts and greedy matching for a large opposite part.
+3. Reject the idea of using the 2t−2 minimum-outdegree statement without a size hypothesis. For the residual bipartite block one side can have 2t−1 vertices, so it cannot pack t 4-cycles. Reserve capacity on both small sides instead, obtaining the two-arc exchange and exact 2(t−1)−1 handoff.
+4. Resolve the residual t=1 boundary via the 2:1 matching, and verify independent concrete cycle certificates across the branches.
+
+### Replay
+[Node.js verifier](verification.mjs), no dependencies. It exhausts 102,912 small binary matrices for the matching condition (90 eligible per orientation), and 22,756 orientations of small four-block graphs (eight six-vertex failures of the k=2 degree-2 analogue). The very small full sweep has no eligible k=3 degree-4 case and is not support for that threshold. It separately instantiates 10,596 full passing candidate graphs for k=3,…,20 across seven paths of the proof, and adds three unbalanced bipartite residual cases that break the direct size-based route. Every constructed cycle certificate is checked arc by arc and for all vertex collisions, while the bipartite tail is obtained by literal enumeration of 4-cycles and exact disjoint-set search. No experiment is used as a substitute for the all-k proof.
