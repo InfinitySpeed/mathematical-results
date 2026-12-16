@@ -217,3 +217,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-16 16:00 UTC – Induced cycles in mixed three-polygon cells](2026-12-16/1600-utc-induced-cycle-pentagon-blocks/): more than half the vertices for arbitrary triangle/pentagon cell mixtures, with 53.125% generally and 58.95% for bridgeless pentagon cells. Four iterations, 17 tested and 33 untested. General cubic conjecture open.
 
 - [2026-12-16 17:00 UTC – Four-token domination on K(2,9)](2026-12-16/1700-utc-four-token-domination/): exact lower and constructive upper narrow 30–46 to 40–45; general optimum with no ordinary quadruples. Four stages; 13 examined, 37 not tested. No exact unrestricted minimum.
+
+- [2026-12-16 17:30 UTC – Dau–Milenkovic–Puleo for small orders](2026-12-16/1730-utc-clique-cover-small-orders/): balanced Turán graph uniquely extremal through n=3t+4 for every t≥5, extending the direct maximal-list range by three diagonals. Four stages; 22 investigated, 28 not tested. No all-order conclusion.
