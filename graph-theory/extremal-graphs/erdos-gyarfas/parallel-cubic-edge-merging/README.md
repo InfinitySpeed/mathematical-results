@@ -1,0 +1,27 @@
+# Parallel same-side merging at separated cubic edges
+
+This is an all-order structural reduction. It does not certify order 41 or the Erdős–Gyárfás conjecture.
+
+Let G be a finite simple graph of minimum degree at least three, with no 4-cycle. Select a nonempty collection E of edges uv with cubic endpoints, neither endpoint on a triangle, such that the distance between the endpoint sets of any two selected edges is at least four. At each selected edge, delete u and v; merge the other two neighbors of u into one vertex, and the other two neighbors of v into another. Do not join the two new vertices.
+
+## Order, degrees and exact cycle lifting
+
+Write t=|E|. The quotient H is simple, has n−4t vertices, and still has minimum degree three. Its 2t merged vertices form an independent set. An ordinary surviving vertex retains its degree. A merged vertex from a,b has degree deg_G(a)+deg_G(b)−2≥4. If G is bipartite, so is H.
+
+Indeed, the two nonpartner neighbors of each endpoint are distinct, and the four are all different, since neither endpoint lies in a triangle. No port pair around one endpoint has an edge (triangle), and no ports across the two endpoints have an edge (4-cycle with uv). A surviving vertex cannot be adjacent to both members of a merged pair, since together with their removed common neighbor this would make a 4-cycle. Ports belonging to different selected edges cannot coincide or be adjacent by the distance assumption. These observations rule out loops and duplicate edges and prove the degree and independence assertions. In a bipartite graph each merged pair has one color.
+
+Each edge of H has one original representative. Lift a simple H-cycle by following those representatives and, at each merged a,b through which the cycle enters and leaves on different original vertices, use the two-edge route a–u–b. At any vertex where both edges use the same representative there is no detour. The disjoint port sets and the fact the quotient cycle visits a vertex only once prove that the lifted cycle is simple. No lift uses a selected edge uv. If the quotient length is r and the number of switches is k, the lift has length r+2k. Because the merged vertices are independent, k≤floor(r/2).
+
+The lift is a bijection onto the original simple cycles that avoid all selected edges and are clean: for each merged pair a,b, either at most one is visited or the cycle contains a–u–b. To see the reverse, each removed center visited by such a cycle uses the two nonpartner edges; contracting every clean excursion introduces no repeated quotient vertex. A projected cycle of length one or two would need a loop or duplicate inherited edge, already ruled out.
+
+## Consequences
+
+* If G is cubic and triangle-free, at least ceil(3n/122) sites can be chosen. Greedily select an edge and exclude all edges at endpoint distance at most three. In a cubic graph this excludes at most 61 edges including the selected edge: the exclusions are edges at line-graph distance at most four, with at most 4·2^(j−1) at distance j≥1. For example, count nonbacktracking edge paths away from either endpoint of the chosen edge; each level has at most twice as many edges as the previous one. Thus H has at most 55n/61 vertices. More generally, under maximum degree Δ, the same count is at most 1+2Σ_{j=1}^4(Δ−1)^j per selected edge, applied to the eligible-site pool.
+* If G has girth at least six, H contains no triangle: a quotient triangle has at most one switch and would lift to a 3- or 5-cycle. If G also has no 6- and 8-cycles, H has no 4-cycle either. These conclusions hold for the simultaneous operation, not just for one selected edge.
+* In a vertex-minimum dyadic-free counterexample in the unrestricted class (or within the bipartite class if G is bipartite), H must have some dyadic cycle. Its lift therefore has length strictly between r and 2r and is one of r+2,r+4,…,2r−2. In particular a length-four obstruction forces an original hexagon; a length-eight obstruction forces 10, 12 or 14. For a specified selection the witness must avoid every selected edge, be clean, and switch at the exact k prescribed by its length. These conditions do not establish that one can always choose sites without obstructions, and they do not justify assuming a counterexample minimal within the cubic class is impossible: H need not be cubic.
+
+## Comparison and checks
+
+[Ducoffe–Dumitru, arXiv:2609.28594](https://arxiv.org/abs/2609.28594) is the general order-40 baseline. Earlier [opposite-color matching completion](../multiport-parity-completion/README.md) and [mixed cap](../mixed-single-shore-cap/README.md) use parity mechanisms on a shore; they overlap with the general clean-lift idea. Here the two pairs are on the same side of each deleted endpoint, no seam edge is added, and all chosen patches operate simultaneously. No priority claim is made for elementary vertex identification.
+
+Run `node verify.js`. It exhaustively enumerates quotient cycles of length at most eight and original cycles of length at most sixteen on 60 controls (Heawood and Petersen lifts, including some with added edges away from patch ports). Literal quotient-edge representatives and independent projection of original cycles agree on 6,508 clean lifted cycles, including 2,802 with at least two switches, from 142 patches; 26 controls are nonbipartite. These finite checks support the proof rather than replace it.
