@@ -234,3 +234,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - 2026-12-16 22:30 UTC: [Polygon order-polytope transfers and eventual signs](2026-12-16/2230-utc-polytopal-order-transfer/). Full polynomial transfers for joins and products with polygons; eventual signs of every fixed positive-degree polygon Ehrhart coefficient. Four stages, 26 assessed, 24 untested.
 
 - 2026-12-16 23:00 UTC: [An asymptotic four-thirds obstruction for equitable block coloring](2026-12-16/2300-utc-equitable-block-multiplicative/). Improves the unbounded-L asymptotic ratio 5/4→4/3; exact new family. Four stages, 18 assessed, 32 untested.
+
+- [2026-12-16 23:30 UTC – Locally irregular total coloring via degree bands](2026-12-16/2330-utc-tlir-degree-bands/): exact fixed-edge 2-SAT, two colors for arbitrary uniformized cores with rooted bipartite attachments, and an anchored degree-gap-two result. 13 tested, 37 deferred. Full conjecture remains open.
