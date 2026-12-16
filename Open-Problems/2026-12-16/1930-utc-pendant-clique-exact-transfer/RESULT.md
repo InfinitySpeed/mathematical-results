@@ -3,12 +3,12 @@
 For a fixed simple pattern J, let s_J(G) be the number of nonedges whose addition to a J-free graph G creates a copy of J, and f_J(n,m) the minimum over such graphs (infinity for an empty class). Copies are subgraphs, not induced subgraphs.
 
 **Clique theorem.** Fix k>=4. Form H from K_k by attaching any fixed trees, each attached at one existing vertex, and optionally taking a disjoint union with a fixed (k-2)-colorable graph B. For all sufficiently large n, and **every** m,
-[
- f_H(n,m)=f_{K_k}(n,m).
-]
+
+$f_H(n,m)=f_{K_k}(n,m).$
+
 In particular the O_H(n) error in [Qi, Theorem 1.3](https://arxiv.org/html/2612.19541v1#Thmtheorem1.3) is zero throughout its range for this entire class. The proof gives an edge-preserving conversion, not the assertion that the saturation counts in the original input graph agree.
 
-**General theorem.** Let F be fixed and suppose that in the graph induced by the neighbors of every vertex of F, not all edges can be covered by one vertex. The criterion holds, for example, if each vertex belongs to a K4; it also holds for K_{2,2,2}, which has no K4. Attach fixed trees to F as above and adjoin a fixed r-colorable B, r>=2, to get H. Then for sufficiently large n and all m>=t_r(n) we have f_H(n,m)=f_F(n,m). More generally when B has b>=2 colors in an optimal coloring, m>=[(b-2)/(b-1)+epsilon] binom(n,2) suffices for any fixed epsilon>0. If B is edgeless or absent, the following explicit sufficient bound needs no positive quadratic density: m>=(h-1)n+binom(R,2), where h=|V(H)| and R=max(h+1,Ramsey(|V(F)|,h-1)).
+**General theorem.** Let F be fixed and nonempty and suppose that in the graph induced by the neighbors of every vertex of F, not all edges can be covered by one vertex. The criterion holds, for example, if each vertex belongs to a K4; it also holds for K_{2,2,2}, which has no K4. Attach fixed trees to F as above and adjoin a fixed r-colorable B, r>=2, to get H. Then for sufficiently large n and all m>=t_r(n) we have f_H(n,m)=f_F(n,m). More generally when B has b>=2 colors in an optimal coloring, m>=[(b-2)/(b-1)+epsilon] binom(n,2) suffices for any fixed epsilon>0. If B is edgeless or absent, the following explicit sufficient bound needs no positive quadratic density: m>=(h-1)n+binom(R,2), where h=|V(H)| and R=max(h+1,Ramsey(|V(F)|,h-1)).
 
 ## 1. Exact inert attachment lemma, with converse
 
@@ -16,7 +16,7 @@ Given an F-free graph Q, add an independent set X of new vertices. For each x in
 
 In L the neighbors of x induce no edges. After adding one missing edge e not incident with x, they induce at most one edge. If e=x-y, then after the addition all the edges among the neighbors of x are incident with y. In all cases a neighborhood subgraph using x has all its neighborhood edges covered by one vertex (possibly vacuously). Thus x cannot represent any vertex of F in a copy of F, before or after a single edge addition. This proves both conclusions. The hypothesis on F can equivalently be phrased as: each neighborhood contains a triangle or two vertex-disjoint edges, since pairwise intersecting edges either share a common endpoint or form a triangle.
 
-This hypothesis is exactly necessary for the universal inert-attachment assertion. If some vertex v of F has an independent neighborhood, with degree zero, put Q=F-v and add the isolated vertex. More generally, if v has positive degree and the neighborhood edges are covered by a vertex w in its neighborhood (choose any neighbor if there are no edges), put Q=F-v, add x with the independent neighborhood N_F(v)-{w}, and then add xw. Before xw there are exactly e(F)-1 edges, hence no copy of F. After xw there is a literal copy of F touching x. This is a sharpness result for the attachment lemma, not for whether exact transfer is possible by some different method.
+This hypothesis is exactly necessary for the universal inert-attachment assertion. If some vertex v of F is isolated, put Q=F-v and add the isolated vertex. More generally, if v has positive degree and the neighborhood edges are covered by a vertex w in its neighborhood (choose any neighbor if there are no edges), put Q=F-v, add x with the independent neighborhood N_F(v)-{w}, and then add xw. Before xw there are exactly e(F)-1 edges, hence no copy of F. After xw there is a literal copy of F touching x. This is a sharpness result for the attachment lemma, not for whether exact transfer is possible by some different method.
 
 ## 2. Density and peeling
 
