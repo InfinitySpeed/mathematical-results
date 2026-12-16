@@ -228,3 +228,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-16 21:00 | [The Flower-snark complex-flow infimum](2026-12-16/2100-utc-flower-complex-flow/RESULT.md) | 4 | 23 investigated, 27 untested; analytic with dual rational interval controls | Negative answer to Mattiolo–Rajník Problem 1, every odd order ≥2.3382612127; exact infimum open |
 
 - 2026-12-16 21:30 UTC: [Weighted edge coloring on tree multigraphs](2026-12-16/2130-utc-weighted-tree-edge-coloring/). Sharp 4/3 on separated bundles above 1/3, ceil(4B/3) finite upper bound; unrestricted open. Four stages, 18 assessed, 32 not tested.
+
+- 2026-12-16 22:00 UTC: [Packing colorings via bridge blocks](2026-12-16/2200-utc-bridge-block-packing-coloring/). The stronger (1,1,3,3) tuple with distance-four odd-cycle transversals per bridge block; local port criterion; 21 assessed, 29 untested. General Gastineau–Togni open.
