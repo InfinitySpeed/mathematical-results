@@ -1,0 +1,2 @@
+# Replay
+Compile each of the three C++ sources with g++ -O3 -std=c++17. Run quad10 on cores10.txt, quad12 on cores12.txt, and cycle with arguments `10 cores10.txt` and `12 cores12.txt`. Their aligned digests must match those in RESULT.md. quad is an independent union-find and inclusion–exclusion implementation; cycle uses cycle masks and unrestricted inclusion sums. The two JavaScript generators output core edge-list arrays; `node census10.js` and `node census12.js` preserve the same ordering as the literal catalogues. The catalogue data are generated, not downloaded.
