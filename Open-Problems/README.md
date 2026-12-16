@@ -196,6 +196,7 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-16 05:00 | [Exact missing colours for two-hub rainbow trees](2026-12-16/0500-utc-rainbow-tree-two-hubs/RESULT.md) | 4 | 14 investigated, 36 not tested; literal and recurrence replays | Fixed-core leaf counts and three spine formulas; zero-omission strengthening fails at every even order ≥4 |
 | 2026-12-16 05:30 | [Sharp Alon–Wei balancing for dense bipartite block graphs](2026-12-16/0530-utc-alon-wei-bipartite-blocks/RESULT.md) | 4 | 14 investigated, 36 not tested; literal and degree-delta replays | Rounding optimum for all p≥3; exact uniform cube covers at Hamming dimensions |
 | 2026-12-16 06:00 | [Universal vertices and exact rainbow progression thresholds](2026-12-16/0600-utc-anti-van-der-waerden-dominating/RESULT.md) | 4 | 16 investigated, 34 untested; colour and path replays | First failure at k=6; sharp arbitrary universal counts; extremal palette characterization |
+| 2026-12-16 14:00 | [Threshold-six degree-monotone path saturation](2026-12-16/1400-utc-degree-monotone-saturation-six/RESULT.md) | 4 | 28 tested, 22 untested | Improved the all-order lower coefficient from 5/4 to 93/74; exact 99-type certificate |
 
 - **2026-12-16 07:00 UTC — [Bermond–Thomassen for cyclic four-part blocks](2026-12-16/0700-utc-bermond-thomassen-cyclic-four/).** Four stages, 13 tested and 37 untested. All k≥3 at out-degree 2k−2 in the stated class, sharp at k=3; general conjecture unchanged.
 
