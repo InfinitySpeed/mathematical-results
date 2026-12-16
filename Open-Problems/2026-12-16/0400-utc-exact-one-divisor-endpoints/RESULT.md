@@ -23,10 +23,10 @@ For example, the maxima for n=2 and 3 are 13/30 and 38/105. Cambie already compu
 
 ## Exact decomposition
 Pass to the closed integer cap M=m−1. For a random residue, the required capped p-adic valuations are independent by CRT. Split potential divisors into those composed of primes ≤n and those with a larger prime. In the small-prime part let S0,S1 be the probabilities of exactly zero or one divisor in (n,M], and S0,d be the mass contributing to S0 with least present small prime d (d=∞ if none). Put
-[
+$
  P(M)=\prod_{n<p≤M}(1-1/p),\qquad
  R_d(M)=\sum_{\substack{n<p≤M\\pd>M}}\begin{cases}1/p,&p^2≤M,\\1/(p-1),&p^2>M.\end{cases}
-]
+$
 Then δ0=P(M)S0 and δ1=P(M)[S1+Σ_d S0,d R_d(M)]. Indeed two present large primes already give two divisors. When exactly one p is present and the small-prime count is zero, p is allowable alone iff no second p-power fits as a divisor (if p²≤M require valuation one) and no p times a small-prime divisor fits (iff pd>M). If the small-prime count is one, no large prime can be present. The displayed summands are the appropriate probabilities divided by 1−1/p. For finite M, to recover S0,d, subtract successive probabilities of avoidance with the first j small primes absent. Each is a small-prime product times an exact avoidance calculation on the remaining divisors.
 
 If M≥n², S0,d is constant: the full small-prime part s of the sampled integer has no divisor >n in the range iff s≤n, since the first member >n of a prime-multiplication chain is ≤n². Its mass at a fixed s is K/s, K=∏_{p≤n}(1−1/p). In that range S1 cannot increase. If M≥n³ it is also constant: along a chain a second divisor >n, if necessary, occurs by n³ (when the full core is at most n³ it is already entirely in range). Exactly one divisor >n is equivalent to s>n and s/P⁻(s)≤n. Thus S1=K times the sum of 1/s over that finite set, evaluated by writing s=p t with least prime p, t≤n and p t>n.
