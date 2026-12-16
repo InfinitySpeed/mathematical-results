@@ -37,8 +37,8 @@ There are 28 profiles, grouped below. Full exact dictionary is emitted by the re
 |---|---:|---:|
 |4|2|4|
 |7|2|11|
-|10|6|32|
-|13|7|89|
+|10|7|32|
+|13|6|89|
 |16|11|259|
 
 At m=4 only two edges or a K4 at equality of the core count need attention, because U≤3 is already strict. Binary parity applies. At m=7,10,13, apply ternary phases with s=(m−4)/3=1,2,3 respectively. The core cover bounds are 7,25,80 (singletons, Erdős–Goodman–Pósa, and Dau–Milenkovic–Puleo). The resulting coefficients after factoring out 3^(t−4) are at most 225,246,249 respectively, each strictly below 256.
