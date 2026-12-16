@@ -1,0 +1,8 @@
+# Literature gate: the multiplicative equitable coloring question for block graphs
+
+2026-12-16 23:00 UTC. For finite connected block graphs (every block is a clique), let L(G)=max{omega(G), ceil((|V(G)|+1)/(alpha_min(G)+1))}, with alpha_min the minimum, over vertices, of the largest independent set containing that vertex. What universal C, if any, always permits chi_eq(G)<=C L(G)?
+
+- [Dybizbański–Furmańczyk–Mkrtchyan, Discrete Applied Mathematics 354 (2024), 15–28, as reproduced in Lauri §1](https://arxiv.org/pdf/2608.14517#page=2): additive gap-one conjecture, known positive classes and computer cutoff 19.
+- [Lauri, arXiv:2608.14517v1, Theorem 2 and Conclusion](https://arxiv.org/pdf/2608.14517#page=5): additive conjecture false, unbounded difference, exact chi_eq=k+d, L=k for its family when k>=4d-1; ratios approaching 5/4, with explicit ratio 9/7 at d=2,k=7. In the conclusion Lauri poses the multiplicative question. This preprint's two distinguished adjacent vertices and one shared leaf motivate, and are explicitly credited for, the construction being tested here.
+- Searches of the question by exact bound, author, parameter, and follow-up sources did not reveal a later resolution or a larger published ratio. No claim that a bounded search proves priority. A multiplicative lower obstruction must be compared to 9/7 as a witnessed uniform-constant lower bound, and to 5/4 for the published asymptotic construction; giving a larger additive gap alone is not progress.
+- Target: either a stronger certified lower ratio or a universal upper bound, plus exact analysis of the construction where possible. The question is distinct from the known additive disproof. No earlier item in this branch index covers this topic.
