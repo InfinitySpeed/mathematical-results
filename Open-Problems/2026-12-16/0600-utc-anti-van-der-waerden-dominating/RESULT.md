@@ -4,18 +4,18 @@ Fix k≥4, let s=floor(k/2)−1 and R=k+s. A rainbow progression consists of k d
 
 ## 1. Sharp maximum with prescribed order and number of universal vertices
 For n≥1 and 1≤t≤n, the maximum of aw(G,k) over n-vertex graphs with **at least** t universal vertices is exactly
-[
-  min{n+1, R, max(k,n-t+s+1)}.
-]
+$
+  \min\{n+1,\ R,\ \max(k,n-t+s+1)\}.
+$
 This is an extremum over the indicated class, not the value of every graph in it.
 
 The cap R is the published diameter-two theorem (Berikkyzy et al. Theorem 5.8), following from the two-colour path Ramsey theorem of Gerencsér–Gyárfás. The count cap n+1 holds by convention. If r distinct colours are used, at least r−(n−t) of them occur on universal vertices. If r≥k and r−(n−t)≥s+1=floor(k/2), choose k representatives, including at least floor(k/2) universal representatives. Order the other chosen vertices with universal ones between them, using extra universal representatives anywhere. This is a rainbow path at distance one and proves the third cap.
 
 The exact value on the complete split graph K_a ∨ independent_b (a≥1) is
-[
- operatorname{aw}(K_aeeoverline K_b,k)=
- min{a+b+1, max(k,min(a,s)+min(b,k-1)+1)}.
-]
+$
+ \operatorname{aw}(K_a\vee\overline K_b,k)=
+ \min\{a+b+1,\ \max(k,\min(a,s)+\min(b,k-1)+1)\}.
+$
 To see this, let c be the number of colours on the clique, z the number on the independent part, and r the total. The longest rainbow distance-one path has length min(r,2c+1): order one representative for each clique colour and interleave representatives of up to c+1 additional colours. Conversely independent-part vertices are never consecutive in such a path and clique vertices have at most c distinct colours. The longest rainbow distance-two path is z, with the harmless convention that paths of length one always exist. Thus for r≥k, avoidance is precisely c≤s and z≤k−1. Use disjoint palettes on each part to maximize r, and use the trivial r≤k−1 option otherwise. This also covers b=0 or 1.
 
 When t≥s, take the split graph with a=t. Its exact formula equals the bound above. When t<s and n≥k, take a=s and b=n−s; it attains min(n+1,R), and the third cap is redundant. When n<k the convention settles the result.
@@ -37,10 +37,10 @@ Within one large colour class, and among vertices of the small palette, there is
 The union C of large colour classes is exactly one connected component of the complement: within C every transversal is connected in the complement, each additional vertex can connect to that transversal, and there are no edges to the other palette in the complement. This remains true for odd k. For even k we get a graph-only criterion: there must be a complement component C with at least s vertices outside it and such that G[C] has at least k−1 connected components. Those components must be monochrome, and that is sufficient.
 
 Let p_C be the number of components of G[C] and S(a,b) the Stirling number of the second kind. The exact number of **unlabelled** obstructing colour partitions of size R−1 is
-[
-  sum_{Cinmathrm{components}(overline G)}
+$
+  \sum_{C\in\mathrm{components}(\overline G)}
     S(p_C,k-1),S(n-|C|,s).
-]
+$
 Each term partitions the components of G[C] into k−1 nonempty colours and the remaining vertices into s colours. There is no double counting because the large palette and its one complement component are unique. Multiply by (R−1)! for a labelled palette. This gives a polynomial-time exact decision and count for even k (using the Stirling recurrence; bit complexity is also polynomial).
 
 At k=6 and n=7, R−1=7 means all colours are distinct. The only 7-vertex graph with a universal vertex attaining aw=8 is K_2 ∨ independent_5: its large part must be independent, and its two small vertices must be adjacent for either one to be universal. This uses the above classification as well as an independent enumeration.
