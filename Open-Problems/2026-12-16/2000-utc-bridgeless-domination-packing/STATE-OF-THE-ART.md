@@ -1,0 +1,10 @@
+# Literature gate: domination versus packing in bridgeless cubic graphs
+16 December 2026, 20:00 UTC occurrence.
+
+For finite simple connected G, let gamma be the minimum dominating set size and rho the maximum size with mutual distances at least three. Target: Huh–Kim Conjecture 5.1(1), gamma <= 2 rho+1 for bridgeless subcubic G, with focus on cubic graphs and chains/rings of small blocks. Their cubic coefficient conjecture 5.1(2), 8 gamma <= 17 rho+7, is a second benchmark, not equivalent.
+- Original Henning–Löwenstein–Rautenbach, Discrete Math. 311 (2011), 2031–2036: maximum-degree multiplicative bound and proposed 2 rho+1 for connected subcubic graphs.
+- [Bonamy–Csikós–Gujgiczer–Yuditsky, Theorem 1.12](https://arxiv.org/abs/2503.05562) already refutes the original equality classification.
+- [Huh–Kim §5](https://arxiv.org/html/2608.15525v1#S5) disproves the original inequality using branching constructions with bridges, gives asymptotic lower bounds 17/8 cubic and 13/6 subcubic and upper bound 330/119 cubic, and explicitly proposes the revised statements. Their §2 already develops rooted min/max boundary profiles and §4 iterates cubic gadgets.
+- [Gómez–Gutiérrez §2](https://arxiv.org/html/2402.05088v2#S2), published DOI 10.1016/j.disc.2025.114393, bounds bipartite cubic gamma/rho by 120/49. [Goddard–Henning](https://doi.org/10.1016/j.disopt.2024.100850) gives cubic packing density 17/132 asymptotically.
+- [Gutiérrez–Paul](https://arxiv.org/abs/2606.29199) treats bridgeless claw-free cubic graphs, not arbitrary bridgeless cubic graphs. [He–Ma](https://hexagonmath.org/2612.00187v1) concerns P6-free subcubic graphs and is not an all-order resolution.
+- Searches under the revised conjecture, cubic asymptotic coefficients, and packing-number variants yielded no all-order resolution. The previous rotation index has no matching topic. No assertion of exhaustive priority. Progress would be an independently checked counterexample or a nontrivial verified transfer across 2-edge cuts, not another proof for known claw-free cases.
