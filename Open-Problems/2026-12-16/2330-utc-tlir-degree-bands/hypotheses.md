@@ -1,0 +1,54 @@
+# Test ledger
+
+- 01 | I | All red iff equal-degree adjacent pairs admit bits beyond simple bipartiteness | Zeroblue exact criterion reduces to bipartiteness on equal-degree edges plus constraints on degree-gap-one edges; bipartiteness alone was not assumed sufficient. 194 all-red negative small graph controls.
+- 02 | I | Fixed edge colors yield two-variable forbidden assignments | Exact 2-SAT proof; all 59,808 graph/edge-color instances matched literal vertex marks.
+- 03 | I | Every small graph admits a blue matching | False, 7 labeled examples across orders 2–5; equal-degree K4 is an analytic obstruction.
+- 04 | II | Degree bands transfer with cross checks | Proof via complement identity.
+- 05 | II | Arbitrary equalized core can be extended by rooted trees | Proved using the cited binary total weights and alternating red-total parity; 1,096 controls.
+- 06 | II | Bipartite rooted attachments suffice instead of trees | Proved using its two vertex classes for red-total parity, independently of cycle length.
+- 07 | II | Only the upper component range is needed with zero lower bound | Proved: b(high)−b(low)≤Δ(high)+1.
+- 08 | II | Two-sided band intervals may accept a smaller gap | Proof from exact difference interval; no improvement if the gap lies inside and actual b collide.
+- 09 | III | One edge repairs any odd-cycle equal-degree band with blue totals at most 2 | Explicit sequence; verified also inside 5,915 assembled controls.
+- 10 | III | Degree gap 2 with local anchors | Proved and tested in assembled controls, including mixed odd/even bands.
+- 11 | III | Gap two without anchors for this palette | False: joined triangles, 36 permutations checked for gap two.
+- 12 | III | Gap one with the same arbitrary joined triangle rule | False: another 36 palette permutations.
+- 13 | IV | Maximum independent set with bipartite complement gives a 0/1/2 palette | Hall proof, no claim for every 3-colorable graph.
+
+## Not tested this pass
+- 14 | Force every 3-colorable graph to have the Hall partition | Not tested.
+- 15 | Maximum-size independent bipartite deletion existence on outerplanar graphs | Not tested.
+- 16 | One-bit potential change to remove all gap-one conflicts | Not tested.
+- 17 | Degree-class orientation coordinated across edges | Not tested.
+- 18 | Blue forest with maximum degree two | Not tested.
+- 19 | Blue caterpillars | Not tested.
+- 20 | Blue stars per equal-degree component | Not tested.
+- 21 | Blue star forests | Not tested.
+- 22 | Threshold-graph color lift | Not tested.
+- 23 | Bounded-treewidth fixed-edge optimization | Not tested.
+- 24 | Treewidth of the conflict graph | Not tested.
+- 25 | Dynamic orientation on block trees | Not tested.
+- 26 | Exact maximum-degree-four case | Not tested.
+- 27 | Analyze genuine non-split joins | Not tested.
+- 28 | All complete multipartite products | Not tested.
+- 29 | All sparse line-graph cores | Not tested.
+- 30 | Use short alternating paths to shift a high blue mark | Not tested.
+- 31 | Use one blue external edge per conflicting low neighbor | Not tested.
+- 32 | Split high odd cycles using two blue edges | Not tested.
+- 33 | Length-four weighted phase checks | Not tested.
+- 34 | Equal-degree two-core reduction | Not tested.
+- 35 | Outerplanar two-color conjecture | Not tested.
+- 36 | Vertex substitution by regular modules | Not tested.
+- 37 | Edge subdivision and mixed parity in all cores | Not tested.
+- 38 | Degree-shift via disjoint matching grafts | Not tested.
+- 39 | Randomized bit rounding of phase choices | Not tested.
+- 40 | Cycle parity obstructions for multivariate blue patterns | Not tested.
+- 41 | Dynamic repair on chordal cores | Not tested.
+- 42 | Almost-regular ambient degree pair | Not tested.
+- 43 | Complete join of two alpha-max cores | Not tested.
+- 44 | Tight gap when each side has bounded degeneracy | Not tested.
+- 45 | Palette size upper bound by list-chromatic number | Not tested.
+- 46 | Prescribed marks at multiple roots | Not tested.
+- 47 | Multiple-port bipartite attachments | Not tested.
+- 48 | Complexity of selecting the blue matching | Not tested.
+- 49 | Complexity on degree-three equal-degree core | Not tested.
+- 50 | Find a universal color-selection kernel | Not tested.
