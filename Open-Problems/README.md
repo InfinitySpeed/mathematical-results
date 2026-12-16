@@ -200,3 +200,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-16 07:00 UTC — [Bermond–Thomassen for cyclic four-part blocks](2026-12-16/0700-utc-bermond-thomassen-cyclic-four/).** Four stages, 13 tested and 37 untested. All k≥3 at out-degree 2k−2 in the stated class, sharp at k=3; general conjecture unchanged.
 
 - **2026-12-16 07:30 UTC — [Exact strong edge coloring with a sparse complement](2026-12-16/0730-utc-strong-edge-sparse-complement/).** Four stages, 14 tested and 36 untested. Exact optimum for all disjoint path/cycle complements; reciprocal transport condition extends beyond them; Lu–Feng decomposition credited.
+
+- **2026-12-16 08:00 UTC — [Binary square-difference capacity endpoints](2026-12-16/0800-utc-binary-square-capacity/).** Four stages, 15 tested and 35 untested. Exact Fibonacci zero moment and modular independence endpoint at every depth; positive intermediate moments and integer exponent unchanged.
