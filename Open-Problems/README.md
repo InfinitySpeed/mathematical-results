@@ -232,3 +232,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - 2026-12-16 22:00 UTC: [Packing colorings via bridge blocks](2026-12-16/2200-utc-bridge-block-packing-coloring/). The stronger (1,1,3,3) tuple with distance-four odd-cycle transversals per bridge block; local port criterion; 21 assessed, 29 untested. General Gastineau–Togni open.
 
 - 2026-12-16 22:30 UTC: [Polygon order-polytope transfers and eventual signs](2026-12-16/2230-utc-polytopal-order-transfer/). Full polynomial transfers for joins and products with polygons; eventual signs of every fixed positive-degree polygon Ehrhart coefficient. Four stages, 26 assessed, 24 untested.
+
+- 2026-12-16 23:00 UTC: [An asymptotic four-thirds obstruction for equitable block coloring](2026-12-16/2300-utc-equitable-block-multiplicative/). Improves the unbounded-L asymptotic ratio 5/4→4/3; exact new family. Four stages, 18 assessed, 32 untested.
