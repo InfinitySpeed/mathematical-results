@@ -2,7 +2,7 @@
 using namespace std;
 using P=array<uint64_t,11>;
 P operator+(P a,const P &b){for(int i=0;i<11;++i)a[i]+=b[i];return a;}
-P mul(const P&a,const P&b){P p={};for(int i=0;i<11;++i)for(int j=0;i+j<10;++j)p[i+j]+=a[i]*b[j];return p;}
+P mul(const P&a,const P&b){P p={};for(int i=0;i<11;++i)for(int j=0;i+j<11;++j)p[i+j]+=a[i]*b[j];return p;}
 P one={1};
 int n; uint32_t E[20], stamp=0; vector<uint32_t> seen(1<<20); vector<P> memo(1<<20);
 int pc(unsigned m){return __builtin_popcount(m);}
