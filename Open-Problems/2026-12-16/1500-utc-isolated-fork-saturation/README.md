@@ -1,0 +1,7 @@
+# Induced saturation of a fork plus an isolated point
+
+Literature gate, 2026-12-16 UTC. In the Boolean lattice of subsets of [n], let P be four distinct sets consisting of one point strictly below two incomparable points, and a fourth point incomparable to all three. A P-saturated family has no induced P, but adding any omitted set produces one. Minimize its size over all families.
+
+Ivan and Jaffe, [arXiv:2610.06527v1](https://arxiv.org/html/2610.06527v1), Theorem 9 and Section 5: for every n≥2 the minimum is between ceil(n/2)+2 and n+2; the latter is attained by the two extremes and all coatoms. The authors expect equality with n+2, and isolate witness collisions in Lemmas 2, 7 and 8. Section 2 gives the separator inequality for the two interval restrictions. The two extremes are forced. Under size <2n, width at least three follows from exact three-antichain saturation. The paper also supplies an n=6 saturated family that lacks a coordinate represented by a one-step pair: unconditional one-step-pair arguments are invalid. The diamond is a different poset, with an [exact result](https://arxiv.org/abs/2604.06521), not an answer here. The underlying saturation dichotomy and general logarithmic/square-root thresholds do not settle this particular exact minimum.
+
+Searches for the exact isolated-point fork and the October paper did not turn up a newer primary result settling it. The target is exact finite values beyond n=2 and structural reductions toward n+2, not a repeat of the linear bound. No claim of exhaustive literature coverage.
