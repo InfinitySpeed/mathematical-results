@@ -230,3 +230,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - 2026-12-16 21:30 UTC: [Weighted edge coloring on tree multigraphs](2026-12-16/2130-utc-weighted-tree-edge-coloring/). Sharp 4/3 on separated bundles above 1/3, ceil(4B/3) finite upper bound; unrestricted open. Four stages, 18 assessed, 32 not tested.
 
 - 2026-12-16 22:00 UTC: [Packing colorings via bridge blocks](2026-12-16/2200-utc-bridge-block-packing-coloring/). The stronger (1,1,3,3) tuple with distance-four odd-cycle transversals per bridge block; local port criterion; 21 assessed, 29 untested. General Gastineau–Togni open.
+
+- 2026-12-16 22:30 UTC: [Polygon order-polytope transfers and eventual signs](2026-12-16/2230-utc-polytopal-order-transfer/). Full polynomial transfers for joins and products with polygons; eventual signs of every fixed positive-degree polygon Ehrhart coefficient. Four stages, 26 assessed, 24 untested.
