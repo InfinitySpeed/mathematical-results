@@ -1,0 +1,10 @@
+# Literature gate: Gastineau–Togni packing (1,1,2,3)
+
+2026-12-16 22:00 UTC. In a packing (1,1,2,3)-coloring two color classes are independent sets; the third has pairwise distance >=3 and the fourth >=4. Gastineau–Togni ask whether every subcubic graph without a Petersen connected component has such a coloring. For connected graphs this excludes the Petersen graph itself. Distances are measured in the full graph, not in the colored subgraph. We target gluing across bridges, especially where local odd-cycle transversals have one selectable vertex and block adjacency has no size bound.
+
+- [Gastineau–Togni, Discrete Math. 339 (2016), 2461–2470](https://arxiv.org/abs/1506.04052), original packing question, Petersen obstruction.
+- [Chen et al., arXiv:2608.02566](https://arxiv.org/abs/2608.02566) explicitly states the same question and settles claw-free subcubic graphs except Petersen (which is itself not claw-free). This gate treats claw-free results as prior, not evidence for the full conjecture.
+- [On the (1,1,2,3)-packing coloring of some subcubic graphs, Discrete Applied Mathematics 388 (2026), 96–101](https://doi.org/10.1016/j.dam.2026.03.007) proves the (3,0)-saturated case (no adjacent heavy vertices; degree-three vertices are heavy when every neighbor has degree three).
+- [Hou, Liu and Wang, arXiv:2603.23434](https://arxiv.org/abs/2603.23434) proves (1,1,2,2) except Petersen and resolves the **different** 1-subdivision-at-most-five question. This does not imply the stricter separation for one palette in (1,1,2,3).
+
+Searches for the exact tuple, ordering variants, cactus blocks, bridge decompositions and the distinct subdivision result found no later general resolution or matching bridge-block transfer theorem. This is a bounded literature check, not a priority guarantee. Results for one odd transversal per bridgeless block would cover configurations that need not be claw-free or (3,0)-saturated. A finite experiment alone would not settle any unbounded class. The private rotation index and public branch index contain no duplicate of this exact target.
