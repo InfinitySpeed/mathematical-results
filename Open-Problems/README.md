@@ -213,3 +213,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-16 12:00 UTC – Forest Rayleigh for 76 cubic cores and their subdivisions](2026-12-16/1200-utc-forest-rayleigh-small-cycle-rank/): exact pairwise correlation sign with a common background activity and one exception; unrestricted weighted conjecture open. Four stages; 16 examined, 34 untested.
 
 - [2026-12-16 15:00 UTC – Isolated-fork induced saturation](2026-12-16/1500-utc-isolated-fork-saturation/): exact n+2 through n=6 and full optimal census through six; an all-order counterexample must miss at least two one-step coordinate pairs and contain at least two interior non-coatoms. Four iterations, 14 tested and 36 without a verdict. General n+2 question open.
+
+- [2026-12-16 16:00 UTC – Induced cycles in mixed three-polygon cells](2026-12-16/1600-utc-induced-cycle-pentagon-blocks/): more than half the vertices for arbitrary triangle/pentagon cell mixtures, with 53.125% generally and 58.95% for bridgeless pentagon cells. Four iterations, 17 tested and 33 untested. General cubic conjecture open.
