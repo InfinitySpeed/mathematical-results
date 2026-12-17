@@ -1,0 +1,35 @@
+# Interface reductions for the Bonamy–Meeks conjecture
+
+Let S denote the sum choice number, I the interactive sum choice number and g=S−I. Both are additive over disjoint unions. All graphs and lists below are finite and graphs are simple. This is a reduction of Conjecture 1.1, not a proof for all graphs.
+
+## 1. Bridge elimination
+
+If a single edge ab joins disjoint graphs A and B, S(G)=S(A)+S(B)+1. The upper bound follows by increasing the budget at b by one and ignoring a's chosen color there. For the lower bound a choosable vector restricts to choosable vectors on both pieces. If the total were only S(A)+S(B), the restrictions would both be optimal. In any optimal vector, decreasing one coordinate by one makes some lists uncolorable (allow a zero-sized list in this argument). Add a fresh color to just that list: every coloring now has to use it at the specified vertex. Apply this to a and b with the same fresh color; there is no coloring across the bridge.
+
+By sequential play with that same one-color exclusion, I(G)≤I(A)+I(B)+1. Thus g(G)≥g(A)+g(B); repeated splitting gives the sum of the gaps of the components after deleting all bridges. In a minimum-order counterexample, a split at a bridge would produce two smaller graphs, both of which would have to be complete by strictness on smaller noncomplete connected graphs. Joining two cliques by one edge is either K2 or sc-greedy and noncomplete: equality with the greedy static bound follows from the static identity, and Bonamy–Meeks Theorem 3.3 gives strictness in the latter case. Thus any minimum-order counterexample is bridgeless.
+
+## 2. Elimination at an articulation vertex
+
+Let A and B meet only at a vertex v, with no other cross edges. Then S(G)=S(A)+S(B)−1. For a fixed vector away from v, first require universal choosability of each piece with v deleted. For each piece J, declare a color forbidden at v if it cannot extend to a coloring of that piece using the current lists away from v. Every forbidden color occurs in a neighbor's list, so the maximum f_J of the size of this forbidden set is a finite integer attained by some lists. The least sufficient root size for J is 1+f_J. The maximum union of the two forbidden sets is f_A+f_B: relabel one piece's colors to make the maximizing sets disjoint. The same argument applies to any number of pieces and directly gives the asserted equality by minimizing the independent vectors. This uses the same forced-color idea as Isaak's [cut-vertex test for block graphs](https://www.lehigh.edu/~gi02/gc1549.pdf), Lemma 3.
+
+Define the signed rooted toll e(B,v)=I(B−v)+deg_B(v)+1−S(B). Color A interactively and freeze its color at v. Run an optimal I(B−v) strategy, discarding that fixed color whenever Bob offers it at a neighbor of v. At most one skip per neighbor is possible, since each real list has distinct colors. Thus g(G)≥g(A)−e(B,v). If e(B,v)≤0, the entire strict gap of A is preserved. If optimal static lists on B admit root size one, deleting the root and subtracting one from each neighbor's list sizes gives a choosable vector: extend arbitrary lists by a fresh common root color, which the neighbors cannot use. In particular every root of an sc-greedy piece has e≤0, by the root-first greedy ordering. But the condition is broader. The finite replay computes S(K2,3)=10; alternatively 2-lists suffice since the two smaller-shore lists either share a color or give four distinct candidate cross pairs, only three of which the opposite lists can forbid. The connected non-tree lower bound is 10. Deleting a root leaves a 4-cycle or a 3-leaf star; their respective published (S,I) are (8,7) and (7,6). At every root e=0, whereas forcing a static root size of one requires 11.
+
+Consequently, a minimum-order counterexample has no cut split with even one side of toll e≤0. If the other side is noncomplete, use its strict gap by minimality. If just the eligible side is noncomplete, use it for the strict gap and the complete side for the zero-toll attachment. If both are complete, G is either complete or a noncomplete sc-greedy block graph. This does not exclude articulation vertices with both tolls positive.
+
+## 3. Quantitative branch attachment
+
+Let arbitrary disjoint pieces B_i join an arbitrary core A by one bridge each, from an anchor b_i of B_i to a vertex x_i in A, and no other interpiece edges. Write t_x for the number attached to core vertex x. Let R_i be any uniform cost of coloring B_i while fixing b_i to its first revealed color, counting that first request. For example R_i=1+deg(b_i)+I(B_i−b_i); for complete B_i one may take R_i=S(B_i).
+
+For each x, query the anchor of each attached piece once and sort the multiplicities of the observed colors as a_1≥a_2≥…. Choose to censor the first r of these colors at x during the core strategy, and repair each conflicting anchor with a single additional request once the core is colored. This leaves an anchor's selected color fixed before any requests to the rest of its piece. This still satisfies the R_i guarantee: feed the replacement color as the virtual first color to B_i and keep the original first color as an unused real entry. A future valid virtual reply cannot be blocked by that unused entry, since Bob's real replies already avoid it. The overhead at x is at most r+a_(r+1), with a_j=0 beyond the end. The minimum of these values is the largest k for which the profile contains k,k−1,…,1 coordinatewise, hence at most q(t_x)=floor((sqrt(8t_x+1)−1)/2). This extends the staircase argument of Bonamy–Meeks Lemma 3.5 from an isolated star to arbitrary cores and arbitrary rooted pieces. The universal coefficient is tight already for the published exact star formula (no new result for stars).
+
+The resulting inequality is
+```
+g(G) >= g(A) + sum_i (S(B_i)-R_i) + sum_x (t_x-q(t_x)).
+```
+In particular two or more pieces of zero or better rooted overhead at the same core vertex force strictness if all attached pieces have zero or better overhead. The exact-color profile estimate is often stronger. The scope is a family with arbitrary core and module sizes; this is not a bound for unstructured graphs.
+
+## 4. Limits and replay
+
+Replacing “one edge” by “every crossing edge” in the static identity is false: K2,3 splits into C4 and an isolated vertex with two crossing edges, yet S=10 rather than 11. Equality in the interactive gluing bound fails already for P3 (4 rather than 5). We do not infer a 2-connected minimum counterexample or a fixed fraction of progress.
+
+Run `node verification/replay.js`. It enumerates 75 labeled nonempty graphs through order four, tests 314 oriented one-edge cuts, 102 oriented empty cuts and 408 articulation splits, and checks 87 leaf families, plus six larger pendant-clique families. It replays 99,133 frequency profiles through 36 attachments against an independent staircase test. Minimax is computed both by requests on explicit color lists and by compressed color-incidence masks with an independent colorability decision routine. These checks are independent of the all-order arguments, not their proof.
