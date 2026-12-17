@@ -1,0 +1,10 @@
+# Literature gate: positive minimum codegree versus edge density for K4-minus
+
+Occurrence 2026-12-17 01:30 UTC. Exact target: Problem 6.5 of [Falgas-Ravry, Pikhurko, Vaughan and Volec, JLMS, DOI 10.1112/jlms.12722](https://doi.org/10.1112/jlms.12722), last two pages of §6. A K4-minus-free 3-uniform hypergraph has at most two edges on every four vertices. For 0≤c≤1/4, f(c) is the asymptotic supremum of its edge density with minimum pair degree ≥(c+o(1))n. The two endpoints are not research targets.
+
+- FRPVV Theorems 1.1–1.2: codegree density 1/4 and stability near the codegree threshold in cyclic tournament triangle hypergraphs; f(1/4)=1/4. The extremal class at the endpoint differs from the edge-density class.
+- FRPVV Corollary 6.6: f(c)≥2/7−6^(−2t)/28, t=floor(log_6(1/(4c))). It puts tournament triangles in the leaves of a uniformly balanced iterated six-vertex blow-up. The paper explicitly notes that this lower bound is discontinuous. This bound is the comparison, not a conjectured equality.
+- [Balogh, Lidický, Pfender and Volec, December 3, 2026, hexagon:2612.00285v2](https://hexagonmath.org/pdf/2612.00285v2), Theorems 1.1, 1.4, 1.5 and §9.5: f(0)=2/7, iterated balanced six-template equality at powers of six, qualitative stability and the same open interpolation problem. Version checked before this run. The two endpoints on their own do not determine the curve.
+- Searches using K4-minus, truncated tetrahedron, f(c), Problem 6.5, simultaneous codegree/density and recursive constructions located the two primary references above; no paper settling an interior interval was located. This is not a categorical priority claim. No previous run with this target appears in the rotation index.
+
+Aim: beat the interior Corollary 6.6 lower step on an explicit interval, or prove a quantitative upper restriction. Separate numerical candidate weights from exact construction. No work on the already solved Turán endpoint.
