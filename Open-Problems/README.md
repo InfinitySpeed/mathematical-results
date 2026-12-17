@@ -238,3 +238,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-16 23:30 UTC – Locally irregular total coloring via degree bands](2026-12-16/2330-utc-tlir-degree-bands/): exact fixed-edge 2-SAT, two colors for arbitrary uniformized cores with rooted bipartite attachments, and an anchored degree-gap-two result. 13 tested, 37 deferred. Full conjecture remains open.
 
 - [2026-12-17 00:00 UTC – Smaller domination-polynomial counterexamples](2026-12-17/0000-utc-small-domination-valleys/): independently certified split and bipartite witnesses on 52,665 vertices vs 70,949, via exact one-omission sector and binomial difference bounds; 16 tested, 34 deferred. Minimum remains open.
+
+- [2026-12-17 00:30 UTC – Bipartite independent domination near an extremal matching](2026-12-17/0030-utc-bipartite-domination-matching/): (i≤μ^*) in all regular bipartite equality cases at degree at least seven, and explicit positive-defect range. 15 tested, 35 deferred. Bipartite question remains open.
