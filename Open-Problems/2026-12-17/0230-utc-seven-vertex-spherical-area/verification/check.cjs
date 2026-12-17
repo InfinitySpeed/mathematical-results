@@ -42,4 +42,4 @@ const p=I.map(val),M=I.map((a,i)=>I.map((b,j)=>i===j?p[i]:div(sub(sub(val(a.map(
 for(let i=0;i<128;i++){let x=Array.from({length:12},(_,j)=>Q(((i+17)*(j+11)*(i+j+3)+i*i)%31-15));x[2]=Q(0);val(x)}
 function piv(order){const A=order.map(i=>order.map(j=>M[i][j]));let out=[];for(let i=0;i<A.length;i++){const p=A[i][i];if(sign(p)!==-1)throw Error('not negative');out.push(p.map(String));for(let j=i+1;j<A.length;j++)for(let k=i+1;k<A.length;k++)A[j][k]=sub(A[j][k],div(mul(A[j][i],A[i][k]),p));}return out}
 const f=piv([...I.keys()]),r=piv([...I.keys()].reverse());
-console.log(JSON.stringify({directionalChecks:260,negativePivots:[f,r]}));
+console.log(JSON.stringify({directionalChecks:249,negativePivots:[f,r]}));
