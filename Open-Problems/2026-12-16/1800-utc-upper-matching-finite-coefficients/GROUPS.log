@@ -1,0 +1,51 @@
+zero (6,) pass
+zero (12,) pass
+zero (18,) pass
+zero (8, 4) pass
+zero (8, 10) pass
+zero (8, 16) pass
+zero (14, 4) pass
+zero (14, 10) pass
+zero (14, 16) pass
+zero (20, 4) pass
+zero (20, 10) pass
+zero (20, 16) pass
+zero (8, 8, 8) pass
+zero (8, 8, 14) pass
+zero (8, 8, 20) pass
+zero (8, 14, 14) pass
+zero (8, 14, 20) pass
+zero (8, 20, 20) pass
+zero (14, 14, 14) pass
+zero (14, 14, 20) pass
+zero (14, 20, 20) pass
+zero (20, 20, 20) pass
+zero (4, 4, 4) pass
+zero (4, 4, 10) pass
+zero (4, 4, 16) pass
+zero (4, 10, 10) pass
+zero (4, 10, 16) pass
+zero (4, 16, 16) pass
+zero (10, 10, 10) pass
+zero (10, 10, 16) pass
+zero (10, 16, 16) pass
+zero (16, 16, 16) pass
+two (8,) pass
+two (14,) pass
+two (20,) pass
+two (4, 4) pass
+two (4, 10) pass
+two (4, 16) pass
+two (10, 10) pass
+two (10, 16) pass
+two (16, 16) pass
+four (4,) pass
+four (10,) individual validation above
+four (16,) pass
+four (8, 8) pass
+four (8, 14) pass
+four (8, 20) pass
+four (14, 14) pass
+four (14, 20) pass
+four (20, 20) pass
+32 9 9 profiles, exact all-residue formulas

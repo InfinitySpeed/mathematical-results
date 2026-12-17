@@ -1,0 +1,21 @@
+ID	Hypothesis	Status	Evidence
+1	Thin two-slice all sizes	proved	shared rows/columns matching
+2	Thin ordered sequences	proved	diagonal block construction
+3	Minimum of all three thin bounds sharp	proved	integer block split
+4	Thin witnesses through side 40	exact finite	1600 ordered sets
+5	Universal wide bound	proved	pairwise shared columns ≤ min deficits
+6	Finite saturation endpoint	proved	M=ab iff c≥ab
+7	One deficit implies no duplicate columns	proved	two missing rows necessary
+8	Two deficits imply at most one duplicate column	proved	shared columns bound
+9	Three deficits imply at most one duplicate column	proved	one-deficit sharing graph is a matching
+10	c≥ab exact	proved	lex order injection
+11	c=ab−1 exact	proved	delete an arbitrary point from distinct-column construction
+12	c=ab−2 exact	proved	one duplicate column witness
+13	c=ab−3 exact	proved	one duplicate column witness
+14	c=ab−4 exact	proved	delete one unique-column point
+15	c=ab−5 exact	proved	delete two unique-column points
+16	Small wide controls	exact finite	48 complete exact counts; four capped
+17	G cubic baseline 1–5	reproduced	literature table
+18	G(6)=14	reproduced exact	witness and two clique traversals
+19	Capped G(7) search	exploratory only	18-point witness checked; public optimum 19
+20	Improve Sato growth lower exponent	not established	G6 and witness do not improve exponent

@@ -1,0 +1,13 @@
+# Literature gate — 2026-12-16 06:00 UTC
+
+## Exact targets
+For a finite connected graph G, aw(G,k) is the smallest number of distinct colours guaranteeing a k-term progression of consecutive vertices at one common graph distance, with all k colours distinct. If no such progression is possible even with unique colours, use aw(G,k)=|V(G)|+1, the cited paper's convention. We target the exact maximum at each order with at least t dominating vertices, the first failure of the k+1 bound, and the classification of colourings attaining the known diameter-two upper bound. These finer questions were not located in the sources checked. The broad diameter-two extremum was already known, and an earlier disproof on dominating graphs exists; neither is a fresh open problem by itself.
+
+## Sources
+- [Berikkyzy–Schulte–Sprangel–Walker–Warnberg–Young, arXiv:1802.01509v2, §5](https://arxiv.org/pdf/1802.01509v2): Conjecture 5.3 proposes aw(G,k)≤k+1 with a dominating vertex; Proposition 5.4 proves k=4,5, Observation 5.2 handles k=3; Theorems 5.6–5.8 relate distance metrics to path Ramsey numbers and give the sharp **unrestricted** diameter-two maximum k+floor(k/2)−1 for k≥4, witnessed by complete bipartite graphs.
+- [ProbXiv public record, 17 August 2026](https://probxiv.com/problems/anti-van-der-waarden-numbers-on-graphs-2): previous disproof as stated for k≥8 (a clique plus three leaves with a common dominating vertex). We explicitly credit that precedent and do not claim first disproof. Rechecking minimal k and all orders is a separate target.
+- [Hook, Critical graphs for R(P_n,P_m), Definition 2.4 and Proposition 2.6](https://bibliotekanauki.pl/articles/31339253.pdf): complete classification of ordinary 2-edge-coloured critical path Ramsey instances; the theorem already handles one representative per colour. What remains to check is compatibility of all different representative choices in one vertex-coloured metric graph.
+- [Ansaldi et al., arXiv:2612.22574](https://arxiv.org/abs/2612.22574): 14 December preprint concerns products of paths and cycles at progression length 3, not these higher-length extremal refinements.
+- [Berikkyzy et al., Anti-van der Waerden numbers of graph products with trees](https://www.ejgta.org/index.php/ejgta/article/view/2018/0) is also a different k=3 problem.
+
+Checked other names (dominating/universal vertices, diameter-two graphs, rainbow APs, complete split graph, critical path colouring) and the project index. No first-priority assertion. A result here must go beyond the unrestricted already-known diameter-two bound and the previously recorded high-k counterexample.
