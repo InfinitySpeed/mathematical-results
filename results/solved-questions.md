@@ -9,7 +9,6 @@
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
 | [Lange, Conjecture 26](../graph-theory/domination/petersen-singleton-rainbow-domination/) | The singleton three-rainbow domination formula for every parameter in the stated generalized Petersen family. The new proof handles the previously missing infinite case. | The version allowing multiple colours at a vertex. |
-| [Hefty–Horn–Muir–Owens: the four-dimensional cube](../Open-Problems/2026-12-14/0600-utc-hypercube-word-representation/) | Word-representation number **4**, with a word and a checked certificate excluding 3. | The growth rate in arbitrarily high dimensions. |
 | [Cubic optimization, Question 10.4](../optimization/integer-programming/cubic-orthant-approximation/) | The stated exponential-factor approximation is NP-hard over three nonnegative integers. | Hardness statements outside the specified model. |
 | [Zhang, Remark 7](../Open-Problems/2026-12-14/1400-utc-zhang-four-move-bipartite/) | Exact periods in both stated exceptional families of four-move subtraction games. | Classification for other four-move games. |
 | [Padrol–Philippe: rank-three sweep acycloids](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/) | All-order rank-three determination with the sharp six-letter obstruction. | Higher ranks. |
@@ -25,9 +24,13 @@
 | [Eight-dimensional cube](../Open-Problems/2026-12-14/1330-utc-hypercube-general-position/) | At most **10** vertices with no three on a common shortest path, and ten are attainable. |
 | [Nine-dimensional cube](../Open-Problems/2026-12-13/2030-utc-nine-cube-local-identifying/) | Minimum local identifying code size **64**. |
 | [Markoff graph modulo 5](../graph-theory/embeddings/markoff-graph-genus/) | Orientable and nonorientable genus **4** in this finite case. |
-| [Snake polyominoes](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/) | Exact for width **13** and every length in the stated rectangular model, not arbitrary width. |
 | [Paley graph extension threshold](../graph-theory/graph-invariants/paley-universal-extension/) | Exact five-existential closure classification for Paley graphs. |
-| [Cylinder bootstrap percolation](../preprints/cylinder-bootstrap-percolation/) | Exact threshold-three minimum in the cylinder model of the paper. |
+| [Cylinder bootstrap percolation](../preprints/cylinder-bootstrap-percolation/) | A computer-assisted exact threshold-three formula for the cylinder model. Priority is not established by this audit. |
 | [Liminal burning on square paths](../Open-Problems/2026-12-14/1600-utc-liminal-burning-square-paths/) | Seven exact persistent thresholds in the instances proved. |
 | [Vector subtraction games](../combinatorics/games/vector-subtraction-periods/) | Seventeen new infinite bands with exact linear periods; the unrestricted conjectures remain open. |
 | [Nine-path burning](../Open-Problems/2026-12-15/0400-utc-nine-path-burning/) | **78** is the exact shortest-path threshold for nine path components at square total size. |
+
+## Independent reproductions and prior solutions
+
+- [Four-dimensional cube](../Open-Problems/2026-12-14/0600-utc-hypercube-word-representation/): an independently checkable proof that the word-representation number is 4. The decisive exclusion of 3 was already published by [Pyatkin and Safarova](https://doi.org/10.33048/daio.2026.33.858); the upper bound 4 was known. Not a new solution.
+- [Snake polyominoes](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/): retain the exact width-13 replay as independent work. [Lyons's dated source](https://github.com/Cameron-Lyons/formal-math-lab/blob/a20173b3a526fa10324c936594dcb7104ca76031/combinatorics/grid-snakes/README.md) already covers widths 13–15; the [subsequent all-rectangle preprint](https://proofxiv.org/papers/c23688b3-0e62-4776-b91e-32a5201fbc2e) also overlaps the broader claims. No current novelty claim for this repository's snake formulas.

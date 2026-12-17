@@ -149,7 +149,7 @@ These are covering upper bounds, not exact minima or claims of registry approval
 
 ### Ramsey and additive combinatorics
 
-- Van der Waerden W(7,4): the public lower bound attributed to Luca Amaru was 10,845; the verified value 10,866, up 21, is listed in Leaps in Bounds. W(9,4): historical 31,448 to 31,590, up 142; pinetail-a subsequently published 32,133. Both are lower bounds.
+- Van der Waerden W(7,4): historically 10,845 → 10,866 here, now surpassed by Rodrigue Roland's 10,890. W(9,4): historically 31,448 → 31,590 here, surpassed by pinetail-a's 32,133 and Roland's 32,239. Both are lower bounds; see the [live tables](records.md#historical-or-superseded).
 - Binary non-overlapping codes: at length 30, the listed upper 13,390,727 becomes 8,966,400 (33.04% lower), while the known lower 7,555,935 is unchanged. Not incorporated into the public catalogue. At lengths 31–39, the sharper integer-support upper bounds are 17,600,400; 33,953,700; 65,933,000; 127,520,000; 248,698,500; 484,804,000; 950,514,000; 1,860,230,000; and 3,654,180,000; the comparison in that series is internal.
 - Ramsey R(3,10) and R(4,6): checked symmetry exclusions, not improved numerical Ramsey intervals. In R(4,6), for hypothetical order 36–39 witnesses, prime orders at least 7 are excluded and order-five automorphisms have at most 6, 7, 8 and 9 fixed vertices respectively.
 - The density Hales–Jewett value 183 is an independent replay of a known result, not a gain.
@@ -288,3 +288,6 @@ The 13 ORTEC Monocost improvements were published by MAMUT as incumbent-verified
 - Collatz: six specified cycle shapes excluded at 169 local minima, and one at 170, extending cases of the cited method. These are not global cycle exclusions. Goldbach: two scoped barriers for specified one-prime tests, not a resolution of Goldbach.
 
 Excluded as public improvements: matches to already published values, superseded entries when reporting current status, restricted experiments without a changed global bound, unsupported claims, and constructions weaker than a known theorem. They are not added to a record count.
+
+
+**Current scope and priority checks:** [December 17 public-baseline audit](public-baseline-audit-2026-12-17.md). Older numbers on this archival page are pinned comparisons, not a current best-known list.

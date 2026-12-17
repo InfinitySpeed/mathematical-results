@@ -9,9 +9,8 @@ Values below compare the **same scope or instance**. If the competing value is a
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
 | [Abelian quadratic saturation](../Open-Problems/2026-12-14/0700-utc-abelian-quadratic-saturation/BOUND-20.md) | Sufficient alphabet: **1,025 → 66 → 20 letters** | The minimum alphabet is unknown; quadratic growth is uniform over all windows. |
-| [Conway 99](../graph-theory/extremal-graphs/conway-99/BOUND-111.md) | Our upper bounds: **112 → 111**. [Davis’s public PR #3](https://github.com/1337isnot1337/conway-99/pull/3) reports a stronger computer-assisted bound of 104; that proof has not been independently replayed here. | Graph existence and attainability remain open. |
 | [Binary non-overlapping codes](../combinatorics/codes-and-testing/binary-non-overlapping-codes/) | At length 30, upper bound **13,390,727 → 8,966,400**, about 33% tighter | The published lower bound is not changed; not a new optimum. |
-| [Euclidean colouring, dimension 10](../graph-theory/colouring/euclidean-10-colouring/) | Certified upper bound **45,619 → 21,609** | Seed construction credited in the dossier; no optimality. |
+| [Euclidean colouring, dimension 10](../graph-theory/colouring/euclidean-10-colouring/) | Exact certificate for the [original authors’ public 21,609-color candidate](https://github.com/ivaleo/Chromatic), versus their earlier rigorous 45,619 | New certification of that candidate, not discovery of the number or seed; no optimality. |
 | [Zarankiewicz 21 × 24](../graph-theory/extremal-graphs/zarankiewicz/21x24/) | Avoiding all-ones 3 × 3 submatrices: construction **210 → 212** ones | Upper bound **216** unchanged. |
 | [Order-10 Latin determinant](../Open-Problems/2026-12-14/1000-utc-latin-determinant-order10/) | Upper bound **37,160,294,985 → 37,141,975,365** | The maximum itself is not determined. |
 | [Unit distances in the plane](../geometry/discrete-geometry/unit-distance/) | With 27, 28, 29 and 30 points: upper bounds **85 → 84**, **91 → 89**, **97 → 95**, **103 → 101** | The finite cases and source assumptions are stated; the general asymptotic exponent is not improved. |
@@ -22,8 +21,12 @@ Values below compare the **same scope or instance**. If the competing value is a
 | Dossier | Result | Status |
 | :--- | :--- | :--- |
 | [Packomania](../geometry/packing/packomania/) | **30** improved packings against pinned comparators in two benchmark families | Exact geometric checks; submitted, no external acceptance asserted. |
-| [Preemptive job shop](../optimization/scheduling/preemptive-job-shop/) | SWV08 **1,751 → 1,716**; SWV09 **1,655 → 1,639**; SWV10 **1,743 → 1,714** | Checked feasible solutions; no public acceptance asserted. |
 | [EPFL integer square root](../optimization/logic-synthesis/epfl-sqrt/) | Public candidate **2,046 → 2,044 LUT-6 cells** | Exact equivalence; not a merged size result or a depth record. |
 | [Covering code K9(8,5)](../combinatorics/codes-and-testing/covering-code/) | **117 → 113** codewords | Internal comparator; exhaustive verification, no public record claim. |
+
+## Historical and non-comparable results
+
+- [Conway 99](../graph-theory/extremal-graphs/conway-99/BOUND-111.md): our bound 111 is weaker than the same-statistic bound 104 in [Davis's public draft and code](https://github.com/1337isnot1337/conway-99/pull/3), which we have not independently replayed. Keep the 111 proof as a historical comparator, not a current public improvement.
+- [Preemptive job shop](../optimization/scheduling/preemptive-job-shop/): 1,716, 1,639 and 1,714 are feasible with preemption. The cited [1,751, 1,655 and 1,743](https://github.com/ScheduleOpt/benchmarks/blob/main/jobshop/README.md) are nonpreemptive. The comparison is not an improvement against a like-for-like benchmark.
 
 [Full numerical comparisons and historical catalogue](reference-catalogue.md)
