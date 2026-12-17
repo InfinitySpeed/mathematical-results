@@ -1,0 +1,5 @@
+# Public baseline gate · 2026-12-17 10:00 UTC
+
+Disjunctive domination in a simple torus C_m □ C_n: every vertex outside S is adjacent to a selected vertex, or has two distinct selected vertices at distance exactly two. This is different from outer-independent Roman domination and from closed-neighborhood multiple domination.
+
+[Qiao, arXiv:2605.19497v1](https://arxiv.org/html/2605.19497v1), Theorem 1.1: for m,n≥5, mn/9 ≤ γ ≤ 2 ceil(m/4)ceil(n/4). Widths 3 and 4 are already solved in Theorems 1.2 and 1.3. [A note on the disjunctive domination numbers of grids](https://doi.org/10.1016/j.dam.2026.04.041) deals with planar grid graphs, not arbitrary tori. Separate searches by alternate name, quotients and width did not find a stronger unrestricted toroidal density lower bound; a further audit of infinite-grid results will be important for interpreting this comparison. Goal: find a genuinely stronger all-size or asymptotic density bound, or a certified new width.
