@@ -14,3 +14,5 @@
 
 - [Six-to-one reduction for bipartite hexagon cores](hexagon-core-reduction.md)
 - [Parity-safe fragment completion and a two-edge-cut obstruction](parity-safe-fragments/)
+
+- [Full cubic 5/7 support transfer: single, double and triple links](mixed-cubic-support-transfer/)
