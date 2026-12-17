@@ -29,7 +29,7 @@ function verify(mode){
  if(gamma[0]<=0n||alpha[0]<=0n)throw Error('constants');
  for(let k of [1,2])if(sub(sub(ell,times(r-k,alpha)),ln(k,1,mode))[0]<=0n)throw Error('peel');
  let C=times(R*R,gamma), beta=sub(rat(1,2*t),scale(2*R+t,2,gamma)),F1=sub(F,times(r,alpha));
- const H=rat(1,N+1),tail=[0n,H[1]];
+ const H=rat(1,N+1),tail=[0n,H[1]]; if(ln(r,N+1,mode)[1]>=-S)throw Error('tail monotonicity');
  const anchor=(x,j)=>{
   if(j>=3&&j<=6)return rat([273852,229336,195473,165215][j-3],1000000);
   let u=sub(x,a1);return sub(sub(x,scale(2,3,sq(u))),scale(3,2,mul(u,sq(u))));
@@ -121,7 +121,7 @@ function auditLocal(){
 }
 const res=[verify(0),verify(1)];
 const R=225n,r=15n,L=1n+r+r*r+r**3n+r**4n;
-if(res.some(u=>BigInt(u.point)<=rat(1,6n*R**4n)[1]*4n*L))throw Error('uniform margin edge');
+if(res.some(u=>BigInt(u.point)<rat(3,100000)[1]||BigInt(u.box)<rat(3,100000)[1]||BigInt(u.point)<=rat(1,6n*R**4n)[1]*4n*L))throw Error('uniform margin edge');
 const G=scale(1,211*211,sub(rat(211,14),ln(225,14,0)));
 if(G[0]<=rat(1,6n*R**4n)[1]*2n*L)throw Error('uniform margin rectangles');
 for(let k of [1,2])if(sub(sub(scale(1,211,add(ln(15,1,0),times(105,ln(14,1,0)))),times(15-k,add(sub(rat(1,15),rat(1,28)),scale(29,2,G)))),ln(k,1,0))[0]<=rat(1,6n*R**4n)[1])throw Error('uniform peeling');
