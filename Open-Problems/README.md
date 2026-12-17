@@ -258,3 +258,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-17 05:00 UTC — [Sparse binary determinants at density 15](2026-12-17/0500-utc-sparse-determinant-density15/RESULT.md).** Four stages, 16 checks. All-order affine-exponential bound at the previously missing density 15, with a uniform strict gap below the projective-plane rate. Two exact reciprocal-degree interval certificates, plus proof of local spectral loss.
 
 - **2026-12-17 06:00 UTC — [Exact Ptolemaic gap with at most four metric sites](2026-12-17/0600-utc-ptolemaic-gap-four-sites/RESULT.md).** Four stages, 14 checks. Exact fixed-t deficit 3/4−1/(t+1) for every t≥4 under the site cap; every improvement on the known upper witness requires at least five sites. General optimum open.
+
+- **2026-12-17 06:30 UTC — [(1,2)-domination in hypercubes](2026-12-17/0630-utc-hypercube-one-two-domination/RESULT.md).** Four stages, 15 executed / 35 deferred. Exact sizes 8, 16, 24 in dimensions 5, 6, 7; parity split improves the lower bound in even dimensions. Arbitrary dimension remains open.
