@@ -244,3 +244,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-17 01:00 UTC – Five-mark difference triangle sets](2026-12-17/0100-utc-five-mark-relative-amplifiers/): quantitative all-order trimming, fivefold lift within two of the scope bound, and exhaustive relative-cover exclusions at 6 and 11. 17 examined, 33 deferred. Exact simultaneous conjecture remains open.
 
 - [2026-12-17 01:30 UTC – K4-minus codegree versus density](2026-12-17/0130-utc-k4minus-codegree-density/): unequal mixed-depth blow-up beats the cited lower step on infinitely many intervals; at an explicit point per interval removes 79.11% of prior bound gap. 20 examined, 30 deferred. Exact curve open.
+
+- [2026-12-17 02:00 UTC – Six-set partial shattering](2026-12-17/0200-utc-six-set-partial-shattering/): joint sign coupling decreases the log-log exponent from 1 to 1/7 in the upper bound for 32 restrictions; main power unchanged. Tagged seven-cell grid extension. 18 assessed, 32 deferred.
