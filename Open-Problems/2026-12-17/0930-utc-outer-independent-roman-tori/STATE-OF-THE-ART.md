@@ -1,0 +1,7 @@
+# Public baseline gate · 2026-12-17, 09:30 UTC
+
+We study the outer independent Roman domination number on simple undirected Cartesian products C_m □ C_n, m,n≥3. Labels ∈{0,1,2}, zeros independent, and every zero sees a 2. Minimize the sum. This is not ordinary Roman domination, independent Roman domination (different independent set), outer independent double Roman, paired domination, or the previously logged rainbow/total/k-tuple domination.
+
+Gao, Liu, Guo and Yang, [Mathematics 10 (2022), 3361](https://doi.org/10.3390/math10183361), Theorem 1: weight at least 5mn/8 on 4-regular tori. Theorem 2 attains this if both sides are multiples of 4. Theorem 3 and the preceding fact settle width 3. Theorem 4, Case 1 gives sharper explicit competitors at width 4: upper (5n+3)/2, (5n+2)/2, (5n+5)/2 respectively for n≡1,2,3 (mod 4), n≥4. The remaining width-4 residues and the converse and classification of equality at general dimensions are targets. Compare against these constructions, not only the looser theorem heading. Searches for this parameter, exact toroidal/cyclic Cartesian products, equality 5mn/8 and alternate Roman names did not identify a comparable later result; the distinct mixed 4-conversion parameter is not a comparator. No claim to exhaustive literature or priority.
+
+Plan: exact column transfer and independent validation, followed by an all-length or structural proof. Finite output alone is not an all-length result.
