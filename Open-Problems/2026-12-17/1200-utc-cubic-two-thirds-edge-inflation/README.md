@@ -1,0 +1,3 @@
+# Two-terminal edge inflation and the cubic two-thirds question
+
+See the [literature gate](STATE-OF-THE-ART.md), [proof](proofs/transfer.md), [four-stage hypothesis ledger](hypotheses.md) and [independent replay](verification/replay.js), which runs using Node without dependencies. The general question is open. The result holds for arbitrary mixtures of the certified blocks along every edge of any finite simple cubic base, with no bound on chain length or base size. K3,3-only inflation is exact.
