@@ -1,0 +1,51 @@
+id,description,status
+1,Offset columns are permutations in every balanced corral,equivalence proved
+2,Cyclic signed difference histogram is exact and necessary,proved
+3,Zero-step count is h,proved
+4,Squared displacement plus reversal deficit is constant per transition,proved
+5,Full reversal budget is fixed by the gap multiset,proved
+6,Absolute displacement has a fixed total,proved
+7,Every odd-height reflection spends one zero step,proved
+8,Modulo-spacing variance lower bounds affine deficit,proved
+9,Number of affine non-reflections is at most eight for odd h,proved
+10,Prime-height bound is at most seven,proved
+11,All-affine height five is impossible,proved
+12,All-affine height seven is impossible,proved
+13,Independent direct energy identity check for h<=8,verified
+14,Affine-map variance bound checked for h<=128,verified
+15,Balanced height twenty-one via offset swaps,bounded no witness
+16,Balanced heights twenty-two and twenty-three via offset swaps,bounded no witness
+17,At most seven affine nonreflections at composite odd heights,not tested
+18,Height twenty-one via near-reflection initialization,not tested
+19,Height twenty-one via exact cover,not tested
+20,Height twenty-three via exact cover,not tested
+21,New odd seed via doubling inverse,not tested
+22,Height twenty-five construction,not tested
+23,Bias swaps by signed residual rarity,not tested
+24,Parity-based two-layer constructive sweep,not tested
+25,Near-reversal transportation design,not tested
+26,Prime-square explicit solution,not tested
+27,Cyclic phase-lift concatenation,not tested
+28,An alternative group lift,not tested
+29,Repeated small perturbed blocks,not tested
+30,Shift-and-reflect reduced code,not tested
+31,Characterization of the minimum number of non-affine transitions,not tested
+32,Tightness of variance budget,not tested
+33,Higher moment budgets,not tested
+34,Absolute displacement stability,not tested
+35,Improve even-height affine bound,not tested
+36,Exact reflection counts,not tested
+37,Modular restrictions on transition multiset,not tested
+38,Lattice path reduction,not tested
+39,Explicit pairing scheme,not tested
+40,Recursive odd-height seed construction,not tested
+41,Balanced linear barrycade transfer,not tested
+42,Balanced cyclotomic transition model,not tested
+43,Residue class gapping,not tested
+44,Fixed-point-free affine composite classification,not tested
+45,Universal infinite odd family,not tested
+46,Sharp non-affine lower bound for primes,not tested
+47,Sharp non-affine lower bound for composites,not tested
+48,Bounded rank plus affine hypothesis,not tested
+49,Torus formulation,not tested
+50,Exact marginal polytope,not tested
