@@ -297,3 +297,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-17 19:00 UTC – Interactive sum choice across bridges and articulation vertices](2026-12-17/1900-utc-interactive-sum-choice-bridges/): every minimum-order counterexample is bridgeless and excludes all nonpositive-root-toll cut splits; sharp overhead for rooted attachments, with arbitrary cores. Four rounds, 16 examined, 34 not tested. No general closure.
 
 - [2026-12-17 20:30 UTC – Compressed matrix zero-divisor cliques](2026-12-17/2030-utc-compressed-zero-divisor-cliques/): exact dimension-three clique number for every finite field, plus two sharp higher-dimensional anchored classes. Four rounds, 12 examined and 38 not tested; unrestricted dimension four and above remain open.
+
+- [2026-12-17 21:00 UTC – The Drera–Spiga Johnson-triple conjecture](2026-12-17/2100-utc-johnson-triple-metric-dimension/): sharp leading coefficient 8/13 proved by the missing singleton-coordinate incidence budget; exact at every m divisible by 13. Four stages, 12 checks, 38 untested. Other finite residues not all determined.

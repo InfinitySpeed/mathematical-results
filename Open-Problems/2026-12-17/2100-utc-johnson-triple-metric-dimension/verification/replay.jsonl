@@ -1,0 +1,1 @@
+{"exhaustive":[{"m":5,"N":1024,"valid":843,"best":3,"checked":843},{"m":6,"N":1048576,"valid":1042470,"best":4,"checked":31004}],"stress":{"verified":1055,"probes":1150,"weights":[817,233,5]}}
