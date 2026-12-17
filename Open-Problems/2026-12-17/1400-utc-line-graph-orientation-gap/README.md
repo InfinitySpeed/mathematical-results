@@ -9,4 +9,10 @@ All graphs here are finite simple undirected graphs. Let e(G) be the least numbe
 * [Janzer, Discrete Applied Mathematics 304 (2021), 349–351](https://arxiv.org/html/2010.04450v1) solves the *different* chromatic question, s(G)=s(K_chi(G)) under the positive-cover convention (Theorem 2), and determines the clique thresholds by maximal intersecting families. His thesis, Chapter 13, still summarizes the bound 3e(G): [primary thesis](https://api.repository.cam.ac.uk/server/api/core/bitstreams/8d9c782b-f6e1-4de5-9505-54ac2d6a7627/content).
 * The targeted searches used line-graph equivalence covering, orientation covering, the author names, additive gap/+1/+2, triangle-block conversion, and the distinction from Høsten–Morris thresholds. No primary later proof of the additive bound was located; this is not an absolute-priority claim. No preceding run of this rotation addresses the gap.
 
-Targets: a uniform additive bound in the original problem, followed by conditions for the sharper connected +1 question. No experiments recorded at this baseline checkpoint.
+Targets: a uniform additive bound in the original problem, followed by conditions for the sharper connected +1 question. The baseline-only version was pinned before running experiments at cfc272b56a3c14c97802a20f0c227dc6d88e42f5.
+
+## Results
+
+[Proof](proofs/additive-gap.md): every graph has s(G)≤e(G)+2, with equality on K3, settling the sharp universal additive constant. The sharper connected +1 bound is proved when e(G)≤2, hence also for chromatic number at most 12 when G≠K3, and when e(G)≤3 with vertex-disjoint actual triangles. The full connected +1 claim stays open.
+
+[Four rounds](iterations/summary.md), [14 tests and 36 deferred](hypotheses.md). [JavaScript replay](verification/verify.js): 1,098 exact small graph instances, 600 covering portfolios and 240 attached-triangle repair fixtures. Run with `node verification/verify.js`.
