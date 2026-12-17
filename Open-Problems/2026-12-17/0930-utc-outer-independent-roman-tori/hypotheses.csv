@@ -1,0 +1,51 @@
+id,round,idea,status,scope
+01,1,No vertical consecutive zeros is the complete standalone column filter,proved,one column
+02,1,Adjacent pair compatibility and one defended middle column suffice,proved,closed walks of length at least three
+03,1,The bitmask rules equal the literal neighbor definition,finite verified,175616 triples
+04,1,A row dihedral orbit can replace all its designated starts,proved,all lengths
+05,2,There is an integer potential certifying all arcs nonnegative,finite verified,117490 arcs
+06,2,Cost cap five preserves all possible improvements,proved,width four
+07,2,Capped state sets become four-periodic at every start by step twelve,finite verified,436 starts
+08,2,The four published upper-bound residues are exactly the four lower-bound residues,proved,width four
+09,2,Retrieved witnesses satisfy the graph directly,finite verified,48 lengths
+10,3,An odd direction forces at most m(n-1)/2 zeros,proved,all m
+11,3,The odd-direction count matches the published upper in residue one,proved,width divisible by four
+12,3,Exact density requires a checkerboard plus unique defense,proved,any simple lattice quotient
+13,3,Efficient total domination is equivalent in rectangular tori,proved but prior implication,uses Wehrmann-Koster for public baseline
+14,4,A varying horizontal pair sum forces column stripes,proved,infinite lifted arrays
+15,4,Projected periods and kernel parity give exact labeled counts,proved,skew quotients
+16,4,Literal disjoint exact covers reproduce skew counts,finite verified,452 quotients
+17,5,Width five exact formula,untested,-
+18,5,Width six exact formula,untested,-
+19,5,Width seven exact formula,untested,-
+20,5,Width eight exact formula,untested,-
+21,5,Parameterized widths with polynomial state compression,untested,-
+22,5,Analytic sharp residue-three lower for width four,untested,-
+23,5,Width-four defect localization theorem,untested,-
+24,5,All minimum labeling counts away from equality,untested,-
+25,5,Bounded-width efficient enumeration of optimum labelings,untested,-
+26,5,Packing of row frustration into periodic defect tiles,untested,-
+27,5,Alternating transfer under mixed helical boundary,untested,-
+28,5,Optimal shift for odd-width helical products,untested,-
+29,5,Improve residue-three odd-direction constructions for all widths,untested,-
+30,5,Exact odd-odd two-dimensional lower,untested,-
+31,5,Exact classification when lower bound rounds up half a unit,untested,-
+32,5,Stability at density plus epsilon,untested,-
+33,5,Minimum edits to an extremizer,untested,-
+34,5,Extremal quotient enumeration weighted by automorphisms,untested,-
+35,5,Rectangle-strip finite boundary arithmetic,untested,-
+36,5,Half-plane minimum boundary surplus,untested,-
+37,5,Path-cylinder boundary correction,untested,-
+38,5,Mobius identification,untested,-
+39,5,Klein bottle identification,untested,-
+40,5,Robust Roman labels with adversarial deletions,untested,-
+41,5,Weighted quota version,untested,-
+42,5,Three-dimensional equality via cube tilings,untested,-
+43,5,Four-dimensional equality obstruction,untested,-
+44,5,Tensor lifts of near-optimal defect patterns,untested,-
+45,5,Multiple defenders per zero,untested,-
+46,5,Exact extremizers after one removed vertex,untested,-
+47,5,Exact extremizers after one removed edge,untested,-
+48,5,First nontrivial gap on skew periods,untested,-
+49,5,Transfer via reduction to ordinary total domination,untested,-
+50,5,Classification of periodic minimum-density states with defects,untested,-
