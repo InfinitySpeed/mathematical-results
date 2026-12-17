@@ -301,3 +301,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-17 21:00 UTC – The Drera–Spiga Johnson-triple conjecture](2026-12-17/2100-utc-johnson-triple-metric-dimension/): sharp leading coefficient 8/13 proved by the missing singleton-coordinate incidence budget; exact at every m divisible by 13. Four stages, 12 checks, 38 untested. Other finite residues not all determined.
 
 - [2026-12-17 23:00 UTC – Odd planar coloring through partial subdivisions](2026-12-17/2300-utc-odd-planar-partial-subdivisions/): exact extension criterion from a fixed proper four-coloring, with any path lengths; general five-color conjecture remains open. Four stages; 29 scopes tested, 21 not tested and 50,664 expanded witness checks.
+
+- [2026-12-17 23:30 UTC – Minimum order of a two-connected crumby obstruction](2026-12-17/2330-utc-crumby-minimum-order/): no smaller witness in the scanned minor classes or rings of the published modules. Published upper bound 40 unchanged. Four stages; 14 scopes tested, 36 not tested.
