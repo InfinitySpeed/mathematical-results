@@ -70,3 +70,4 @@ for(let g=0;g<seeds;g++){
 console.log(solve(6,15,0,2,250000));
 console.log(anneal(7,24,72,100000,2));
 console.log(anneal(6,24,72,100000,4));
+console.log(anneal(8,43,72,100000,2));
