@@ -13,7 +13,7 @@ id,description,status
 12,Size 26 witness found by greedy,verified
 13,Independent literal graph verification,verified
 14,Recurrence strictly improves the public bound at every larger dimension,proved
-15,Relative asymptotic improvement 6.53 percent,proved
+15,Relative asymptotic improvement 6.52 percent,proved
 16,Twenty-six can be certified without claims on search nonexistence,verified
 17,Exact count at dimension eight,not tested
 18,Exact size at dimension nine,not tested
