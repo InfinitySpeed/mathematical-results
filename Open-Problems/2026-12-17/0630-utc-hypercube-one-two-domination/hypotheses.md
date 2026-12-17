@@ -1,9 +1,9 @@
-# Four adaptive iterations; 15 executed / 35 deferred
+# Four adaptive iterations; 16 executed / 34 deferred
 
 1. Count and try perfect-code saturation (H01–H02).
 2. Failed saturation led to exact even parity, overlap and the split cut (H03–H07).
 3. A−I is no longer invertible modulo 2 in Q7; switch to its kernel and Fourier levels (H08–H13).
-4. Construct the exact Q7 witness and briefly probe another internal degree (H14–H15). Counts include mathematical subclaims actually verified, not individual seeds.
+4. Construct the exact Q7 witness and briefly probe another internal degree (H14–H16). Counts include mathematical subclaims actually verified, not individual seeds.
 
 - H01 · Use the cut count as a universal exact formula. Falsified by dimensions six and seven.
 - H02 · Match the count in dimension five by a perfect radius-one construction. Verified by two opposite 4-cycles.
@@ -21,12 +21,13 @@
 - H14 · Find a Q7 optimum witness with fixed-size local swaps. Size 24 directly validated; size 25/26 also found but immaterial.
 - H15 · Check if Q6 with internal degree four attains 24 by fixed-size search. No witness in capped search; best slack penalty 8, not a proof.
 
+- H16 · Reach a 43-word witness in Q8 by fixed-size local swaps. No witness in the capped search; best slack penalty 13, not an exclusion.
+
 ## Not executed
 
-- H16 · Complete a proof or witness for Q6 internal degree four. Deferred.
-- H17 · Classify Q7 size-24 witnesses under cube symmetry. Deferred.
-- H18 · Determine whether every Q7 optimum has 12 vertices of each parity. Deferred.
-- H19 · Find the minimum Q8 witness. Deferred.
+- H17 · Complete a proof or witness for Q6 internal degree four. Deferred.
+- H18 · Classify Q7 size-24 witnesses under cube symmetry. Deferred.
+- H19 · Determine whether every Q7 optimum has 12 vertices of each parity. Deferred.
 - H20 · Close the bounds at Q10. Deferred.
 - H21 · Use slack parity counts modulo four. Deferred.
 - H22 · Use weight-four Walsh congruences in Q9. Deferred.
