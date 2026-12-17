@@ -14,7 +14,7 @@ The difference-matrix construction and the theme of multiplication of perfect sy
 
 ## Consequences
 
-Wang–Chang, [Discrete Mathematics 310 (2010), Theorem 2.10](https://doi.org/10.1016/j.disc.2010.03.017), as quoted by Liu et al. immediately before Theorem 6.2, supplies centered additive sequences of three permutations for odd q=5,…,201 except 9 and 11. These give homogeneous three-row perfect difference matrices by Liu et al., Proposition 6.2. Append the constant central row to get four rows. In detail the three rows can be taken as differences of cumulative sums from the additive sequence; the fourth constant centered row has all three differences against permutations equal to the centered interval. We also give literal independent matrix certificates for q=15,25,27,33.
+Wang–Chang, [Discrete Mathematics 310 (2010), Theorem 2.10](https://doi.org/10.1016/j.disc.2010.03.017), as quoted by Liu et al. immediately before Theorem 6.2, supplies centered additive sequences of three permutations for odd q=5,…,201 except 9 and 11. Indeed if A, B and C are the three permutations in that additive sequence, use rows 0, A, A+B, A+B+C, where each sum is coordinatewise. Their six row differences, up to sign, are precisely the six nonempty consecutive sums of A, B, C and hence are permutations of the centered interval. We also give literal independent matrix certificates for q=15,25,27,33.
 
 - c=1: Liu et al. Theorem 1.3 gives S(t,1) for t=1 or t≥4. Set q=12k+3, k=5,…,16. This supplies twelve classes m≡k mod q for m≥k+4q, and the isolated t=1 witnesses.
 - c=3: Liu et al. Theorem 1.6 gives S(t,3) for every t≥5. Set (k,q)=(6,15),(11,27),(16,39),(21,51). This supplies four classes m≡k mod q for m≥k+5q. For example, every m≡6 mod 15 with m≥81 is covered.
