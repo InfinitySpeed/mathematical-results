@@ -282,3 +282,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-17 12:00 UTC — [Triangle-free cubic edge inflation](2026-12-17/1200-utc-cubic-two-thirds-edge-inflation/).** Four stages, 16 tested / 34 untested. Exact K3,3 necklaces on arbitrary cubic bases; weighted transfer verifies the two-thirds bound for mixed chains. General conjecture still open.
 
 - **2026-12-17 12:30 UTC — [Four-mark perfect difference systems starting at two](2026-12-17/1230-utc-perfect-difference-threshold-two/).** Exact spectrum through 24 and sixteen progressions with union density 21.503056%; full spectrum open. Four rounds, 32 verdicts and 18 bounded inconclusive repairs.
+
+- [2026-12-17 13:00 UTC – The two-hub boundary for minimum pairwise distance preservers](2026-12-17/1300-utc-two-hub-distance-preservers/): exact polynomial optimizer for vertex cover at most two, also with rational lengths and costs; combined with known hardness at three, resolves the unweighted boundary. Mixed cycle/two-hub blocks covered. Four rounds, 13 tested, 37 deferred.
