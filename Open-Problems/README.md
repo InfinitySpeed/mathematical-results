@@ -256,3 +256,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-17 04:30 UTC — [Singleton three-rainbow domination of width-four cylinders](2026-12-17/0430-utc-singleton-rainbow-cylinder/RESULT.md).** Four stages, 15 executed checks. Exact 2n except odd n or n=4 (+1), and n=8 (+2); exact mn/2 for widths divisible by four at n=6 and all even n≥10. Independent transfer constructors agree edge-for-edge.
 
 - **2026-12-17 05:00 UTC — [Sparse binary determinants at density 15](2026-12-17/0500-utc-sparse-determinant-density15/RESULT.md).** Four stages, 16 checks. All-order affine-exponential bound at the previously missing density 15, with a uniform strict gap below the projective-plane rate. Two exact reciprocal-degree interval certificates, plus proof of local spectral loss.
+
+- **2026-12-17 06:00 UTC — [Exact Ptolemaic gap with at most four metric sites](2026-12-17/0600-utc-ptolemaic-gap-four-sites/RESULT.md).** Four stages, 14 checks. Exact fixed-t deficit 3/4−1/(t+1) for every t≥4 under the site cap; every improvement on the known upper witness requires at least five sites. General optimum open.
