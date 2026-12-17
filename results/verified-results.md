@@ -4,6 +4,8 @@
 
 These results have a written proof, a checkable certificate, or both. This page emphasizes the conclusions and their limits. [Solved questions and exact endpoints](solved-questions.md) are separated from progress on unrestricted conjectures.
 
+[Browse the additional verified results of December 17](verified-2026-12-17.md).
+
 | Dossier | Verified conclusion | Scope |
 | :--- | :--- | :--- |
 | [Metabelian Cayley graphs](../preprints/metabelian-cayley-cycles/manuscript.pdf) | Sharp uniform guarantees for cycles whose lengths are powers of two | The stated Cayley class and valences, not arbitrary graphs. |

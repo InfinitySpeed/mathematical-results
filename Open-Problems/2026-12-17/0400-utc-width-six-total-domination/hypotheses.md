@@ -1,0 +1,54 @@
+# Four iterations, 14 tested, 36 not tested
+
+- H1, stage 1: Read the earlier exact widths and separate the efficiency conjecture. See RESULT and checker; exact cases distinct from hypothesis count.
+- H2, stage 1: Rebuild cycle transitions with literal vertex adjacency. See RESULT and checker; exact cases distinct from hypothesis count.
+- H3, stage 1: Check all 262144 candidate mask triples against the bit rule. See RESULT and checker; exact cases distinct from hypothesis count.
+- H4, stage 1: Find candidate slope from unrestricted walk dynamics. See RESULT and checker; exact cases distinct from hypothesis count.
+- H5, stage 2: Certify nonnegative reduced slack by integer potentials. See RESULT and checker; exact cases distinct from hypothesis count.
+- H6, stage 2: Compute the complete forward slack-1 language. See RESULT and checker; exact cases distinct from hypothesis count.
+- H7, stage 2: Compute the complete forward slack-3 language. See RESULT and checker; exact cases distinct from hypothesis count.
+- H8, stage 2: Check both languages in the independently rebuilt reversed graph. See RESULT and checker; exact cases distinct from hypothesis count.
+- H9, stage 3: Test a naive ceiling formula (refuted in two residues). See RESULT and checker; exact cases distinct from hypothesis count.
+- H10, stage 3: Find a zero-slack loop for every chosen witness anchor. See RESULT and checker; exact cases distinct from hypothesis count.
+- H11, stage 3: Certify all 12 base masks by literal vertex adjacency. See RESULT and checker; exact cases distinct from hypothesis count.
+- H12, stage 3: Certify 252 concatenations and shared state invariants. See RESULT and checker; exact cases distinct from hypothesis count.
+- H13, stage 4: Check pure e=0 at lengths divisible by five via the length-five witness. See RESULT and checker; exact cases distinct from hypothesis count.
+- H14, stage 4: Compare all low exceptions with counting bound ceil(6n/4). See RESULT and checker; exact cases distinct from hypothesis count.
+
+## Not run
+- H15: Width seven.
+- H16: Width eight.
+- H17: Width nine.
+- H18: Arbitrary width divisible by four beyond efficiency.
+- H19: Every larger width not divisible by four.
+- H20: Cylinder with free longitudinal ends.
+- H21: Cylinder with free transverse ends.
+- H22: Möbius seam.
+- H23: Twist by one row.
+- H24: Twist by two rows.
+- H25: Twist by three rows.
+- H26: Twisted reflection seam.
+- H27: Paired domination.
+- H28: Independent total domination.
+- H29: Two-fold total domination.
+- H30: Domination without adjacent requirement.
+- H31: Weighted vertex costs.
+- H32: Minimum-cardinality solution counts.
+- H33: Orbit classification of minimum solutions.
+- H34: Entropy growth of minimizers.
+- H35: Closed formulas for critical states.
+- H36: Analytic discharging without a graph certificate.
+- H37: Lean formalization.
+- H38: Minimum transient certificate size.
+- H39: Bound min-plus transients versus width.
+- H40: Second-smallest size spectra.
+- H41: Dynamic insertions.
+- H42: Vertex deletion sensitivity.
+- H43: Edge deletion sensitivity.
+- H44: Stability near density optimum.
+- H45: Random sparse witness generator.
+- H46: Hamiltonian total dominating sets.
+- H47: Uniqueness for the two exceptional residues.
+- H48: Bounding optimum under odd-order seam permutations.
+- H49: Comparison with linear-programming hierarchy.
+- H50: Alternate width-six proof by local tiles.

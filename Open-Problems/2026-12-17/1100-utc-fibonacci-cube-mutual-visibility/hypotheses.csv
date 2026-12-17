@@ -1,0 +1,51 @@
+id,description,status
+1,Hamming distance equals graph distance,proved
+2,Fixed-prefix fibers are convex,proved control
+3,Fixed-suffix fibers are convex,proved control
+4,Cross endpoints suffice after joining subfaces,proved
+5,Depth-first directed intervals reproduce public d3 to d6,verified control
+6,Breadth-first reflected split reproduces the same small counts,verified control
+7,No size 19 set in dimension seven,verified
+8,No size 18 set in dimension seven,verified
+9,Exactly two labeled size 17 sets,verified
+10,No size 28 set in dimension eight,verified
+11,Size 27 at dimension eight,interrupted no verdict
+12,Size 26 witness found by greedy,verified
+13,Independent literal graph verification,verified
+14,Recurrence strictly improves the public bound at every larger dimension,proved
+15,Relative asymptotic improvement 6.52 percent,proved
+16,Twenty-six can be certified without claims on search nonexistence,verified
+17,Exact count at dimension eight,not tested
+18,Exact size at dimension nine,not tested
+19,Exact size at dimension ten,not tested
+20,Tighter transfer using boundary patterns,not tested
+21,Middle-bit split,not tested
+22,Two-bit pinned split,not tested
+23,Three-bit pinned split,not tested
+24,Four-bit pinned split,not tested
+25,All length parity split,not tested
+26,Lucas ordinary transfer,not tested
+27,Obstruction by minimal separators,not tested
+28,Layer union on Fibonacci cube,not tested
+29,Binary code transfer through compatibility,not tested
+30,Entropy bound,not tested
+31,Limit of normalized ordinary visibility,not tested
+32,Positive density construction,not tested
+33,Vertex-weighted visibility,not tested
+34,Pinned exact finite problems,not tested
+35,Classification up to automorphism at dimension eight,not tested
+36,Maximum disjoint visibility classes,not tested
+37,Partial cube extension,not tested
+38,Median graph extension,not tested
+39,Independent set graph of trees,not tested
+40,Independent set graph of cycles,not tested
+41,Pell cube analogue,not tested
+42,Hamming distance 3 only suffices,not tested
+43,Kernel method for relative loss,not tested
+44,Random deletion baseline,not tested
+45,Daisy cube distinct bounded case,not tested
+46,Edge-removal stability,not tested
+47,Vertex-deletion stability,not tested
+48,Product multiplication inequality,not tested
+49,Uniform relative lower bound,not tested
+50,Hardness on Fibonacci subgraphs,not tested

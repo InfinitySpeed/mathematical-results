@@ -1,0 +1,8 @@
+# Baseline: least obstruction to partitioning a zero-sum subset into quadruples
+
+17 December 2026 UTC, before experiments. For a finite abelian group G, let mu4(G) be the least size of a subset of distinct elements with total sum zero, cardinality divisible by four, and no partition into four-element zero-sum subsets (infinity if absent). We seek exact classifications for cyclic and elementary groups first, with general-group extension only if fully certified.
+
+- [Zhang and Yang, arXiv:2606.13764](https://arxiv.org/abs/2606.13764) determines the exact analogous parameter for triples; the case of quadruples is not its stated result.
+- [Binary Hamming codes and Boolean designs](https://doi.org/10.1007/s10623-021-00853-z) gives the affine-plane interpretation of binary zero-sum four-sets. [Affine Equivalence of Subsets of F2^n via Venn Diagrams and Applications to Sidon Sets](https://arxiv.org/abs/2509.00556) treats binary Sidon sets and even dependence spaces; affine and Sidon arguments are credited background. The threshold to partition an entire zero-sum subset into affine planes is a separate question, and a binary structural observation already implicit in those results is not asserted as priority.
+- Distinguish from a zero-sum sequence with repeated terms, existence of a single zero-sum block without a zero-sum-total hypothesis, or results partitioning every group element instead of arbitrary subsets.
+- Search terms included least non-partitionable zero-sum subsets, zero-sum quadruples partition, and binary affine planes. No full classification for this precise four-distinct-element parameter was located. Exact classifications require both a witness and all no-obstruction cases, not just lower cutoffs.

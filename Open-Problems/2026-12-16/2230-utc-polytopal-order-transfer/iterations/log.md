@@ -1,0 +1,6 @@
+# Adaptive iteration log
+
+1. Gated against the published crown formulas and pre-existing 13-gon counterexample. Fixed the join and product boundary distinction and proved the interval trace, with 30 completed literal checks.
+2. Transferred the augmented Hasse graph using equality connectivity plus projected strict reachability; checked 640 edge-order comparisons and literal cover subsets. Face counting uses Stanley's characterization.
+3. Derived the scalar cosine determinant and the twice-summed hyperbolic polynomial. Exact interpolation verified minimality and a moving sign template through 120; 630 evaluations checked the moment recurrence.
+4. Isolated the two nearest poles of each fixed Taylor coefficient, then bounded all nondominant convolution terms to prove an asymptotic, rather than extrapolating the observed pattern. Sanity ratios (numeric, not proof): [[24,0.917603015908626,0.8833569092460719,0.9176030159033374,0.8459037249306665,0.9176030160021661,0.80845054047473],[48,0.958218009725153,0.9393033144340631,0.9582180097251315,0.919546242068575,0.9582180097251171,0.8997891697031274],[96,0.9789795420539074,0.9690501458570013,0.9789795420538298,0.9589052801363006,0.9789795420539262,0.9487604144155497],[120,0.9831639603098029,0.9751434367831132,0.983163960309725,0.9669843997681644,0.9831639603095984,0.9588253627531546]].
