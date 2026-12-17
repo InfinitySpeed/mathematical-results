@@ -8,3 +8,7 @@ Checked 2026-12-17, 15:00 UTC occurrence. Let (c_j(G)) count the successful init
 * Searched alternative wording “subcubic complement”, “reversed zero-forcing polynomial”, “minimum log-concavity counterexample”, and checked the rotation index: no prior run on this threshold and no verified smaller comparable threshold in the reviewed sources.
 
 Before computation: exploit that the first force depends on at most three complement-neighbors of the helper. Compare a component inventory against literal forcing, then target order <36.
+
+## Result
+
+The order-36 public construction can be improved to **35**. The first failing order is between **18 and 35**, and is exactly **35** when every complement component has order at most 17. This is a log-concavity result only; the graphs in this class remain unimodal as proved by Kishore. [Proof and reproduction](proofs/component-threshold.md) · [Hypothesis register](hypotheses.csv). Four rounds, 18 completed claims or checks, 32 not tested.
