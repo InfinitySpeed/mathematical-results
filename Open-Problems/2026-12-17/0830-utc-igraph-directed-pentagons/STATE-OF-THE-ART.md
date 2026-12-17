@@ -1,0 +1,9 @@
+# Baseline: maximum directed pentagons over orientations of I-graphs
+
+17 December 2026 UTC, before experiment. In the simple cubic I(n,j,k) with 1≤j,k<n/2, each ring is the circulant with that step and corresponding vertices have a spoke. A pentagon is a simple 5-cycle, not necessarily induced. The target is the maximum number of these cycles made directed in one orientation, uniformly for all n,j,k (also disconnected I-graphs).
+
+- [Boben, Pisanski and Žitnik](https://doi.org/10.1002/jcd.20054) and [Horvat, Pisanski and Žitnik](https://doi.org/10.1007/s00373-011-1086-2) give the I-graph framework and structural parameters. [Distinguishing graphs via cycles](https://www.sciencedirect.com/science/article/abs/pii/S0166218X24005092) treats undirected cycle statistics, not simultaneous orientations.
+- [Song, Hexagon 2612.00815v1](https://hexagonmath.org/2612.00815v1), §6.1, gives exact directed-pentagon maxima for the Petersen graph (4), circulant C12(2,3) (24, not a Petersen I-graph here), and the Clebsch graph (48). Petersen is a necessary positive control, not new.
+- [Grzesik](https://arxiv.org/abs/1102.0962) concerns the maximum undirected count among general triangle-free hosts; different from optimizing an orientation of a prescribed cubic host.
+- Searches on directed five-cycles, simultaneous cyclic orientations, generalized Petersen graphs, I-graphs and Song's references did not find an all-parameter formula. Success requires an exact optimum and construction in every claimed infinite family; no general priority claim.
+- Rejected separate candidate: the t=2 vertex-disjoint-pentagon spectral problem in 1-planar graphs was already solved by [arXiv:2608.24519](https://arxiv.org/abs/2608.24519), Thm. 1.5, and fixed t≥3 by [Zhang](https://arxiv.org/abs/2610.08888). Not used as an open target.
