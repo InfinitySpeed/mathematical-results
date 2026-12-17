@@ -260,3 +260,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-17 06:00 UTC — [Exact Ptolemaic gap with at most four metric sites](2026-12-17/0600-utc-ptolemaic-gap-four-sites/RESULT.md).** Four stages, 14 checks. Exact fixed-t deficit 3/4−1/(t+1) for every t≥4 under the site cap; every improvement on the known upper witness requires at least five sites. General optimum open.
 
 - **2026-12-17 06:30 UTC — [(1,2)-domination in hypercubes](2026-12-17/0630-utc-hypercube-one-two-domination/RESULT.md).** Four stages, 16 executed / 34 deferred. Exact sizes 8, 16, 24 in dimensions 5, 6, 7; parity split improves the lower bound in even dimensions. Arbitrary dimension remains open.
+
+- **2026-12-17 07:00 UTC — [Minimum order of induced-saturated even cycles](2026-12-17/0700-utc-induced-cycle-minimum-order/RESULT.md).** Four stages, 17 assessed / 33 deferred. All-host lower bound m+sqrt(2m)−O(1) with an exact parity refinement; C12/C14/C16 ranges 17–25, 19–48, 22–56. No smaller constructions found.
