@@ -11,18 +11,18 @@
 | [Lange, Conjecture 26](../graph-theory/domination/petersen-singleton-rainbow-domination/) | The singleton three-rainbow domination formula for every parameter in the stated generalized Petersen family. The new proof handles the previously missing infinite case. | The version allowing multiple colours at a vertex. |
 | [Cubic optimization, Question 10.4](../optimization/integer-programming/cubic-orthant-approximation/) | The stated exponential-factor approximation is NP-hard over three nonnegative integers. | Hardness statements outside the specified model. |
 | [Zhang, Remark 7](../Open-Problems/2026-12-14/1400-utc-zhang-four-move-bipartite/) | Exact periods in both stated exceptional families of four-move subtraction games. | Classification for other four-move games. |
-| [Padrol–Philippe: rank-three sweep acycloids](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/) | All-order rank-three determination with the sharp six-letter obstruction. | Higher ranks. |
-| [Mojallal, Questions 6.1 and 6.2](../graph-theory/graph-invariants/fractional-zero-forcing/) | Explicit families answer both questions as posed. | Question 6.3. |
+| [Padrol–Philippe: rank-three sweep acycloids](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/) | Finite exclusions through six letters and a sharp six-letter obstruction, with the witness credited to Hughes. | The general rank-three case beyond six letters. |
+| [Mojallal, Questions 6.1 and 6.2](../graph-theory/graph-invariants/fractional-zero-forcing/) | Explicit bounded-degree families answer both questions: degree at most 14 for 6.1 and 6 for 6.2. | Exclusive priority, optimal degree, or Question 6.3. |
 | [Tanaka: five-colour threshold for 2x+7y=14z](../combinatorics/ramsey-theory/rado-fourteen/) | Four colours force a monochromatic positive solution; a specific five-colouring avoids one. | The distinct reverse equation. |
 
 ## Selected exact values and complete families
 
 | Dossier | Exact result |
 | :--- | :--- |
-| [Three-colour Ramsey number for P11](../Open-Problems/2026-12-14/1200-utc-three-colour-path-eleven/) | **21**, for the path on eleven vertices. |
+| [Three-colour Ramsey number for P11](../Open-Problems/2026-12-14/1200-utc-three-colour-path-eleven/) | **21**, for the path on eleven vertices. The claimed delta is the upper bound; the lower construction was known. |
 | [Binary orientable sequences](../combinatorics/codes-and-testing/binary-orientable-sequences/) | 23 exact maxima for orders **21–43**, not all orders. |
-| [Eight-dimensional cube](../Open-Problems/2026-12-14/1330-utc-hypercube-general-position/) | At most **10** vertices with no three on a common shortest path, and ten are attainable. |
-| [Nine-dimensional cube](../Open-Problems/2026-12-13/2030-utc-nine-cube-local-identifying/) | Minimum local identifying code size **64**. |
+| [Eight-dimensional cube](../Open-Problems/2026-12-14/1330-utc-hypercube-general-position/) | Exactly **10** vertices with no three on a common shortest path. The ten-point lower bound was already public. |
+| [Nine-dimensional cube](../Open-Problems/2026-12-13/2030-utc-nine-cube-local-identifying/) | Minimum local identifying code size **64**. The 64-word construction was public; the delta is exclusion of 62 and 63. |
 | [Markoff graph modulo 5](../graph-theory/embeddings/markoff-graph-genus/) | Orientable and nonorientable genus **4** in this finite case. |
 | [Paley graph extension threshold](../graph-theory/graph-invariants/paley-universal-extension/) | Exact five-existential closure classification for Paley graphs. |
 | [Cylinder bootstrap percolation](../preprints/cylinder-bootstrap-percolation/) | A computer-assisted exact threshold-three formula for the cylinder model. Priority is not established by this audit. |
