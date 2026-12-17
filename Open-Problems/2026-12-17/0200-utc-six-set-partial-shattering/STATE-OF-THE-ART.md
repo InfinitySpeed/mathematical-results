@@ -1,0 +1,8 @@
+# Baseline gate: 32 restrictions on every six-set
+2026-12-17 02:00 UTC. For n objects and integer k,t, f_k(n,t) is the smallest family of permutations whose restriction to every k-subset takes at least t distinct values. Target: improve the growth bound for f_6(n,32), not establish the already announced sublogarithmic threshold. Equivalent terminology includes partial shattering and partially scrambling permutations.
+
+- [Girão, Michel and Tamitegama, Combinatorica 46 (2026), DOI 10.1007/s00493-026-00201-6](https://link.springer.com/article/10.1007/s00493-026-00201-6), Theorems 1.4–1.5, §3 and Conjecture 4.2 (also [arXiv:2407.05773](https://arxiv.org/abs/2407.05773)): Ω(√log n) here and Ω(log n) above 32. The square-root and logarithmic scales must not be conflated.
+- [Noel, Thirty-two orders on every six-set, hexagon:2612.02541v1](https://hexagonmath.org/2612.02541v1), December 16 public discussion draft, Theorem 3.2 and §§4.1–4.3: announces O((log n)^(6/7) log log n) for the target. Its division into forest and cyclic incidence cases uses polynomial sign labels plus derivative reversals; the size count multiplies some inner and outer families. §§4.2 and A distinguish 2×3 grids, doubled cells, and the five-point threshold. Treat as a public draft, not peer-reviewed.
+- Searches for the exact title, conjecture, followups and alternative vocabulary located the same December draft and its mirror, not a stronger result. This exact target does not occur in the prior rotation index. A genuine gain here requires reducing the order-size bound while keeping all six-set and multiplicity cases, or a sharper lower bound.
+
+Literature gate recorded before construction/experiments.
