@@ -1,0 +1,51 @@
+id,iteration,description,status
+1,1,Radius-two exactness leaves a local extension,witness
+2,1,Radius-three exactness around a center is impossible,verified
+3,1,Distance at most two between centers immediately induces excess,proved
+4,1,Distance three forces a geodesic excess site,proved
+5,2,Only shell four contributes missing shell-two units,proved
+6,2,Exactly two shell-four completions survive,verified
+7,2,Neither shell-five residual admits a solution,verified
+8,2,Independent residual branching agrees in reverse order,verified
+9,3,Selected recipients get only their own charge,proved
+10,3,Nearest choice restricts every sender's inner ball,proved
+11,3,At most four clean senders via hereditary checks,verified
+12,3,Uniform 8/71 lower via periodic mass transport,proved
+13,4,Small dimensions five and six valid on the periodic lift,proved and checked
+14,4,Published upper construction still covers tested tori,verified control
+15,4,Five-center exclusions by fixed-cardinality alternate enumeration,verified
+16,4,All local charges satisfy the global inequality on 256 tori,verified control
+17,deferred,Sharp density 1/8,not tested
+18,deferred,Exact width five,not tested
+19,deferred,Exact width six,not tested
+20,deferred,Exact width seven,not tested
+21,deferred,Exact width eight at residue one,not tested
+22,deferred,Exact width eight at residue two,not tested
+23,deferred,Exact width eight at residue three,not tested
+24,deferred,Radius-one charge tradeoff,not tested
+25,deferred,Radius-two charge tradeoff,not tested
+26,deferred,Multi-unit defect requirement,not tested
+27,deferred,Weighted nearest tie optimization,not tested
+28,deferred,Local demand reweighting,not tested
+29,deferred,Corner-specific kernels,not tested
+30,deferred,Four-center realizability,not tested
+31,deferred,Minimum-density skew quotient,not tested
+32,deferred,Edge puncture,not tested
+33,deferred,Vertex puncture,not tested
+34,deferred,Boundary correction for paths,not tested
+35,deferred,Boundary correction for cylinders,not tested
+36,deferred,Odd widths with residue-dependent upper,not tested
+37,deferred,Long thin lift,not tested
+38,deferred,Density stability,not tested
+39,deferred,All min-period witnesses,not tested
+40,deferred,Strip concatenation,not tested
+41,deferred,Two-phase wall penalties,not tested
+42,deferred,Higher-dimensional shell bound,not tested
+43,deferred,Three-defense variant,not tested
+44,deferred,Total instead of ordinary disjunctive domination,not tested
+45,deferred,Directed variant,not tested
+46,deferred,Extremizer enumeration,not tested
+47,deferred,Dual linear-programming certificate,not tested
+48,deferred,Double-count charges with rotation,not tested
+49,deferred,Exact count for near-minimal excess,not tested
+50,deferred,Asymptotic existence and slope,not tested
