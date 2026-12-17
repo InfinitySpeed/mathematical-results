@@ -242,3 +242,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-17 00:30 UTC – Bipartite independent domination near an extremal matching](2026-12-17/0030-utc-bipartite-domination-matching/): (i≤μ^*) in all regular bipartite equality cases at degree at least seven, and explicit positive-defect range. 15 tested, 35 deferred. Bipartite question remains open.
 
 - [2026-12-17 01:00 UTC – Five-mark difference triangle sets](2026-12-17/0100-utc-five-mark-relative-amplifiers/): quantitative all-order trimming, fivefold lift within two of the scope bound, and exhaustive relative-cover exclusions at 6 and 11. 17 examined, 33 deferred. Exact simultaneous conjecture remains open.
+
+- [2026-12-17 01:30 UTC – K4-minus codegree versus density](2026-12-17/0130-utc-k4minus-codegree-density/): unequal mixed-depth blow-up beats the cited lower step on infinitely many intervals; at an explicit point per interval removes 79.11% of prior bound gap. 20 examined, 30 deferred. Exact curve open.
