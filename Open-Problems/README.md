@@ -299,3 +299,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-17 20:30 UTC – Compressed matrix zero-divisor cliques](2026-12-17/2030-utc-compressed-zero-divisor-cliques/): exact dimension-three clique number for every finite field, plus two sharp higher-dimensional anchored classes. Four rounds, 12 examined and 38 not tested; unrestricted dimension four and above remain open.
 
 - [2026-12-17 21:00 UTC – The Drera–Spiga Johnson-triple conjecture](2026-12-17/2100-utc-johnson-triple-metric-dimension/): sharp leading coefficient 8/13 proved by the missing singleton-coordinate incidence budget; exact at every m divisible by 13. Four stages, 12 checks, 38 untested. Other finite residues not all determined.
+
+- [2026-12-17 23:00 UTC – Odd planar coloring through partial subdivisions](2026-12-17/2300-utc-odd-planar-partial-subdivisions/): exact extension criterion from a fixed proper four-coloring, with any path lengths; general five-color conjecture remains open. Four stages; 29 scopes tested, 21 not tested and 50,664 expanded witness checks.
