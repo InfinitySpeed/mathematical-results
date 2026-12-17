@@ -24,3 +24,11 @@ For p=5 choose z=(3+4i)/5. The six edge vectors, up to rotation by a unit comple
 On denominator 5, in cyclic order take integer points
 (0,0), (-5,0), (-10,0), (-14,-3), (-11,-7), (-8,-11), (-4,-8), (0,-5).
 Each edge has squared length 25, each nonedge strictly above 25, and the two westward steps have no eastward counterpart. The witness concerns realizations; C8 itself also admits balanced realizations.
+
+## All sufficiently large primes; exact first mixed-prime hexagon
+
+For an arbitrary finite connected graph choose a cycle basis whose longest member has length L (take L=0 for trees). For any split prime p with 2 sqrt(p)>L, the valuation bound in the proof rules out an unbalanced basis cycle. Therefore the following are equivalent: (i) a balanced real penny realization exists, (ii) there is a penny realization on a power grid for every split prime, and (iii) there is one for at least one split prime with 2 sqrt(p)>L. This gives an exact dichotomy, not just a sufficient construction. For (ii) implies (iii) use that there are infinitely many primes congruent to 1 modulo 4. In the affirmative direction every balanced placement lies in the closure of the realizations on powers of each fixed split prime.
+
+Nevertheless, the six-cycle condition is false on general rational grids. At denominator 65 use the closed order
+(0,0), (-65,0), (-128,16), (-128,-49), (-76,-88), (-16,-63).
+All six squared side lengths are 4225, and the nine nonedge distances squared are strictly greater. None of the six directions has its negative. This is the least possible integer common denominator of any unbalanced rational penny hexagon: in denominator D, the Gaussian norm equation for unit vectors cancels all inert and ramified prime factors (the latter at twice the exponent in D, up to multiplication by a unit). If D<65, its prime factors include at most one split prime, since the smallest two distinct split primes are 5 and 13. The single-prime theorem excludes an unbalanced hexagon. In particular this specific hexagon drawing cannot be approximated arbitrarily closely by drawings on single-prime power grids, even if the prime varies: balanced hexagons are a finite union of closed sets indexed by pairings of the six edge positions. It does not show any bipartite graph fails to have some rational drawing.
