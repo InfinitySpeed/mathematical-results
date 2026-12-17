@@ -1,0 +1,7 @@
+# Singleton three-rainbow domination of the width-four cylinder
+
+Literature gate, 2026-12-17 04:30 UTC occurrence. For every integer n≥3, label the vertices of the undirected Cartesian product P4 × Cn with 0,1,2,3. Every vertex labelled 0 must see all of labels 1,2,3 among its neighbors. The goal is the minimum number of nonzero labels, with exact dependence on n.
+
+[Žerovnik, Mathematics 14 (2026), 2917](https://doi.org/10.3390/math14162917), Theorem 1 and Corollary 3, give lower bound 2n, upper 2n for n divisible by 6, 2n+2 for odd n, and 2n+4 for the remaining even n at width four. Theorem 6 is their tight general lower bound. The odd-path multiple-of-four exact family in Corollary 3 does not apply here. The paper's introduction also describes exact small-factor results for ordinary 3-rainbow domination, which permits more than one color on a vertex and is not the singleton parameter. Author journal [version record](https://www.mdpi.com/2227-7390/14/16/2917/notes) and alternate singleton/Italian, Roman {2}, directed and strong-product searches checked; those related invariants are not interchangeable. No matching width-four formula located in this search. The earlier rotation entry on generalized Petersen graphs concerns a different graph family; the preceding width-six torus concerns total domination, not rainbow labels.
+
+Progress means a strict improvement of these stated bounds for a residue class or a width-four all-length exact formula, with explicit witnesses and rigorous certificates. No test result before this gate.
