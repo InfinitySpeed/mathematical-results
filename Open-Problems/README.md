@@ -250,3 +250,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-17 02:30 | [Seven-vertex spherical area](2026-12-17/0230-utc-seven-vertex-spherical-area/RESULT.md) | 4 | 14 tested, 36 untested; 249 exact quadratic probes | Pentagonal bipyramid strictly locally optimal; all longer regular belts are saddles; unrestricted maximum open |
 
 | 2026-12-17 03:00 | [Distance-six packing coloring](2026-12-17/0300-utc-distance-six-packing/RESULT.md) | 5 | 16 tested, 34 untested; cyclic and signed checks | Two 252-period 20-color witnesses, shortest at optimal low-five density; global 17–20 remains |
+
+| 2026-12-17 04:00 | [Exact total domination of width-six tori](2026-12-17/0400-utc-width-six-total-domination/RESULT.md) | 4 | 14 tested, 36 untested | ceil(8n/5), plus one for n=4 or 8 mod 10; complete all-length certificate |
