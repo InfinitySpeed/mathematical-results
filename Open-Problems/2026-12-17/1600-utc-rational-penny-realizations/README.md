@@ -1,0 +1,9 @@
+# Rational realizations of bipartite penny graphs
+Public baseline checked 2026-12-17, 16:00 UTC. In a penny realization, edges have Euclidean length 1 and every nonedge has distance strictly greater than 1. The question is whether every finite bipartite graph admitting such a realization admits one with rational coordinates (equivalently, on some scaled square grid), and how large a grid is necessary. It is not the fixed unit square-lattice induced embedding problem.
+
+- [Lubiw–Schaefer, arXiv:2508.10136v3, §6, Theorem 20](https://arxiv.org/html/2508.10136v3#S6): pose the bipartite grid question, establish rational realizations of trees with doubly exponential grid bound, and ask whether a single exponential suffices. General recognition is existential-real complete; neither this nor fixed-embedding NP-hardness for trees answers rational realizability.
+- [Grasegger–Legerský, arXiv:2305.01570v2](https://arxiv.org/abs/2305.01570): ribbon deformations for parallelogram frameworks, known starting point for square-generated cycle spaces; no claim that ribbon flexibility itself is new.
+- [Dewar et al., arXiv:2610.06246v1](https://arxiv.org/abs/2610.06246): rigidity and NAC-colourings; flexibility is not in general a rational realization theorem.
+- [Johnson–Noble, rational unit plane](https://doi.org/10.1016/0012-365X(88)90049-0): arithmetic obstruction to odd cycles. Bipartiteness is necessary, not known sufficient for penny realizations. A rational placement on a grid with arbitrary scaling is not restricted to the four axis directions.
+
+The target is a rational-density or explicit grid-denominator theorem extending beyond trees and beyond simply replacing directions in filled quadrangulations, or a counterexample to the bipartite assertion. A search under rational penny/coin/contact graphs, rhombus ribbons and bipartite grid embeddings did not locate a general resolution. No blanket novelty claim for known ribbon machinery.
