@@ -236,3 +236,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - 2026-12-16 23:00 UTC: [An asymptotic four-thirds obstruction for equitable block coloring](2026-12-16/2300-utc-equitable-block-multiplicative/). Improves the unbounded-L asymptotic ratio 5/4→4/3; exact new family. Four stages, 18 assessed, 32 untested.
 
 - [2026-12-16 23:30 UTC – Locally irregular total coloring via degree bands](2026-12-16/2330-utc-tlir-degree-bands/): exact fixed-edge 2-SAT, two colors for arbitrary uniformized cores with rooted bipartite attachments, and an anchored degree-gap-two result. 13 tested, 37 deferred. Full conjecture remains open.
+
+- [2026-12-17 00:00 UTC – Smaller domination-polynomial counterexamples](2026-12-17/0000-utc-small-domination-valleys/): independently certified split and bipartite witnesses on 52,665 vertices vs 70,949, via exact one-omission sector and binomial difference bounds; 16 tested, 34 deferred. Minimum remains open.
