@@ -7,7 +7,7 @@ const pairs=(n,v)=>Array.from({length:n},(_,i)=>i).filter(i=>i!==v).flatMap(i=>A
 const dy=x=>x>=4&&(x&(x-1))===0;
 function paths(q,a,b){return [1,-1].map(d=>{let m=1<<a,n=0;let z=a;while(z!==b){z=(z+d+q)%q;n++;m|=1<<z;}return[m,n];});}
 function star(p,q,t){
- const M=new Map();let total=0,safe=0,safe2=0;
+ const M=new Map(), F=new Map();let total=0,safe=0,safe2=0;
  for(const A of pairs(p,0))for(const B of pairs(t,0))for(const [a,b] of pairs(q,0))for(let v=1;v<q;v++){
  if(v===a||v===b)continue;total++;
  if(!valid(p,q,si(p,...A),si(q,0,v))||!valid(q,t,si(q,a,b),si(t,...B)))continue;safe++;
@@ -15,9 +15,9 @@ function star(p,q,t){
  ||paths(q,0,b).some(([m,h])=>paths(q,v,a).some(([u,k])=>!(m&u)&&arc(p,...A).some(l=>arc(t,...B).some(r=>dy(h+k+l+r+4))))))continue;
  safe2++;let mask=0;for(let i=0;i<2;i++)for(let j=0;j<2;j++)
  for(const x of arc(p,0,A[i]))for(const y of arc(q,[0,v][i],[a,b][j]))for(const z of arc(t,B[j],0))mask|=1<<(x+y+z+3);
- M.set(mask,[A,B,0,v,a,b]);
+ M.set(mask,[A,B,0,v,a,b]); F.set(mask,1+(F.get(mask)||0));
  }
- return {p,q,t,total,safe,safe2,M};
+ return {p,q,t,total,safe,safe2,M,F};
 }
 function sweep(M,r){
  const opts=[[2,3],[3,1],[2,5],[3,3],[4,1]],n=r-3;let count=0,miss=0,first;
@@ -47,6 +47,7 @@ return {profiles,rejected,signs:[...signs].sort((a,b)=>a-b),lens:[...lens].sort(
 
 const direct=oracle(),ar=star(7,5,7);
 if(direct.profiles!==21600||direct.rejected!==18400||String(direct.signs)!==String([...ar.M.keys()].sort((a,b)=>a-b)))throw Error('replay');
+if(JSON.stringify(direct.lens)!==JSON.stringify([...ar.F].sort((a,b)=>a[0]-b[0])))throw Error('multiplicity');
 for(const mask of direct.signs){const a=Array.from({length:22},(_,i)=>i).filter(i=>mask>>i&1);
 if(![11,12,13,14].every(x=>a.includes(x))||a.some(x=>x<6||x>19))throw Error('interval');
 const residues=Array.from(new Set(a.map(x=>x%5))).sort().join('');if(residues!==(mask===490368?'1234':'01234'))throw Error('residues');}
