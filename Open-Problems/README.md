@@ -284,3 +284,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-17 12:30 UTC — [Four-mark perfect difference systems starting at two](2026-12-17/1230-utc-perfect-difference-threshold-two/).** Exact spectrum through 24 and sixteen progressions with union density 21.503056%; full spectrum open. Four rounds, 32 verdicts and 18 bounded inconclusive repairs.
 
 - [2026-12-17 13:00 UTC – The two-hub boundary for minimum pairwise distance preservers](2026-12-17/1300-utc-two-hub-distance-preservers/): exact polynomial optimizer for vertex cover at most two, also with rational lengths and costs; combined with known hardness at three, resolves the unweighted boundary. Mixed cycle/two-hub blocks covered. Four rounds, 13 tested, 37 deferred.
+
+- [2026-12-17 14:00 UTC – Sharp additive comparison for orientation covers](2026-12-17/1400-utc-line-graph-orientation-gap/): optimal universal additive constant two, plus the stronger +1 bound on connected low-cover and vertex-disjoint-triangle families. General connected +1 remains open. Four rounds, 14 tested, 36 deferred.
