@@ -1,25 +1,25 @@
 # The sparse binary determinant bound at density 15
 
 **Theorem.** For every real binary square matrix A of order n with e ones,
-[
+$$
 |\det A|\le \exp\{n(\ell-\varepsilon)+\alpha(e-15n)\},
-]
-where (\ell=\log(15\cdot14^{105})/211), (gamma=(211/14-\log(225/14))/211^2), (alpha=1/15-1/28+(29/2)gamma), and (arepsilon=1/(6\cdot225^4)>0).
+$$
+where ℓ=log(15·14¹⁰⁵)/211, (γ=(211/14−log(225/14))/211²), (α=1/15−1/28+(29/2)γ), and (ε=1/(6·225⁴)>0).
 In particular the density-15 projective-plane benchmark holds for all orders and is uniformly separated from the true rate, since at e≤15n the extra factor is exp(−εn). The upper bound is not asserted optimal.
 
 [Tripodo, 2610.00457v2](https://hexagonmath.org/2610.00457v2), Theorem 1/Lemmas 4–6, proves the affine bound for 3≤r≤14. Remark 7 identifies the density-15 obstruction and Section 8 distinguishes a separate density-16 result. We use Tripodo's majorant and tangent method, retain the exact degree-mismatch term, and change four tangent anchors. An additional localization of its spectral loss together with [Bruck–Ryser Theorem 1](https://doi.org/10.4153/CJM-1949-009-2) yields the uniform gap. No claim for all densities.
 
 ## 1. Spectral and edge losses
 Put r=15, t=r−1, R=r², v=R−t, b=1/t+2γt, h(z)=log t+b(z−t)−γ(z²−t²). Let d_i,c_j denote row/column degrees and M_ij=A_ij/√(d_i c_j). For nonsingular A degrees are all positive, Cauchy–Schwarz row-wise gives ∥M∥₂≤1, and G=RMMᵀ has positive eigenvalues λ≤R. Hermite interpolation to log at t (value and derivative) and R (value) gives
-[
+$$
 h(z)-\log z\ge (R-z)(z-t)^2/(3R^3)\ge [(z-t)(z-R)]^2/(3R^4),\quad 0<z\le R.
-]
+$$
 Indeed log''' is at least 2/R³ on the interpolation interval; endpoints follow by equality. With P(G)=(G−tI)(G−RI), the total spectral loss L_spec≥∥P(G)∥_F²/(3R⁴).
 
 For each row put u_i=(1/d_i)Σ_{j:A_ij=1}1/c_j, and analogously w_j for columns. Set F(d,u)=(bR/2+γR²/(2d²))u−γR²u²+log(d/r), F₀=br/2−γ(R−r/2), β=1/(2t)−γ(R+t/2), and q(d,u)=F₀+α(d−r)+β(du−1)−F(d,u). Tripodo equations (2)–(8) give the spectral-to-vertex estimate, but we retain both discarded nonnegative terms exactly. Let W be the sum of (d_i d_i' c_j c_j')^{-1} over rectangles (distinct rows and columns carrying all four ones). Put x=1/d, y=1/c. The retained degree-mismatch term is γR²xy(x−y)²/2 per one, since the difference in the two sides of the AM inequality in §3 is (d−c)²/(2d³c³). Retain also 4γR²W and L_spec from the spectral majorant. Convexity of q in u gives the local tangent bound of Tripodo Lemma 4. For anchor p(x) and g(x,y)=x[q(1/x,p(x))+q_u(1/x,p(x))(y−p(x))], the resulting inequality is
-[
+$$
 2\log|\det A|\le 2n\ell+2\alpha(e-rn)-L_{spec}-4\gamma R^2W-\sum_{A_{ij}=1}T(x_i,y_j),
-]
+$$
 where T(x,y)=g(x,y)+g(y,x)+γR²xy(x−y)²/2. The factors are those for log of the squared determinant, before dividing by two.
 
 ## 2. Complete numerical certificate
