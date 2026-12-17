@@ -9,3 +9,7 @@ Checked 2026-12-17, 15:30 UTC occurrence. For a finite connected simple graph of
 * Alternate searches for Laplacian n-d-1, n-d-2, unicyclic, circular caterpillar, and feedback/cyclomatic number did not expose a solution to Problem 1. No previous work on this exact question in the rotation index.
 
 We will test sparse-cycle structural and spectral restrictions, then aim for an exact classification in a cyclic family. Full connected-graph classification remains the open target.
+
+## Result
+
+Complete diameter-deficiency-one and -two classification for circular caterpillars (cycles with arbitrary leaf multiplicities). For any graph of cyclomatic number r, a near-extremal eigenvalue other than 1 forces at most 2(k+r) off-path vertices on every diameter. A singular Schur compression handles several attachments; for an arbitrary unicyclic graph at these deficiencies, a repeated eigenvalue of multiplicity at least 3 is necessarily 1 except possibly the golden-ratio quadratic pair at deficiency 2 and multiplicity 3. No claim of unrestricted classification. [Proof and replay](proofs/cyclic-deficiency.md) · [Hypothesis register](hypotheses.csv). Four rounds, 19 completed claims/checks, 31 not tested.
