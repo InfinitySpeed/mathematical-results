@@ -1,0 +1,5 @@
+# Four-mark perfect difference systems starting at two
+
+The spectrum through 24 is exactly 5–24, certified by exhaustive small exclusions and explicit witnesses. Sixteen arithmetic progressions of larger block counts are covered by a composition of known adjacent-threshold systems and finite certificates; their union has density 21.503056%. This is a lower bound for the full existence spectrum, not its exact density or a complete large-m classification.
+
+[Baseline](STATE-OF-THE-ART.md) · [Proof and provenance](proofs/transfer.md) · [Hypotheses](hypotheses.md) · [Standalone replay](verification/verify.py) · [Certificates](verification/certificates.json). Run python3 verification/verify.py from this directory. The optional experiments in iterations/ require Python 3 and a C++17 compiler; to replay affine-tail runs, save https://arxiv.org/html/2510.20446v1 as iterations/paper.html, compile fast.cpp to fast and run native.py there. Search bounds are not nonexistence certificates.
