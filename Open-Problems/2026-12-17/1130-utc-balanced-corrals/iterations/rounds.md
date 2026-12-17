@@ -1,0 +1,6 @@
+# Four rounds
+
+1. Encode the conjecture exactly as cyclic columns of offsets and derive the signed histogram.
+2. Test bounded 1.8-million proposal column-swap schedules with up to four fixed seeds each. Height 2 provides a control; none of 21/22/23 yielded a zero objective. Height 22 is already known by doubling and was a control only. Best seen objectives across the selected schedules are not comparable as distances when weighting differs: [{"h":2,"best":0,"seed":4477239},{"h":3,"best":2,"seed":4477239},{"h":7,"best":2,"seed":4480567},{"h":9,"best":8,"seed":4480567},{"h":13,"best":24,"seed":4477239},{"h":19,"best":55,"seed":4480567},{"h":21,"best":68,"seed":4480567},{"h":22,"best":79,"seed":4480567},{"h":23,"best":86,"seed":4480567}]. The targets 21/22/23 used exactly twelve runs and 21.6 million proposals. The annealer is in verification/search.cjs; this is not an exhaustive search.
+3. Replace search trajectory with two displacement identities and an exact affine bound via cyclic residue variance; check by direct enumeration.
+4. Spend the zero-step budget on reflections and handle small primes by distinct translation costs. 16 assessed claims and controls, 34 untested proposals; no new existence claim.
