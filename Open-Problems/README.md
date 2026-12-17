@@ -254,3 +254,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-17 04:00 | [Exact total domination of width-six tori](2026-12-17/0400-utc-width-six-total-domination/RESULT.md) | 4 | 14 tested, 36 untested | ceil(8n/5), plus one for n=4 or 8 mod 10; complete all-length certificate |
 
 - **2026-12-17 04:30 UTC — [Singleton three-rainbow domination of width-four cylinders](2026-12-17/0430-utc-singleton-rainbow-cylinder/RESULT.md).** Four stages, 15 executed checks. Exact 2n except odd n or n=4 (+1), and n=8 (+2); exact mn/2 for widths divisible by four at n=6 and all even n≥10. Independent transfer constructors agree edge-for-edge.
+
+- **2026-12-17 05:00 UTC — [Sparse binary determinants at density 15](2026-12-17/0500-utc-sparse-determinant-density15/RESULT.md).** Four stages, 16 checks. All-order affine-exponential bound at the previously missing density 15, with a uniform strict gap below the projective-plane rate. Two exact reciprocal-degree interval certificates, plus proof of local spectral loss.
