@@ -1,0 +1,5 @@
+'CompressibleAmplification.finite_random_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompressibleAmplification.linear_audit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompressibleAmplification.binary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompressibleAmplification.binary_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompressibleAmplification.binary_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

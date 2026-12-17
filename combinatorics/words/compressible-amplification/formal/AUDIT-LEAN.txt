@@ -1,0 +1,1 @@
+'CompressibleAmplification.compression_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]

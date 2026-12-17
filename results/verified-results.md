@@ -8,6 +8,7 @@ These results have a written proof, a checkable certificate, or both. This page 
 
 | Dossier | Verified conclusion | Scope |
 | :--- | :--- | :--- |
+| [Compressible amplification](../combinatorics/words/compressible-amplification/) | Exact cyclic binary-pair compression at error ±2 for every length; Lean-checked generic reduction | Exact scoped formulas and certificates; no universal efficient formula or priority claim. |
 | [Metabelian Cayley graphs](../preprints/metabelian-cayley-cycles/manuscript.pdf) | Sharp uniform guarantees for cycles whose lengths are powers of two | The stated Cayley class and valences, not arbitrary graphs. |
 | [Ordered Cayley towers](../preprints/ordered-cayley-towers/manuscript.pdf) | Cycle lifting and sharp torsion-free nilpotent bounds in classes one through five | Tower assumptions and the specified nilpotent classes. |
 | [Reachability for DAG transformations](../combinatorics/boolean-complexity/arc-generated-dag-transformations/) | Polynomial-time decision at height at most two; NP-completeness already at height three | The stated map-composition system, not a separation of complexity classes. |

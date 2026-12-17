@@ -1,0 +1,11 @@
+# Public comparison, 2026-12-17
+
+The exact model uses cyclic blocks, all bounded real linear queries, one deterministic state map independent of the query, and adversarial worst-case absolute error. Do not equate it with compression of the original word, counting necklaces, noncyclic k-abelian equivalence, or pairwise separation of codewords.
+
+- [Jacquet, Knessl and Szpankowski, *Counting Markov Types*](https://dmtcs.episciences.org/2768), AofA 2010, and [the authors' full text](https://www.cs.purdue.edu/homes/spa/papers/aofa10.pdf): balanced transition counts and order-one Markov-type enumeration are prior art. In particular, ordinary exact counting at zero error and the binary-pair lattice should not be treated as wholly new.
+- [Karhumäki, Saarela and Zamboni, *On a generalization of Abelian equivalence and complexity of infinite words*](https://arxiv.org/abs/1301.5104): finite subword-count equivalence and its complexity are closely related established notions; linear boundary conventions differ from cyclic windows.
+- [Kiah, Puleo and Milenkovic, *Codes for DNA Sequence Profiles*](https://arxiv.org/abs/1502.00517), in particular the de Bruijn and Ehrhart enumeration framework: profile vectors and lattice-point methods are prior art. Their noncyclic profile and code-separation questions do not give the worst-case minimum state count for this post-encoding query model.
+- [Karhumäki, Puzynina, Rao and Whiteland, *On cardinalities of k-abelian equivalence classes*](https://www.sciencedirect.com/science/article/pii/S0304397516302468): another precedent for connecting factor counts and de Bruijn graphs.
+- The generic encoder criterion uses the ordinary duality between the L1 and L-infinity norms and a midpoint decoder. The chromatic reformulation and the finite covering recurrence are structural tools, not claims to have discovered those general principles.
+
+Searches for the exact cyclic bounded-error state-count problem and for diameter coverings using these binary-pair coordinates did not identify a source giving the same all-length ±2 formula. That is a bounded literature comparison, not proof of priority. The all-length formula, finite certificates and scoped density calculations are the contributions retained here; known counting methods are included as background or explicit computations.
