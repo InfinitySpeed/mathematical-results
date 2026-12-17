@@ -8,7 +8,7 @@
 | 01 | Independent vertex-first transfer produces identical arcs | 8,426 agreed |
 | 01 | A width-three projection recovers the published formula | 28 matched lengths |
 | 01 | A width-four projection recovers the published formula | 28 matched lengths |
-| 02 | Even ceiling of 5n/4 is always attainable | refuted at n=9 by exact DP; not used for all lengths |
+| 02 | Even ceiling of 5n/4 is always attainable | refuted at n=16 by exact DP; not used for all lengths |
 | 02 | Universal dual density 2/3 edges per column | integer potential certified |
 | 02 | Width-five minima agree with even rounding of 4n/3 | proved for all n |
 | 02 | Cost-three weight at n=4 can share the density pump's anchor | witness found |
