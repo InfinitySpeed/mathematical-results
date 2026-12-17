@@ -4,7 +4,7 @@ For Γ_d, the induced graph on binary length-d words without consecutive 1s, let
 
 * **μ₇=17**, with exactly two optimal sets on the labeled graph.
 * **26≤μ₈≤27**; 27 remains unresolved.
-* **μ_d≤F_d+F_{d−2}−F_{d−5} for every d≥7** (F₀=0,F₁=1). This strictly improves the published Table 2 bound at every dimension d≥7, by a limiting 6.53% relative to its upper bound. This is not a formula for the true optimum.
+* **μ_d≤F_d+F_{d−2}−F_{d−5} for every d≥7** (F₀=0,F₁=1). This strictly improves the published Table 2 bound at every dimension d≥7, by a limiting 6.52% relative to its upper bound. This is not a formula for the true optimum.
 
 [Cicerone et al., §4.3, Lemma 3 and Table 2](https://doi.org/10.1016/j.amc.2024.129216) is the comparator: exact up to d=6 and the upper bound F_d+F_{d−2} in larger dimensions. Their exact small values and convex recurrence are credited.
 
