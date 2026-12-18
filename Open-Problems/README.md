@@ -326,3 +326,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-18 05:00 UTC — [Locating-domination under substitution](2026-12-18/0500-utc-locating-domination-substitution/).** Exact modular optimization and an arbitrary-quotient closure theorem with twin-free split factors. Four stages; 9 tested, 41 untested. General LD-partition question open.
 
 - **2026-12-18 08:30 UTC — [Exact first Fibonacci tournament endpoints](2026-12-18/0830-utc-regular-subtournament-fibonacci/RESULT.md).** Total maximum 42 at order 8 (unique carousel); rooted maximum 34 at order 9. Four rounds, 14 examined and 36 not completed. General Conjecture 8.3 open.
+
+- **2026-12-18 09:00 UTC — [Second drop for clique-saturating nonedges in p-partite graphs](2026-12-18/0900-utc-clique-saturating-deficit/RESULT.md).** Exact through the second drop at 2q−2 or 2q−1, including sharp extremizers at the endpoint. Four phases, 12 tested and 38 deferred. Unrestricted question open.
