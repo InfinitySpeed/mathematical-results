@@ -1,0 +1,7 @@
+# Exact clique-saturating non-edges beyond the first deficit
+
+Baseline checked 2026-12-18 UTC. For fixed p>=3, f(n,m) minimizes the number of nonedges whose addition creates K_(p+1), among n-vertex K_(p+1)-free graphs with m edges. Write t_p(n) for the complete balanced p-partite edge count, q=floor(n/p), b=ceil(n/p), S=binom(n,2)-t_p(n), and d=t_p(n)-m.
+
+Yuzhen Qi, [arXiv:2612.19541v1](https://arxiv.org/pdf/2612.19541v1), Theorem 1.1, gives f=S for d<q and S-(b-1) for d=q, including exact extremizer classification, whenever n>=2p+1. Section 6 specifically asks for exact values and extremizers at larger, linear deficits. Theorem 1.2 gives an additive O_p(n) construction across the Turán interval, improving the number of deletions from the Wang–Yang–Zheng construction but not an exact linear-deficit formula. Section 2 recalls the Brouwer cutoff: non-p-partite K_(p+1)-free graphs can occur at deficit q-1 and therefore cannot be disregarded beyond the known theorem. For overview of the older exact/asymptotic comparisons see Qi §1 and refs. [1], [7], [9].
+
+This occurrence targets exact formulas for p-partite graphs in a larger range, then tests what prevents lifting them to arbitrary K_(p+1)-free graphs. Such a scoped formula is not a lower bound for the unrestricted optimum. Pentagon counting in clique-saturated graphs, previously in this rotation, is a different objective. Neither the current paper nor exact-title, parameter, or author searches surfaced the proposed extension; no priority claim. Baseline posted before experimental checks.
