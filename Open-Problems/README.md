@@ -317,6 +317,7 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-18 05:30 | [Asymmetric induced saturation of mixed multipartite graphs](2026-12-18/0530-utc-asymmetric-induced-saturation/) | 4 | 9 tested; 41 deferred | Two all-order mixed-part sufficient conditions and exact two-label host freeness; general conjecture open |
 | 2026-12-18 06:00 | [Cubic induced-cycle packing: two-edge transfer](2026-12-18/0600-utc-induced-cycle-two-edge-transfer/) | 4 | 10 tested; 40 deferred | Exact gluing and collar laws; all simply cappable two-edge-cut sides through eight reducible |
 | 2026-12-18 06:30 | [Dihedral Graham-type rearrangement](2026-12-18/0630-utc-dihedral-rearrangement/) | 4 | 9 tested; 41 deferred | Mixed rotation budget, quotient lifting, and repeated-fiber criteria; general problem open |
+| 2026-12-18 07:00 | [Multiplicative Merino–Welsh for edge networks](2026-12-18/0700-utc-merino-welsh-network-replacements/) | 4 | 12 tested; 38 not reached | Quantitative tree certificate for mixed networks; all six-path length-two replacements, general conjecture open |
 
 - **2026-12-18 04:30 UTC — [Pentagons in clique-saturated graphs](2026-12-18/0430-utc-pentagon-clique-saturation/).** Exact eventual minimum and unique minimizer for every fixed clique size at least five. Four stages; 10 tested, 40 untested. Small-order threshold remains open.
 
