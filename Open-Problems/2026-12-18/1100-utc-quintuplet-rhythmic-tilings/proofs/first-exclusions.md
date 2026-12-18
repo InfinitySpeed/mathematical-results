@@ -36,7 +36,7 @@ Expected status is UNSAT on each row. The exact lower bound is unaffected by any
 
 ## Order 24: partition into ten exact branches
 
-Mode N terminates with UNSAT in 438,323 dancing-links nodes and 440,608 independent-mask nodes (with reflection of the largest nonmultiple step). In mode M the step 25 has starts 0 through 19 in 0-based indices; reflection sends a to 19−a. Fixing its start to one of 0,…,9 therefore partitions the reflected search space. [All ten branches](../verification/order24-primary.txt) finish with UNSAT under the same exact traversal (511,198,609 search nodes in total). The monolithic 225-million-node pilot did **not** finish and supplies no part of the proof.
+Mode N terminates with UNSAT in 438,323 dancing-links nodes and 440,608 independent-mask nodes (with reflection of the largest nonmultiple step). In mode M the step 25 has starts 0 through 19 in 0-based indices; reflection sends a to 19−a. Fixing its start to one of 0,…,9 therefore partitions the reflected search space. [All ten branches](../verification/order24-primary.txt) finish with UNSAT under the same exact traversal (511,198,609 search nodes in total). [The independent masks also close all ten branches](../verification/order24-independent.txt), in 505,372,986 search nodes. The monolithic 225-million-node pilot did **not** finish and supplies no part of the proof.
 
 ```sh
 g++ -O3 -std=c++20 verification/anchor-dlx.cpp -o anchor-dlx
