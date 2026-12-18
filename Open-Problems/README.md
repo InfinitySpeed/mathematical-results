@@ -309,3 +309,4 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-18 00:30 UTC – Packing-coloring gap of lobsters](2026-12-18/0030-utc-lobster-packing-coloring-gap/): negative answer to Tarhini–Gözüpek Problem 1 by a 17-vertex lobster with gap four and c_T=1. Exact gap and sharp minimum witnesses for all diameter-four shells. Four stages, 16 checks, 34 untested.
 
 - [2026-12-18 01:30 UTC – Weak limited augmented Zarankiewicz number on a 5 by 5 grid](2026-12-18/0130-utc-weak-augmented-5x5/): exact value 16; the two classical extremal bases reduce the check to 1,136,850 matchings in a literal replay. Three stages; nine examined, 41 not tested. This is not the SOS rank.
+| 2026-12-18 02:00 | [Minimum-order independence–dissociation equality](2026-12-18/0200-utc-independence-dissociation-equality/) | 3 | 8 | All minimum-order joining patterns classified for every t; larger orders remain open |
