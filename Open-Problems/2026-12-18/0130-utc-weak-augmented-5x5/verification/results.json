@@ -1,0 +1,233 @@
+{
+  "pruned": {
+    "max": 12,
+    "sortedBases": 65,
+    "bases": [
+      21607750,
+      25840175
+    ],
+    "results": [
+      {
+        "base": 21607750,
+        "rows": [
+          6,
+          10,
+          13,
+          19,
+          20
+        ],
+        "byK": [
+          {
+            "K": 6,
+            "nodes": 120,
+            "leaves": 0,
+            "valid": 0,
+            "witness": null,
+            "secondNodes": 106
+          },
+          {
+            "K": 5,
+            "nodes": 490,
+            "leaves": 0,
+            "valid": 0,
+            "witness": null,
+            "secondNodes": 493
+          },
+          {
+            "K": 4,
+            "nodes": 1035,
+            "leaves": 3,
+            "valid": 0,
+            "witness": null,
+            "secondNodes": 1099
+          },
+          {
+            "K": 3,
+            "nodes": 1282,
+            "leaves": 100,
+            "valid": 54,
+            "witness": [
+              [
+                0,
+                7
+              ],
+              [
+                4,
+                18
+              ],
+              [
+                11,
+                23
+              ]
+            ],
+            "secondNodes": 1324
+          },
+          {
+            "K": 2,
+            "nodes": 477,
+            "leaves": 202,
+            "valid": 182,
+            "witness": [
+              [
+                0,
+                7
+              ],
+              [
+                4,
+                18
+              ]
+            ],
+            "secondNodes": 484
+          }
+        ]
+      },
+      {
+        "base": 25840175,
+        "rows": [
+          15,
+          17,
+          18,
+          20,
+          24
+        ],
+        "byK": [
+          {
+            "K": 6,
+            "nodes": 35,
+            "leaves": 0,
+            "valid": 0,
+            "witness": null,
+            "secondNodes": 103
+          },
+          {
+            "K": 5,
+            "nodes": 219,
+            "leaves": 0,
+            "valid": 0,
+            "witness": null,
+            "secondNodes": 369
+          },
+          {
+            "K": 4,
+            "nodes": 551,
+            "leaves": 3,
+            "valid": 3,
+            "witness": [
+              [
+                6,
+                18
+              ],
+              [
+                8,
+                16
+              ],
+              [
+                10,
+                22
+              ],
+              [
+                12,
+                20
+              ]
+            ],
+            "secondNodes": 742
+          },
+          {
+            "K": 3,
+            "nodes": 839,
+            "leaves": 28,
+            "valid": 12,
+            "witness": [
+              [
+                6,
+                18
+              ],
+              [
+                8,
+                16
+              ],
+              [
+                10,
+                22
+              ]
+            ],
+            "secondNodes": 1017
+          },
+          {
+            "K": 2,
+            "nodes": 401,
+            "leaves": 138,
+            "valid": 138,
+            "witness": [
+              [
+                6,
+                12
+              ],
+              [
+                7,
+                18
+              ]
+            ],
+            "secondNodes": 437
+          }
+        ]
+      }
+    ]
+  },
+  "literal": [
+    [
+      {
+        "k": 2,
+        "considered": 2145,
+        "passed": 182
+      },
+      {
+        "k": 3,
+        "considered": 25740,
+        "passed": 54
+      },
+      {
+        "k": 4,
+        "considered": 135135,
+        "passed": 0
+      },
+      {
+        "k": 5,
+        "considered": 270270,
+        "passed": 0
+      },
+      {
+        "k": 6,
+        "considered": 135135,
+        "passed": 0
+      }
+    ],
+    [
+      {
+        "k": 2,
+        "considered": 2145,
+        "passed": 138
+      },
+      {
+        "k": 3,
+        "considered": 25740,
+        "passed": 12
+      },
+      {
+        "k": 4,
+        "considered": 135135,
+        "passed": 3
+      },
+      {
+        "k": 5,
+        "considered": 270270,
+        "passed": 0
+      },
+      {
+        "k": 6,
+        "considered": 135135,
+        "passed": 0
+      }
+    ]
+  ]
+}
