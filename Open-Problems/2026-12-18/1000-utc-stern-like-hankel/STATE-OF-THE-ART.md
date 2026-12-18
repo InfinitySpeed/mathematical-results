@@ -1,0 +1,7 @@
+# Shifted Stern-like Hankel nonvanishing — 2026-12-18 baseline
+
+Target: [Guo-Niu Han, arXiv:2612.26228v1, Conjecture 5.3](https://arxiv.org/html/2612.26228v1#S5.SS2), for the coefficient sequence of xG₁(x), where G₁(x)=∏_{k≥0}(1−x^{2^{k+1}}−2x^{3·2^k}). Every Hankel determinant of order n≥2 is conjectured nonzero. Order 1 is zero. This is distinct from the shifted ordinary Stern conjectures 5.1–5.2.
+
+Han verifies nonzero through n=600, and reports odd H_n/2^{n−2} through n=200 for n≡0,2,3 mod 4; orders n≡1 mod 4 and n≥5 have observed irregular higher 2-adic divisibility in the stated tested range. Theorem 1.2 is about **unshifted** G₁, not xG₁; it proves H_n(G₁)/2^{n−1}≡1 (mod 4). Theorem 1.1 and the cited earlier Han result on the ordinary Stern sequence do not prove Conjecture 5.3. An exact-term title/author/conjecture search found the preprint and its mirrors, but no proof of 5.3. The checks above are the published author baseline, not a claim of exhaustive priority.
+
+Targets: extend the verified prefix with certificates; or derive an all-order theorem for the observed parity pattern, making explicit what remains at n≡1 mod 4. Test exact congruences before attempting asymptotic claims.
