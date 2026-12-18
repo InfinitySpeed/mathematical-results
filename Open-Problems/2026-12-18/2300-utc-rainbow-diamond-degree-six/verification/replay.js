@@ -69,12 +69,12 @@ function check(G){
   if(a===u||a===v||b===u||b===v||G[a][u]+G[a][v]+G[b][u]+G[b][v]>=3){A[i].add(j);A[j].add(i);}
  }
  let S=new Set(E.map((_,i)=>i));
- while(S.size){let old=S.size;for(const x of S)if(A[x].size<20){S.delete(x);for(const y of A[x])A[y].delete(x);}if(S.size===old)break;}
+ while(S.size){let old=S.size;for(const x of S)if(A[x].size<19){S.delete(x);for(const y of A[x])A[y].delete(x);}if(S.size===old)break;}
  if(S.size){
   let unseen=new Set(S);
   for(const x of unseen){const Q=[x];unseen.delete(x);for(const y of Q)for(const z of A[y])if(unseen.delete(z))Q.push(z);
   const W=new Set(Q.flatMap(i=>E[i]));
-  assert(Q.length===27&&W.size===9&&[...W].every(v=>[...W].filter(w=>G[v][w]).length===6),'unexpected 20-core');}
+  assert(Q.length===27&&W.size===9&&[...W].every(v=>[...W].filter(w=>G[v][w]).length===6),'unexpected 19-core');}
  }
  return S.size;
 }
@@ -95,4 +95,19 @@ for(let r=0;r<4096;r++){
  const v=check(G);if(v!==null){planted[0]++;planted[1]+=Number(v>0);}
 }
 console.log({all,found,planted});
+}
+{
+const assert=(x,msg)=>{if(!x)throw Error(msg)};
+let n=0,via=0,fall=0;
+for(let v=0;v<16;v++)for(let F=0;F<4;F++){
+ // p-q / p'-q incidences v, then z-q incidences F.
+ const c=(s,i)=>(s>>i)&1;
+ if([0,1].some(i=>c(v,i)+c(v,2+i)+c(F,i)>2))continue; // degree-six q
+ n++;
+ const defects=1+[0,1].reduce((s,i)=>s+(1-c(v,2+i))+(1-c(F,i)),0);
+ if(defects>=2){via++;continue;} // y-u has conflict degree <=20
+ assert((v&3)===0,'p cannot see either q');
+ fall++; // each p-c' therefore has just the common neighbor x
+}
+console.log({n,via,fall});
 }
