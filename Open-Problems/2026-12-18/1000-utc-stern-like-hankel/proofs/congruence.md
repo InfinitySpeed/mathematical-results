@@ -38,3 +38,15 @@ Use any integer lift v of this radical taking representative coordinates (z,0) w
 In vᵀKv the cross-block correction contributes a multiple of 4, since C has even entries and J₀ has zero diagonal. Off-diagonal entries of the uncorrected even-even block outside its first row/column are even, hence do not contribute. Diagonal entries at even basis index i≥2 (1-based within parity) are congruent to B(g_{i−1}−g_{i−3}) modulo 4 by the recurrence for g and A≡−1 (mod 4). Therefore vᵀKv/2 modulo 2 equals L_U(P_m), where L_U(y^j)=[x^j]U.
 
 Write P_m=y R(y²+y). As U=x² h/(1+x), for any polynomial S we have L_U(y S(y))=L_h((S(y)+S(1))/(y+1)), by applying the identity to each monomial; the quotient is a polynomial over the binary field. For S(y)=R(t), that quotient is y(R(t)+R(0))/t, belonging to y F₂[t]. Every element of y F₂[t] is a linear combination of odd P_j, and L_h(P_j)=0 for j≥1. This proves L_U(P_m)=0. Hence det K is divisible by 4, proving the remaining divisibility assertion. It does not prove D_n≠0 at infinitely many orders in this class.
+
+## 4. Why the parametric result does not imply nonvanishing in the fourth class
+
+For A=−1 and B=1 the order-five matrix is
+```
+ 0  1  0 -1  2
+ 1  0 -1  2 -1
+ 0 -1  2 -1  0
+-1  2 -1  0  3
+ 2 -1  0  3 -2
+```
+and annihilates (0,−2,−1,0,1). This is **not** a counterexample to Han: his parameters are A=−1, B=−1. It shows that an argument relying only on the parameter congruences in the theorem cannot prove nonvanishing in the fourth class.
