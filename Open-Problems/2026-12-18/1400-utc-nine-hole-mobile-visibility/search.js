@@ -44,9 +44,6 @@ function run(m,k,mincover=4){
  return {m,k,mincover,good,tried,capSkip,tauParts,maxComponent,proof}
 }
 
-"use strict";
-const ar=n=>Array.from({length:n},(_,i)=>i);
-function each(a,k,f){const t=[];function go(i){if(t.length===k){f(t.slice());return}for(;i<=a.length-k+t.length;i++){t.push(a[i]);go(i+1);t.pop()}}go(0)}
 function augmented(m,k,mincover,sign,cap=4,useAngles=true){
  const ed=[];each(ar(m+1),2,x=>ed.push(x));const N=ed.length,B=ar(N).map(i=>1n<<BigInt(i));
  const hull=ar(N).filter(i=>ed[i][1]<m&&(ed[i][1]-ed[i][0]===1||ed[i][1]-ed[i][0]===m-1)), interior=ar(N).filter(i=>!hull.includes(i));
