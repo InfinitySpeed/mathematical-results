@@ -1,0 +1,8 @@
+# Baseline: equidistant dimension of path ladders
+
+Literature check: 2026-12-18 19:00 UTC. Target: determine the equidistant dimension of the path ladder P_2 × P_n, n≥2. This is the minimum number of selected vertices needed so that any two distinct vertices outside the set have a selected vertex equally far from both in ordinary graph distance.
+
+- [Gispert-Fernández, Rodríguez-Velázquez and Yero, 2026](https://doi.org/10.1007/s40840-026-02088-4), Proposition 1.1: one full bipartition class is obligatory. Theorem 5.1 settles square grids; Table 1 gives finite excesses for rectangles; Section 6 explicitly asks for the general rectangular value. Theorem 4.11 settles cycle prisms rather than path ladders.
+- [González, Hernando and Mora, 2022](https://doi.org/10.1007/s40840-022-01295-z) establishes the parameter and studies paths and cycles, not their ladder products. [Gispert-Fernández and Rodríguez-Velázquez, 2024](https://doi.org/10.3934/math.2024744) covers complexity and lexicographic products, not Cartesian ladders.
+- Alternate names checked: graph distance equalizer, equidistant dimension, rectangular grid, path ladder, P_2 square P_n. The stronger unrelated cube result of [Rudolph](https://www.lennart.page/publications/distance-shell-geometric-certificates/) is not a rectangular-ladder formula. Not ordinary metric dimension, strong geodetic number, or an edge-corona result. No public all-length ladder formula was located in this pass, which is not a priority guarantee.
+- Meaningful progress: all-length exact formula or stronger rigorous asymptotic bounds, or exact verified finite values beyond Table 1. No experiments at this commit.
