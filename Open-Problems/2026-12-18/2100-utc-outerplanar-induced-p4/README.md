@@ -1,0 +1,7 @@
+# State of the art — 2026-12-18 21:00 UTC
+
+Target: the exact maximum f(n) of four-vertex induced paths in an arbitrary simple n-vertex outerplanar graph, counting vertex sets, not oriented paths or ordinary subgraphs. Asymptotic alternative: improve the public additive error.
+
+Wang, Győri, Tompkins and Zhao, [arXiv:2604.11525v1](https://arxiv.org/html/2604.11525v1), Theorem 1.2 and Section 3, prove f(n) <= n²/2 + O(n log n) and state the leading term is sharp. Equation (4) uses balanced edge splitting with a linear error at each level. Section 4 also gives a Fibonacci bound for induced paths with fixed endpoints; the P3 problem is exact and excluded. Their cited [generalized outerplanar Turán numbers](https://doi.org/10.1016/j.disc.2022.113205) count ordinary paths, not this target. The authors' [seminar abstract](https://www.renyi.hu/node/4946) maintains the exact P3 versus asymptotic P4 distinction. Alternate-name, author, Diderot and Hexagon searches did not surface a later exact P4 theorem or a sharper upper error. This is not a priority guarantee.
+
+The paper's displayed Section 4 lower-bound coefficient has an apparent mismatch at k=3 (it yields 1/4, whereas Theorem 1.2 reports an attainable leading 1/2); we will use explicit graph counts rather than assume the printed construction supplies that constant. The balanced bipartite distance-order problem was screened out before experimentation: [Talia's 26 November public preprint](https://projectdiderot.com/papers/f5c51bac-07d1-4e1f-b9c0-6a3b1c949899) claims to settle it.
