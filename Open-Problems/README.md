@@ -314,6 +314,7 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-18 03:00 | [P5-saturation triangle-score minimax](2026-12-18/0300-utc-p5-saturation-triangle-game/) | 3 | 9 | Exact start-order values through 34, using a size-independent component quotient; all-order formula open |
 | 2026-12-18 03:30 | [Arbitrary target pebbling on clique trees](2026-12-18/0330-utc-target-pebbling-clique-trees/) | 4 | 9 | Exact windmill formula and Strong Target inequality; general block recurrence |
 | 2026-12-18 04:00 | [Normal and misère domination on joins](2026-12-18/0400-utc-partizan-domination-joins/) | 4 | 9 | Polynomial normal partizan winner test; misère stays PSPACE-complete with arbitrarily many universal vertices |
+| 2026-12-18 05:30 | [Asymmetric induced saturation of mixed multipartite graphs](2026-12-18/0530-utc-asymmetric-induced-saturation/) | 4 | 9 tested; 41 deferred | Two all-order mixed-part sufficient conditions and exact two-label host freeness; general conjecture open |
 
 - **2026-12-18 04:30 UTC — [Pentagons in clique-saturated graphs](2026-12-18/0430-utc-pentagon-clique-saturation/).** Exact eventual minimum and unique minimizer for every fixed clique size at least five. Four stages; 10 tested, 40 untested. Small-order threshold remains open.
 
