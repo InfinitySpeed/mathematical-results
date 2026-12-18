@@ -1,0 +1,5 @@
+# Borsuk partition problem on the nine-dimensional ternary cube
+
+Baseline checked 18 December 2026. For any subset of {-1,0,1}^9 with positive diameter, can it be partitioned into at most ten sets of strictly smaller Euclidean diameter? [Batmanov arXiv:2612.29020v1](https://arxiv.org/html/2612.29020v1) proves the ternary variant through dimensions 7 and 8, extending previous n≤6. Its parity, lens, and diametral edge-type reductions are prior art and apply in 9. [Batmanov–Voronov, arXiv:2504.01233v2](https://arxiv.org/abs/2504.01233v2) treat the **Boolean** variant through 11; that does not cover general ternary subsets. No nine-dimensional ternary proof or counterexample found in the literature gate.
+
+The relevant graph joins points at their exact squared diameter; a proper coloring by ten colors of a lens or a family covering all possible sets with a fixed diameter and minimum zero count excludes that parameter. Lens coloring failure alone is not a counterexample: a lens can contain pairs farther apart than the asserted diameter. Meaningful progress is an explicit verified coloring or an exact reduction of a distinct open nine-dimensional scope.
