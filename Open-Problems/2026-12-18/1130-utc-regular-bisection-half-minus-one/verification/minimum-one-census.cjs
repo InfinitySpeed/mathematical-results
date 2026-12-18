@@ -36,7 +36,7 @@ const pc=x=>{let s=0;for(;x;x&=x-1)s++;return s};
 const add=(N,u,v)=>{N[u]|=1<<v;N[v]|=1<<u;};
 const good=(N,m)=>N.every((x,i)=>x&((m>>i&1)?m:~m));
 function direct(N){for(let z=0;z<1<<N.length;z++)if(pc(z)===(N.length>>1)&&good(N,z))return true;return false;}
-function classified(N){let seen=0,C=[];for(let i=0;i<N.length;i++)if(!(seen>>i&1)){let a=1<<i;for(let z=a;z;z&=z-1){let b=N[31-Math.clz32(z&-z)]&~a;a|=b;z|=b;}C.push(pc(a));seen|=a;}return N.length%2?C.every(x=>x===3):C.filter(x=>x===5).length===1&&C.every(x=>x===3||x===5);}
+function classified(N){let seen=0,C=[];for(let i=0;i<N.length;i++)if(!(seen>>i&1)){let a=1<<i;for(let z=a;z;){let x=z&-z;z^=x;let b=N[31-Math.clz32(x)]&~a;a|=b;z|=b;}C.push(pc(a));seen|=a;}return N.length%2?C.every(x=>x===3):C.filter(x=>x===5).length===1&&C.every(x=>x===3||x===5);}
 function verify(N,brute){const U=construct(N);if(U===null)return 'no factor';assert.equal(U===false,classified(N));if(brute)assert.equal(Boolean(U),direct(N));if(U){const z=U.reduce((a,i)=>a|1<<i,0);assert.equal(pc(z),N.length>>1);assert(good(N,z));}return U?'pass':'exception';}
 const counts={};for(let n=3;n<=7;n++){const E=[],N=Array(n).fill(0),H={};for(let u=0;u<n;u++)for(let v=u+1;v<n;v++)E.push([u,v]);for(let m=0;m<(1<<E.length);m++){N.fill(0);for(let k=m;k;k&=k-1)add(N,...E[31-Math.clz32(k&-k)]);if(N.some(x=>pc(x)<2))continue;let z=verify(N,true);H[z]=(H[z]||0)+1;}counts[n]=H;}
 assert.deepEqual(counts,{3:{exception:1},4:{pass:10},5:{'no factor':20,pass:233},6:{'no factor':30,pass:12038},7:{'no factor':64582,pass:988211}});
