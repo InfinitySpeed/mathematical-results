@@ -1,0 +1,4 @@
+# Escaping blockers in the bounded-rank Tardos question
+The [public baseline](STATE-OF-THE-ART.md) was committed before testing. The bounded-rank question remains open. The [proof](proofs/escape-defect.md) bounds the gain of every finite improvement for graphs whose infinite-degree vertices can be partitioned into countable cliques and have only finitely many neighbors outside their own clique. In particular, every one-for-two improvement must add two infinite-degree vertices. A simpler sufficient condition excludes those exchanges as well. The result also clarifies exactly why plain compactness and a single tie-break can fail.
+
+[Ledger](hypotheses.md) and [replay](verification/escape.mjs). Four adaptive rounds, nine assessed and 41 not tested in this occurrence. This is a structural restricted advance, not a claim of an unrestricted theorem or priority.
