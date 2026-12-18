@@ -313,3 +313,4 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-18 02:30 | [Sequential ordering of fixed edge colors](2026-12-18/0230-utc-sequential-edge-order/) | 3 | 7 | All bipartite residual cases and independent–star partitions; general conjecture open |
 | 2026-12-18 03:00 | [P5-saturation triangle-score minimax](2026-12-18/0300-utc-p5-saturation-triangle-game/) | 3 | 9 | Exact start-order values through 34, using a size-independent component quotient; all-order formula open |
 | 2026-12-18 03:30 | [Arbitrary target pebbling on clique trees](2026-12-18/0330-utc-target-pebbling-clique-trees/) | 4 | 9 | Exact windmill formula and Strong Target inequality; general block recurrence |
+| 2026-12-18 04:00 | [Normal and misère domination on joins](2026-12-18/0400-utc-partizan-domination-joins/) | 4 | 9 | Polynomial normal partizan winner test; misère stays PSPACE-complete with arbitrarily many universal vertices |
