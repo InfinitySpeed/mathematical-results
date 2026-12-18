@@ -1,0 +1,7 @@
+# First nontrivial quintuplet perfect rhythmic tiling — 18 December 2026
+
+The authors of [Perfect rhythmic tilings, arXiv:2612.27446v1, §8, p. 21](https://arxiv.org/pdf/2612.27446v1#page=21) ask for the smallest n≥2 for which [5n] partitions into n five-term arithmetic progressions of pairwise distinct positive differences. They give 37 as the first n at which a rough expected-count heuristic exceeds 1, expressly not as an existence claim or a bound. Distinct differences are not necessarily the set [n]; this is not the Langford or Skolem prescribed-difference problem.
+
+Theorem 1.2 establishes existence for all sufficiently large n for each fixed progression length. Proposition 6.5 and the residue constraints give necessary tests; for prime length 5, the number of selected differences divisible by 5 is divisible by 5. The least n≥2 remains open in the sources checked. Exact-title and alternative-name searches for quintuplets, five-term tilings and 37 returned the preprint and historical sources for triples, not a confirmed quintuplet minimum. No assertion of exhaustive priority.
+
+Targets: give a certified initial exclusion interval and, if feasible, a checked witness. All arithmetic and partition checks exact; failed bounded searches do not exclude orders.
