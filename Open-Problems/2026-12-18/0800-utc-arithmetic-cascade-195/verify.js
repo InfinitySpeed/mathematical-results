@@ -1,3 +1,4 @@
+{
 const assert=(b,t)=>{if(!b)throw Error(t)};
 // Search the arithmetic tile's normalized low-exponent channels.
 const primes=Array.from({length:194},(_,i)=>i+2).filter(p=>Array.from({length:Math.floor(Math.sqrt(p))-1},(_,i)=>i+2).every(q=>p%q));
@@ -47,7 +48,8 @@ for(let p of [3,5,13]){
 }
 console.log({dilations,cutoff,extension,balancedSearch});
 
-// Separate full-fiber exploratory run:
+}
+{
 const assert=(b,t)=>{if(!b)throw Error(t)};
 // Search the arithmetic tile's normalized low-exponent channels.
 const primes=Array.from({length:194},(_,i)=>i+2).filter(p=>Array.from({length:Math.floor(Math.sqrt(p))-1},(_,i)=>i+2).every(q=>p%q));
@@ -107,4 +109,5 @@ for (const p of [3,5,13]){
  }
  out.push({p,m,best,balanced:found.size,full,inconcl,ex});
 }
-console.log(out);
+assert(JSON.stringify(out.map(o=>[o.balanced,o.full]))===JSON.stringify([[1,1],[29,29],[80,80]]),'full balanced projections');console.log(out.map(({ex,...other})=>other));
+}
