@@ -1,0 +1,8 @@
+# Spectral versus ordinary Zarankiewicz growth for Berge-free triples
+
+Baseline checked 2026-12-18, before testing. [She–Fan–Tan, arXiv:2612.28353v1, Problem 6.1](https://arxiv.org/html/2612.28353v1#S6): for fixed 3 ≤ s ≤ t, is the tensor spectral maximum of n-vertex 3-uniform hypergraphs with neither a Berge triangle nor Berge K(s,t) bounded by O(ex(n,K(s,t))/n)? The implicit constant may depend on s,t. A Berge copy assigns distinct hyperedges to the graph edges, each containing its assigned pair.
+
+- Theorem 1.2 gives the general upper bound 3(t−1+binom(s,2))^(1/s) n^(1−1/s) and lower bound 3 ex(n,K(s,t))/(4n). Lemma 2.2 selects one distinct codegree-one pair per triple through the largest Perron coordinate. Section 5 bounds its weighted neighborhoods by separating repeated and distinct vertices.
+- By the norm-graph lower bound [Alon–Rónyai–Szabó, cited in the paper](https://arxiv.org/html/2612.28353v1#bib.bib1), this already answers the question for t>(s−1)!, including all s=3. The ordinary extremal exponent is not known in all remaining cases; notably the question is not to reprove the existing power-law upper bound. Theorem 1.1 has a different, book-extremal behavior for s=2.
+- [She–Fan–Kang, Theorem 3.7](https://arxiv.org/abs/2403.02064) treats linear hypergraphs with the same exponent. [Cooper–Dutle](https://arxiv.org/abs/1106.4856) supplies tensor spectral definitions and elementary bounds. The source's graph-to-hypergraph construction and spectral lower bound cover the reverse inequality up to a constant.
+- Test target: a comparison using the actual graph extremal function, a stricter estimate on the unresolved range, or a verified obstruction to a candidate proof.
