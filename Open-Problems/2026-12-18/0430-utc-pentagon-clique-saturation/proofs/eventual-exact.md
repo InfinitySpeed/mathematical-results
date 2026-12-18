@@ -1,9 +1,9 @@
 # Exact eventual pentagon minimum and unique minimizer
 
 **Theorem.** For each fixed integer s >= 5 and all sufficiently large n, the unique n-vertex K_s-saturated graph minimizing the (non-induced) number of copies of C5 is K_q joined to an independent set of size n-q, where q=s-2. The exact minimum is
-[
+$
 12\binom q5+12(n-q)\binom q4+6\binom{n-q}2\binom q3.
-]
+$
 This addresses the pentagon portion of the eventual conjecture in Section 10 of [Chakraborti–Loh](https://arxiv.org/abs/1907.01603). It does not determine the small-order threshold or the other cycles in Problem 10.4.
 
 Let G be a minimizer and put b=q(q-1)(q-2). Missing edges in a saturated graph have a q-clique in their common neighborhood. The displayed join is saturated; count its pentagons by 0, 1 or 2 independent vertices. This is an O(n²) upper bound, with leading coefficient b/2. Constants below depend only on s.
@@ -29,7 +29,7 @@ For u in I and v in S nonadjacent, fix a common q-clique Q. The b clique-based p
 Take t in T nonadjacent to v, and take a common neighbor a of v,t, which exists by saturation. Choose x in Q different from a. The cycle v-a-t-u-x-v is simple: t is not in Q, v is not adjacent to u or t, and a is different from v,t,u. This extra cycle is not a baseline cycle for any exposed nonedge. If a is in I it has two I vertices; otherwise u is the only I vertex. Its only potential S terminals nonadjacent to u are v or a. The terminal v fails because t is nonadjacent to v, while a (if eligible) fails because v is nonadjacent to u. In a baseline cycle all three other vertices are adjacent to both terminals. The extra cycle also lies outside I union T because it contains v. Each distinct extra cycle can be charged at most five times, since its charged pair is one of the five nonconsecutive pairs around that cycle.
 
 Consequently G contains at least the exact join count for |I|, plus (b+1/5)m(|I|-z) pentagons. The join on n vertices has precisely the join count for |I| plus
-[
+$
 b m|I|+b\binom m2+12m\binom q4 .
-]
+$
 For m>0 the difference divided by m is at least |I|/5 - (b+1/5)z - b(m-1)/2 - 12*binom(q,4), which is positive for sufficiently large n since |I|=n-o(n), z=o(n), and m=o(n). Thus m=0 and G is the claimed join. QED.
