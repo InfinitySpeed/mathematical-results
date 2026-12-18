@@ -321,6 +321,7 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-18 07:30 | [Finite iterated sumsets at low doubling](2026-12-18/0730-utc-small-doubling-finite-iteration/) | 4 | 10 tested; 40 not reached | Uniform sharp onset four for 2<K≤5/2; three further exact intervals at n=3 |
 | 2026-12-18 08:00 | [Arithmetic rainbow cascades at 195](2026-12-18/0800-utc-arithmetic-cascade-195/) | 4 | 10 tested; 40 not reached | Exact finite prime-index criterion in 25 dimensions; 110 projections excluded; chromatic number open |
 | 2026-12-18 12:30 | [Berge spectral Zarankiewicz comparison](2026-12-18/1230-utc-berge-spectral-zarankiewicz/RESULT.md) | 4 | 18 assessed, 32 not tested | Exact graph norm bridge; smaller global upper coefficient; full question open |
+| 2026-12-18 13:00 | [Two lead reversals in Litt’s game](2026-12-18/1300-utc-litt-multiple-reversals/RESULT.md) | 4 | 15 assessed, 35 not tested | First part of Question 12(2) answered; uniform bound open |
 
 - **2026-12-18 04:30 UTC — [Pentagons in clique-saturated graphs](2026-12-18/0430-utc-pentagon-clique-saturation/).** Exact eventual minimum and unique minimizer for every fixed clique size at least five. Four stages; 10 tested, 40 untested. Small-order threshold remains open.
 
