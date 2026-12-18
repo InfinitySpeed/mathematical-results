@@ -1,0 +1,8 @@
+# Adaptive test ledger — 09:30 UTC, 18 December 2026
+
+1. **Compactness controls.** H01 finite-degree blockers stabilize for any finite exchange: proved. H02 size-only compactness handles one infinite clique: disproved by the private-leaf replay.
+2. **Tie-breaks.** H03 lexicographic preference for earlier hot vertices cures the one-clique obstruction under finite outside neighborhoods: proved. H04 lex-first alone controls all exchanges with a cold insertion: disproved by two cliques plus a cold vertex. H05 a cold-count tie-break before lex cures that obstruction: proved and replayed.
+3. **Generalization.** H06 all escaping blockers can be charged injectively to inserted hot vertices: proved under the clique and finite-outside-neighborhood hypotheses. H07 any finite improvement with gain at least the number of hot insertions is excluded: proved. H08 the defect inequality improves by one uniformly for this extraction: disproved by the two-clique limit example.
+4. **Problem-specific consequence.** H09 if each vertex's hot neighbors form a clique, one-for-two failures cannot be supported: proved by maximality and the inequality.
+
+The exact verifier checks three exhaustion families under three objectives through 24 stages (216 optimum checks), and compares the first three stages against an independent exhaustive independent-set search (27 agreement checks). Stages and objective variants are not counted as extra mathematical hypotheses. H10–H50: not tested; no 50-test completion is claimed.
