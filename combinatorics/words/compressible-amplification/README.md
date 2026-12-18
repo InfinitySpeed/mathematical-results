@@ -28,3 +28,7 @@ A uniform efficient closed formula for every finite n, q, k and r is not establi
 ```
 
 [Verification details](VERIFICATION.md).
+
+## Related preprint
+
+[The Geometry of Memory under Partial Observation](geometry-of-memory/) studies hidden translations of subgroup masks, including exact asymptotic single-probe formulas and a multi-probe leakage criterion. This is a separate model from the cyclic block counts above.
