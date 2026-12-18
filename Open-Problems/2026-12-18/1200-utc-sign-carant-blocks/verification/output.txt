@@ -1,0 +1,12 @@
+0 L 40 symmetrical 16 E 16 L2_sign 16 L2_trial 16 full 0
+1 L 40 symmetrical 16 E 16 L2_sign 16 L2_trial 16 full 0
+2 L 48 symmetrical 0 E 0 L2_sign 0 L2_trial 0 full 0
+3 L 48 symmetrical 12 E 12 L2_sign 0 L2_trial 0 full 0
+4 L 48 symmetrical 12 E 12 L2_sign 0 L2_trial 0 full 0
+5 L 48 symmetrical 0 E 0 L2_sign 0 L2_trial 0 full 0
+6 L 48 symmetrical 12 E 12 L2_sign 0 L2_trial 0 full 0
+7 L 48 symmetrical 12 E 12 L2_sign 0 L2_trial 0 full 0
+8 L 48 symmetrical 0 E 0 L2_sign 0 L2_trial 0 full 0
+9 L 48 symmetrical 0 E 0 L2_sign 0 L2_trial 0 full 0
+Independent modular prime and crossed joins agree
+[{"P":257,"flip":false,"indices":[11,123,2,51,56],"buckets":64928,"joins":112308,"modSigns":18,"actualSigns":18,"diagonal":0,"all":0,"orders":{"16":18}},{"P":263,"flip":true,"indices":[56,114,0,12,57],"buckets":63998,"joins":66706,"modSigns":18,"actualSigns":18,"diagonal":0,"all":0,"orders":{"16":18}}]
