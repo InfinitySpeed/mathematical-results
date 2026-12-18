@@ -1,0 +1,12 @@
+# Partial certificate for dimension nine
+
+Of the 89 nonempty even-diameter parameter pairs (minimum number of zero coordinates, squared diameter) with at least one eligible edge type, **25 are closed in this audit** and 64 are not closed. This is not a count of all subsets and not a proof in dimension nine. Odd squared diameters need only the source's parity coloring.
+
+Closed parameters: (0,2), (0,28), (0,30), (0,32), (0,36), (1,2), (1,28), (1,30), (1,32), (2,2), (2,28), (3,2), (4,2), (5,2), (5,14), (5,16), (6,2), (6,10), (6,12), (7,2), (7,4), (7,6), (7,8), (8,2), (8,4).
+
+- The sign partition settles D≥28 with eight colors. The two-support-coordinate proof settles (7,4) with nine. See [elementary proofs](proofs/elementary.md).
+- [Explicit colorings](verification/colorings.json): 22 whole or edge lenses, 6922 total vertex entries, and 1744649 independent same-color pair checks. The independent verifier regenerates each lens with literal ternary arithmetic. To close by edge lenses, every edge type at a vertex with the minimum zero count must be covered. All colorings are for the exact-distance graph, without assuming the lens is itself a diameter-D subset.
+- Bounded splitting for D=4 or 6: 37 edge types fit the size gate, at most 325 recursive visits in each of two orders. Splits remove one endpoint of a pair at distance greater than D, so all genuine diameter-D subsets survive in at least one side. Vertices peeled at degree below ten can be restored greedily in reverse. No success relied on an unfinished split. The differently ordered rerun added a one-node closure for (d,D;z,u,v)=(1,6;1,1,1) not certified by the first greedy pass. See [bounded replay](verification/split.mjs).
+- For D=26 the full binary sign graph with edges at Hamming distances 6–9 is a sufficient coloring target. None of the 11,440 multisets of nine columns for an F2^3 linear coloring gives an 8-color solution for that target (minimum one forbidden kernel difference). A bounded ten-color tabu run also did not find a solution. Neither fact is a lower bound for the ternary problem.
+
+The size-limited full/edge-lens pass made 159 actual coloring attempts and deferred 147 over the size gate. All 64 residual parameters are unresolved here, not failures of the conjecture. No priority claim for the parity/lens framework, broad coarse sign partition principle, or any status beyond the checked sources.
