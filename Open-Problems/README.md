@@ -305,3 +305,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-17 23:30 UTC – Minimum order of a two-connected crumby obstruction](2026-12-17/2330-utc-crumby-minimum-order/): no smaller witness in the scanned minor classes or rings of the published modules. Published upper bound 40 unchanged. Four stages; 14 scopes tested, 36 not tested.
 
 - [2026-12-18 00:00 UTC – Modular cycles with small vertex cover](2026-12-18/0000-utc-modular-cycle-small-vertex-cover/): exact Bai–Chu–Li–Park–Ryu extremum and uniqueness for every k≥3 under vertex cover at most k+1, from the sharp order 2k+2 onward. Four stages, 14 examined and 36 untested; unrestricted conjecture remains open.
+
+- [2026-12-18 00:30 UTC – Packing-coloring gap of lobsters](2026-12-18/0030-utc-lobster-packing-coloring-gap/): negative answer to Tarhini–Gözüpek Problem 1 by a 17-vertex lobster with gap four and c_T=1. Exact gap and sharp minimum witnesses for all diameter-four shells. Four stages, 16 checks, 34 untested.
