@@ -1,0 +1,7 @@
+# Locating-domination under graph substitution: public baseline
+
+2026-12-18 05:00 UTC. In a finite simple graph, a locating-dominating set gives every vertex outside it a nonempty and distinct set of neighbors in it. An LD-partition divides vertices into two such sets. A graph is twin-free if it has neither equal open neighborhoods nor equal closed neighborhoods among distinct vertices.
+
+[Foucaud–Maniya–Paul–Pradhan, Discrete Mathematics 349 (2026), 114886](https://doi.org/10.1016/j.disc.2025.114886), Question 1, asks whether every isolate-free twin-free graph has an LD-partition. Theorems 2.1, 3.1, 4.1 and 4.2 handle distance-hereditary, maximal outerplanar, split and co-bipartite graphs; bipartite and block graphs were known earlier. Their weaker numerical bound and bipartite partition statements are distinct from this problem. The related question with two locating sets only remains discussed by [the October 2026 follow-up](https://arxiv.org/abs/2610.03131), which studies an LD-set and a dominating set, not two LD-sets.
+
+Target here: identify rigorous composition rules for graph substitution (each vertex of a quotient is replaced by a module; quotient edges become complete joins). Searches for substitution, modular decomposition and the precise partition problem did not locate a general substitution criterion. This is a restricted attempt at Question 1; a transfer requires accounting for equality of opposite-color traces across modules and isolate handling, not just locating inside each module.
