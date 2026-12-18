@@ -303,3 +303,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-17 23:00 UTC – Odd planar coloring through partial subdivisions](2026-12-17/2300-utc-odd-planar-partial-subdivisions/): exact extension criterion from a fixed proper four-coloring, with any path lengths; general five-color conjecture remains open. Four stages; 29 scopes tested, 21 not tested and 50,664 expanded witness checks.
 
 - [2026-12-17 23:30 UTC – Minimum order of a two-connected crumby obstruction](2026-12-17/2330-utc-crumby-minimum-order/): no smaller witness in the scanned minor classes or rings of the published modules. Published upper bound 40 unchanged. Four stages; 14 scopes tested, 36 not tested.
+
+- [2026-12-18 00:00 UTC – Modular cycles with small vertex cover](2026-12-18/0000-utc-modular-cycle-small-vertex-cover/): exact Bai–Chu–Li–Park–Ryu extremum and uniqueness for every k≥3 under vertex cover at most k+1, from the sharp order 2k+2 onward. Four stages, 14 examined and 36 untested; unrestricted conjecture remains open.

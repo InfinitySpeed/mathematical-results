@@ -1,0 +1,19 @@
+# Main theorem
+
+**Theorem.** Fix k≥3 and n≥2k+2. Among all simple C_(2k+2)-free graphs on n vertices with vertex cover at most k+1, the maximum size is
+`T = kn − k(k+1)/2 + 1`.
+The unique maximizer for n>2k+2 is the join of K_k with one edge and n−k−2 isolated vertices. At n=2k+2 there is also one further maximizer: a hub clique of k+1 vertices, k independent vertices each adjacent to all hubs, and one leaf adjacent to one hub. The latter is not 2-connected. The modular conjecture follows in this vertex-cover class because the first graph is 2-connected and has no cycle of length greater than 2k+1.
+
+**Bipartite closure (classical).** For a balanced bipartite graph with h vertices on each side, adding a missing cross edge xy with degree sum greater than h cannot change non-Hamiltonian to Hamiltonian. Otherwise a Hamilton cycle using the new edge gives a Hamilton path w_1=x,…,w_(2h)=y in the original. The index sets for edges x w_(2i) and y w_(2i−1) have total size greater than h, hence meet. The common index closes a Hamilton cycle by reversing the suffix from y back to w_(2i). Iterating these legal adjunctions therefore preserves existence of a Hamilton cycle.
+
+**Reduction.** A cover of size at most k gives at most T−1 edges, by filling a k-vertex cover clique and all edges to its complement. Otherwise let C be a cover of size h=k+1, and B its independent complement. Let u count vertices of B adjacent to every hub, and put Δ=Σ(k−deg(v)) over the nonuniversal vertices of B. Then
+`e(G) − T = e(G[C]) − binom(h,2) + u − Δ − 1`.
+At e(G)≥T this forces u≥1 and Δ≤u−1. Also u≤k, since h universal vertices yield a C_(2h).
+
+**Two or more universal vertices.** Take h vertices of B including all u universals; this is possible as |B|≥h. Use only their cross edges to C. If every selected nonuniversal deficit d is at most u−2, then each missing cross edge has degree sum at least (k−d)+u≥k+2>h. Complete the balanced bipartite graph by closure and obtain a cycle.
+
+Otherwise a selected vertex has deficit exactly u−1. It is the only deficient vertex in all B, by the total deficit bound. Each other selected nonuniversal vertex has degree k, so it can be made universal by legal closure. The selected low-degree vertex has degree k−u+1. If this degree is at least two, the graph after these operations has a Hamilton cycle: place the low-degree vertex between two of its neighbors in the cyclic hub order; the remaining h−1 universal vertices can be placed in the other gaps. If its degree is one and |B|≥h+1, discard it first and choose h other vertices including all u universals; closure again works. Thus the only possible exception with u≥2 is n=2h, u=k, one leaf and k universal outside vertices. Here Δ=k−1 and equality forces C to be a clique. This graph has a leaf and no C_(2h).
+
+**One universal vertex.** Then Δ=0, C is a clique, and all other vertices of B have degree k and omit one hub. If two omit different hubs, choose h vertices of B including these two and the universal vertex. Each hub has degree at least two in the resulting balanced bipartite graph, and each missing edge has degree sum at least k+2. Closure gives the forbidden cycle. Hence all nonuniversal vertices omit the same hub x. The other k hubs form the central clique of the proposed join; x and the universal outside vertex form its only outside edge.
+
+**Verification and order.** The join has e=T. In a cycle there is at most one edge with both ends outside the central clique, so its length is at most 2k+1. At n=2k+1, the join of K_(k+1) and k independent vertices is 2-connected, has no cycle long enough to be forbidden, meets the cover cap, and has T+k−1 edges. Thus the starting order is sharp even in the 2-connected class. For smaller n where C_(2k+2) cannot occur, the trivial sharp cover-cap extremum is obtained by filling all permitted edges. There is no claim beyond vertex cover k+1.
