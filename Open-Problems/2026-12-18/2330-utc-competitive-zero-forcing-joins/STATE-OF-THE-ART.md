@@ -1,0 +1,8 @@
+# Competitive zero forcing under joins: public baseline
+Literature check: 2026-12-18 23:30 UTC.
+
+Annor and Howerton, [A Two-Player Zero Forcing Game](https://arxiv.org/html/2608.04579v1), §2 and §5.2, Question 1: for every two connected finite simple graphs G,H of order at least 3, is Z_g(G join H) >= Z_g(G)+Z_g(H)? This is the two-color seed-minimizing game with the force preservation rule, retaining all subgame ties and taking the smallest total. It is not the q-analogue, classical zero forcing, or a zero-sum domination game.
+
+Example 5 excludes order 2 from the conjecture (the two K2 summands yield K4). The authors report all 3,037 unordered eligible connected graph pairs of total order at most 10 satisfy their inequality, and give Z_g(P4 join P4)=5. They calculate values for paths, cycles, stars, complete graphs and complete bipartite graphs elsewhere in the paper. Their linked [computational archive](https://zf.pointdynamics.com/zfgame-computational-archive-v1.0.2.zip) is a baseline, not a result of this experiment.
+
+Public searches using the article number, author names, game name, the join inequality, and possible counterexamples located the authors' question and no confirmed global resolution or stronger same-model join bound. The catalogue and private rotation index have no previous rotation entry on this game. Scope for progress: a conclusive counterexample or a proof/strict bound with independently checkable outcomes; isolated examples already in the stated audit are controls only.
