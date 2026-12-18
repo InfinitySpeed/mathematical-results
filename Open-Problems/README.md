@@ -316,3 +316,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-18 04:00 | [Normal and misère domination on joins](2026-12-18/0400-utc-partizan-domination-joins/) | 4 | 9 | Polynomial normal partizan winner test; misère stays PSPACE-complete with arbitrarily many universal vertices |
 
 - **2026-12-18 04:30 UTC — [Pentagons in clique-saturated graphs](2026-12-18/0430-utc-pentagon-clique-saturation/).** Exact eventual minimum and unique minimizer for every fixed clique size at least five. Four stages; 10 tested, 40 untested. Small-order threshold remains open.
+
+- **2026-12-18 05:00 UTC — [Locating-domination under substitution](2026-12-18/0500-utc-locating-domination-substitution/).** Exact modular optimization and an arbitrary-quotient closure theorem with twin-free split factors. Four stages; 9 tested, 41 untested. General LD-partition question open.
