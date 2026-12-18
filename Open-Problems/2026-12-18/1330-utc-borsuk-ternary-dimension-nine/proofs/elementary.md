@@ -1,0 +1,7 @@
+# Elementary ranges
+
+Let D be the exact squared diameter of a subset S of {-1,0,1}^9.
+
+1. Odd D: the parity split is the original paper's observation. D=2 also reduces to the known Boolean case: opposite signs in a coordinate would have squared distance ≥4, so every individual coordinate uses at most two consecutive values. Translate each coordinate independently.
+2. D≥28: partition by three fixed coordinate indicators 1[x_i≥0]. Within a part, the three coordinates contribute at most 1 each to any squared distance; the other six contribute at most 4 each. Thus the parts have squared diameter ≤27, giving at most eight colors. More generally, k selected indicators give 2^k colors whenever D>4n−3k. This construction colors even the entire exact-distance graph, without a lens.
+3. Minimum zeros 7 and D=4: by the source's even-diameter parity reduction, consider vectors with support size 2 or 0. The zero point has no diametral neighbor. Two words with the same two-coordinate support cannot disagree in both signs, so there are at most two words on that support. Give them distinct colors from their two coordinate indices (one index is enough if only one word occurs). Words on disjoint supports cannot share a color. If different supports intersect at one coordinate, opposite signs there would give squared distance 6, forbidden, and matching signs give distance 2. There is no diameter edge in the latter case. This gives at most nine colors and handles the noncolorable edge-lens obstruction without claiming the lens is a genuine counterexample.
