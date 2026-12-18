@@ -1,0 +1,23 @@
+# Exact triangle-score P5-saturation minimax up to 34 vertices
+
+The two start-order values agree for 1 through 34 except at n=7, where Max-first gives 5 and Mini-first gives 1. In the exact computed interval 9<=n<=34 both values satisfy
+```
+floor(n/3) + 2 + [n == 1 mod 3].
+```
+This is an observed formula beyond that finite interval, not a proof for arbitrary n. See [the primary literature baseline](STATE-OF-THE-ART.md). The independently computed small sequences are 0,0,1,4,1,4,(5 or 1),2 for orders 1 through 8.
+
+## Exact quotient for unbounded order
+
+A connected P5-free component on at least five vertices is a star, a double star, or a star with an added edge between two leaves (a triangle fan). A tree must have diameter at most three. A cycle of length at least five already contains P5, and a 4-cycle with an exterior attachment extends to a P5. Consequently a cyclic component in this size range contains a triangle and has no longer cycle. A connected component larger than four cannot contain two triangles: two sharing one vertex give a P5, two sharing an edge form a graph admitting a four-vertex path starting at each vertex and hence a P5 upon exterior attachment; disjoint triangles yield a P5 via a shortest joining path. With exactly one triangle, the other vertices are trees attached to triangle vertices: any alternative attachment creates another cycle. No attachment can have depth two, and two distinct triangle vertices cannot both have leaves, since either gives a P5. Thus it is a triangle fan.
+
+If two components are joined by a single bridge, it is legal exactly when the longest simple paths starting at its two proposed ends have combined length at most two, counting edges. A P5 created by the bridge consists of those two side paths and the bridge. This criterion computes all intercomponent moves; internal moves are checked by a literal path search.
+
+For a component of size at least five, its exact size does not affect the legal successor labels after replacing it with one of four labels:
+- S: a star. The center has maximum starting path length one, and the leaves two. The only internal move creates a triangle fan. A singleton can attach to the center or to a leaf, making S or a one-leaf-side double star. With another nonsingleton component a bridge must join vertices each of starting length one; the result is a double star, with leaf counts determined as either one or at least two by the other component.
+- D: a double star with exactly one leaf on one side. Both centers have starting path length two; other vertices have length three. It can absorb a singleton at either center (yielding D or U). The only legal internal edge joins the sole leaf to the other center and creates a triangle fan. Edges between opposite leaves produce a C4 with an exterior attachment; joining two leaves on the same side, or joining a leaf on a side with several leaves to the opposite center, creates P5.
+- U: a double star with at least two leaves on both sides. By the same reasoning it can only absorb a singleton at a center and remain U.
+- T: a triangle fan. Only its center, with starting path length two, can absorb a singleton; all other starting lengths are three. Any internal edge creates a P5 (any fourth vertex in the resulting 4-cycle component has an exterior attachment, or two triangles share a vertex).
+
+Small components retain their exact isomorphism types (ten in total). K4 has final contribution four and no further moves. U and T are identical sinks as far as move availability is concerned (each permits an isolate-absorbing move); multiple identical such labels can be replaced by one while banking any removed triangle contributions. All operations in the quotient remain ordinary single-edge turns. The fixed triangle count of a terminal position is added to any scores already banked. The maximum over legal moves when Max next plays uses the Mini-next value, and vice versa for the minimum. The quotient is exact by lumping states with the same legal labeled successors and accounted score. It is well-founded from each input: a quotient move has a lift from any representative, and each lift consumes a new edge of the fixed finite graph.
+
+The compressed replay reached 793,632 memo states through 34 and only 14 component types. An uncapped component engine independently reproduces the values through 24 (283,976 memo states); literal labeled-edge minimax with all P5 masks reproduces the values through 7 (20,056 states at 7). The latter does not assume the component classification, bridge criterion, or state lumping. Beyond 34 no exact value is claimed.
