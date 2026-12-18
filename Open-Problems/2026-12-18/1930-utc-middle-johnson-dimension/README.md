@@ -1,0 +1,8 @@
+# Middle Johnson metric dimension: baseline before tests
+
+2026-12-18 19:30 UTC. Target is the equal-slice diagonal J(2k,k), not the fixed-k n→∞ conjecture about J(n,3) already in this rotation. Resolve the k-subsets of [2k] by their distance vectors to landmarks that must themselves be k-subsets.
+
+- Bailey, Cáceres, Garijo, González, Márquez, Meagher and Puertas, [Resolving sets for Johnson and Kneser graphs](https://doi.org/10.1016/j.ejc.2012.10.008), §5, conjecture the diagonal dimension is k+1, based on small computations. Their general design and rank constructions are in earlier sections.
+- Drera and Spiga, [Some Remarks on the Orbit Dimension ...](https://doi.org/10.1007/s00009-026-03200-5), Theorems 1.2–1.3, give fixed-k general bounds and a distinct fixed-triple asymptotic conjecture. Their fixed-k large-m upper estimate gives no useful diagonal bound as k grows here.
+- [Jiang and Polyanskii, metric dimension of Cartesian powers](https://doi.org/10.1016/j.jcta.2019.01.002), establishes sublinear-order hypercube resolving bounds by detected sums, but its landmarks need not have Hamming weight k and the graph is not the Johnson slice. [2026 strong and doubly metric dimensions](https://arxiv.org/abs/2605.06837) has different resolving requirements.
+- Searched diagonal/half weight, J(2k,k), balanced detecting matrices, and citations to the original. No direct published diagonal refutation located in this pass; that is not a priority guarantee. Progress would be a self-contained counterexample, asymptotic upper bound o(k) using only valid landmarks, or a nontrivial matching lower bound.
