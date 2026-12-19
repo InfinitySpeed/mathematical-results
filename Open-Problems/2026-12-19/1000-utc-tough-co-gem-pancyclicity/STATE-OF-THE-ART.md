@@ -1,0 +1,10 @@
+# Public baseline: nonpancyclic 1-tough co-gem-free graphs
+Checked 19 December 2026 UTC, before computational experiments.
+
+Target: Problem 1 of [Zheng, Broersma and Wang, Toughness, Forbidden Subgraphs and Pancyclicity, 2021](https://link.springer.com/article/10.1007/s00373-021-02284-y). Are there other 1-tough (K1 disjoint union P4)-free graphs on at least three vertices that are not pancyclic outside their listed families? The list includes balanced complete bipartite graphs, balanced complete bipartite graphs minus a matching, C6 plus a distance-two chord, and the specified uniform blowups of C4,C5,C6. Their surrounding text explicitly mentions nonuniform tough pentagon blowups, so those do not count as an answer. We require an example outside even a relaxed reading that allows arbitrary blowups of C4,C5,C6. The triangle-containing branch and the separate 1-tough Hamiltonicity conjecture are different scopes.
+
+- [Brandstädt, Dragan, Le and Mosca, Algorithmica 2005, Lemma 11, DOI 10.1007/s00224-004-1154-6](https://www.cs.kent.edu/~dragan/TCS-CW.pdf) already proves that prime bipartite co-gem-free graphs are co-matched bipartite. Recovering a twin quotient of that form is not claimed new.
+- [Cao, Chen and Zheng, arXiv:2607.07239v1](https://arxiv.org/html/2607.07239v1) classifies minimally 1-tough co-gem-free graphs as C4,C5,C6; minimality is with respect to edge deletion and does not classify the full class. Higher toughness Hamiltonicity results also do not answer the pancyclic exception question.
+- Searches by title, DOI, forbidden-graph synonyms co-gem and P1+P4, blowups and crown graphs found the earlier structural result and the original exceptions, but no matching independently published answer to Problem 1. This is a bounded search, not a priority guarantee.
+
+A genuine answer to the yes/no question must exhibit an unlisted family and directly verify toughness, forbidden pattern, missing cycle length, and distinctness. A complete triangle-free criterion or cycle spectrum would strengthen it without claiming a classification of triangle-containing cases.
