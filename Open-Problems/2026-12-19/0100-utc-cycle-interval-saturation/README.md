@@ -1,0 +1,8 @@
+# Cycle-interval saturation past length six
+Baseline as of the 2026-12-19 01:00 UTC occurrence. For a finite simple graph on n vertices forbid simple (not necessarily induced) cycles of lengths 4 through r, and require every missing edge to create one of those cycles. Equivalently every nonedge has a simple path of length 3 through r−1. Minimize the number of edges. Target r=7 through 10, with priority r=7. Searches under cycle interval / family / length set saturation and the exact preprint title and author names found no later exact determination in this scope. The unrelated single-cycle problem is not a baseline.
+
+- Y. Ma, *Minimum saturated graphs without 4-cycles and 5-cycles*, Discrete Math. 348 (2025), 114690: exact r=5, ceiling((5n−6)/4). Ma’s eventually-independent-of-r conjecture was subsequently disproved.
+- [Liu, Wang, Gong, arXiv:2608.18551v1](https://arxiv.org/abs/2608.18551), Theorems 1.2–1.3: ceiling((5n−r−1)/4) upper bound for r≥6 and n≥r+1, exact for r=6 (n≥7). Section 2 uses a long cycle and rooted triangles with pendant edges. Section 3 uses a layered discharging argument limited to r=6. Section 4 has parallel equal-length paths improving the bound for odd r≥11 on an arithmetic progression; don't claim that construction as new.
+- Ferrara, Jacobson, Milans, Tennenhouse, Wenger, JGT 71 (2012), 416–434: all cycle lengths ≥4 is a different endpoint and has exact ceiling((5n−6)/4).
+
+Any exact finite order must check unrestricted hosts; a core-family minimum does not settle it. An explicit valid graph with fewer edges than the applicable published upper bound would be genuine progress, not an optimality claim. Two independent valid-witness tests will be used before any such claim.
