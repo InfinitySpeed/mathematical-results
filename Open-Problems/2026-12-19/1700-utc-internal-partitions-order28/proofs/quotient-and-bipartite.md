@@ -8,7 +8,7 @@ Given a partition into k nonempty blocks, connect two support vertices exactly w
 
 For a nontrivial support cut, every vertex in block i has exactly sum(q_j : j is an opposite-side neighbouring block) neighbours across it. If that quantity is at most six in every block, the cut certifies **all** choices of the block graphs.
 
-For two through six support vertices, enumerate all simple adjacency masks, discard disconnected masks, and take one least mask per relabelling. For seven vertices, extend each six-vertex support by one vertex with nonempty neighbourhood, canonically sorting by degree and minimising within degree classes. This reaches every connected support: remove a leaf of a spanning tree so the remaining graph is connected. For each representative, enumerate all positive ordered compositions of 28, retaining the regularity conditions above. Partial enumeration prunes only if some already committed neighbour-size sum exceeds 12. A pivot of one fixed block removes exchange of the two colours in the whole-block cut test.
+For two through six support vertices, enumerate all simple adjacency masks, discard disconnected masks, and take one least mask per relabelling. For seven and then eight vertices, extend each smaller support by one vertex with nonempty neighbourhood, canonically sorting by degree and minimising within degree classes. This reaches every connected support: remove a leaf of a spanning tree so the remaining graph is connected. For each representative, enumerate all positive ordered compositions of 28, retaining the regularity conditions above. Partial enumeration prunes only if some already committed neighbour-size sum exceeds 12. A pivot of one fixed block removes exchange of the two colours in the whole-block cut test.
 
 | k | Graph supports | Degree-feasible size menus | Whole-block witness | Split witness |
 |---:|---:|---:|---:|---:|
@@ -18,10 +18,11 @@ For two through six support vertices, enumerate all simple adjacency masks, disc
 | 5 | 21 | 56 | 46 | 10 |
 | 6 | 112 | 672 | 630 | 42 |
 | 7 | 853 | 3854 | 3479 | 375 |
+| 8 | 11117 | 23926 | 22062 | 1864 |
 
-The 427 non-whole-block menus have only factor degrees 0, 1, q_i-2 or q_i-1, all unique up to relabelling: independent set, matching, complement of a matching, or complete graph. This is checked individually. Literal colour replay enumerates one representative from each local symmetry orbit: counts within a complete or independent block, or counts within each pair of the matching or complement of a matching. Every colour candidate is checked directly on the expanded graph. There is a witness for every menu. The replay uses a separate composition and cut enumeration through six blocks, and recomputes all menus for the eleven exceptional seven-block supports.
+The 2291 non-whole-block menus have only factor degrees 0, 1, q_i-2 or q_i-1, all unique up to relabelling: independent set, matching, complement of a matching, or complete graph. This is checked individually. Literal colour replay enumerates one representative from each local symmetry orbit: counts within a complete or independent block, or counts within each pair of the matching or complement of a matching. Every colour candidate is checked directly on the expanded graph. There is a witness for every menu. The replay uses a separate composition and cut enumeration through six blocks, and recomputes all menus for the eleven exceptional seven-block supports and 61 exceptional eight-block supports.
 
-The statement requires a genuine decomposition with 2<=k<=7. A single block would place no restriction.
+The statement requires a genuine decomposition with 2<=k<=8. A single block would place no restriction.
 
 ## Bipartite graphs
 

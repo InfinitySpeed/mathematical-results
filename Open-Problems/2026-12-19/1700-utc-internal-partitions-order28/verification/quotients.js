@@ -86,15 +86,27 @@ function independent(templates){
  }return {menus,whole,split,exceptionTemplates:checked.size};
 }
 
+function roots8(R){const E=(k)=>Array.from({length:k},(_,i)=>Array.from({length:k-i-1},(_,j)=>[i,i+j+1])).flat();let seen=new Set(),E6=E(7),E7=E(8);
+ for(let {m} of R)for(let s=1;s<128;s++){let H=Array(8).fill(0);function e(i,j){H[i]|=1<<j;H[j]|=1<<i;}
+ E6.forEach(([i,j],b)=>{if(m>>b&1)e(i,j);});for(let i=0;i<7;i++)if(s>>i&1)e(i,7);
+ let d=H.map(pc),p=d.slice().sort((x,y)=>x-y),best=1<<28;
+ function rec(L,M){if(!M){let w=0;for(let i=0;i<E7.length;i++){let [a,b]=E7[i];if(H[L[a]]>>L[b]&1)w|=1<<i;}if(w<best)best=w;return;}
+ let x=p[L.length];for(let j=0;j<8;j++)if((M>>j&1)&&d[j]===x){L.push(j);rec(L,M^(1<<j));L.pop();}}
+ rec([],255);seen.add(best);}
+ return Array.from(seen).sort((a,b)=>a-b);}
+
 const assert=(x,m)=>{if(!x)throw new Error(m);};
-const expected=[[2,1,0,0,0,0],[3,2,0,0,0,0],[4,6,0,0,0,0],[5,21,56,46,10,2],[6,112,672,630,42,11],[7,853,3854,3479,375,68]];
+const expected=[[2,1,0,0,0,0],[3,2,0,0,0,0],[4,6,0,0,0,0],[5,21,56,46,10,2],[6,112,672,630,42,11],[7,853,3854,3479,375,68],[8,11117,23926,22062,1864,470]];
 const roots=[];for(let i=2;i<=6;i++) roots.push(menus(i));
 const roots7all=roots7(roots[4]);
-const xs=roots.map(r=>fast(r[0].K,r.map(x=>x.m))).concat(fast(7,roots7all));
+const roots8all=roots8(roots7all.map(m=>({m})));
+const xs=roots.map(r=>fast(r[0].K,r.map(x=>x.m))).concat(fast(7,roots7all),fast(8,roots8all));
 const rows=xs.map(a=>[a.K,a.roots,a.total,a.whole,a.exceptions,a.valid]);
 assert(JSON.stringify(expected)===JSON.stringify(rows), 'wrong ledger');
 for(let a of xs)for(let {m,X} of a.all)for(let {q,k} of X)assert(q.every((s,i)=>[0,1,s-1,s-2].includes(k[i])), 'nonunique internal graph');
 const x=independent(roots.flat()), y=independent(xs[5].all.map(({m})=>({K:7,m})));
 assert(x.menus===728&&x.whole===676&&x.split===52, 'short-order replay');
 assert(y.menus===964&&y.whole===589&&y.split===375, 'exception replay');
-console.log(JSON.stringify({rows,x,y}));
+const z=independent(xs[6].all.map(({m})=>({K:8,m})));
+assert(z.split===1864&&z.exceptionTemplates===61,'order-eight exception replay');
+console.log(JSON.stringify({rows,x,y,z}));
