@@ -1,0 +1,8 @@
+# Joint bulk weights near the boundary in the ASM–AST conjecture
+
+Dated baseline, 2026-12-19. In Fischer's notation, Behrend asks for equality of the joint distribution of the number of -1 entries, the inversion number, and both zero-boundary sizes in alternating sign matrices and triangles of order n. Use the same statistics, not an ordinary row inversion on ternary strings.
+
+* [Fischer, Enumeration of alternating sign triangles using a constant term approach, §8](https://www.mat.univie.ac.at/~ifischer/papers/CTAST.pdf#page=21) states all four joint statistics as an open conjecture. The boundary events are equivalently the lower-bound cuts ASM_n(l,r), AST_n(l,r).
+* [Gangl, arXiv:2612.28892v1, §§1–2](https://arxiv.org/html/2612.28892v1) proves the boundary-only marginal after forgetting both bulk weights. In particular known boundary-count cases and unweighted identities will not be counted as progress.
+* [Ayyer–Behrend–Fischer, arXiv:1611.03823, §5.4 Theorem 5.5](https://arxiv.org/html/1611.03823#S5.SS4) proves equality of the two bulk weights when forgetting the boundary. It defines inv by summing a_(i',j) a_(i,j') over i'<i and j'≤j, with zero padding for the triangle.
+* Searches by the four statistics, Behrend conjecture, Gangl and the near-extreme boundary parameters found no complete joint-weight resolution. Aim first at l=n−2 and the feasible r=0,1, then investigate extending the boundary strip or low-minus coefficients. An identity with the variables specialized to one is only a check. No priority guarantee.
