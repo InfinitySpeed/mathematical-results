@@ -1,0 +1,8 @@
+# Public baseline: 19 December 2026, 17:30 UTC
+
+[Bai, Ge, Patkós and Zang, arXiv:2612.27071v1](https://arxiv.org/html/2612.27071v1), Conjecture 2.1, asks for the asymptotic maximum number of minimal (p,i)-covers of a k-uniform family with ordinary transversal number exactly i+1, fixed p,i as k grows. Here a (p,i)-cover is a (p+i)-set meeting each member in at least p points. The authors note every such cover is minimal when the ordinary transversal number is i+1. A separate exact question is to determine the finite values of the same extremal function. Neither the conjecture nor the finite exact question is the unrestricted maximum without the ordinary transversal condition.
+
+- Gyárfás's p=1 value and the exact i=1 value and extremizers are covered in Theorem 1.2 and the introduction. Theorem 1.5 gives the unrestricted maximum for p=i=2; Theorem 1.4 shows the restricted and unrestricted asymptotic values differ. Neither states the exact restricted k=p+1 lane for i≥2.
+- Section 2 already gives the complete family on k+i points (the h=k construction) as a lower witness, and other lower constructions. Giving this witness again is not a new lower bound. If a separate upper and equality classification are found, the new result is their joint exactness.
+- Proposition 3.2 and the discussion immediately afterwards give a point-degree recurrence. Theorem 1.6 connects the restricted exact value to cross-intersecting sums, under its stated size constraints. Neither converts a fixed distance k-p into a resolution of the conjecture's fixed-p large-k regime.
+- Searches on the preprint identifier, authors and k=p+1/multiple-cover terms did not locate an independent exact determination for all i in this lane. No absolute novelty guarantee is implied.
