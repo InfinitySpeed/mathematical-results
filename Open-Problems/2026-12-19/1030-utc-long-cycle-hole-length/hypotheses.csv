@@ -1,0 +1,51 @@
+id,stage,hypothesis,method,result,status
+1,"1","Literal cycle masks","Depth-first cycle enumeration rooted at smallest vertex","212995 masks",evaluated
+2,"1","Independent cycle masks","Fixed-root endpoint subset DP","Agreed on 33867 graphs",evaluated
+3,"1","Chordless control","Induced subgraph of a realized cycle has every degree two","Exact hole-length cap from all cycle masks",evaluated
+4,"1","Chordal shortcut","Shortest arc chord is induced","Proved; known chordal special case not claimed",evaluated
+5,"1","Two-cycle chord cap","Use both subcycles rather than only complement","Proved m<=2ell-4 for chorded shortest long cycles",evaluated
+6,"1","Uniform near threshold","Combine induced and chorded cases","Exact piecewise upper formula",evaluated
+7,"2","Single induced face","Construct k-cycle","First sharpness lane",evaluated
+8,"2","Two equal faces","Construct two ell-1 faces sharing a chord","Second sharpness lane",evaluated
+9,"2","Uniform path fan","Use equal distances k-2 at zero residue","Exact upper attainment",evaluated
+10,"2","Nonzero residue","Separate two d-runs by one short interval","Exact upper attainment for all other residues",evaluated
+11,"2","Length check","Enumerate all rim intervals in 2340 designs","150435 intervals checked",evaluated
+12,"2","Packing-one obstruction","All cycles include the common hub","Shows this route can fail even under packing one, not a counterexample",evaluated
+13,"3","Boundary chord-span equality","Compare shortest long length to complement","Every chord span >=k-1",evaluated
+14,"3","Leaf face necessity","Maximal noncrossing chord family","All leaf faces have size exactly k",evaluated
+15,"3","Leaf face sufficiency in dissection graph","Every proper connected subtree omits an original leaf","Proved when no additional chords",evaluated
+16,"3","Weighted dual replay","Enumerate connected proper subsets","2255004 comparisons",evaluated
+17,"4","Deepest bag/witness","Form residual decomposition and choose deepest feasible bag","Inductively proved",evaluated
+18,"4","Connectivity-sensitive residual bag","Leave fewer than kappa vertices in bag","Separates all surviving objects from witness",evaluated
+19,"4","Local adhesion rather than width+1","Delete parent adhesion plus cheapest enough bag vertices (cardinality analysis)","Maximum of adhesion and bag deficit",evaluated
+20,"4","General family control","Vary connectivity and parity of eligible objects in generated decompositions","2800 families, 2060 steps",evaluated
+21,"4","Independent packing comparator","Literal subset DP on enumerated objects","No contradiction; strict certificate gap possible",evaluated
+22,"4","Width-two literal comparison","Exact pack and transversal in width-two graphs through six vertices","45422 checks",evaluated
+23,"4","Sharp width-two ratio","Triangle with each side extended by private path","2 nu sharp at every threshold and every packing count",evaluated
+24,"4","Boundary width ell","Contract equal neighboring bags and use theorem","Conjectured bound certified for treewidth <=ell",evaluated
+25,,"Prove finite-threshold unrestricted ell=6",,,not tested
+26,,"Verify complete earlier status of all intermediate thresholds",,,not tested
+27,,"Search finite-size minimal counterexamples beyond exhaustive order six",,,not tested
+28,,"Inspect minimum-girth analogues",,,not tested
+29,,"Give a transversal for chordal bipartite odd thresholds by new methods",,,not tested
+30,,"Noncrossing equality with additional crossing chords",,,not tested
+31,,"Classify all graph extremizers of L",,,not tested
+32,,"Find extremizers 2-connected with arbitrary packing number",,,not tested
+33,,"Replace induced cap by bounded number of long holes",,,not tested
+34,,"Improve threshold using minimum degree",,,not tested
+35,,"Classify equality for treewidth three",,,not tested
+36,,"Determine best packing-cover factor for width at least four",,,not tested
+37,,"Refine with adhesion types rather than cardinality",,,not tested
+38,,"Compute exact pack for long cycles in series-parallel graphs for variable ell",,,not tested
+39,,"Compute exact weighted cover for arbitrary motifs in bounded treewidth",,,not tested
+40,,"Derive stronger bound for rooted terminal cycles",,,not tested
+41,,"Bipartite separator refinement when attachments alternate",,,not tested
+42,,"Short-cycle guarantee avoiding a specified vertex",,,not tested
+43,,"Prescribed-edge removal in fan extremizers",,,not tested
+44,,"Strengthen minimum chord-span condition to a full characterization",,,not tested
+45,,"Test weighted deletion cost against true optimum",,,not tested
+46,,"Near-equality stability for outerplanar examples",,,not tested
+47,,"Find a transfer to graph classes with large width but small adhesion",,,not tested
+48,,"Characterize quotients preserving cycles under torso completion",,,not tested
+49,,"Extend to arbitrary induced motifs beyond current connectivity",,,not tested
+50,,"Evaluate algorithmic oracle complexity against existing implementations",,,not tested

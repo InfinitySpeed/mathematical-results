@@ -1,0 +1,27 @@
+{
+  "finite": {
+    "graphs": 33867,
+    "levels": 86212,
+    "cycleMasks": 212995,
+    "packChecks": 45422,
+    "covers": 46362,
+    "attains2": 120,
+    "sharpFans": 2340,
+    "fanCycles": 150435,
+    "singleInduced": 210
+  },
+  "decomposition": {
+    "decompositions": 350,
+    "protoFamilies": 2800,
+    "nonempty": 1498,
+    "checkedObjects": 66394,
+    "selectionSteps": 2060,
+    "witnessBoundStrict": 278,
+    "triggerAdhesion": 395,
+    "triggerBag": 1665,
+    "sharpTw2": 441,
+    "leafDualTrees": 153,
+    "leafAssignments": 93861,
+    "leafComparisons": 2255004
+  }
+}
