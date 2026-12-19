@@ -1,0 +1,81 @@
+{
+  "intervals": {
+    "nTables": 46313,
+    "nCases": 364268,
+    "maxk": 8,
+    "thresholdFeasibilities": 723795
+  },
+  "graphs": {
+    "graphs": 288,
+    "smallAndLargeQueries": 2016,
+    "large": 1873,
+    "oracle": 1402450,
+    "nearBoundary": 29466,
+    "minimumDegreeChecks": 67800,
+    "nonEdges": 12100,
+    "uniqueOutputs": 965
+  },
+  "failures": {
+    "ex": {
+      "T": 3,
+      "P": [
+        0,
+        7,
+        14
+      ],
+      "a": [
+        0,
+        7,
+        13
+      ],
+      "b": [
+        0,
+        9,
+        14
+      ],
+      "last": 7
+    },
+    "greedyStopsEarly": 190,
+    "counterexamples": [
+      [
+        2,
+        1,
+        1,
+        3,
+        [
+          0,
+          4
+        ]
+      ],
+      [
+        20,
+        19,
+        1,
+        39,
+        [
+          0,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          33,
+          35,
+          37,
+          40
+        ]
+      ]
+    ],
+    "noIntegerEqual": true
+  }
+}
