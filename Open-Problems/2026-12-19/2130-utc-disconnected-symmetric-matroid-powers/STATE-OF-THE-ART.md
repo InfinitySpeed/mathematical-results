@@ -1,0 +1,8 @@
+# Public baseline: smaller disconnected symmetric-power examples
+
+19 December 2026, 21:30 UTC occurrence. The target is to lower the smallest demonstrated number of points of a simple 3-connected rank-three rational matroid M whose weak-order poset of full rank symmetric powers is disconnected in every degree >=2. Distinguish this from distinct maximal elements; weak paths may go down and up.
+
+* [Huang–Wang–Wang, arXiv:2612.27822v1](https://arxiv.org/html/2612.27822v1) Theorem 1.1 rules out a greatest symmetric power on 20 points and shows rank <=2 always has a greatest one. Its two incomparable witnesses alone do not rule out a connecting path (§4 opening).
+* Their Theorem 1.2 and §4 construct disconnected rational examples on 28 points, and at least 2^q components on 17q+11 points for all q>=1, using a rank pair (1,2) or (2,1) invariant under every weak step. Lemmas 3.1–3.3 allow the invariant test on abstract squares, not only representable ones. Cancellation propagates separation from square to every higher degree. Section 5 establishes principal finite-field bounds, not assumed for a new construction.
+* [Jackson–Tanigawa, arXiv:2607.06228](https://arxiv.org/abs/2607.06228), §7, states the full-rank maximality problem and provides rank-two antecedents; it is not the 28-point disconnected construction.
+* Searched the exact title, 28-point baseline and alternative wording for disconnected symmetric power posets. No smaller example surfaced; global priority is not guaranteed. A meaningful improvement is a smaller simple 3-connected example with two rational representations of the same labeled matroid and a uniform abstract-square rank invariant, or a stronger count of components.
