@@ -1,0 +1,12 @@
+console.log(JSON.stringify((function(){
+function lists(n,k){const s=Math.floor(n/k),m=n%k,ans=[];function go(n,a,big,L){if(!n){if(L.length>k)ans.push(L);return;}for(let b=Math.min(a,n);b;b--)if(b!==s+1||big<m)go(n-b,b,big+(b===s+1),[...L,b]);}go(n,s+1,0,[]);return ans;}
+function A(n,es){const g=Array(n).fill(0);for(const [a,b] of es){g[a]|=1<<b;g[b]|=1<<a;}return g;}
+function color(g,L){const n=g.length;const pop=x=>{let k=0;while(x){x&=x-1;k++;}return k;};const S=[];for(let i=0;i<n;i++)S.push(Array.from({length:Math.max(...L)+1},()=>[]));for(let s=1;s<1<<n;s++){const k=pop(s);if(k>Math.max(...L))continue;let ok=true;for(let a=s;a;a&=a-1)if(g[31-Math.clz32(a&-a)]&s){ok=false;break;}if(ok)for(let a=s;a;a&=a-1)S[31-Math.clz32(a&-a)][k].push(s);}
+const seen=new Set();function go(mask,B){if(!mask)return [];let key=mask+':'+B.join(',');if(seen.has(key))return null;const p=31-Math.clz32(mask&-mask);for(let i=0;i<B.length;i++){if(i&&B[i]===B[i-1])continue;for(let t of S[p][B[i]])if((mask&t)===t){const Q=go(mask^t,B.filter((_,j)=>i!==j));if(Q)return [t,...Q];}}seen.add(key);return null;}return go((1<<n)-1,L);}
+let checks=0;const failures=[];const shapes={};
+function run(n,k,es,label){const g=A(n,es);let count=0;for(let x=0;x<n;x++)count=Math.max(count,g[x].toString(2).replaceAll('0','').length);if(count!==k)return;for(const L of lists(n,k)){checks++;shapes[label]=(shapes[label]??0)+1;if(!color(g,L)){failures.push({n,k,es,L,label});return;}}}
+for(let k=3;k<=7;k++)for(let a=1;a<=k;a++)for(let b=a;b<=k;b++){if(b!==k)continue;for(let t=0;t<=Math.min(2,Math.floor((18-a-b)/k));t++){const n=a+b+t*k,es=[];for(let i=0;i<a;i++)for(let j=0;j<b;j++)if(!t||i||j)es.push([i,a+j]);for(let z=0;z<t;z++){const s=a+b+z*k;for(let i=0;i<k;i++)for(let j=i+1;j<k;j++)es.push([s+i,s+j]);es.push([z===0?0:s-k+1,s]);}if(n===2*k&&t===0&&k%2)continue;run(n,k,es,'bipartite-and-cliques');}}
+let seed=12345678;function rand(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed>>>10)%n;}
+for(let k=3;k<=7;k++)for(let n=k+2;n<=Math.min(3*k+3,14);n++)for(let q=0;q<35;q++){let es=Array.from({length:n-1},(_,i)=>[i,i+1]);const d=Array(n).fill(2);d[0]=d[n-1]=1;for(let u=0;u<n*n;u++){const i=rand(n),j=rand(n);if(i!==j&&d[i]<k&&d[j]<k&&!es.some(([a,b])=>(a===i&&b===j)||(a===j&&b===i))){es.push([i,j]);d[i]++;d[j]++;}}if(n===2*k&&k%2&&es.length===k*k){let g=A(n,es);if(g.filter(x=>x===g[0]).length===k)continue;}run(n,k,es,'path-augmented');}
+return {checks,shapes,failures:failures.slice(0,20),totalFailures:failures.length};
+})()));
