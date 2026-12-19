@@ -1,0 +1,9 @@
+# Universal unequal two-part splitting of binary regular blocks
+
+Scheduled literature gate, 2026-12-19 15:30 UTC. Fix j rows and positive integers k,l. Every column is binary and counts with multiplicity; each row sum is k+l. The question is whether every such block admits a whole-column partition into row sums k and l. Zero columns are ignored. This is equivalent to decomposing regular multihypergraphs on j vertices and is not the equal-parts positive-discrepancy question.
+
+* [Choi and West, J. Combin. 9 (2018), 21–33](https://intlpress.com/site/pub/files/_fulltext/journals/joc/2018/0009/0001/JOC-2018-0009-0001-a003.pdf): exact j≤5 (Theorems 2.1, 3.2, 5.2) and the original indecomposable-degree conjecture.
+* [Prajapati, arXiv:2612.28495v1, Lemma 2.1, Theorem 3.1, Appendix B](https://arxiv.org/html/2612.28495v1#S3): let E_j be denominators of strictly positive C^{-1}1 for nonsingular binary C of order ≤j, H=floor((j+1)^((j+1)/2)/2^j), and m=2^j. The condition d|k or d|l for every d in E_j is always necessary by Proposition B.1. Theorem 3.1 makes it sufficient for N=k+l≥mH+H^3 and min(k,l)≥(m+H)H. The original indecomposable-degree condition is not necessary, including a prime-power obstruction in §2. Theorem 3.3 already gives an unrestricted exact criterion for equal parts; do not recount it. The paper's small-order E_j enumeration through seven is a baseline.
+* Searches by title, authors, the altered denominator criterion, unequal splits, and original regular-hypergraph name did not surface a later primary-source general threshold or an exact j=6 classification as of this check. Earlier rotation index has no matching topic. No assertion that all already known cases have been catalogued.
+
+Target: improve the two-cutoff guarantee, find new exact asymmetric ranges or a finite strip characterization, and distinguish them from the already-solved equal-parts case. No experiment beyond literature review at this baseline commit.
