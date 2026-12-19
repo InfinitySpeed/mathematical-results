@@ -1,0 +1,55 @@
+# Hypothesis ledger
+
+30 assessed (analytic proof, falsification or exact controls); 20 untested. Controls are not counted as separate hypotheses.
+
+- **A01** — Unbounded universe actually enters i-set witness step. Proved it does not: fixed cover C supplies the tight restriction.
+- **A02** — Tight witness E∩C=C\D for every i-set D⊂C. Proved by τ and cardinality.
+- **A03** — Pairwise distance at most s when p>s. Proved via chosen D; used in stage 2.
+- **A04** — Pairwise distance bound valid without p>s. False: known p=1 disjoint edges and exhaustive control.
+- **A05** — Pairwise diameter alone forces global containment. False: common (m−1)-core and three or more interchangeable petals for s=1; not all realizable.
+- **A06** — Complement encoding on k+i+1 vertices. Proved: Y of size i+1 allowed iff it is not contained in any prescribed C.
+- **A07** — Every i-set extending to allowed Y characterizes realizability of prescribed covers. Proved and ran four exhaustive controls.
+- **A08** — The p=2,s=1 cases contain overspill on the one-point-expanded universe. Refuted in both tested i=1,2.
+- **B01** — Any minimal overflow collection needs at least three covers. Proved under p>s from A03.
+- **B02** — Every member has at least b−s private points. Proved by deleting that member from minimal collection.
+- **B03** — Private points restrict the size t of minimal collections. Proved (t−1)(b−s)≤b and t≤s+2.
+- **B04** — Union bound ignoring multiplicity is sufficient for quadratic threshold. Refined: it works with weaker order, but double counts private points heavily.
+- **B05** — Subtract multiplicity t−2 per private point. Proved exact inequality used in theorem.
+- **B06** — Larger overspill b makes the intersection estimate worse. Refuted: derivative is negative for every t≥3.
+- **B07** — Maximum of the resulting quadratic is P(s)+1. Proved algebraically, with finite integer parameter check.
+- **B08** — i shared vertices contradict overflow. Proved by single τ-witness disjoint from all i shared vertices.
+- **C01** — One-point overflow suffices for sharpness. Proved via explicit complement design for s≥2.
+- **C02** — Distinct private points and disjoint omissions attain exact quadratic. Proved at maximizing t; replayed small cases.
+- **C03** — Every proper subfamily must miss a private point. Proved for this construction.
+- **C04** — i-sets outside all C_j need a separate witness. Proved any one-point extension suffices.
+- **C05** — Boundary construction has exactly the displayed covers for every i. Refuted: some i=2 controls have extra covers.
+- **C06** — Boundary construction has only displayed covers for i≥t−1. Proved: for any other C choose one point outside each C_j and extend to size i+1 inside C.
+- **C07** — Support failure yields count larger than complete-family benchmark. Refuted for these examples by exact counts; general below-threshold extremum still open.
+- **C08** — s=1 needs same t≥3 balancing construction. Not needed; explicit disjoint edges suffice at p=1.
+- **D01** — Containment gives binom(k+i,s) with no extra assumptions. Proved by counting, and checked 30 complete-family parameter controls.
+- **D02** — An extremizing edge can use an exterior point. Refuted by choosing a cover omitting s of its U-points.
+- **D03** — Prescribed τ permits a proper subfamily of complete k-sets at equality. Refuted: only U\D can avoid each specified i-set D.
+- **D04** — Cross intersection at least p with the full family is a single threshold. Proved min crossing is max(0,|F∩U|−i).
+- **D05** — Transfer theorem yields exact large-n sum. Proved by unique equality family and Theorem 1.6.
+- **D06** — New result proves the fixed-p conjecture as k grows. False: p≥P(k−p)+1 fails in that limit.
+
+- **U01** — exact count at p=P(s): untested; outside this run after obtaining the exact support threshold.
+- **U02** — stability near extremal counts below support cutoff: untested; outside this run after obtaining the exact support threshold.
+- **U03** — uniform ambient finite-size threshold for the cross-family theorem: untested; outside this run after obtaining the exact support threshold.
+- **U04** — different extremizers when τ<i+1: untested; outside this run after obtaining the exact support threshold.
+- **U05** — replace uniformity by bounded edge size: untested; outside this run after obtaining the exact support threshold.
+- **U06** — weighted multiple covers: untested; outside this run after obtaining the exact support threshold.
+- **U07** — fractional τ: untested; outside this run after obtaining the exact support threshold.
+- **U08** — random uniform families: untested; outside this run after obtaining the exact support threshold.
+- **U09** — q-analog of tight i-witness: untested; outside this run after obtaining the exact support threshold.
+- **U10** — transversal count by inclusion minimality only: untested; outside this run after obtaining the exact support threshold.
+- **U11** — classification of all boundary-support obstruction families: untested; outside this run after obtaining the exact support threshold.
+- **U12** — smallest overspill for every small p: untested; outside this run after obtaining the exact support threshold.
+- **U13** — structure with many near-extremal covers: untested; outside this run after obtaining the exact support threshold.
+- **U14** — second-largest count: untested; outside this run after obtaining the exact support threshold.
+- **U15** — nonuniform p across edges: untested; outside this run after obtaining the exact support threshold.
+- **U16** — discriminating examples beyond complete-family dominance: untested; outside this run after obtaining the exact support threshold.
+- **U17** — simultaneous p and i asymptotic outside the near-full regime: untested; outside this run after obtaining the exact support threshold.
+- **U18** — strengthen cross-intersection when ℓ smaller: untested; outside this run after obtaining the exact support threshold.
+- **U19** — quantitative robust support under approximate coverage: untested; outside this run after obtaining the exact support threshold.
+- **U20** — large deviation for random edge omissions: untested; outside this run after obtaining the exact support threshold.
