@@ -1,0 +1,1 @@
+A diameter-two core splits into independent outside-neighbour clique checks; complete multipartite cores admit a corner reduction. A terminal metric tour handles a weaker lower bound for all cores. The pilot did not settle the stronger global |A|−1 conjectural inequality.

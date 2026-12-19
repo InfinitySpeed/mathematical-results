@@ -1,0 +1,1 @@
+Surviving spokes at a core vertex form a clique, whereas attachment-only obligations are independent. Literal complete corona and cone optimization tests gave agreement. This suggested studying the weighted core subproblem independently.

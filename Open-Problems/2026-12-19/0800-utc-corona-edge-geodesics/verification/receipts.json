@@ -1,0 +1,29 @@
+{
+  "literal": {
+    "c": 839,
+    "paths": 23832,
+    "nodes": 38744,
+    "hos": 2538
+  },
+  "cones": {
+    "cases": 1099,
+    "pairs": 10320
+  },
+  "special": {
+    "block": 74,
+    "mpstates": 724,
+    "mpCheck": 612,
+    "sg": 51,
+    "trianglefree": 6228
+  },
+  "hindex": {
+    "hc": 405,
+    "rc": 2025,
+    "monotone": 405
+  },
+  "unrestrictedFinite": {
+    "graphs": 4596,
+    "tests": 424915,
+    "win": null
+  }
+}

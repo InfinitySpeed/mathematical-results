@@ -1,0 +1,1 @@
+Unique block routes give two exposure states. Their difference simplifies to an integer h-index, then to a closed sum over blocks for homogeneous attachments. Small literal and larger symbolic controls agree.
