@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "all": 84,
+    "total": "2139213",
+    "hess": 96,
+    "perm": 20300,
+    "top": 8436,
+    "construct": 21090
+  },
+  "low": 120,
+  "hole": {
+    "moves": 290510,
+    "lengths": 11
+  }
+}
