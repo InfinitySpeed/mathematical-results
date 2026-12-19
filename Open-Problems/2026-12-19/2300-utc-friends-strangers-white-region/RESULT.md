@@ -1,6 +1,6 @@
 # Theorem and proof
 
-Let G and its complement be connected simple graphs on k vertices, with positive real vertex weights of sum one. Write a=minimum w(N_G[v]), b=minimum w(N_complement[v]). Assume a>1/2 and b>3/5. Then G has seven vertices: a hub joined to three spokes, each in turn joined to a different vertex of a triangle, with no other edges. For this G, 9a+4b≤7. Equality holds precisely when the triangle vertices have one common weight A, the spokes one common weight B, and the hub weight 2A, with 5A+3B=1 and with the resulting pair in the stated strict quadrant. Every frontier point with 1/2<a<23/45 is attained for real weights and every rational such point is attained with rational weights. By swapping the graphs the result has a symmetric version.
+Let G and its complement be connected simple graphs on k≥2 vertices, with positive real vertex weights of sum one. Write a=minimum w(N_G[v]), b=minimum w(N_complement[v]). Assume a>1/2 and b>3/5. Then G has seven vertices: a hub joined to three spokes, each in turn joined to a different vertex of a triangle, with no other edges. For this G, 9a+4b≤7. Equality holds precisely when the triangle vertices have one common weight A, the spokes one common weight B, and the hub weight 2A, with 5A+3B=1 and with the resulting pair in the stated strict quadrant. Every frontier point with 1/2<a<23/45 is attained for real weights and every rational such point is attained with rational weights. By swapping the graphs the result has a symmetric version.
 
 ## Reduction to 58 graphs
 
