@@ -1,0 +1,1 @@
+An exact forest/strip equivalence makes the thin class a two-state shear word. Exhaustive word and literal path tests identified the Fibonacci pattern and suggested run lengths as the right invariant.

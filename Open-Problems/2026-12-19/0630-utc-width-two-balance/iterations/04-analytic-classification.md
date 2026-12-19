@@ -1,0 +1,1 @@
+Run formula + parity of the first length-three run proves optimality and uniqueness for every size, and the complete spectrum up to the golden ratio threshold. No new unrestricted construction or lower bound.

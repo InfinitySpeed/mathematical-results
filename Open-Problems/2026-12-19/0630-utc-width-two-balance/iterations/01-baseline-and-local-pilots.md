@@ -1,0 +1,1 @@
+Rebuilt the order-23 Q value and first five U_a scores before moving boundaries. Beam and uphill short-segment moves did not find any candidate beating the baseline. This motivated testing a broader structured cap substitution rather than repeating local moves.
