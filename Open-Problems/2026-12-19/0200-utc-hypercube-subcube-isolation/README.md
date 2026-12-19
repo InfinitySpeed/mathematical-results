@@ -1,0 +1,3 @@
+# Subcube isolation in hypercubes
+
+Status: negative answer to Brešar–Rall §7 Problem 2; not a full evaluation of the isolation numbers. The counterexample Q_6 versus Q_2 is exact (5 rather than 4). The [proof](RESULT.md) also gives an unbounded gap at every fixed codimension at least four and characterizes equality at binary perfect-code codimensions. [Public baseline](STATE-OF-THE-ART.md) committed separately before testing. Run `node verification/replay.js` for direct, independently expressed controls. [Ledger](hypotheses.md).

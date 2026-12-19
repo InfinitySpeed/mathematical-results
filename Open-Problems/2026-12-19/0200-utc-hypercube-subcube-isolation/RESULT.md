@@ -1,0 +1,28 @@
+# The projection lower bound for subcube isolation is not always tight
+
+Write I(n,m)=ι(Q_n,Q_{n−m}) for 1≤m<n and write γ_m=γ(Q_m). The question is [Brešar–Rall, §7, Problem 2](https://arxiv.org/html/2608.25752v1#S7), with the established lower bound γ_m.
+
+## Projection criterion
+I(n,m) is the smallest size of a set D⊂{0,1}^n whose projection onto every m coordinates covers the projected cube within Hamming radius one. Every copy of Q_k is a coordinate face: for k≥2, a 4-cycle in a binary cube uses two different coordinates with opposite edges of the same coordinate, so all parallel edges of the source Q_k use the same coordinate (propagate along the connected Q_{k−1} indexing those edges), and the k coordinates at a vertex are distinct. For k=1 this is immediate. The distance from a vertex to the face fixing coordinates J to y is exactly its projected distance to y, which proves the criterion. For convenience extend I(m,m)=γ_m by the same criterion. Projection shows that I(n,m) is nondecreasing in n for fixed m, because a projection may identify rows but does not increase their number.
+
+## Smallest counterexample
+For m=1 one row suffices; for m=2,3 the two constant complementary rows are optimal by the volume bound. For m=4 at least four rows are required because three radius-one balls cover at most 15 of 16 words. Suppose four rows work and n≥4. In any column the minority side must have at least two rows: otherwise that half of a 4-cube receives at most 5−1+3=7 covered vertices (with zero rows it receives at most four). Thus each column divides the four rows into two pairs. Up to bit complement there are three types, which one can view as the three nonzero linear forms on the four row labels in F₂².
+
+Four columns of the same type fail on a balanced target, and two pairs of distinct types fail on a target disagreeing within each pair. The other multiplicities work: for 3+1 choose the majority of the three targets and match the last target by independence of the two forms. For 2+1+1, if the repeated positions disagree, satisfy the two independent singles; if they agree, satisfy them and one single. Therefore for n≥4 a four-row solution exists exactly when its column multiplicities avoid four equal types and two pairs. At most five columns are possible, attained by multiplicities 3,1,1. In particular n=5 allows four rows, while n=6 requires at least five. To give five explicit rows for n=6, use the integer labels 0,3,5,57,62 written in six bits. Their 4-column projections all cover; a direct replay is supplied. Therefore I(6,4)=5>γ_4=4, and no smaller n supplies a counterexample (for n≤4 the only m<n have m≤3).
+
+Independent finite extension: I(7,4)=I(8,4)=6 and I(9,4)≥7. For s=4,5,6 the maximum allowable column counts are respectively 5,6,8. The verifier exhausts nondecreasing column sequences, normalizing the final row to zero separately in each column by complementing it. Repeated columns are allowed; prune a prefix exactly when some four positions have no covering radius-one code. This enumeration allows repeated rows and is therefore also an upper bound on the number of columns for at most s distinct rows. The reported witnesses use all s distinct rows (or this follows by the smaller-row upper bound wherever used). A separate reverse-order oracle tests all four-bit targets directly rather than using a union of balls.
+
+## Unbounded discrepancy at every fixed codimension m≥4
+Any four selected coordinates must cover to radius one: extend a specified four-coordinate target arbitrarily to an m-target. In an s-row array, there are only 2^(s−1) column types up to complement; no type can repeat four times, since a two-and-two target on those positions would fail. Consequently
+
+    1 + ceil(log₂(n/3)) ≤ I(n,m)
+      ≤ floor(log(2^m binom(n,m)) / [−log(1−(m+1)/2^m)]) + 1.
+
+To prove the upper bound, take independently uniform rows; a particular projected target is missed with probability (1−(m+1)/2^m)^s. A union bound over all targets and coordinate sets is strictly below one at the stated s. Deleting any duplicate rows preserves coverage. Thus I(n,m)=Θ_m(log n) for each fixed m≥4, whereas γ_m is constant. The optimal leading coefficient is not determined here.
+
+## Exact equality boundary at Hamming codimensions
+Let m=2^t−1 with t≥3. Then I(n,m)=γ_m if and only if n≤m+1 (including the conventional case n=m). The usual perfect Hamming code (parity-check matrix columns all nonzero t-bit vectors) and the volume bound give γ_m=2^m/(m+1). Extend that code by an overall parity bit, so its minimum distance is at least four. Deleting any one coordinate leaves a size-γ_m code of minimum distance at least three, and its disjoint radius-one balls have total size 2^m. This proves equality at m+1, not a result beyond the known k=1 scope.
+
+If γ_m rows were feasible at n=m+2, every m-projection must be perfect by the same volume argument (no row repetitions, no overlapping balls). Distances between distinct rows in every m-projection are at least three; deleting two coordinates where a pair differs whenever possible shows the original distance is at least five. The disjoint radius-two balls then have total size γ_m(1+(m+2)+binom(m+2,2)), larger than 2^(m+2) since 1+(m+2)+binom(m+2,2)−4(m+1)=m(m−3)/2>0. Contradiction. Projection monotonicity finishes. For m=3 the complementary two-row solution explains why this argument cannot exclude equality.
+
+These are results on the stated isolation question, not improvements to ordinary hypercube domination numbers. No blanket priority claim.
