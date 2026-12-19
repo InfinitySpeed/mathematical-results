@@ -1,0 +1,55 @@
+# Hypothesis ledger
+
+29 assessed; 21 untested. Exact graph controls are not counted as independent hypotheses.
+
+- **A01** — Induced P6-free structural dichotomy: Used established theorem, not counted as new.
+- **A02** — A dominating cycle vertex may be the sole neighbor of an outside vertex: Refuted by walking five consecutive vertices and by 63 mask controls.
+- **A03** — Exactly two adjacent neighbors on dominating C6 are possible: Refuted by omitting the other neighbor.
+- **A04** — Deletion of an adjacent pair preserves cycle domination: Proved including the two removed vertices.
+- **A05** — Universal three domination on dominating C6: Refuted by independent two-fold blow-up; two exact count methods.
+- **A06** — Twins allow induced P6 in the blow-up: Refuted by inherited open neighborhoods.
+- **A07** — The blow-up has packing size ≥3: Refuted: only opposite layers have distance three.
+- **B01** — A biclique side of size Δ by itself dominates: Proved via saturation of the other side.
+- **B02** — Unsaturated biclique gives γ≤2Δ−2: Proved via total size.
+- **B03** — Equality can hold with some core vertex not having a private exterior neighbor: Refuted by deletion.
+- **B04** — Internal side edges can persist at equality: Refuted by exhausted slots.
+- **B05** — Two private witnesses can be adjacent at equality: Refuted by two-for-one replacement.
+- **B06** — Core corona realizes the upper bound: Proved by disjoint leaf constraints; six exact finite controls.
+- **B07** — Core corona contains an induced P6: Refuted by maximum induced path lengths in core and leaf endpoints.
+- **C01** — Only the two largest unsaturated side-size patterns can survive near equality: Proved from the domination bound.
+- **C02** — Two A-private witnesses of a (Δ−2,Δ−1) core are at distance at most two: Refuted by replacing two A-vertices with a common dominator.
+- **C03** — Three nonprivate vertices in a balanced near-extremal core are possible: Refuted via exact two-slot conflict.
+- **C04** — A shared exterior vertex can survive without two nonprivate vertices: Refuted by definition and one exterior slot.
+- **C05** — Private witnesses can contain a two-edge path in balanced branch: Refuted via three-for-one replacement.
+- **C06** — Private witnesses can contain two disjoint edges: Refuted by four-for-two replacement; exceptional removal of one entire side handled.
+- **C07** — Shared vertex can forbid large packing after exclusions: Bounded by Δ−2 neighbors and removed Δ−3 at most.
+- **C08** — Packing extraction remains valid if a kept witness has distance two via the core: It cannot: private witnesses have distinct sole core neighbors.
+- **D01** — Second exact oracle agrees on all eligible repeated small graph checks: Verified.
+- **D02** — Core tradeoff requires P6-free even after the near-saturated biclique is supplied: Refuted; local exchange proofs omit it, and shell tests do not filter P6 before the check.
+- **D03** — Packing ρ=2 is sufficient for the improved multiplier when Δ≥5: Proved via near-equality tradeoff.
+- **D04** — ρ≥3 is sufficient for that multiplier independently of the tradeoff: Proved from 2Δ−2.
+- **D05** — Δ=4 with ρ≥2 needs a separate proof for the conjectured multiplier: Not needed by absolute bound.
+- **D06** — The original inequality at ρ=1 is improved here: No: the established Δρ gives the original inequality.
+- **D07** — Available structured shell samples produce a low-packing equality example for Δ≥5: No; dense and shell controls are not evidence of lower bound sharpness.
+
+- **U1** — exact low-packing extremum for each Δ: untested; outside the scope after the near-equality result.
+- **U2** — classify domination number 2Δ−3: untested; outside the scope after the near-equality result.
+- **U3** — all equality cases in tight packing ratio: untested; outside the scope after the near-equality result.
+- **U4** — full classification of sharp dominating C6 case: untested; outside the scope after the near-equality result.
+- **U5** — connected domination number: untested; outside the scope after the near-equality result.
+- **U6** — total domination analogue: untested; outside the scope after the near-equality result.
+- **U7** — weighted version: untested; outside the scope after the near-equality result.
+- **U8** — fractional domination bound: untested; outside the scope after the near-equality result.
+- **U9** — P7-free extension: untested; outside the scope after the near-equality result.
+- **U10** — hereditary classes with dominating longer cycle: untested; outside the scope after the near-equality result.
+- **U11** — arbitrary rooted dominating structures: untested; outside the scope after the near-equality result.
+- **U12** — exact order n dependence: untested; outside the scope after the near-equality result.
+- **U13** — minimum degree as additional constraint: untested; outside the scope after the near-equality result.
+- **U14** — regular-only equality: untested; outside the scope after the near-equality result.
+- **U15** — bipartite only low-packing sharpness: untested; outside the scope after the near-equality result.
+- **U16** — efficient domination transfer: untested; outside the scope after the near-equality result.
+- **U17** — algorithm output benchmark: untested; outside the scope after the near-equality result.
+- **U18** — local search without a dominating biclique input: untested; outside the scope after the near-equality result.
+- **U19** — stability far below the near-maximum: untested; outside the scope after the near-equality result.
+- **U20** — domination vs independent-domination number: untested; outside the scope after the near-equality result.
+- **U21** — priority beyond primary sources located: untested; outside the scope after the near-equality result.
