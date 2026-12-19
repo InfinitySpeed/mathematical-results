@@ -1,0 +1,1 @@
+Primary Question 7.7 is about the mobile, not static, invariant. The original 412 proof needed two clean segments and eight convex points. Dropping one side preserves static admissibility but creates the need for a buffer.

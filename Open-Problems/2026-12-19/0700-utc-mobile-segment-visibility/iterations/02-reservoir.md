@@ -1,0 +1,1 @@
+One mobile robot traverses a star of ten reservoir locations. Characterized the only dangerous pairs when the buffer is the last witness; ear geometry drops five short diagonals. Used two exact intersection predicates and direct common-hole verification.

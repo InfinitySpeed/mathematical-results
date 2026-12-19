@@ -1,0 +1,1 @@
+Triangulation makes faces convex. Counted missing short-diagonal crossings twice independently; count containing triangles per interior point to improve the raw planar-face ceiling. Allows concurrency without general-crossing assumptions.

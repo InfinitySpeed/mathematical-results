@@ -1,0 +1,18 @@
+{
+  "literal": {
+    "sets": 36,
+    "states": 360,
+    "pairs": 5308660,
+    "reserveCases": 204,
+    "minMiss": 39,
+    "maxXs": 154
+  },
+  "structural": {
+    "countA": 17,
+    "countB": 17,
+    "quadruples": 35,
+    "geos": 135,
+    "maxQuad": 200,
+    "ears": 945
+  }
+}
