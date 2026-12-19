@@ -1,0 +1,1 @@
+Derive algebraic first-passage series and explicit binomial coefficients in the one-hole strip. Explore debt as the obstruction to naive extension beyond the strip; finite one-minus controls are not presented as a theorem.

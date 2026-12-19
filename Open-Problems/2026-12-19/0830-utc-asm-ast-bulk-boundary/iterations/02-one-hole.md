@@ -1,0 +1,1 @@
+A forced one-hole process proves both near-extreme boundaries. The discrepancy was an initial-loop vs post-birth-up constraint, resolved by moving those steps. Literal signed enumeration checks the statistics independently.
