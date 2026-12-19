@@ -1,0 +1,51 @@
+id,stage,hypothesis,method,result,status
+1,"1","Path/star definition and n=5 excess control","Literal code plus median property","exact 7 and 8",evaluated
+2,"1","Degree-sum skeleton decomposition","Suppression with four leaves","two skeletons",evaluated
+3,"1","Subdivision enumeration","All positive subdivisions","eight order-8 undirected types",evaluated
+4,"1","Independent Prüfer target generation","All labelled codes then rooted canonical dedup","identical orientation catalogue",evaluated
+5,"1","Rooted encoding invariance","Recursive sorted arc-labelled children","proved",evaluated
+6,"1","Host canonicalization","color refinement then all permutations inside color blocks","exact up to iso",evaluated
+7,"1","Host census","one-vertex extension with full incidence masks","6880 order-8 hosts",evaluated
+8,"2","Hereditary avoidance","Every vertex deletion of an avoider is an avoider","proved bad-only extension",evaluated
+9,"2","Target-union on host collision","merge canonical duplicates with all target IDs","exact pruning",evaluated
+10,"2","Order-six threshold","exact host/target search","maximum 8",evaluated
+11,"2","Order-seven threshold","dual embedding orders and upper checks","maximum 9",evaluated
+12,"2","Negative witnesses","literal exhaustive independent injection","71 verified nontrivial lower witnesses through order 7",evaluated
+13,"2","Seven-vertex exceptional host structure","all order-eight tournaments and raw extensions","five pairs; no order-nine failures",evaluated
+14,"3","Eight-vertex universal upper endpoint","full order-eight hosts then bad-only extension","no order-ten failures",evaluated
+15,"3","Eight-vertex precise histogram","552 target types","517+30+5",evaluated
+16,"3","Eight-vertex independent exception test","full small host census and raw extensions","12 order-nine target–host pairs independently recovered",evaluated
+17,"3","Regular cyclic host for forked arms","inspect and canonically identify the obstruction","unique for each extra orientation",evaluated
+18,"3","Product obstruction generalization","count in-neighbors and destinations","exact p-1 fork-arm capacity",evaluated
+19,"3","Matching replay of obstruction","augmenting-path matching oracle","23574 finite checks",evaluated
+20,"4","Broom with only one nonempty end","median-order feedback and ordered join","known Benford–Montgomery form credited",evaluated
+21,"4","Two-sided obstruction","regular blocks on both sides","proved exact lower bound",evaluated
+22,"4","Two-sided upper","consecutive median order path plus two feedback intervals","proved exact",evaluated
+23,"4","Mixed star endpoint","allow length zero","exact formula",evaluated
+24,"4","Directed path endpoint","allow both branches empty","exact formula",evaluated
+25,"4","Median-order replay","exact maximizing order from subset DP","109820 verified explicit embeddings",evaluated
+26,"4","Regular-block lower replay","literal generated hosts and endpoint capacity checks","274 parameter controls",evaluated
+27,,"Compute complete order-nine histogram",,,not tested
+28,,"All-size four-leaf conjecture",,,not tested
+29,,"Examine each six-vertex orientation by a hand proof",,,not tested
+30,,"Classify extremizers of B for growing spine",,,not tested
+31,,"Nonmonotone orientation on the double-broom spine",,,not tested
+32,,"Mixed signs at both endpoints",,,not tested
+33,,"Leaves at two internal spine vertices",,,not tested
+34,,"Extend to three branch vertices",,,not tested
+35,,"Sharp p-general fork upper across all tournaments",,,not tested
+36,,"All higher-degree oriented stars by direct score proofs",,,not tested
+37,,"All four-leaf trees with max degree three",,,not tested
+38,,"All four-leaf trees with max degree four",,,not tested
+39,,"Check whether 3-subdivided case has a third obstruction at order nine",,,not tested
+40,,"Canonical census of size 10 for another purpose",,,not tested
+41,,"Certificate compression via group actions",,,not tested
+42,,"Lean formalization of exact median formula",,,not tested
+43,,"Order 8 second full positive matcher, not merely exception cases",,,not tested
+44,,"Further back references on the two-sided formula",,,not tested
+45,,"Bi-arborescence connection at small orders",,,not tested
+46,,"Strong tournaments only unavoidability",,,not tested
+47,,"Regulated in/out-degree host variants",,,not tested
+48,,"Compute all unlabeled lower-witness classes order six",,,not tested
+49,,"Prove directed tail extension upper",,,not tested
+50,,"Optimal constructions when leaves have distinct neighbors",,,not tested
