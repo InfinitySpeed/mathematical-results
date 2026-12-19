@@ -1,0 +1,7 @@
+# Adaptive ledger
+1. Derived and tested prefix status equivalence (positive recurrence, killing, permanent deletion, top-label updates, last-positive flag). The test that initial zero can be dropped needs the additional retained positive occurrence; no unrestricted RGF reduction assumed. Five scoped checks.
+2. Discovered simultaneous 0120 adds only a zero ban, derived first-event decomposition, and verified public and literal counts through 11, competing decompositions through 36, and the zero-budget bound. Five scoped checks.
+3. Naive bounded-exponential growth hypothesis refuted by a repeated inventory cycle. Tested guard return, restored inventory size and position, legal literal reconstruction, distinctness, variable subset sizes. Five scopes, 1,422 two-block replays.
+4. Optimized the block size to logarithmic, then bounded all three via factorial upper and both 0121-containing cases more tightly via zero budgets. Proved radius-zero/ordinary nonalgebraicity as a consequence; 4 scopes. The other 31 slots were not tested: 20–29 faster recurrences/minimization, 30–39 second-order growth, 40–47 efficient singleton 0120 enumeration, 48–50 further comparisons. These are deferred, not experiments. Total 19 assessed across four stages.
+
+Use `node verify.mjs`. Public/literal comparison counts are 22 each across both classes; first-event comparison count 37. These are controls, not hypotheses.
