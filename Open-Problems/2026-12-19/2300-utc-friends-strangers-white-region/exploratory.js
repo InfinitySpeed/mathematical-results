@@ -1,0 +1,13 @@
+function scan(){const out={}; const comp=(a,n)=>a.map((v,i)=>((1<<n)-1)^(1<<i)^v); function conn(a,n){let s=1,old=0;while(s!==old){old=s;for(let i=0;i<n;i++)if(s>>i&1)s|=a[i]}return s===(1<<n)-1} function pop(x){let z=0;while(x){z++;x&=x-1}return z}
+function* compositions(rem,k,a=[]){if(k===1){yield [...a,rem];return}for(let j=0;j<=rem;j++)yield*compositions(rem-j,k-1,[...a,j]);}
+for(let n=4;n<=7;n++){let best={},checks=0, graphs=0;const pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]); const D=40,t=5;const patt=[];for(const z of compositions(D-n*t,n)){if(z.every((v,i)=>!i||z[i-1]>=v))patt.push(z.map(x=>x+t));}
+for(let m=0;m<2**pairs.length;m++){const a=Array(n).fill(0);for(let p=0;p<pairs.length;p++)if(m>>p&1){const[i,j]=pairs[p];a[i]|=1<<j;a[j]|=1<<i;} const c=comp(a,n);if(!conn(a,n)||!conn(c,n))continue;graphs++;const ds=a.map(pop);
+for(const w of patt){let aa=Infinity,bb=Infinity;for(let i=0;i<n;i++){let p=w[i],x=a[i];while(x){let j=31-Math.clz32(x&-x);p+=w[j];x&=x-1;}aa=Math.min(aa,p);bb=Math.min(bb,D+w[i]-p);}checks++;if(aa+bb<45)continue;if(!best[aa]||bb>best[aa].bb)best[aa]={bb,w,a};}}
+out[n]={graphs,weights:patt.length,checks,best};}return out}
+function search(){let st=922371;const rand=()=>((st=Math.imul(st,1664525)+1013904223|0)>>>0)/4294967296;const targets=[.21,.23,.26,.28,.31,.33,.35,.36,.38,.39,.41,.42,.44,.46,.47,.49,.501,.505,.515,.525,.535,.55,.57,.59];let results=[];const D=840;
+function conn(a,n,comp){let s=1,p=0;while(s!==p){p=s;for(let i=0;i<n;i++)if(s>>i&1)s|=comp?((1<<n)-1)^(1<<i)^a[i]:a[i]}return s===(1<<n)-1}
+for(const t of targets){let best;for(let n=5;n<=13;n++)for(let r=0;r<4;r++){let a=Array.from({length:n},(_,i)=>(1<<((i+1)%n))|(1<<((i+n-1)%n)));if(r%2)a=a.map((m,i)=>((1<<n)-1)^m^(1<<i));let w=Array(n).fill(D/n|0);w[0]+=D-w[0]*n;
+const val=()=>{let x=D,y=D;for(let i=0;i<n;i++){let p=w[i],m=a[i];while(m){p+=w[31-Math.clz32(m&-m)];m&=m-1;}x=Math.min(x,p);y=Math.min(y,D+w[i]-p);}return [x,y];};
+for(let it=0;it<4500;it++){let [x,y]=val();if(x>=Math.ceil(t*D)&&(!best||y>best.y)&&conn(a,n,0)&&conn(a,n,1))best={x,y,w:[...w],a:[...a],n};let i=rand()*n|0,j=rand()*n|0;if(i===j)continue;let e=rand()<.11,f=rand()<.2?16:rand()<.5?4:1;if(!e&&w[j]<=f)continue;const change=sign=>{if(e){a[i]^=1<<j;a[j]^=1<<i}else{w[i]+=sign*f;w[j]-=sign*f}};change(1);let [u,v]=val();const score=(p,q)=>q-4*Math.max(0,Math.ceil(t*D)-p);let temp=8*(1-it/4500)+.4;if(score(u,v)<score(x,y)&&rand()>=Math.exp((score(u,v)-score(x,y))/temp))change(-1);}}
+results.push({t,...best});}return results;}
+console.log(JSON.stringify({grid:scan(),search:search()}));
