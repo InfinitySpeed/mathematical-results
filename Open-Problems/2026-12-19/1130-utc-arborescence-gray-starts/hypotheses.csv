@@ -1,0 +1,51 @@
+id,stage,hypothesis,method,result,status
+1,"1","One-parent assignment","parent maps lead to root","factorization model",evaluated
+2,"1","SCC projection","replace outside tails by root with arc labels kept","Cartesian product proof",evaluated
+3,"1","Pure cycle component","one internal arc at each vertex","all-internal tuple only exclusion",evaluated
+4,"1","Forced cycle heads","contract choice count, not graph vertices","zero or one active coordinate handled",evaluated
+5,"1","Acyclic singleton","complete graphs of incoming options","known mixed-radix control",evaluated
+6,"2","Nonbinary punctured factor","chain of cliques with first clique deficient","Hamilton cycle proved",evaluated
+7,"2","Two-state factor","prism over a Hamilton path","cycle for total size >=3",evaluated
+8,"2","Cycle factor with arbitrary SCCs","splice along product of local paths","all starts proved",evaluated
+9,"2","Punctured cube majority necessity","multiply local imbalance","no odd-case circuit",evaluated
+10,"2","Punctured-cube start","split on coordinate and concatenate","511 starts checked",evaluated
+11,"3","Pair factor-minority coordinates","odd path indices in rectangle","spanning path at chosen cell",evaluated
+12,"3","Odd rectangle constructive start","center 3x3 with two-wide strips","441 direct starts",evaluated
+13,"3","Arbitrary number of factors","reflect over single and paired paths","128 products verified",evaluated
+14,"3","Faulty cube prescribed endpoint pair","split across differing coordinate","2667 pairs",evaluated
+15,"3","Two odd factors both endpoints","rectangular endpoint criterion","exact scoped extension",evaluated
+16,"3","Constructive cycle census","nonbinary products to length four","114 verified cycles",evaluated
+17,"4","Signed arc weights","directed matrix-tree identity","global necessary parity test",evaluated
+18,"4","Independent exact determinant","literal Leibniz vs parent-chain census","20452 checks",evaluated
+19,"4","Minimal cut obstruction","all labelled simple binary hosts through size five","checked",evaluated
+20,"4","Noncut check","exact Hamilton subset paths through size five","parity-eligible failures all have graph articulation",evaluated
+21,"4","Search 2-connected failures","bounded randomized structural test at orders six and seven","first certificates both orders",evaluated
+22,"4","Human six-vertex certificate","two equal-color cut vertices with even components","cannot start",evaluated
+23,"4","Independent six-state oracle","endpoint subset dynamic program","0 impossible; 144 reachable subsets",evaluated
+24,"4","Scope discrimination","differentiate paths from cyclic listing and both endpoints","unrestricted starting criterion not claimed",evaluated
+25,,"Unrestricted all-start criterion",,,not tested
+26,,"Classify at least three odd factors with two prescribed ends",,,not tested
+27,,"Both endpoints for mixed alphabet punctured products",,,not tested
+28,,"Compute full order-six census",,,not tested
+29,,"Exclude parity-obstructed starts with all balanced even separators",,,not tested
+30,,"Determine complexity of deciding allowed starts in general pivot graphs",,,not tested
+31,,"Find biconnected failure for ternary parents",,,not tested
+32,,"Tree-cut decomposition of endpoint conditions",,,not tested
+33,,"Factorized online algorithm with constant delay",,,not tested
+34,,"Lean mechanization of mixed-arity cycles",,,not tested
+35,,"Classify cyclic pivot graphs for all strongly connected hosts",,,not tested
+36,,"Parity signed determinant with arc count >2 via other colorings",,,not tested
+37,,"Enumerate undecided sampled high-search cases",,,not tested
+38,,"Endpoint change via root relocation",,,not tested
+39,,"Hamilton paths containing prescribed branches of state graph",,,not tested
+40,,"Full local signed determinant obstruction catalogue",,,not tested
+41,,"Robust Hamming code faults beyond one forbidden box",,,not tested
+42,,"Vertex-transitive quotient restriction",,,not tested
+43,,"Simultaneous prescribed initial and final forests",,,not tested
+44,,"Classify global cut certificates beyond two cuts",,,not tested
+45,,"Compare complexity to Chen Part II",,,not tested
+46,,"Independent cycle enumeration on larger alphabets",,,not tested
+47,,"Find mixed full and punctured factor two-endpoint criterion",,,not tested
+48,,"Asymptotic number of admissible starts for random hosts",,,not tested
+49,,"Check arbitrary multigraph small-order obstruction minimality",,,not tested
+50,,"Tighter cyclic splicing with arc multiplicity",,,not tested
