@@ -1,14 +1,14 @@
 # A smallest-rank simple binary counterexample to two-color coherence
 
 ## Result
-Section 7 item 3 of Bérczi–Chandrasekaran–Király–Shanmugam [arXiv:2612.26857v1](https://arxiv.org/html/2612.26857v1#S7) asks whether two colors suffice under the singleton deletion hypothesis for **simple binary** matroids. No: there is a simple rank-six counterexample with 13 elements. Exact rank-five and smaller exclusions below are finite, with two independently structured replays. The example is not regular or paving; we do not answer either of those questions, graphic k≥3, or the general k+1 conjecture.
+Section 7 item 3 of Bérczi–Chandrasekaran–Király–Szabo [arXiv:2612.26857v1](https://arxiv.org/html/2612.26857v1#S7) asks whether two colors suffice under the singleton deletion hypothesis for **simple binary** matroids. No: there is a simple rank-six counterexample with 13 elements. Exact rank-five and smaller exclusions below are finite, with two independently structured replays. The example is not regular or paving; we do not answer either of those questions, graphic k≥3, or the general k+1 conjecture.
 
 ## Explicit counterexample and hand proof
 Use integers as binary columns in F₂⁶, with addition given by XOR. Write
-[
+```text
  U_0=\{1,16,17,32,33,48,49\},\qquad
  E=(U_0\setminus\{49\})\cup\{a,b,c,d,e,f,y\},
-]
+```
 where a=2, b=4, c=8, d=13, e=11, f=7, y=15, and mark x=1 and y. The six U-elements lie in the rank-three subspace U=span(1,16,32). All 13 columns are nonzero and distinct. Two base decompositions are
 * E−x: {17,4,8,13,15,32} and {2,11,7,16,48,33};
 * E−y: {1,17,2,4,13,32} and {8,11,7,16,48,33}.
