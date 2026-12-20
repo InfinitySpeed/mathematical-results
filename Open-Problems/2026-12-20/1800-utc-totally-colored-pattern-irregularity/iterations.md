@@ -1,0 +1,4 @@
+# Iteration log
+1. The ordinary uncolored isolated-vertex transformation was the initial candidate. The color-dependent extension count exposed its failure, and yielded isolate-only and separated-edge obstructions. Small host enumeration was used to check the bipartite obstruction.
+2. Tried to classify the minimal one-edge core despite the obstruction. For square Ferrers hosts, a gap of at least two works by range separation, a unit gap by congruence, but equal counts still collide. Adding a host leaf-color singleton changes the load normalization and handles equal positive counts. Literal subset enumeration and exact large-parameter tests support every case.
+3. Isolated the load rather than raw degree and used multiplicative composition. Exact load ceilings for the new Ferrers constructions and the known clique construction permit arbitrary finite palette-separated unions. No connected mixed-pattern claim made.
