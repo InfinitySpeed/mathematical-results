@@ -493,3 +493,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-20 16:30 UTC – Orientation repetition in edge-to-edge triangular tilings](2026-12-20/1630-utc-orientation-injective-triangle-tilings/RESULT.md): every such congruent tiling repeats an orientation, including reflections and all angles; at least half the tiles participate asymptotically in the generic case. Four rounds, 18 assessed and 32 not tested. The arbitrary bounded-tile question remains open.
 
 - [2026-12-20 17:00 UTC – Zero-forcing path extremality](2026-12-20/1700-utc-zero-forcing-path-extremal/RESULT.md): exact marked-edge subdivision recurrence, all cacti proved, adjacent degree-two vertices excluded in a smallest counterexample. Four rounds, 22 assessed, 28 untested; global conjecture open.
+
+- [2026-12-20 17:30 UTC – Locating-dominating partitions](2026-12-20/1730-utc-locating-domination-subdivisions/RESULT.md): all four-cycle-free graphs of degrees two through five except triangle components; arbitrary minimum degree three without four-cycles and all mixed edge lengths ≥3. Four rounds, 16 assessed, 34 untested; general question open.
