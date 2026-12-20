@@ -1,3 +1,4 @@
+{
 
 const F=[1n]; for(let i=1;i<=128;i++)F[i]=BigInt(i)*F[i-1];
 function Jscaled(a,b){ // Gamma ratios at p=2; result N/D * pi^(h/2)
@@ -11,9 +12,7 @@ function compare(x,y){const e=x[2]-y[2];let a=x[0]*y[1],b=y[0]*x[1];
  return a>b;}
 for(let a=1;a<=20;a++)for(let b=1;b<=20;b++){let x=B(a,b); if(!compare(x,[1n,1n,0]))throw Error('p2 positivity');exact++;
  if(!compare(B(a+1,b),x)||!compare(B(a,b+1),x))throw Error('coordinate');monotone+=2;}
-for(let a=1;a<=15;a++)for(let b=1;b<=15;b++){let m=a+b; // product cube moments and sum octahedron moment formulas
- const cubeM=2n**BigInt(m), crossM=2n**BigInt(m+1), crossD=F[m+2];
- if(cubeM*crossM*3n!==2n**BigInt(2*m+1)*3n||crossD!==F[m+2])throw Error('endpoint');
+for(let a=1;a<=15;a++)for(let b=1;b<=15;b++){
  const [n0,d0,h0]=B(a,b),[n1,d1,h1]=B(a+2,b);
  if(!compare([n1,d1,h1],[n0,d0,h0]))throw Error('matrix block > volume term');sp++;
  }
@@ -29,6 +28,8 @@ for(const [a,b] of [[1,1],[1,3],[2,2],[2,4],[3,4],[4,5],[5,7],[8,3]]){
 }
 console.log(JSON.stringify({exact,monotone,sp,diagnostics:diag.length,examples:diag.filter(t=>t[2]===2)}));
 
+}
+{
 const abs=x=>x<0n?-x:x;
 function gcd(a,b){while(b)[a,b]=[b,a%b];return abs(a);}
 const Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);const g=gcd(a,b);return [a/g*BigInt(b<0n?-1:1),abs(b)/g];};
@@ -63,3 +64,4 @@ for(const X of [K,O])if(slices(X).map(show).join()!==moments(X).map(show).join()
 const dis=sub(add(normDet,Q(1)),normT),prismBlockMinBound=add(m(Q(1,1),normV),normT);
 if(dis[0]<=0n)throw Error();
 console.log(JSON.stringify({detOfNormalizedDifference:show(dis),prismTrace:show(prismBlockMinBound),independentIntegrations:2}));
+}
