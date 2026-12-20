@@ -33,7 +33,7 @@ function scan(S,outer){
 let nscan=0;
 for(let d=1;d<=15;d++)for(let c=d;c<=15;c++)for(let a=c;a<=c+d;a++)for(let b=c;b<=a;b++)if(a+b+c+d>=6){nscan++;scan([a,b,c,d],false);}
 for(let c=1;c<=4;c++)for(let d=1;d<=c;d++)for(let a=c+d+1;a<=9;a++)for(let b=c;b<a;b++)if(a<=b+c&&a*d+b*c<=9*d)scan([a,b,c,d],true);
-return {edges,total,nscan,needed:need.length,ratio:sources.length,checks:38};
+return {edges,total,nscan,needed:need.length,ratio:sources.length,localCertificates:certs.small.length+certs.fourLeaves.length+certs.filler.length};
 }
 function oddA(Ns){
 const assert=(x,m)=>{if(!x)throw Error(m)};
