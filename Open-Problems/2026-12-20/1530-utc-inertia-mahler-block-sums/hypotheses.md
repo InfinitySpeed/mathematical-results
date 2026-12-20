@@ -1,0 +1,9 @@
+# Ledger: 17 assessed in four adaptive rounds; 33 not tested
+
+**Round 1 — from the published cylinder to completely independent blocks.** (1) Cross moments vanish by block reflections, proved. (2) Polar gauges trade p and q, proved by Hölder. (3) Volume block beta coefficient, proved by layer scaling. (4) Inertia coefficients use u+2 rather than u, proved; common volume scaling is false. (5) Exact invariance at p=1/∞ apart from the other block's volume, proved.
+
+**Round 2 — whether interior p weakens the endpoint inequality.** (6) No weakening, strict interior increase over endpoint, proved by trigamma. (7) Dual reciprocity p↔q, proved. (8) Peak uniquely at 2, proved. (9) Coefficient strictly increases with a block dimension, proved, 800 exact p=2 checks. (10) Optimal dimension-free directional boost at (3,1), proved, 225 exact dimension comparisons of directional vs volume factors. (11) Explicit lower log bound g''(1)/(pq), proved. 400 exact p=2 strict signs and 40 quadrature controls were run, not counted as separate hypotheses.
+
+**Round 3 — trace consequences motivated by the exact blocks.** (12) Arbitrarily large dimensions' trace bound alone implies ordinary volume Mahler, proved by cube extrusion. (13) Finite-dimensional volume-deficit inequality from a certified trace dimension, proved. (14) Repeated products amplify a volume deficit exponentially in the number of copies, proved. (15) Multi-sum closure and endpoint equality test under factor assumptions, proved.
+
+**Round 4 — test whether closure is already covered by unconditionality.** (16) Generic hexagonal prism shows it is not, proved via its automorphism group. (17) Its exact normalized trace and strict spectral bounds, verified by two independent rational integrations. The other 33 hypotheses were not tested. No local or conditional result is counted as solving the full conjectures.
