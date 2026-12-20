@@ -1,6 +1,6 @@
 # An inversion-preserving bijection for Behrend’s permutation stratum
 
-For every n, one bijection sends all minus-one-free alternating sign triangles (ASTs) of order n to permutation matrices of order n, preserving the inversion number and **both exact zero boundaries** in Behrend’s conjecture. The result does not cover arrays with minus ones. The full conjecture combines [Ayyer–Behrend–Fischer, Theorem 5.5](https://arxiv.org/abs/1611.03823) and [Gangl’s two-boundary specialization](https://arxiv.org/html/2612.28892v1), and is stated in [Fischer, §8](https://arxiv.org/abs/1804.07054). We found no matching explicit bijection in the sources checked; this is not a priority guarantee.
+For every n, one bijection sends all minus-one-free alternating sign triangles (ASTs) of order n to permutation matrices of order n, preserving the inversion number and **both exact zero boundaries** in Behrend’s conjecture. The result does not cover arrays with minus ones. The full conjecture combines [Ayyer–Behrend–Fischer, Theorem 5.5](https://arxiv.org/abs/1611.03823) and [Gangl’s two-boundary specialization](https://arxiv.org/html/2612.28892v1), and is stated in [Fischer, §8](https://arxiv.org/abs/1804.03630). We found no matching explicit bijection in the sources checked; this is not a priority guarantee.
 
 For lower bounds l,r on the two zero boundaries, put L=n−1−l and R=n−1−r. If l+r≥n both sets are empty. Otherwise the common inversion polynomial in this stratum is
 
