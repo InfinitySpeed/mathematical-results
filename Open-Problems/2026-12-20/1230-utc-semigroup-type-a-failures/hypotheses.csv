@@ -1,0 +1,51 @@
+id,round,hypothesis,disposition
+1,1,Two times kth gap forces reflected low nongaps,proved
+2,1,Type A might occur with no positive nongap below cutoff,refuted in natural domain
+3,1,k=2 can admit Type A,excluded
+4,1,Large gap upper cap from high-positive pairs,proved
+5,1,Type A parameters require k independent large integers,refuted: k-2 suffice
+6,1,Gap inventory uniquely recovers the semigroup,proved
+7,2,All closure constraints reduce to three summand types,proved and replayed
+8,2,The cutoff bounds the large large tests uniformly in k,proved for fixed k
+9,2,Exact count admits fixed-dimensional Presburger formulation,proved
+10,2,Quasipolynomial is eventually single variable,proved using Woods
+11,2,No extra overcount in natural-domain condition,proved and replayed
+12,3,Low minimum at most half is full dimensional,refuted: forces arithmetic equality
+13,3,Free gaps past threshold plus minimum are full dimensional,refuted: forces arithmetic equality
+14,3,Interior candidates may fail on additive hyperplanes,proved and observed
+15,3,Bounded number of anchor shifts alters leading term,refuted by strip comparison
+16,3,A marked high pivot counts merged full-dimensional lanes,proved bijection
+17,3,Exponent k-2 is attained across all fixed k,proved with uniform leading coefficient per residue
+18,4,k=3 exact formula,proved and replayed
+19,4,k=4 one-small case equals interval count,proved and replayed
+20,4,k=4 two-small case reduces to linear collisions,proved and replayed
+21,4,k=4 eventual period divides sixty,proved and verified
+22,4,k=4 period may be a proper divisor of sixty,refuted with exact coefficient replay
+23,4,Natural-domain exceptional case eliminates a=0 only generically,refuted: exact elimination
+24,4,Independent semigroup-tree counts match compressed finite search,verified through genus 16
+25,-,General exact quasiperiod bound as function of k,not tested
+26,-,Minimal period for k=5,not tested
+27,-,Leading coefficient at fixed k for type B,not tested
+28,-,Mixed type A and B count,not tested
+29,-,Orbit Type A avoidance for k=4,not tested
+30,-,Uniform approximation with k growing like log g,not tested
+31,-,Uniform approximation with k growing like sqrt g,not tested
+32,-,Exact second coefficient for all k,not tested
+33,-,Quasiperiod may grow faster than exponential,not tested
+34,-,Polynomial formula for only prime genera,not tested
+35,-,General consecutive differences nonnegative,not tested
+36,-,Full genus ratio using effective constants,not tested
+37,-,Distribution of conductor among atypical candidates,not tested
+38,-,Distribution of minimal generator above cutoff,not tested
+39,-,Count by fixed multiplicity,not tested
+40,-,Joint count by top-gap rank of 2Fk,not tested
+41,-,Gap position relative to F for all k,not tested
+42,-,Monotonicity of t_g_r,not tested
+43,-,First moment over depths,not tested
+44,-,Exact formulas at k=5,not tested
+45,-,Unimodality in cutoff index,not tested
+46,-,Finite list of all feasible large free offsets,not tested
+47,-,Double-orbit failure rate,not tested
+48,-,Sharp error near upper natural cutoff,not tested
+49,-,Enumeration with output-sensitive delay,not tested
+50,-,Machine-formalized proof,not tested

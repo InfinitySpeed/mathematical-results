@@ -473,3 +473,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-20 11:30 UTC** — [Universal corona log-concavity](2026-12-20/1130-utc-universal-corona-log-concavity/): no nonempty universal attachment, even with connected cograph bases; arbitrarily many distinct failed local inequalities, and activity 1 is the unique universal unimodality tilt in the missing-edge family. Four rounds, 19 tested and 31 deferred.
 
 - **2026-12-20 12:00 UTC — [Alternating defect blocks of radial Moore graphs](2026-12-20/1200-utc-noncommuting-radial-moore/RESULT.md).** Every-radius equitable partition, radius-two center classification and prime spectral exclusions, independent exact nonexistence at degree four and in the degree-five full-star case. Four rounds, 27 assessed / 23 deferred. General commutativity remains open.
+
+- **2026-12-20 12:30 UTC — [Type-(A) failures in numerical semigroups](2026-12-20/1230-utc-semigroup-type-a-failures/RESULT.md).** Sharp leading growth for every fixed k, exact quasipolynomial structure and k=3/4 formulas, answering the counting clause of Question 8.2. Four rounds, 24 assessed and 26 deferred.
