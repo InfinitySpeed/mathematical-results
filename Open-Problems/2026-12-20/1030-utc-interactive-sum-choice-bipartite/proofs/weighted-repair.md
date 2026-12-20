@@ -1,26 +1,26 @@
 # Sequential weighted repair for adaptive list coloring
 
 Let ISC denote the Bonamy–Meeks interactive sum choice number and SC the static sum choice number. Define
-[
+$$
 F(w,q)=\max\{t\ge 0:\ \sum_{j=1}^t\lceil j/w\rceil\le q\}
 \quad (w\in\mathbb{Z}_{>0},\ q\in\mathbb{Z}_{\ge0}).
-]
-For (0le ple q), on a complete bipartite graph,
-[
+$$
+For $0\le p\le q$, on a complete bipartite graph,
+$$
 \operatorname{ISC}(K_{p,q})\le p+q+\sum_{i=1}^{p}F(i,q)
 \le p+q+\sqrt{2q}\sum_{i=1}^{p}\sqrt i.
-]
-Thus the explicit excess in Bonamy–Meeks Theorem 4.2 decreases from (p^2\sqrt{2q}) to asymptotically at most ((2\sqrt2/3)p^{3/2}\sqrt q). This improves that bound, not a measured runtime or an optimality claim for the game. Optimizing the threshold in their heavy-light decomposition also improves the order to (p^{3/2}\sqrt q): remove every first-color group of size above t in the large part at cost at most (pq/(t+1)); the remaining uniform repair costs at most (p^2t). This gives leading constant at most 2 when (q/p\to\infty), compared with (2\sqrt2/3) here as (p\to\infty). We credit this derivative comparator; the new strategy avoids the heavy-group prefilter and gives an explicit floor formula valid for every size.
+$$
+Thus the explicit excess in Bonamy–Meeks Theorem 4.2 decreases from $p^2\sqrt{2q}$ to asymptotically at most $$2\sqrt2/3$p^{3/2}\sqrt q$. This improves that bound, not a measured runtime or an optimality claim for the game. Optimizing the threshold in their heavy-light decomposition also improves the order to $p^{3/2}\sqrt q$: remove every first-color group of size above t in the large part at cost at most (pq/(t+1)); the remaining uniform repair costs at most (p^2t). This gives leading constant at most 2 when $q/p\to\infty$, compared with $2\sqrt2/3$ here as $p\to\infty$. We credit this derivative comparator; the new strategy avoids the heavy-group prefilter and gives an explicit floor formula valid for every size.
 
 ## Weighted trial lemma
 
 Start with q objects carrying a current color. Each object incurs at most w requests if the selected color equals its current color. A player sees trial colors sequentially, with no repeats. The i-th candidate costs i−1 after the mandatory first request, plus at most w times the number of objects of its color. If the first t+1 candidates all exceed budget t, their object counts must be at least ceil((t+1)/w), ceil(t/w), ..., ceil(1/w). The candidate colors are distinct, so the object count violates the defining inequality for t=F(w,q). Trial counts and hypothetical repair cost are assigned before acting; only the chosen candidate induces any repairs. The standalone weighted trial bound is optimal: make the first t colors have multiplicities ceil(t/w), ..., ceil(1/w), with leftover objects placed arbitrarily, and then every one of those candidates costs at least t even if every object has the assigned cost w. This does not claim optimality in the graph game, where the actual cost may be less.
 
 For the closed formula take a maximal integer a satisfying w a(a+1)/2≤q. Then
-[
+$$
 F(w,q)=wa+\left\lfloor\frac{q-wa(a+1)/2}{a+1}\right\rfloor.
-]
-This follows by grouping the summands into blocks of w equal ceilings. Also (F(F+1)\le2wq).
+$$
+This follows by grouping the summands into blocks of w equal ceilings. Also $F(F+1)\le2wq$.
 
 ## Strategy for K_{p,q}
 
