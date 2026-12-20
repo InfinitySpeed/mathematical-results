@@ -1,0 +1,51 @@
+id,round,hypothesis,disposition
+1,R1,Radius-k row counts force exactly one surplus at a noncentral row,proved by walk accounting
+2,R1,A repeat may fix the source vertex,refuted by reversal parity of closed walks
+3,R1,Defect parity partition requires commutativity,refuted by unconditional kernel-invariance proof; not an existence claim
+4,R1,Centers can share a noncentral neighbor,excluded by equitable side and duplicate length-two walk
+5,R1,Same-side Moore count survives all radii,proved by unique internal walks; 4000 recurrence tests
+6,R1,Attached side can contain an internal edge,excluded by duplicate walk from center
+7,R2,Center graph may have disconnected components at radius two,excluded by internal two-hop property
+8,R2,Center graph must always be regular or a star,proved by complement degrees
+9,R2,An unattached vertex forces c at most d,proved by distinct private-set neighbors
+10,R2,Unattached-free regular center constrains d quadratically,proved by exact incidence equation
+11,R2,An unattached-free star center has d leaves,proved
+12,R2,Private center sets of size one are possible,excluded by kernel cells
+13,R2,Private sets of nonadjacent centers connect by matchings,proved perfect
+14,R2,Private sets of adjacent centers can have crossing edges,excluded by unique walk
+15,R3,Prime 2p-modes occur only on multiples,proved by angles; 40392 mode evaluations
+16,R3,Trace computable from internal adjacency degrees,proved via orthogonal projection
+17,R3,Non-square norm suffices for quadratic split exclusion,proved by field norm
+18,R3,An isolated defect cycle of length six can occur in degrees at least five,excluded by trace and arithmetic
+19,R3,The same trace contradiction excludes size five immediately,refuted as a proof route; equality forces inner C5 and c at most d−2
+20,R3,Length 14 can be isolated from longer multiples,excluded for all degrees
+21,R3,Length 22 can be isolated from longer multiples,excluded for all degrees
+22,R3,Fixed higher odd primes give eventual isolation exclusion,proved by non-square norm asymptotics
+23,R3,Higher-radius irreducibility implies side trace −dim/k,proved conditional only
+24,R4,Noncommuting cubic solutions exist,excluded; both searches reproduce 12 commutative completions
+25,R4,A degree-four graph can survive,excluded by two exact censuses
+26,R4,A degree-five full-star-center graph can survive,excluded by two exact permutation replays
+27,R4,Degree-six full star using only cyclic translations survives,excluded in translation model only; 143872 triangle-free configurations
+28,-,Unrestricted degree-five census,not tested
+29,-,Unrestricted degree-six full star,not tested
+30,-,Prime-power defect block modes,not tested
+31,-,Composite odd half-size without prime side blocks,not tested
+32,-,Even half-sizes and cross-mode overlap,not tested
+33,-,Graph with only length-ten defect components and nonempty U,not tested
+34,-,Length-ten component with longer multiples present,not tested
+35,-,All mixed sizes in degree five,not tested
+36,-,Ring of only length-eight components,not tested
+37,-,Smallest possible pair of linked prime modes,not tested
+38,-,Two independent centers with equal-size private partitions,not tested
+39,-,Exact realizability of exceptional pair (7,10),not tested
+40,-,Exact realizability of exceptional pair (43,50),not tested
+41,-,Exact realizability of exceptional pair (3193,3250),not tested
+42,-,Quantitative eventual threshold uniform in p,not tested
+43,-,Norm splitting beyond p=11 for every d,not tested
+44,-,Full star with affine rather than cyclic permutations in degree six,not tested
+45,-,Degree-seven full star,not tested
+46,-,Block-specific adjacency reconstruction via projector intersections,not tested
+47,-,General irreducibility at radius three,not tested
+48,-,Noncommuting construction at radius three,not tested
+49,-,Commute theorem with unbounded composite blocks,not tested
+50,-,Full Problem 4.1,not tested
