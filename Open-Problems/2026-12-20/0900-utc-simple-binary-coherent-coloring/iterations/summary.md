@@ -1,0 +1,5 @@
+# Four adaptive rounds
+1. Try simplifying the source obstruction while exactly preserving colors. A disjoint tight rank-three subspace works; a disjoint rank-two binary space has insufficient padding for two colors. Switched to an overlapping rank-three pad.
+2. Enumerate all normalized tight simple instances through rank five and examine hyperplane intersections. No obstruction; established a matroid-union circuit reduction so off-tight instances do not evade the exclusion.
+3. Attach a doubled tag and an extra projected copy in dimension six. Exact search found two positive obstruction witnesses for q=1 and extra tags outside span(16); identified the one-from-each-pair quotient parity proof and stored literal base decompositions.
+4. Independently re-run lower ranks with zero-XOR subset dynamic programming and coordinate orbit weights, audit all singleton marks on seven rank-six decks, and generalize the disjoint padding method to arbitrary fixed k. Tests of regular/paving and an all-rank-six atlas remain open/deferred.
