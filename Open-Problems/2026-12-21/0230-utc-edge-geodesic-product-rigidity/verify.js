@@ -159,3 +159,9 @@ for(let n=2;n<=4;n++){
  out.push({n,count});
 }return out;
 })());
+console.log((()=>{
+ const n=4,m=4,G=(s)=>{const o=[];function go(x,y,E){if(x===n-1&&y===(s===1?m-1:0)){o.push(E);return;}for(let [u,v] of [[x+1,y],[x,y+s]])if(u<n&&v>=0&&v<m){let a=x*m+y,b=u*m+v,k=BigInt(Math.min(a,b)*n*m+Math.max(a,b));go(u,v,E|1n<<k);}}go(0,s===1?0:m-1,0n);return o;};
+ const f=G(1),g=G(-1);let tests=0;
+ for(let i=0;i<f.length;i++)for(let j=0;j<i;j++)if(!(f[i]&f[j]))for(let k=0;k<g.length;k++)for(let l=0;l<k;l++)if(!(g[k]&g[l])){tests++;if(!((f[i]|f[j])&(g[k]|g[l])))throw Error("unexpected packing");}
+ return {checksForFourPacking4x4:tests};
+})());
