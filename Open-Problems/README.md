@@ -556,3 +556,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - [2026-12-21 15:30 UTC – Three-token independence on odd cycles](2026-12-21/1530-utc-three-token-odd-cycle/): exact values 15, 38 and 75 at n=7,9,11; 14 tests across three stages, 36 not tested; no all-order result.
 
 - [2026-12-21 16:00 UTC – Domination root −4](2026-12-21/1600-utc-minus-four-domination-order/RESULT.md): sufficient asymptotic minimum-degree coefficient 0.631→0.317 versus the classical modulus test, plus exact finite family exclusions. Four rounds, 22 proof targets or hypotheses assessed, 28 deferred; minimum order still 12–15.
+
+- **2026-12-21 16:30 UTC — [All-bijections antimagic characterization](2026-12-21/1630-utc-universal-antimagic/RESULT.md).** Exact pair criterion for every simple graph answers the all-bijections tree question; exact degree-list feasibility and first three nonstar minimum orders 20, 1,309, and 3,756,788. Four rounds, 19 assessed, 31 not tested. Distinct from the local-chromatic gap and arbitrary-label-set existence.
