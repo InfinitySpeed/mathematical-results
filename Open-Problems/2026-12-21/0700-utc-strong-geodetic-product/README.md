@@ -1,0 +1,10 @@
+# Public baseline: the strong geodetic number of the prism-counterexample family
+
+UTC gate: 2026-12-21 07:00 occurrence. Target: determine sg(G_{k,n} □ K_n) for all integers k ≥ 4, n ≥ 2. A strong geodetic set fixes one shortest path per unordered pair of its vertices and these paths must cover all vertices. The base graph replaces every edge of K_k by n independent paths of length two and then adds a universal vertex.
+
+- [Gledel–Iršič–Klavžar, Theorem 7.1 and §7](https://arxiv.org/html/1803.11423#S7): exact sg(G_{k,n}) = binom(k,2)(n−1)+k, and constructive upper bound sg(G_{k,n} □ K_n) ≤ kn+1. This paper already disproved the original prism monotonicity conjecture (specialize n=2); reproving that is not progress. Their higher-diameter construction is a different target.
+- [Iršič–Klavžar, Problem 3.5 and Conjecture 3.4](https://arxiv.org/abs/1708.02414): the original Cartesian product question and conjecture are background, not open questions proposed here. Their products of complete graphs do not include the base graph here.
+- [Klavžar–Manuel, grid-like architectures](https://doi.org/10.1007/s40840-018-0609-x) and [Iršič–Konvalinka, complete multipartite graphs](https://arxiv.org/abs/1806.00302): study distinct base graph families. Complete multipartite tractability follow-up is not an exact result for G_{k,n}.
+- Searches used the author names, the theorem number, “parallel paths”, “universal vertex”, “prism counterexample”, and “kn+1”. The public rotation index did not contain the family. No exact matching lower bound was located; this is a literature search conclusion, not priority certification or a claim that the original authors explicitly posed this strengthening.
+
+A matching lower bound for all k,n would finish the exact-value gap. An extension to arbitrary incidence patterns or unequal multiplicities would be reported separately and only if rigorously proved.
