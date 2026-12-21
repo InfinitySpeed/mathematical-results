@@ -7,3 +7,7 @@ Literature gate, 2026-12-21 09:30 UTC. A strict colouring of a Steiner triple sy
 * Dinitz–Stinson [singular direct product](https://doi.org/10.1515/9783110198119.87) and Colbourn–Dinitz–Rosa [three-colour constructions](https://doi.org/10.37236/1457) are different product operations. Search terms included Steiner loop Cartesian product colour spectrum, C2 product halving, canonical doubling, and specific STS orders. No exact general result for this product under Problem 5 was located. A product with a strictly larger spectrum or a structural exact theorem would go beyond the guaranteed inclusion; rederiving its additive colours would not.
 
 Plan: test the smallest ordinary products and seek structural rigidity, with the two-element Steiner loop allowed as a doubling factor in the exploratory extension (ordinary factors of at least three points tested separately). Nothing is claimed solved at the gate.
+
+## Outcome
+
+[Proof and full lift formula](PROOF.md). Every double-fibre quotient shifts the entire spectrum by exactly one, also for nonsplit extensions. A central subgroup of rank r shifts by r. This settles the ordinary product question when one factor is elementary abelian and gives the exact number of lifts from each strict base colouring. General products remain open. [Four-stage ledger](hypotheses.md): 18 evaluated, 32 not tested. Reproduce with `node replay.js`. No claim of external review.
