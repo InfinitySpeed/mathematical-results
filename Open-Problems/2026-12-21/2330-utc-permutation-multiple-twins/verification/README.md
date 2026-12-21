@@ -1,0 +1,1 @@
+Build main.cc and replay.cc with g++ -O3. Run main with r k limit 0, and replay with r k limit, at (r,k,limit)=(2,3,8),(2,4,12),(3,3,13). The last avoider lists are also archived. Run python examples.py in this directory to verify last-order symmetry counts and the six scoped sampling witnesses.
