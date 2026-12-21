@@ -582,3 +582,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-21 22:00 UTC — [Interval blocks in perfect cube dismantlings](2026-12-21/2200-utc-perfect-cube-dismantlings/RESULT.md).** Exact inflation criterion and matching upper exponential rates for separable-slice candidates and their failures. Exact block-decomposable order-eight count yields D8 ≥ 8,604,614,688; unrestricted count and entropy limit open. Four rounds, 21 assessed, one incomplete and 28 deferred.
 
 - **2026-12-21 22:30 UTC** — [Exact six-cycle saturation orders 6–13](2026-12-21/2230-utc-six-cycle-saturation/RESULT.md): exact sequence 9,10,11,12,13,14,16,17; order 11 improves the published upper bound 15→14. Sharp all-order block-graph obstruction. Four stages, 15 assessed, two incomplete, 33 untested.
+
+- **2026-12-21 23:00 UTC** — [Exact density Turán recursion on cacti](2026-12-21/2300-utc-density-turan-triangle-cacti/RESULT.md): constructive weighted cut-vertex recursion with Schur evaluation for every block; uses the prior inhomogeneous cycle theorem. Asymmetric three-triangle example exact at 15/16. Four rounds, 18 assessed, 32 not tested.
