@@ -1,0 +1,1 @@
+1. Scope gate and matching-port merge. 2. Replaced bulk cycle factors with edge/cycle factors and P2/P3 growth. 3. Sparsified the factors and obtained a lower bound via a classical regular articulation graph. 4. Two small/large bootstraps and an explicit matched-leaf auxiliary tree sharpen the leading coefficient. All 50 entries and their statuses are recorded in the ledger.
