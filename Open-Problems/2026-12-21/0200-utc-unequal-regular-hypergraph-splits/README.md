@@ -10,3 +10,14 @@ A j-row binary block has constant row sum N, and repeated columns are allowed. F
 - [Bringmann–Wellnitz, On Near-Linear-Time Algorithms for Dense Subset Sum](https://doi.org/10.1137/1.9781611976465.107), related subset-sum interval results, not an exact regular splitting criterion.
 
 Checked alternate descriptions (d-blocks, unequal multi-splitting, prescribed colour counts, Hilbert bases, regular multihypergraph degrees) and the existing branch index. Target: derive an exact criterion for unequal quota profiles at all small row counts and for a provable large-parameter regime at any row count, with explicit exceptions and a meaningful numerical gain over the two-part sufficient cutoffs. The unsolved part is the small-quota regime at arbitrary j and unrestricted p; no claim that the two-part result is open. No experiments completed when writing this ledger.
+
+## Outcome
+
+[Proofs and scope](RESULT.md):
+
+1. Necessary divisibility for every unequal quota profile; exact arbitrary-colour classification for one through five rows.
+2. Better large-profile sufficient cutoffs for every row count. The six-row pair (minimum; total) improves from (657;1305) to (305;549); the seven-row pair from (5120;36864) to (1331;3762). These are not optimal cutoffs.
+3. An exact finite catalogue in the dominant-quota regime, proving eventual periodicity with period dividing P_j once the smaller quotas are fixed.
+4. 41 explicit six-row obstructions (33 beyond the exact five-row test), and 188 seven-row witnesses from a nine-basis bank. The concrete sizes 55 and 223 respectively can fail even with another quota an arbitrarily large positive multiple of P_j. Not a complete six- or seven-row classification.
+
+Four rounds, [28 assessed and 22 deferred](hypotheses.md). [Literal verifier](verification/check.js) with [witness bank](verification/witnesses.json); [basis census and residue DP](verification/census.js). Both can run directly with Node.js. The authoritative comparison for the numerical cutoffs is with the printed sufficient bounds in Prajapati v1, not with hypothetical optima. No priority claim beyond the sources searched.
