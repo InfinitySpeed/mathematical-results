@@ -11,7 +11,7 @@ int main(int argc,char**argv){
   vector<unsigned>C(F+1);vector<I> W(F+1);
   W[F]=1;for(unsigned S=1;S<=F;S++){unsigned a=S&-S;C[S]=C[S^a]|A[__builtin_ctz(a)];W[F^C[S]]+=p[__builtin_popcount(S)];}
   I D=W[0]; vector<pair<int,I>> use;
-  for(int b=b0;b<=b1;b++){if(D%q[b])continue;use.emplace_back(b,(D/q[b])*p[b-1]);graphs_possible[k][b]++;}
+  for(int b=b0;b<=b1;b++){if(D%q[b])continue;use.emplace_back(b,-(D/q[b])*p[b-1]);graphs_possible[k][b]++;}
   if(use.empty())return;
   for(unsigned A0=1;A0<=F;A0<<=1)for(unsigned mask=0;mask<=F;mask++)if(mask&A0)W[mask]+=W[mask^A0];
   for(auto[b,T]:use)for(unsigned U=1;U<=F;U++){
