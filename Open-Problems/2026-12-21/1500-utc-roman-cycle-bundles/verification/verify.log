@@ -1,0 +1,6 @@
+near 8 10 -1 0 (False, 2132)
+near 8 10 -1 1 (False, 2131)
+near 8 10 1 2 (False, 2121)
+near 9 10 1 1 (False, 2205)
+near 8 5 -1 0 (True, 10)
+50 checks; perfect cases 10
