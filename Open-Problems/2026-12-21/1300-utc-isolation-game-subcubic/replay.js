@@ -6,6 +6,8 @@ function signature(A) {
  return Q.map(u=>root(u,-1)).sort()[0];
 }
 function games(A, edgeMode=false) {
+ if(!edgeMode)return dense(A);
+ edgeMode=false;
  const n=A.length, N=A.map((x,i)=>x.reduce((m,v)=>m|(1<<v),1<<i)), E=[];
  for(let i=0;i<n;i++)for(const j of A[i])if(i<j)E.push((1<<i)|(1<<j));
  const K=N.map(x=>E.reduce((s,e,i)=>s|((e&x)?1<<i:0),0)), M=[new Map(),new Map()];
@@ -92,6 +94,22 @@ function extensions(N,cap){
   if(n<N)for(let u=0;u<n;u++)if(A[u].length<3){const B=A.map(a=>[...a]);B[u].push(n);B.push([u]);nx.set(signature(B),B);}
  }L=[...nx.values()];
  }return overall;
+}
+const big=new Uint8Array(1<<20), marker=new Uint32Array(1<<20);
+let epoch=0;
+function dense(A) {
+ const E=[],n=A.length,N=A.map((a,i)=>a.reduce((s,j)=>s|1<<j,1<<i));
+ for(let i=0;i<n;i++)for(const j of A[i])if(i<j)E.push((1<<i)|(1<<j));
+ const K=[...new Set(N.map(x=>E.reduce((s,e,i)=>s|((e&x)?1<<i:0),0)))];
+ K.sort((x,y)=>x.toString(2).replaceAll('0','').length-y.toString(2).replaceAll('0','').length);
+ const m=++epoch;
+ function f(S,t){if(!S)return 0; const j=S*2+t;if(marker[j]===m)return big[j];
+  let b=t?0:n;
+  if(t){for(let i=0;i<K.length;i++){const T=S&~K[i];if(T===S)continue;const q=1+f(T,0);if(q>b)b=q;}}
+  else {for(let i=K.length-1;i>=0;i--){const T=S&~K[i];if(T===S)continue;const q=1+f(T,1);if(q<b){b=q;if(b===1)break;}}}
+  marker[j]=m;big[j]=b;return b;
+ }
+ const I=(1<<E.length)-1;return [f(I,0),f(I,1)];
 }
 const r=census(19,14), h=fam().filter(a=>a.n>=3), e=extensions(11,7);
 const expect=[[1,[0,0],[0,0,0],[0,0,0,0]],[1,[0,0],[0,0,0],[0,0,0,0]],[1,[1,1],[0,0,0],[0,1,0,0]],[2,[1,2],[0,0,0],[0,1,1,0]],[2,[1,2],[0,0,0],[0,0,2,0]],[4,[2,2],[0,0,0],[0,1,3,0]],[6,[3,3],[0,0,0],[0,2,4,0]],[11,[3,4],[0,0,0],[0,4,7,0]],[18,[3,4],[0,0,0],[0,5,13,0]],[37,[4,4],[0,0,0],[0,6,31,0]],[66,[4,5],[0,0,0],[0,11,55,0]],[135,[5,5],[0,0,0],[0,32,103,0]],[265,[5,6],[0,0,0],[0,64,201,0]],[552,[6,6],[0,0,0],[0,141,411,0]],[1132,[6,7],[0,0,0],[0,262,870,0]],[2410,[6,7],[0,0,0],[0,472,1938,0]],[5098,[7,7],[0,0,0],[0,1012,4086,0]],[11020,[7,8],[0,0,0],[0,2268,8752,0]],[23846,[8,8],[0,0,0],[0,4968,18878,0]]];
