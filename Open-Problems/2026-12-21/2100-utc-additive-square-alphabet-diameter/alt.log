@@ -1,0 +1,26 @@
+Inverse: K lifts, grouped records, products, keys, triples 2647 539 8730 80 44588
+Ordered intermediate records actually processed 1050
+Inverse: K lifts, grouped records, products, keys, triples 1598 321 4461 86 46281
+Ordered intermediate records actually processed 614
+Inverse: K lifts, grouped records, products, keys, triples 1448 290 5196 79 36739
+Ordered intermediate records actually processed 551
+Inverse: K lifts, grouped records, products, keys, triples 1380 295 7591 74 40320
+Ordered intermediate records actually processed 560
+Inverse: K lifts, grouped records, products, keys, triples 1788 352 8919 74 46241
+Ordered intermediate records actually processed 677
+Inverse: K lifts, grouped records, products, keys, triples 1618 344 6450 82 40050
+Ordered intermediate records actually processed 658
+Inverse: K lifts, grouped records, products, keys, triples 1680 335 4883 84 38870
+Ordered intermediate records actually processed 639
+Inverse: K lifts, grouped records, products, keys, triples 2273 460 6055 74 41223
+Ordered intermediate records actually processed 891
+Boundary pairs passing the rectangle bound 201332
+Forward: projections, grids, offsets, observations, keys, triples 300 1338 43652 136648 983 42131
+ALT (-1, -1) []
+ALT (-1, 0) [4, 5, 6]
+ALT (-1, 1) []
+ALT (0, -1) []
+ALT (0, 1) [5, 6, 8, 9]
+ALT (1, -1) []
+ALT (1, 0) [1, 2, 3, 4, 6, 7, 8, 9]
+ALT (1, 1) []
