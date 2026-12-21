@@ -8,6 +8,9 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Geelen: first completed shortest cycle](../Open-Problems/2026-12-21/0830-utc-first-shortest-cycle/) | The universal exponent four, with the exact leading coefficient and asymptotic stability. | Finite-order exact minima. |
+| [Moreira–Versteegen, Question 9.3](../Open-Problems/2026-12-21/1100-utc-syndetic-sumset-obstructions/) | Uniform-density obstruction and optimal leading cardinality scale for sublinear H. | Question 9.4, exact finite-ε threshold, or novelty for Question 9.5. |
+| [Janjić–Kamčev–Tukara, Question 6.1 (large even range)](../Open-Problems/2026-12-21/1000-utc-rainbow-partition-deficit/) | Exact values and extremizers at 68 and all even sizes ≥74. | Odd sizes and other even cases. |
 | [Lange, Conjecture 26](../graph-theory/domination/petersen-singleton-rainbow-domination/) | The singleton three-rainbow domination formula for every parameter in the stated generalized Petersen family. The new proof handles the previously missing infinite case. | The version allowing multiple colours at a vertex. |
 | [Cubic optimization, Question 10.4](../optimization/integer-programming/cubic-orthant-approximation/) | The stated exponential-factor approximation is NP-hard over three nonnegative integers. | Hardness statements outside the specified model. |
 | [Zhang, Remark 7](../Open-Problems/2026-12-14/1400-utc-zhang-four-move-bipartite/) | Exact periods in both stated exceptional families of four-move subtraction games. | Classification for other four-move games. |
