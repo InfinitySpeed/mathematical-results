@@ -1,0 +1,51 @@
+id	stage	claim	status
+1	1	r=0 for all marked trees	refuted by the middle edge of P4
+2	1	r=0 through order three	certified exhaustively
+3	1	r=0 for all marked paths through order fourteen	refuted only by P4 in this range
+4	2	one leaf for every order at most nine	certified exhaustively
+5	2	two leaves for every order at most nine	certified exhaustively
+6	2	choice of orientation changes the answer	refuted by complementing labels
+7	3	only parity obstructs r=0	refuted by an exact six-vertex obstruction
+8	3	all unpinned odd with marked endpoints even obstructs in even order	proved and literal subsets agree
+9	3	parity also obstructs in odd order	refuted by full criterion
+10	3	parity alone can obstruct mixed degree parity among unpinned vertices	refuted by parity exchange
+11	3	middle-edge parity obstruction extends by even leaf additions to the outer vertices of P4	proved
+12	4	the degree-constrained search agrees with full permutations on small budgets	285 independent checks agree
+13	4	one leaf fails on the first parity-free obstruction	refuted by explicit labeling for every attachment vertex
+14	4	canonicalizing a marked edge by rooted halves changes universal counts	654 representatives reduce to 399 marked-edge types
+15	deferred	zero-leaf exact obstruction (caterpillar spine edges)	not tested
+16	deferred	zero-leaf exact obstruction (lobster branch edges)	not tested
+17	deferred	zero-leaf exact obstruction (spider hub edges)	not tested
+18	deferred	zero-leaf exact obstruction (balanced binary trees)	not tested
+19	deferred	zero-leaf exact obstruction (odd subdivision edges)	not tested
+20	deferred	zero-leaf exact obstruction (arbitrary tree edges)	not tested
+21	deferred	one-leaf sufficiency (caterpillar spine edges)	not tested
+22	deferred	one-leaf sufficiency (lobster branch edges)	not tested
+23	deferred	one-leaf sufficiency (spider hub edges)	not tested
+24	deferred	one-leaf sufficiency (balanced binary trees)	not tested
+25	deferred	one-leaf sufficiency (odd subdivision edges)	not tested
+26	deferred	one-leaf sufficiency (arbitrary tree edges)	not tested
+27	deferred	two-leaf universal guarantee (caterpillar spine edges)	not tested
+28	deferred	two-leaf universal guarantee (lobster branch edges)	not tested
+29	deferred	two-leaf universal guarantee (spider hub edges)	not tested
+30	deferred	two-leaf universal guarantee (balanced binary trees)	not tested
+31	deferred	two-leaf universal guarantee (odd subdivision edges)	not tested
+32	deferred	two-leaf universal guarantee (arbitrary tree edges)	not tested
+33	deferred	parity-free structural characterization (caterpillar spine edges)	not tested
+34	deferred	parity-free structural characterization (lobster branch edges)	not tested
+35	deferred	parity-free structural characterization (spider hub edges)	not tested
+36	deferred	parity-free structural characterization (balanced binary trees)	not tested
+37	deferred	parity-free structural characterization (odd subdivision edges)	not tested
+38	deferred	parity-free structural characterization (arbitrary tree edges)	not tested
+39	deferred	nonparity residue obstruction (caterpillar spine edges)	not tested
+40	deferred	nonparity residue obstruction (lobster branch edges)	not tested
+41	deferred	nonparity residue obstruction (spider hub edges)	not tested
+42	deferred	nonparity residue obstruction (balanced binary trees)	not tested
+43	deferred	nonparity residue obstruction (odd subdivision edges)	not tested
+44	deferred	nonparity residue obstruction (arbitrary tree edges)	not tested
+45	deferred	graceful gluing lemma (caterpillar spine edges)	not tested
+46	deferred	graceful gluing lemma (lobster branch edges)	not tested
+47	deferred	graceful gluing lemma (spider hub edges)	not tested
+48	deferred	graceful gluing lemma (balanced binary trees)	not tested
+49	deferred	graceful gluing lemma (odd subdivision edges)	not tested
+50	deferred	graceful gluing lemma (arbitrary tree edges)	not tested
