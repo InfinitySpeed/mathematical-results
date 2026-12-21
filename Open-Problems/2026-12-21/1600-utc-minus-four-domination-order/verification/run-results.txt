@@ -1,0 +1,95 @@
+=== gen8.log ===
+order 8 tested 108331 unique 11117 max edges 100
+=== gen9.log ===
+order 9 tested 2834835 unique 261080 max edges 100
+=== exact7.log ===
+core=1 masks=1 n=12:0,0,0 n=13:0,0,0 n=14:0,0,0
+core=2 masks=1 n=12:0,0,0 n=13:0,0,0 n=14:0,0,0
+core=3 masks=2 n=12:0,0,0 n=13:0,0,0 n=14:0,0,0
+core=4 masks=6 n=12:0,0,0 n=13:0,0,0 n=14:0,0,0
+core=5 masks=21 n=12:8,0,0 n=13:8,0,0 n=14:8,0,0
+core=6 masks=112 n=12:627,230,0 n=13:742,230,0 n=14:857,230,0
+core=7 masks=853 n=12:15186,12330,0 n=13:23019,17334,0 n=14:32520,22338,0
+=== exact8.log ===
+core=8 masks=108331 n=12:2494468,2204693,0 n=13:5119884,4661378,0 n=14:9333615,8218607,0
+=== exact9.log ===
+core=9 masks=261080 n=12:5025080,4679039,0 n=13:12203697,11047143,0 n=14:26772882,24793074,0
+=== gen10-edge14.log ===
+order 10 tested 862116 unique 88802 max edges 14
+=== exact10edge14.log ===
+core=10 masks=88802 n=12:129884,116652,0 n=13:395497,377388,0 n=14:1220606,1127440,0
+=== sparse2.log ===
+order 11 tested 388555 unique 44725 max edges 13
+core=11 masks=44725 n=12:1930,1930,0 n=13:8281,6806,0 n=14:55155,53351,0
+order 12 tested 1504360 unique 164850 max edges 14
+core=12 masks=164850 n=12:178,178,0 n=13:2084,2084,0 n=14:29609,28213,0
+=== feedback12.log ===
+case count 164850 roots 0 controls 660
+=== central-exact-correct.log ===
+core 10 graphs 11989 ; leaves 1 possible 1195 att 1222485 roots 0 ; leaves 2 possible 359 att 367257 roots 0 ; leaves 3 possible 122 att 124806 roots 0
+core 11 graphs 44725 ; leaves 1 possible 3124 att 6394828 roots 0 ; leaves 2 possible 923 att 1889381 roots 0
+core 12 graphs 164850 ; leaves 1 possible 13952 att 57133440 roots 0
+=== central-random-correct.log ===
+core 10 graphs 1400 ; leaves 1 possible 166 att 169818 roots 0 ; leaves 2 possible 44 att 45012 roots 0 ; leaves 3 possible 17 att 17391 roots 0
+core 10 graphs 1400 ; leaves 1 possible 161 att 164703 roots 0 ; leaves 2 possible 57 att 58311 roots 0 ; leaves 3 possible 20 att 20460 roots 0
+core 10 graphs 1400 ; leaves 1 possible 213 att 217899 roots 0 ; leaves 2 possible 86 att 87978 roots 0 ; leaves 3 possible 25 att 25575 roots 0
+core 11 graphs 1400 ; leaves 1 possible 103 att 210841 roots 0 ; leaves 2 possible 37 att 75739 roots 0
+core 11 graphs 1400 ; leaves 1 possible 177 att 362319 roots 0 ; leaves 2 possible 59 att 120773 roots 0
+core 11 graphs 1400 ; leaves 1 possible 281 att 575207 roots 0 ; leaves 2 possible 89 att 182183 roots 0
+core 12 graphs 1400 ; leaves 1 possible 132 att 540540 roots 0
+core 12 graphs 1400 ; leaves 1 possible 150 att 614250 roots 0
+core 12 graphs 1400 ; leaves 1 possible 183 att 749385 roots 0
+=== comparator15-correct.log ===
+ROOT 15 block 9 leaves 5 attachment 9 edges 0,8 1,7 1,8 2,7 2,8 3,5 3,6 4,5 4,6 4,8 5,8 6,7 D=-19440 P=-20480
+core 9 graphs 261080 ; leaves 5 possible 1604 att 819644 roots 64
+=== near.log ===
+deleted 0 cumulative evaluated 0 50 2895 cumulative skipped 1 41 1200 zeros 0 0 0
+deleted 1 cumulative evaluated 0 100 5750 cumulative skipped 2 82 2440 zeros 0 0 0
+deleted 2 cumulative evaluated 0 150 8605 cumulative skipped 3 123 3680 zeros 0 0 0
+deleted 3 cumulative evaluated 0 200 11275 cumulative skipped 4 164 5105 zeros 0 0 0
+deleted 4 cumulative evaluated 0 250 13970 cumulative skipped 5 205 6505 zeros 0 0 0
+deleted 5 cumulative evaluated 0 300 16665 cumulative skipped 6 246 7905 zeros 0 0 0
+deleted 6 cumulative evaluated 0 350 19330 cumulative skipped 7 287 9335 zeros 0 0 0
+deleted 7 cumulative evaluated 0 350 20170 cumulative skipped 8 378 12590 zeros 0 0 0
+deleted 8 cumulative evaluated 0 350 20380 cumulative skipped 9 469 16475 zeros 0 0 0
+deleted 9 cumulative evaluated 0 350 20380 cumulative skipped 10 560 20570 zeros 0 0 0
+deleted 10 cumulative evaluated 1 431 23950 cumulative skipped 10 570 21095 zeros 0 0 0
+=== profiles-fast.log ===
+12 59348 9147 9089 8 85136 edges 56 min degree 3
+13 222117 13425 43284 35 335281 edges 67 min degree 4
+14 836315 57475 85107 6 1351551 edges 79 min degree 4
+=== bip.log ===
+order 12 part 1 multisets 1 connected 1 roots 0
+order 13 part 1 multisets 1 connected 1 roots 0
+order 14 part 1 multisets 1 connected 1 roots 0
+order 12 part 2 multisets 66 connected 55 roots 0
+order 13 part 2 multisets 78 connected 66 roots 0
+order 14 part 2 multisets 91 connected 78 roots 0
+order 12 part 3 multisets 5005 connected 4455 roots 0
+order 13 part 3 multisets 8008 connected 7282 roots 0
+order 14 part 3 multisets 12376 connected 11440 roots 0
+order 12 part 4 multisets 319770 connected 295119 roots 0
+order 13 part 4 multisets 817190 connected 772684 roots 0
+order 14 part 4 multisets 1961256 connected 1884751 roots 0
+=== twins.log ===
+core 1 hosts 1 total 12 0 0 total 13 0 0 total 14 0 0
+core 2 hosts 1 total 12 36 0 total 13 40 0 total 14 44 0
+core 3 hosts 2 total 12 640 0 total 13 792 0 total 14 960 0
+core 4 hosts 6 total 12 8400 0 total 13 11904 0 total 14 16272 0
+core 5 hosts 21 total 12 73920 0 total 13 123480 0 total 14 194880 0
+core 6 hosts 112 total 12 596288 0 total 13 1212288 0 total 14 2267328 0
+core 7 hosts 853 total 12 4203584 0 total 13 10771684 0 total 14 24566400 0
+=== verify.log ===
+order 12 minimum degree sufficient 4
+order 13 minimum degree sufficient 5
+order 14 minimum degree sufficient 5
+order 100 minimum degree sufficient 34
+order 1000 minimum degree sufficient 321
+Counter({'parity/tree cases': 6260, 'strict overlap improvements': 6210, 'direct leaf and modular checks': 873, 'extra sign certificates': 81})
+=== extras.log ===
+120 twin expansions and 180 bipartite literal evaluations passed
+=== valuations.log ===
+4 [(1, 0), (2, 0), (3, 0), (4, 1), (5, 1), (6, 2), (7, 4)]
+6 [(1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 1), (7, 2)]
+8 [(1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (7, 0)]
+10 [(1, 0), (2, 0), (3, 0), (4, 1), (5, 1), (6, 1), (7, 1)]
