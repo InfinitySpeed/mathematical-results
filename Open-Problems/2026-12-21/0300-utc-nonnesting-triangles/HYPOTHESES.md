@@ -29,7 +29,7 @@
 | 25 | 4 | One-A nonconsecutive outsider requires at least a blockers | Exact formula and matching witness. |
 | 26 | 4 | Non-ear all-B outsider requires at least a blockers | Proved and attained. |
 | 27 | 4 | Small changes to the optimal interval system can insert a different triangle | Ruled out below exact min(a,b−2) deletion threshold. |
-| 28 | 2 | Close n=14 in the same bounded search | Unresolved at cap; not a claimed exclusion. |
+| 28 | 2 | Extend exact enumeration to orders 13 and 14 | Order 13 exact at 41; both equality orbits recovered. Order 14 timed out at the state cap, not an exclusion. |
 | 29 | deferred | a global proof of 1/4 | Not tested. |
 | 30 | deferred | classification above verified orders | Not tested. |
 | 31 | deferred | boundary-only reduction | Not tested. |
