@@ -1,0 +1,51 @@
+id	stage	hypothesis	result
+1	1	A size-20 counterexample exists for normalized height 4	refuted exhaustively
+2	1	A size-20 counterexample exists for normalized height 5	refuted exhaustively
+3	1	A size-20 counterexample exists for normalized height 6	refuted exhaustively
+4	1	A size-20 counterexample exists for normalized height 7	refuted exhaustively
+5	1	A size-20 counterexample exists for normalized height 8	refuted exhaustively
+6	1	A size-20 counterexample exists for normalized height 9	refuted exhaustively
+7	1	A size-20 counterexample exists for normalized height 10	refuted exhaustively
+8	2	A four-row counterexample of width at least four exists at size 21	refuted exhaustively
+9	2	A four-row counterexample of width at least four exists at size 22	refuted exhaustively
+10	2	A four-row counterexample of width at least four exists at size 23	refuted exhaustively
+11	2	A four-row counterexample of width at least four exists at size 24	refuted exhaustively
+12	3	Single-long-row ribbon: exact closed coefficient formula	proved; 4495 exact controls
+13	3	Single-long-row ribbon: strict ultra-log-concavity	proved; 309140 inequalities checked
+14	3	Single-long-row ribbon at L=2: all roots real through size 21	refuted at size 21
+15	4	Single-long-row ribbon L=3: counterexample through size 105	refuted by finite Sturm census
+16	4	Single-long-row ribbon L=4: counterexample through size 105	refuted by finite Sturm census
+17	4	Single-long-row ribbon L=5: counterexample through size 105	refuted by finite Sturm census
+18	4	Single-long-row ribbon L=6: counterexample through size 105	refuted by finite Sturm census
+19	4	Independent descent DP disagrees with the exact coefficient formula in sampled target shapes	no disagreement
+20	0	size 21 / normalized height five excluding controls	not tested
+21	0	size 21 / normalized height six	not tested
+22	0	size 21 / normalized height seven or larger	not tested
+23	0	size 22 / normalized height five excluding controls	not tested
+24	0	size 22 / normalized height six	not tested
+25	0	size 22 / normalized height seven or larger	not tested
+26	0	size 23 / normalized height five excluding controls	not tested
+27	0	size 23 / normalized height six	not tested
+28	0	size 23 / normalized height seven or larger	not tested
+29	0	size 24 / normalized height five excluding controls	not tested
+30	0	size 24 / normalized height six	not tested
+31	0	size 24 / normalized height seven or larger	not tested
+32	0	size 25 / normalized height five excluding controls	not tested
+33	0	size 25 / normalized height six	not tested
+34	0	size 25 / normalized height seven or larger	not tested
+35	0	size 26 / normalized height five excluding controls	not tested
+36	0	size 26 / normalized height six	not tested
+37	0	size 26 / normalized height seven or larger	not tested
+38	0	size 27 / normalized height five excluding controls	not tested
+39	0	size 27 / normalized height six	not tested
+40	0	size 27 / normalized height seven or larger	not tested
+41	0	size 28 / normalized height five excluding controls	not tested
+42	0	size 28 / normalized height six	not tested
+43	0	size 28 / normalized height seven or larger	not tested
+44	0	size 29 / normalized height five excluding controls	not tested
+45	0	size 29 / normalized height six	not tested
+46	0	size 29 / normalized height seven or larger	not tested
+47	0	size 30 / normalized height five excluding controls	not tested
+48	0	size 30 / normalized height six	not tested
+49	0	size 30 / normalized height seven or larger	not tested
+50	0	All sizes above 105 for one-long-row ribbons with L≥3	not tested
