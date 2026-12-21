@@ -7,7 +7,7 @@ For |T|≥2 let D_i = sum of a_j over tree neighbors j, plus c_i a_i. Put η_i=1
 * a_i D_i for every such fiber indexed by a nonleaf;
 * the reduced denominator of 1/(a_i a_j) − η_i/(a_i D_i) − η_j/(a_j D_j), for every tree edge ij.
 
-The denominator of zero is one. This is exactly the exponent, with empty lcm one. For a one-vertex tree the connected outputs are cliques; K_n has exponent n for n≥2 and K_1 has exponent one. The formula specializes to m² for the two-vertex independent m-fold path and 2m² for longer independent m-fold paths (Nifa, Lemma 3.2); that case is not novel.
+The denominator of zero is one. This is exactly the exponent, with empty lcm one. For a one-vertex tree the connected outputs are cliques; K_n has exponent n for n≥3, while K_1 and K_2 have exponent one. The formula specializes to m² for the two-vertex independent m-fold path and 2m² for longer independent m-fold paths (Nifa, Lemma 3.2); that case is not novel.
 
 ### Proof
 A divisor of degree zero is integral-Laplacian principal exactly when its real potential can be shifted by one scalar to have integer entries. It suffices to test a multiple of the endpoint difference on each graph edge, since those differences generate all degree-zero divisors. We may additionally test differences of vertices in the same independent fiber, as these too have degree zero.
