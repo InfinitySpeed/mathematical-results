@@ -10,12 +10,10 @@
 | :--- | :--- | :--- |
 | [Geelen: first completed shortest cycle](../Open-Problems/2026-12-21/0830-utc-first-shortest-cycle/) | The universal exponent four, with the exact leading coefficient and asymptotic stability. | Finite-order exact minima. |
 | [Moreira–Versteegen, Question 9.3](../Open-Problems/2026-12-21/1100-utc-syndetic-sumset-obstructions/) | Uniform-density obstruction and optimal leading cardinality scale for sublinear H. | Question 9.4, exact finite-ε threshold, or novelty for Question 9.5. |
-| [Janjić–Kamčev–Tukara, Question 6.1 (large even range)](../Open-Problems/2026-12-21/1000-utc-rainbow-partition-deficit/) | Exact values and extremizers at 68 and all even sizes ≥74. | Odd sizes and other even cases. |
 | [Lange, Conjecture 26](../graph-theory/domination/petersen-singleton-rainbow-domination/) | The singleton three-rainbow domination formula for every parameter in the stated generalized Petersen family. The new proof handles the previously missing infinite case. | The version allowing multiple colours at a vertex. |
 | [Cubic optimization, Question 10.4](../optimization/integer-programming/cubic-orthant-approximation/) | The stated exponential-factor approximation is NP-hard over three nonnegative integers. | Hardness statements outside the specified model. |
 | [Zhang, Remark 7](../Open-Problems/2026-12-14/1400-utc-zhang-four-move-bipartite/) | Exact periods in both stated exceptional families of four-move subtraction games. | Classification for other four-move games. |
-| [Padrol–Philippe: rank-three sweep acycloids](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/) | Finite exclusions through six letters and a sharp six-letter obstruction, with the witness credited to Hughes. | The general rank-three case beyond six letters. |
-| [Mojallal, Questions 6.1 and 6.2](../graph-theory/graph-invariants/fractional-zero-forcing/) | Explicit bounded-degree families answer both questions: degree at most 14 for 6.1 and 6 for 6.2. | Exclusive priority, optimal degree, or Question 6.3. |
+| [Mojallal, Questions 6.1 and 6.2](../graph-theory/graph-invariants/fractional-zero-forcing/) | Explicit bounded-degree families answer both questions: degree at most 14 for 6.1 and 6 for 6.2, compared with independent public solutions at [70](https://www.trureturing.org/research/mojallal-2026-connected-fractional-zero-forcing-gap/) and [15](https://www.trureturing.org/research/mojallal-2026-q62-connected-zero-forcing-gap/). | Exclusive priority, optimal degree, or Question 6.3. |
 | [Tanaka: five-colour threshold for 2x+7y=14z](../combinatorics/ramsey-theory/rado-fourteen/) | Four colours force a monochromatic positive solution; a specific five-colouring avoids one. | The distinct reverse equation. |
 
 ## Selected exact values and complete families
@@ -32,6 +30,13 @@
 | [Liminal burning on square paths](../Open-Problems/2026-12-14/1600-utc-liminal-burning-square-paths/) | Seven exact persistent thresholds in the instances proved. |
 | [Vector subtraction games](../combinatorics/games/vector-subtraction-periods/) | Seventeen new infinite bands with exact linear periods; the unrestricted conjectures remain open. |
 | [Nine-path burning](../Open-Problems/2026-12-15/0400-utc-nine-path-burning/) | **78** is the exact shortest-path threshold for nine path components at square total size. |
+
+## Scoped exact results on named questions
+
+| Question and proof | What is settled | What is not claimed |
+| :--- | :--- | :--- |
+| [Janjić–Kamčev–Tukara, Question 6.1 (large even range)](../Open-Problems/2026-12-21/1000-utc-rainbow-partition-deficit/) | Exact values and extremizers at 68 and all even sizes ≥74. | Odd sizes and other even cases. |
+| [Padrol–Philippe: rank-three sweep acycloids](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/) | Finite exclusions through six letters and a sharp six-letter obstruction, with the witness credited to Hughes. | The general rank-three case beyond six letters. |
 
 ## Independent reproductions and prior solutions
 

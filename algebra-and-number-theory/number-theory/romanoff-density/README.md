@@ -1,5 +1,8 @@
 # Romanoff upper-density certificate
 
+**Historical, not the current best.** [Salavatov, Table 1 and reference 7](https://hexagonmath.org/pdf/2612.02030v1#page=1) credits this certificate and reaches **<0.48926165**, with the same normalization over all integers.
+
+
 The set \(A=\{n\text{ odd}:n=p+2^k\text{ for some prime }p,\ k\ge0\}\) has upper asymptotic density **strictly below \(0.489355130049283\)**, measured among all integers, on this certificate. It is not a statement that the limit defining density exists. The strongest comparison found in the prior literature audit was D. N. Giraudin's [Hexagon preprint, Theorem 1](https://hexagonmath.org/2611.00570v1): \(0.489356157186869\). The improvement is just over \(1.0271\cdot 10^{-6}\).
 
 ## Reproduce

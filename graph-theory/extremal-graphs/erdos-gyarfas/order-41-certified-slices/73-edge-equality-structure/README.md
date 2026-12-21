@@ -1,4 +1,7 @@
 # The 73-edge boundary at order 41: exactly five or six high vertices
+
+**Public baseline update:** Ducoffe and Dumitru certify the general case through order 40. [Cameron Lyons’s public code and proof notes](https://github.com/Cameron-Lyons/formal-math-lab/blob/a20173b3a526fa10324c936594dcb7104ca76031/erdos/64-power-of-two-cycles/notes/order-41.md) report a full exclusion through order 41, not independently replayed here. The local results below are scoped analyses, not an improvement to that reported global cutoff.
+
 A necessary condition for a minimum-edge counterexample; the unrestricted verified order remains 40.
 
 Let G be a minimum-edge EG counterexample on 41 vertices (if one exists) with exactly 73 edges. Write H for vertices of degree at least four, h=|H|, L for induced cubic graph, ell=41−h, m_L=|E(L)|, and b its cycle rank. **Then h∈{5,6}.** The cubic-induced graph is a forest or has only one cycle, and at least two triangles occur in G. The proof first reduces h to 4,5,6 analytically and then excludes h4 by two exact finite replays. This is a global boundary restriction, not a 41 closure; the 73-edge cases h5 or h6 are not claimed to exist or be excluded wholesale.

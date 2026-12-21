@@ -1,5 +1,8 @@
 # Explicit order bounds for counterexamples to the Bilu–Linial signing conjecture
 
+**Historical construction.** The conjecture was already refuted. [Song, Proposition 6.1 and §5.1](https://hexagonmath.org/pdf/2612.01064v1#page=14) gives smaller order bounds for simple connected graphs with a stronger spectral requirement. The cubic order there is **212676479325586539669797276415585943550**.
+
+
 **Theorem.** For every integer $d\ge3$, with $q=d-1$, there is an explicitly
 constructible simple connected $d$-regular graph of order less than
 $q^{180q^4+6}$ for which every edge signing has adjacency norm greater

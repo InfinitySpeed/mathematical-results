@@ -1,5 +1,8 @@
 # Literature gate — 2026-12-14 11:30 UTC occurrence
 
+**Later literature lead:** [Schubr’s December 17 preprint, §§1 and References](https://research.luminaryoddities.org/LO-2026-0357/v/2/files/Extreme_Zeros_Jacobi_Stirling_ed2.pdf) cites [Tang and Ding’s earlier all-order real-rootedness proof](https://doi.org/10.5281/zenodo.24660096). That primary deposit could not be inspected in this audit, so the real-rootedness priority status is unresolved here. The citation does not establish strict adjacent interlacing, which is independently certified below through row 50.
+
+
 Gessel, Lin and Zeng, *Jacobi–Stirling polynomials and P-partitions*, Conjecture 15 and Sec. 5, https://www.people.brandeis.edu/~gessel/homepage/papers/Jac-Stir.pdf#page=17 (verified through row 9 originally). For each row k and fixed size i of the set of deleted barred letters, the equal-weight sum of the internal-descent enumerators should be real-rooted. Internal rather than including the terminal descent divides the original polynomial by x and leaves the question unchanged.
 
 - Ma and Wang, 2 October 2026, https://arxiv.org/html/2610.03111v1 Secs. 4–5: arbitrary nonnegative combinations at i=1,2,3,k−2,k−1 (in addition to known extreme unweighted columns 0,k).

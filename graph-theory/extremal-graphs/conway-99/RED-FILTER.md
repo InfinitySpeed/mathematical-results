@@ -1,4 +1,7 @@
 # A global grid-incidence filter for the 120-grid endpoint
+
+**Historical endpoint:** [Davis’s public draft](https://github.com/1337isnot1337/conway-99/pull/3) now reports an unconditional cutoff of 104. The calculation below is a conditional analysis of the old 120 endpoint, not an active global bound.
+
 12 December 2026 · Unrefereed computational proof · No assumption of symmetry
 
 **Result.** In a hypothetical Conway 99-graph with exactly 120 induced rook grids, the local slack S from the [main dossier](README.md) is at least 22. In particular there are at least 1,968 two-crossing triangle pairs and **211,254 induced hexagons**, and at most **10 triangular prisms outside grids**. This improves the preceding conditional figures 1,965, 211,251 and 11. It does not show that the limit of 120 grids is unattainable or improve the unconditional hexagon bound.

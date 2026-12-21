@@ -10,7 +10,7 @@ research branches.
 | --- | --- |
 | [Conway's 99-graph](graph-theory/extremal-graphs/conway-99) | At most 112 induced rook grids by a [direct spectral argument](graph-theory/extremal-graphs/conway-99/BOUND-112.md); graph existence remains open. |
 | [Binary covering array](combinatorics/designs/covering-arrays/strength-9-20-binary) | CAN(9,20,2) ≤ 3,492; every projection-pattern requirement checked. |
-| [53 unit squares](geometry/packing/unit-squares/n-053-third-insertion) | Strict lower bound 7.6399974997; both axes of the rational certificate replayed. |
+| [53 unit squares](geometry/packing/unit-squares/n-053-third-insertion) | Historical strict lower bound 7.6399974997; superseded by [T-440](https://squaremath.org/result/t-440.html); both axes of the rational certificate replayed. |
 | [Erdős–Gyárfás at order 41](graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices) | Specified slices excluded, now including all h=10, B=43 types; order 41 is not closed. See the [fixed-auxiliary continuation](graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices/fixed-auxiliary). |
 | [Degree eight, girth seven](graph-theory/extremal-graphs/degree-eight-girth-seven/local-exchanges) | Four particular 754-vertex graphs cannot be repaired by up to three edge replacements. |
 | [Weight-15 codes](combinatorics/codes-and-testing/constant-weight-codes/a32-d12-w15) | Exact local exchange bounds around two 646-word witnesses. |

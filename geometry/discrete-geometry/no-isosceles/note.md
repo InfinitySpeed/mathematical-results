@@ -3,10 +3,9 @@
 The attached integer-coordinate witness proves C(22)≥38 for
 the maximum size of a {0,…,21}² subset containing no isosceles
 triangle, including degenerate collinear triples.
-[Numaro's published table](https://numaro.tech/research/no-isosceles-grid-2026/)
+[Numaro’s primary table](https://arxiv.org/html/2606.26399#A1.SS5)
 gives 36 at this size. No larger published n=22 construction
-was found. Recent [asymptotic work](https://arxiv.org/abs/2611.00922)
-is separate and does not settle the numerical optimum at 22.
+was found in the cited comparison. The numerical optimum at 22 is not asserted here.
 
 The candidate started from a doubly reflection-symmetric skeleton,
 then added feasible points without the symmetry restriction.

@@ -2,7 +2,7 @@
 
 [← Repository home](../README.md)
 
-Choose by **what was established**, not by which field it belongs to. Proofs, code and data remain in their original dossiers. For prior, superseded or incomparable claims, see the [December 17 public-baseline audit](public-baseline-audit-2026-12-17.md).
+Choose by **what was established**, not by which field it belongs to. Proofs, code and data remain in their original dossiers. For prior, superseded or incomparable claims, see the [December 17 public-baseline audit](public-baseline-audit-2026-12-17.md) and [December 21 cleanup and corrections](public-baseline-audit-2026-12-21-cleanup.md).
 
 | Section | What belongs here | Start with |
 | :--- | :--- | :--- |

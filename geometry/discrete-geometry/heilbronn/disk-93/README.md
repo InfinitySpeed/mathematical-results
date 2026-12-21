@@ -1,5 +1,8 @@
 # Heilbronn triangle problem: 93 points in a disk
 
+**Historical.** The [live catalogue](https://math.tejstead.com/heilbronn/circle/93/) now lists 0.000761622374913.
+
+
 **Current best:** See the [newer checked configurations for 93–95 points](../disk-93-to-95/README.md).
 
 In a disk of area 1, an explicit set of 93 points has minimum triangle area **at least 0.00067749125**. The historical public 93-point configuration had minimum area approximately **0.0006721550792** in the same normalization. The new construction improves that value by about **0.794%**.

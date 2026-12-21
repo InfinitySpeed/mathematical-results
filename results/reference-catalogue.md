@@ -165,7 +165,7 @@ These are covering upper bounds, not exact minima or claims of registry approval
 - Random-host weak C4 saturation: sufficient high-probability scale for the n-edge optimum improves from the earlier repository scale sqrt(log n)/sqrt(n) to 10(log n)^(1/4)/sqrt(n). Not a sharp threshold.
 - Fractional zero forcing: explicit families resolve the stated Mojallal questions 6.1 and 6.2 in their stated scopes; 6.3 is not claimed. For 6.1 the example degree was reduced from 14 to 8, with gap at least 2b/3−1. For 6.2 a 3/5 ratio at degree 8 trades degree for the earlier 2/3 ratio at degree 6.
 - Cubic domination: a 60k-vertex family has induced-cycle vertex count 36k and domination number 37k, proving a linear separation for that family. The 92-vertex, 314-arc dichromatic witness certifies dichromatic number 3 in the specified class, not a minimum order.
-- Bilu–Linial signings: explicit order bounds in all degrees at least three, with the cubic construction about 16.7% smaller than the cited explicit construction; this sharpens an existing refutation. Szeged–Wiener equality: two families in the clique-number-at-least-n−3 regime, not an unrestricted classification.
+- Bilu–Linial signings: Historical bounds for an existing refutation; [Song](https://hexagonmath.org/pdf/2612.01064v1#page=14) now has smaller bounds in the same scope. Szeged–Wiener equality: two families in the clique-number-at-least-n−3 regime, not an unrestricted classification.
 - Integer domination on grid strips: six initial all-length profiles and six cylinder progressions, plus seven exact height/demand profiles: 3/4, 4/4, 5/4, 3/5, 4/5, 3/6 and 4/6. The height-three, demand-four cylinder value for n≥3 is ceiling(26n/9), plus one exactly in residues 1 or 2 modulo 9.
 - Square grids with two faults at radius one: public Das et al. lower density 40% to 43.3%; the 5/11 upper remains. Additional strip refinements are comparisons to prior documented stripe constructions, not global density optima.
 | Stripe radius | Earlier checked stripe density | Improved construction |
@@ -205,6 +205,8 @@ These are covering upper bounds, not exact minima or claims of registry approval
 
 - Hadwiger–Nelson finite six-colourability: O’Neill’s 245,510-edge guarantee extends to 245,592. The 10,689-vertex guarantee extends to 10,700 using published crossing inputs, or 10,706 with stronger preprint inputs. This does not resolve colouring of the plane.
 - Heilbronn with 36 points in a square: cited upper bound 0.02 to 0.013737. Not an optimum.
+These are historical accepted improvements, not the values in the [live disk catalogue](https://math.tejstead.com/heilbronn/circle/).
+
 | Heilbronn points in disk | Earlier catalogue value | Verified minimum triangle area at least | Status |
 | --- | --- | --- | --- |
 | 93 | 0.0006721550792 | 0.00068068765 | Merged; +1.269% |
@@ -275,14 +277,14 @@ The 13 ORTEC Monocost improvements were published by MAMUT as incumbent-verified
 
 - Poryos official: Lyon 256,769.316 to 256,760.567 metres with 35 routes; San Francisco 1,201,661.182 to 1,201,363.051 metres with 76 routes. These are straight-line benchmark objectives.
 - CVRPLib XTW-n280: 42,967 to the official 42,839 at 17 routes. This repository preserves the earlier verified 42,966 route file, not the 42,839 route file.
-- Preemptive job shop: SWV08 1,751 to 1,716; SWV09 1,655 to 1,639; SWV10 1,743 to 1,714. Feasible exact checks; sent to the corresponding author, acceptance not established.
+- Preemptive job shop: feasible schedules at 1,716, 1,639 and 1,714. The public comparator disallows preemption, so this is not a benchmark improvement.
 - Quadratic assignment tai256c: certified lower 44,738,918 to 44,749,290, with feasible upper 44,759,294; gap 10,004. Not an optimum.
 - EPFL exact integer square root candidate: 2,046 to 2,044 LUT-6 cells versus WentseChen’s public size candidate, with levels 1,974 to 1,971 and pins 12,069 to 12,037. Exact equivalence; unofficial size tracker, not a merged official table entry or a depth record. The official size entry is 2,958 LUT-6 at 1,440 levels.
 
 ## Algebra, analysis and number theory
 
-- Autocorrelation: Sonny’s cited upper 0.410767175 becomes 0.410767156858. Rigorous tightening, not determination of the constant.
-- Romanoff density: cited upper bound on the limit superior 0.489356157186869 becomes 0.489355130049283. This does not prove existence of a density limit.
+- Autocorrelation: historical upper bound 0.410767156858. The [public register](https://teorth.github.io/optimizationproblems/constants/1c.html) lists stronger bounds.
+- Romanoff density: historical upper bound 0.489355130049283. [Salavatov](https://hexagonmath.org/pdf/2612.02030v1#page=1) gives <0.48926165.
 - Truncated multiplication: fixed-input arity n, field-sensitive one-shot tensor-rank bounds, including the stated asymptotic finite-field and exact infinite-field regimes. The exact finite base case over GF(4), viewed bilinearly over GF(2), is rank 15 at five inputs. No same-scope competing published value was located for that case.
 - Hadamard order 2676: rigidity and block-lift restrictions on specified constructions, not an existence decision. Grid arithmetic circuits: VNP-completeness under the stated polynomial projections, not Boolean P versus NP.
 - Collatz: six specified cycle shapes excluded at 169 local minima, and one at 170, extending cases of the cited method. These are not global cycle exclusions. Goldbach: two scoped barriers for specified one-prime tests, not a resolution of Goldbach.

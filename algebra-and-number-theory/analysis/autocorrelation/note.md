@@ -1,8 +1,11 @@
 # A sharpened upper bound on the Barnard–Steinerberger autocorrelation constant
 
+**Historical.** The [public register](https://teorth.github.io/optimizationproblems/constants/1c.html) lists a stronger formally checked upper bound of **0.41076715** (G. Du), followed by an unrefereed certificate reporting **0.41075347** (Tiruviluamala).
+
+
 For the real-line autocorrelation problem C1c, the rational upper bound
-205383578429/500000000000 = 0.410767156858 is below the latest upper
-bound located, 0.410767175. The improvement is 0.000000018142, adding
+205383578429/500000000000 = 0.410767156858 improved the then-public comparison,
+0.410767175. The improvement is 0.000000018142, adding
 about 5.8% to the previous gain over the original analytical barrier.
 This is a small rigorous bound improvement, not a determination of C1c.
 

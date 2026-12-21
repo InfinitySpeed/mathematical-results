@@ -38,6 +38,8 @@ The goal is to use as few groups as possible while including every required smal
 
 ## Preemptive job-shop scheduling
 
+**Scope:** the schedules below allow preemption. The comparator disallows it, so this is not a like-for-like record.
+
 The goal is to finish a set of jobs on shared machines as early as possible. Operations may be paused and resumed.
 
 | Instance | Best cited feasible time | New feasible time | Reduction | Share of the gap to the lower bound closed |

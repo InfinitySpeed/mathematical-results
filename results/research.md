@@ -14,7 +14,6 @@ This page separates completed reductions from conjectures that are still open. F
 | [Gui’s equivariant log-concavity](../algebra-and-number-theory/algebra/gui-equivariant-logconcavity/) | Higher ranks and an expanded stable range | The general conjecture. |
 | [Lehmer](../algebra-and-number-theory/number-theory/lehmer-reciprocal-filters/) | Exact filters for reciprocal-polynomial searches | A uniform positive gap above Mahler measure one. |
 | [Hadamard order 2676](../algebra-and-number-theory/algebra/hadamard-2676/) | Rigidity and lift restrictions in specified construction classes | Existence at order 2676 is not decided by these restrictions. |
-| [Snake polyominoes](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/) | Independent width-13 replay, not an improvement over [Lyons](https://github.com/Cameron-Lyons/formal-math-lab/blob/a20173b3a526fa10324c936594dcb7104ca76031/combinatorics/grid-snakes/README.md). | [Public all-rectangle claim](https://proofxiv.org/papers/c23688b3-0e62-4776-b91e-32a5201fbc2e); not listed as an open repository target. |
 
 ## Explore the working archives
 

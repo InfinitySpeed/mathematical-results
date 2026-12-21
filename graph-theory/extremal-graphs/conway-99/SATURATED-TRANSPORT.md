@@ -1,7 +1,7 @@
 # Saturated-grid transport and exact linear certificates
 12 December 2026 · Research proof and replay; no resolution of the existence problem
 
-The global public bound of [Davis](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/grid_intersections.md) remains **at most 120 grids**. This dossier proves a separate unconditional restriction: **at most nine grids can have all six of their lines contained in six grids**. It also considerably strengthens the necessary conditions _if_ a graph attains 120 grids. It is not a reduction from 120 to 119.
+The older public cutoff of 120 was superseded: [Davis’s public draft and code](https://github.com/1337isnot1337/conway-99/pull/3) report at most **104** for the same statistic (not independently replayed here). This dossier retains a separate unconditional restriction: **at most nine grids can have all six of their lines contained in six grids**. Its 120-grid endpoint analysis is historical.
 
 ## Transport between disjoint grids
 

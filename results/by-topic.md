@@ -92,7 +92,7 @@ This index covers the active topical folders on the default branch. The linked f
 - [Frankl cyclic generators](../combinatorics/extremal-combinatorics/frankl-cyclic-generators/)
 - [Interlacing interval rigidity](../combinatorics/extremal-combinatorics/interlacing-interval-rigidity/)
 - [Projective line percolation](../combinatorics/extremal-combinatorics/projective-line-percolation/)
-- [Snake polyomino width 13](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/)
+- [Snake polyomino width 13 (archived reproduction)](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/)
 
 ### Fair division
 

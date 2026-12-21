@@ -5,7 +5,7 @@ $$
 m_4(2)=15,\quad m_4(3)=63,\quad
 \boxed{m_4(4)=159,\quad m_4(5)=322,\quad m_4(6)=567,\quad m_4(7)=910,\quad m_4(8)=1367.}
 $$
-The endpoint 2 is elementary, and **Hughes already proved 63 at side 3** in Proposition 11. The newly certified endpoints here are sides 4–8. All real normals and offsets are covered, not just integer candidates. In addition the same explicit tilted family gives, for every $n\ge2$,
+The endpoint 2 is elementary, and **Hughes already proved 63 at side 3** in Proposition 11. The newly certified endpoints here are sides 4–8. All real normals and offsets are covered, not just integer candidates. The explicit tilted family already recorded by [Hughes](https://mathdiscoveries.org/results/cheese-cut-4d-law#the-statement) for $n\ge4$ gives the following lower bound (the displayed formula also holds at sides 2 and 3):
 $$
 m_4(n)\ \ge\ L(n)=\frac{8n^3+3n^2-26n+21}{3};
 $$
@@ -13,7 +13,7 @@ it beats the best all-equal diagonal cut by exactly $(n-2)^2$. We make no claim 
 
 ## Sources and priority
 
-[Bárány–Frankl](https://doi.org/10.1080/00029890.2021.1901463) posed the higher-dimensional cube-cutting question; their [later section theory](https://doi.org/10.4171/JEMS/1252) treats asymptotic leading terms. [Tyler B. Hughes](https://hexagonmath.org/pdf/2612.00068v1#page=9) proves the exact three-dimensional law and, in Proposition 11, separately gives the written 4D side-3 optimum and its witness. His [Conjecture 12](https://hexagonmath.org/pdf/2612.00068v1#page=10) leaves the optimal normal family in dimension four open. The pre-test gate only identified this open general question; the subsequent page-level verification is why side 3 is explicitly treated as a control, not a new order. No primary prior exact values for 4 through 8 or exact general 4D formula were located. No claim of certified priority is made for the elementary lower construction.
+[Bárány–Frankl](https://doi.org/10.1080/00029890.2021.1901463) posed the higher-dimensional cube-cutting question; their [later section theory](https://doi.org/10.4171/JEMS/1252) treats asymptotic leading terms. [Tyler B. Hughes](https://hexagonmath.org/pdf/2612.00068v1#page=9) proves the exact three-dimensional law and, in Proposition 11, separately gives the written 4D side-3 optimum and its witness. His [Conjecture 12](https://hexagonmath.org/pdf/2612.00068v1#page=10) leaves the optimal normal family in dimension four open. The pre-test gate only identified this open general question; the subsequent page-level verification is why side 3 is explicitly treated as a control, not a new order. No primary prior exact values for 4 through 8 or exact general 4D formula were located. The general tilted lower bound is prior work, not a contribution of this dossier. The distinction here is the matching upper certificates at sides 4–8.
 
 ## Diagonal rays and exact all-real upper certificates
 

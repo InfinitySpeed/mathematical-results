@@ -1,4 +1,7 @@
 # Lower bound for packing 53 unit squares
+
+**Historical, not the current best.** The Squares Project subsequently lists [T-393](https://squaremath.org/result/t-393.html) at 7.6414514997 and [T-440](https://squaremath.org/result/t-440.html) at about 7.651936 for the same unrestricted problem.
+
 Claim: s(53) > 76399974997/10000000000 = 7.6399974997.
 Best public comparison located: The Squares Project T-362, https://squaremath.org/result/t-362.html, at 7.6379974997. Exact increase 1/500. This is a lower bound, not an optimal packing.
 The public base rectangle measure of Hosono, and two-stage extension by Joost de Winter, were independently registered as T-362. Upstream full chain (including T-091) and the original scripts: https://github.com/jlevy/squares/issues/1134. The present proof uses this registered base, not an unverified registration. The compressed initial rectangle field in this kit is pinned to the original extension's field hash. Rectangle footprints and all weights in the extension are rational.

@@ -1,4 +1,7 @@
 # Order-41 EG: exact dense 2-degenerate graph exclusion
+
+**Public baseline update:** Ducoffe and Dumitru certify the general case through order 40. [Cameron Lyons’s public code and proof notes](https://github.com/Cameron-Lyons/formal-math-lab/blob/a20173b3a526fa10324c936594dcb7104ca76031/erdos/64-power-of-two-cycles/notes/order-41.md) report a full exclusion through order 41, not independently replayed here. The local results below are scoped analyses, not an improvement to that reported global cutoff.
+
 A necessary edge-count restriction, not a certificate at order 41. The unrestricted Erdős–Gyárfás bound remains 40.
 
 ## The exact graph lemma
