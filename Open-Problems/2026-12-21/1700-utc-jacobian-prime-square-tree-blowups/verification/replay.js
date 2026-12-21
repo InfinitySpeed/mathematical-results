@@ -1,7 +1,7 @@
 // Run with Node.js. The literal verifier uses a Bareiss reduction of the full reduced Laplacian.\nconsole.log((()=>{\n
 const gcd=(a,b)=>{if(a<0n)a=-a;while(b)[a,b]=[b,a%b];return a},lcm=(a,b)=>a/gcd(a,b)*b;
 function formula(E,A,c){
- const m=A.length;if(m===1)return A[0];
+ const m=A.length;if(m===1)return A[0]<=2?1:A[0];
  const d=Array(m).fill(0),D=A.map((x,i)=>x*c[i]);
  for(const [i,j] of E){d[i]++;d[j]++;D[i]+=A[j];D[j]+=A[i]}
  let z=1n;
