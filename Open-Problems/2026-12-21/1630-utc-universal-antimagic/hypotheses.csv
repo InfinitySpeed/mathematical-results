@@ -1,0 +1,51 @@
+id,round,hypothesis,status,outcome
+1,1,Pair cancellation loses no info,proved,Extension by remaining labels
+2,1,Two singleton exclusive sets may collide,refuted,Distinct edge labels
+3,1,Zero exclusive set may tie a positive one,refuted,Positive labels
+4,1,Extrema alone detect collisions,refuted,27 false positives in literal grid
+5,1,Parity necessary at full support,proved,Total must split in half
+6,2,Full-support parity and extrema suffice,proved,Contiguous fixed-size subset sums
+7,2,One missing near-last value cures odd parity,proved,Two subset-sum intervals touch
+8,2,One-element case admits low-label witness,proved,Sum of b lowest labels exceeds b
+9,2,Large m threshold can use fixed b lowest labels,proved,Interval for a remaining
+10,2,Independent signed difference DP matches test,verified,5129 triples
+11,3,All nonstar internal vertices have remote leaves,proved,Nontrivial component after deletion
+12,3,Universal nonstars can contain degree two,refuted,Remote leaf collision
+13,3,Full-support internal pairs can create tree exceptions,refuted,Require middle degree two
+14,3,Direct labelled-tree oracle agrees,verified,18247 trees
+15,4,Adjacent inequalities always weaker than nonadjacent,proved,Compare extremes
+16,4,Sorted path attains every feasible profile,proved,Nonconsecutive pairs automatically safe
+17,4,Greedy minimal prefix decides feasibility,proved,Monotone bounds
+18,4,First minima r=2 and r=3,verified,Separate degree enumeration
+19,4,First minimum r=4,verified,Integer-only second pass
+20,,Deferred structural investigations,not_tested,Outside this occurrence
+21,,Deferred structural investigations,not_tested,Outside this occurrence
+22,,Deferred structural investigations,not_tested,Outside this occurrence
+23,,Deferred structural investigations,not_tested,Outside this occurrence
+24,,Deferred structural investigations,not_tested,Outside this occurrence
+25,,Deferred structural investigations,not_tested,Outside this occurrence
+26,,Deferred structural investigations,not_tested,Outside this occurrence
+27,,Deferred structural investigations,not_tested,Outside this occurrence
+28,,Deferred structural investigations,not_tested,Outside this occurrence
+29,,Deferred structural investigations,not_tested,Outside this occurrence
+30,,Deferred structural investigations,not_tested,Outside this occurrence
+31,,Deferred structural investigations,not_tested,Outside this occurrence
+32,,Deferred structural investigations,not_tested,Outside this occurrence
+33,,Deferred structural investigations,not_tested,Outside this occurrence
+34,,Deferred structural investigations,not_tested,Outside this occurrence
+35,,Deferred structural investigations,not_tested,Outside this occurrence
+36,,Deferred structural investigations,not_tested,Outside this occurrence
+37,,Deferred structural investigations,not_tested,Outside this occurrence
+38,,Deferred structural investigations,not_tested,Outside this occurrence
+39,,Deferred structural investigations,not_tested,Outside this occurrence
+40,,Deferred structural investigations,not_tested,Outside this occurrence
+41,,Deferred structural investigations,not_tested,Outside this occurrence
+42,,Deferred structural investigations,not_tested,Outside this occurrence
+43,,Deferred structural investigations,not_tested,Outside this occurrence
+44,,Deferred structural investigations,not_tested,Outside this occurrence
+45,,Deferred structural investigations,not_tested,Outside this occurrence
+46,,Deferred structural investigations,not_tested,Outside this occurrence
+47,,Deferred structural investigations,not_tested,Outside this occurrence
+48,,Deferred structural investigations,not_tested,Outside this occurrence
+49,,Deferred structural investigations,not_tested,Outside this occurrence
+50,,Deferred structural investigations,not_tested,Outside this occurrence
