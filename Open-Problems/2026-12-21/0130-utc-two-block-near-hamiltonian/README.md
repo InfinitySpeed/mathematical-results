@@ -11,3 +11,12 @@ Let k >= l >= 1, s=k+l. A two-block cycle C(k,l) is the union of two simple inte
 - [Hamiltonian *paths*, Mathematics 14 (2026), 1248](https://www.mdpi.com/2227-7390/14/8/1248): separate s+2 bound without the same strong connectivity condition. [El Joubbeh et al., Discrete Mathematics 346, 113209](https://doi.org/10.1016/j.disc.2022.113209), earlier Hamiltonian cycle comparisons.
 
 Searches checked the author names, forbidden-subdivision formulation, near-Hamiltonian / circumference / dominating-cycle variants, and earlier research index. Initial target: obtain a rigorous sharp extension to non-Hamiltonian graphs via a small surplus over s or by structural extension out of a large directed cycle; quantify the gap, and do not claim new global bound unless it beats both public upper bounds. No result or priority claim at this stage.
+
+## Outcome of the four rounds
+
+- [Proofs and exact scope](RESULT.md): for k>=l>=2, s>=6, the general bound is 2k+N+min(k+l-1,2l+6,l+134), with N=0 for l=2 and N=2l-2 otherwise. The l=1 bound is 2k+min(k,8) for k>=5. Take the minimum with any older applicable bound.
+- The sharp conjectured conclusion holds up to order s+1 for arbitrary s>=6 and up to order 8 when s=6, using the elementary critical reduction and finite join check.
+- In a C(k,1)-free digraph, every directed cycle of length >=3k-5 induces an outerplanar underlying graph; explicit examples show the threshold is sharp.
+- [Register](hypotheses.md): 25 assessed, 25 deferred. [Reproducible checks](verification/check.js): two independent 262,144-orientation checks, 32,768 tournaments, and separate circular controls. The number of tested orientations is not doubled by replays. The original sharp unrestricted conjecture is not resolved.
+
+Post-proof novelty search covered the explicit 2k+10 regime, eight-vertex formulation and 3k-5 outerplanarity threshold. No identical claim was located in the cited primary sources. Ingredients from v3 are credited; no first-proof priority guarantee.
