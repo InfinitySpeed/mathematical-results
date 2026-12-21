@@ -3,9 +3,9 @@
 ## Statement
 
 Let `p:L→Q` be a surjective homomorphism of finite Steiner loops with two points in each fibre. The associated triple system uses the nonidentity elements, and a strict colouring uses exactly two colours per triple. Then
-[
+$
   \Omega(L)=1+\Omega(Q).
-]
+$
 The trivial loop has the empty colouring, hence Ω={0}. Bicolourability is preserved and reflected, and both endpoint chromatic numbers increase by exactly one. This includes nonsplit extensions. In particular for every finite Steiner loop S and r≥0, Ω(S×C₂ʳ)=r+Ω(S); for two factors this gives equality in Gionfriddo–Voloshin's Problem 5 when one factor is elementary abelian. If a sequence of r two-point-fibre quotient maps runs from L to Q, the same relation and equal spectral gap hold. Central quotients of elementary abelian rank r admit such a chain by factoring out one central line at a time; a finite centrally nilpotent Steiner loop of cardinality 2ʰ therefore has Ω={h}. This does not cover every doubling nor products of two arbitrary factors.
 
 ## The proof
@@ -19,9 +19,9 @@ If g(x),g(y),g(z) are all distinct, each lifted triple must contain exactly two 
 ## Classification and count of all lifts
 
 Fix an unlabelled strict base colouring g. Make a directed graph on its colour classes: put a→b whenever some triple has colour multiset a,a,b. A lift is determined by a forward-closed set J of classes, and a phase for each vertex whose class is in J. Specifically all pairs over these vertices are split; all other pairs are constant. On each quotient triple fully supported on J, require the xor of the three positions of the non-T lifts to equal its η. No constraint is imposed by the other triples. Consequence: the number of unlabelled lifts inducing g is
-[
-  \sum_{J\ {\rm forward\ closed},\ A_Jz=\eta_J\ {\rm consistent}} 2^{|S_J|-\operatorname{rank}_{\mathbf F_2} A_J}.
-]
+$
+  \sum_{J\ {\mathrm{forward\ closed}},\ A_Jz=\eta_J\ {\mathrm{consistent}}} 2^{|S_J|-\operatorname{rank}_{\mathbf F_2} A_J}.
+$
 Here S_J is the union of the selected classes, and A_J is the block–vertex incidence matrix for triples inside S_J. Empty J contributes one. Every J is consistent if the extension is split and the product section is used. Section changes flip the corresponding variables, so neither the counts nor the test depend on the section.
 
 Proof of the rule: for a triple with projected colours a,a,b, if a repeated pair is split but another fibre is constant, choose T in that repeated pair and the non-T colour in the other two, using the constant fibre to meet parity. This is a rainbow triple. Thus one repeated pair split forces all three split. Every two vertices of the same colour class occur as the repeated pair of their unique triple, so the set of split points is a union of classes; the forward edges are exactly the remaining implications. If both repeated pairs are constant, either choice of third fibre is allowed. If all three are split, lifting precisely the all-non-T row and the three rows with two values T is necessary and sufficient, equivalent to the claimed parity. Recover g, then J and all phases from the actual lift. The colour T is distinguished by t, so no palette quotient beyond using unlabelled base colourings is needed.
