@@ -1,0 +1,51 @@
+round,parameter or local choice,tested assertion,outcome
+local,0000,Four chosen centers can coexist locally,True
+local,0001,Four chosen centers can coexist locally,False
+local,0010,Four chosen centers can coexist locally,False
+local,0011,Four chosen centers can coexist locally,False
+local,0100,Four chosen centers can coexist locally,False
+local,0101,Four chosen centers can coexist locally,False
+local,0110,Four chosen centers can coexist locally,False
+local,0111,Four chosen centers can coexist locally,False
+local,1000,Four chosen centers can coexist locally,False
+local,1001,Four chosen centers can coexist locally,False
+local,1010,Four chosen centers can coexist locally,False
+local,1011,Four chosen centers can coexist locally,False
+local,1100,Four chosen centers can coexist locally,False
+local,1101,Four chosen centers can coexist locally,False
+local,1110,Four chosen centers can coexist locally,False
+local,1111,Four chosen centers can coexist locally,True
+rotation,"(5, 10, 0)","Exact fibre count, compare the phase formula",10
+rotation,"(5, 10, 1)","Exact fibre count, compare the phase formula",0
+rotation,"(5, 10, 2)","Exact fibre count, compare the phase formula",0
+rotation,"(5, 10, 3)","Exact fibre count, compare the phase formula",0
+rotation,"(5, 10, 4)","Exact fibre count, compare the phase formula",0
+rotation,"(6, 10, 0)","Exact fibre count, compare the phase formula",0
+rotation,"(6, 10, 1)","Exact fibre count, compare the phase formula",0
+rotation,"(6, 10, 2)","Exact fibre count, compare the phase formula",5
+rotation,"(6, 10, 3)","Exact fibre count, compare the phase formula",5
+rotation,"(6, 10, 4)","Exact fibre count, compare the phase formula",0
+rotation,"(7, 10, 0)","Exact fibre count, compare the phase formula",0
+rotation,"(7, 10, 1)","Exact fibre count, compare the phase formula",5
+rotation,"(7, 10, 2)","Exact fibre count, compare the phase formula",0
+rotation,"(7, 10, 3)","Exact fibre count, compare the phase formula",0
+rotation,"(7, 10, 4)","Exact fibre count, compare the phase formula",5
+rotation,"(8, 10, 0)","Exact fibre count, compare the phase formula",0
+rotation,"(8, 10, 1)","Exact fibre count, compare the phase formula",5
+rotation,"(8, 10, 2)","Exact fibre count, compare the phase formula",0
+rotation,"(8, 10, 3)","Exact fibre count, compare the phase formula",0
+rotation,"(8, 10, 4)","Exact fibre count, compare the phase formula",5
+rotation,"(9, 10, 0)","Exact fibre count, compare the phase formula",0
+rotation,"(9, 10, 1)","Exact fibre count, compare the phase formula",0
+rotation,"(9, 10, 2)","Exact fibre count, compare the phase formula",5
+rotation,"(9, 10, 3)","Exact fibre count, compare the phase formula",5
+rotation,"(9, 10, 4)","Exact fibre count, compare the phase formula",0
+boundary,"(5, 6, 0)",Exact fibre count with width obstruction or small circumference,0
+boundary,"(5, 7, 0)",Exact fibre count with width obstruction or small circumference,0
+boundary,"(5, 8, 0)",Exact fibre count with width obstruction or small circumference,0
+boundary,"(5, 9, 0)",Exact fibre count with width obstruction or small circumference,0
+boundary,"(3, 5, 1)",Exact fibre count with width obstruction or small circumference,5
+reflection,"(5, 5, 0)",Reflected seam preserves no perfect phase,0
+reflection,"(6, 5, 0)",Reflected seam preserves no perfect phase,0
+reflection,"(6, 10, 0)",Reflected seam preserves no perfect phase,0
+reflection,"(6, 10, 1)",Reflected seam preserves no perfect phase,0
