@@ -1,4 +1,6 @@
-// Run with Node.js. The literal verifier uses a Bareiss reduction of the full reduced Laplacian.\nconsole.log((()=>{\n
+// Run with Node.js. The literal verifier uses a Bareiss reduction of the full reduced Laplacian.
+console.log((()=>{
+
 const gcd=(a,b)=>{if(a<0n)a=-a;while(b)[a,b]=[b,a%b];return a},lcm=(a,b)=>a/gcd(a,b)*b;
 function formula(E,A,c){
  const m=A.length;if(m===1)return A[0]<=2?1:A[0];
@@ -71,4 +73,5 @@ for(const E of trees.slice(2)){
  visit(0);
 }
 return {exact_laplacian_comparisons:n,family_sizes:ex,threshold_profile_checks:char,odd_profiles:below};
-\n})());\n
+
+})());
