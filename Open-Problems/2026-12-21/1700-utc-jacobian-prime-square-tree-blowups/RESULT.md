@@ -1,0 +1,34 @@
+# Exact exponent and the sharp odd threshold for tree substitutions
+17:00 UTC run, 21 December 2026. Scope: a simple graph obtained from a finite tree T by replacing vertex i by a fiber of a_i≥1 vertices, either independent (c_i=0) or a clique (c_i=1), and joining fibers of adjacent tree vertices completely. A singleton may be treated as independent. The general simple-graph Jacobian classification remains open.
+
+## Formula
+For |T|≥2 let D_i = sum of a_j over tree neighbors j, plus c_i a_i. Put η_i=1 if i is a tree leaf and a_i>1, and 0 otherwise. Take the least common multiple of:
+* D_i for every fiber of size greater than one;
+* a_i D_i for every such fiber indexed by a nonleaf;
+* the reduced denominator of 1/(a_i a_j) − η_i/(a_i D_i) − η_j/(a_j D_j), for every tree edge ij.
+
+The denominator of zero is one. This is exactly the exponent, with empty lcm one. For a one-vertex tree the connected outputs are cliques; K_n has exponent n for n≥2 and K_1 has exponent one. The formula specializes to m² for the two-vertex independent m-fold path and 2m² for longer independent m-fold paths (Nifa, Lemma 3.2); that case is not novel.
+
+### Proof
+A divisor of degree zero is integral-Laplacian principal exactly when its real potential can be shifted by one scalar to have integer entries. It suffices to test a multiple of the endpoint difference on each graph edge, since those differences generate all degree-zero divisors. We may additionally test differences of vertices in the same independent fiber, as these too have degree zero.
+
+Split potentials into constant means on each fiber and zero-mean deviations. On the zero-mean subspace of fiber i the Laplacian acts by scalar D_i. The mean equations are those of the base tree whose edge conductances are a_i a_j, with injection equal to the sum of the original injection on each fiber. This follows by summing the graph Laplacian equations over a fiber; clique edges cancel in the sum.
+
+A unit source and sink within one fiber leave all means equal; comparison against a vertex in another fiber shows their difference generates exactly the divisibility D_i. For a unit source in fiber i and sink in adjacent fiber j, the only nonzero mean voltage drop is on ij and is 1/(a_i a_j). At any nonsource in fiber i, the deviation is −1/(a_i D_i); its source deviation differs by 1/D_i. In the sink fiber signs reverse. All nonterminal fibers on each side share their side's mean. If an endpoint is a nonleaf and its fiber size exceeds one, comparing to another fiber on the same side forces a_i D_i, by testing a transfer across any incident edge. If it is a leaf, no such comparison exists: its representative voltage differs from the side mean by the stated deviation. Singleton fibers have no deviation. After incorporating the within-side conditions, the only remaining condition is that the difference of the two representative voltages across ij be integral after scaling, namely the denominator in the formula. Thus all listed conditions are necessary and sufficient.
+
+## Prime-square classification
+For every prime p, the biconnected outputs on at least three vertices with exponent dividing p² are exactly the members on at least three vertices of {K_p, K_{p²}, K_{p,p}}.
+
+If the base tree has at least three vertices, biconnectivity gives a_i≥2 at every internal vertex (delete a singleton internal fiber to disconnect). Conversely this condition suffices in this case: deleting a single vertex leaves all internal parts populated and each surviving vertex still attached. At an internal vertex, D_i≥2, so a_i D_i | p² forces a_i=D_i=p. Two neighboring internal vertices are impossible: the other neighbor of either would make its D_i exceed p. Hence there is at most one internal vertex and the tree is a star. The center must be independent, since otherwise D_i already contains p before its leaf neighbors are added. Its leaf sizes sum to p. A nonsingleton clique leaf of size b gives p+b | p², requiring b=p(p−1)≥p, impossible with another leaf of positive size. Thus the blow-up is K_{p,p}.
+
+For two base vertices, either there are two clique fibers (complete graph), two independent fibers of size≥2 (exponent their product), or a clique of size a≥2 and independent set of size b≥2 (exponent a(a+b) by substitution in the formula). In the mixed case that product cannot divide p². A singleton on one side yields either a complete graph or a star, finishing the cases.
+
+## The smallest odd exponent allowing arbitrarily large graphs in this class is 27
+In a biconnected member with at least two internal base vertices choose an adjacent pair i,j of them. If the exponent e is odd, both a_i and a_j are odd and at least three. The edge denominator a_i a_j divides e; also a_i D_i divides e and D_i>a_j. Therefore e/a_i is an odd multiple of a_j strictly bigger than a_j, so e≥3a_i a_j≥27. With just one internal base vertex, the order is bounded for fixed e by a_i+e/a_i, using a_iD_i | e. With at most two base vertices, the complete/mixed/bipartite expressions above yield a bound at fixed e. Thus odd e<27 gives finiteness in the stated class.
+
+At e=27 and with at least two internal vertices, a_i=3 and D_i=9 at every internal vertex: a_i divides 27, D_i is at least four because there is an internal neighbor of size at least three, and a_i D_i divides 27. For leaves, independent fibers are allowed subject to the internal D_i balance. A nonsingleton clique leaf must have size six: 3+b divides 27 and D_i=9 at its neighbor gives b≤6. The edge formula then supplies no additional restrictions: independent leaves of size>1 cancel the edge term, singleton leaves require 3, clique leaves of size six require 27, and internal edges require 9. These conditions characterize exponent 27 in the multiple-internal-vertex class.
+
+In particular, take an arbitrarily long base path with at least three internal-fiber positions, each replaced by an independent triple. Add two leaf triples at each endpoint and one leaf triple at each other position. Then every path position is internal, its D_i is nine, leaf D_i is three, and the formula gives exponent 27. The graphs are simple, bipartite, and even 3-vertex-connected: deleting up to two vertices leaves every fiber nonempty. This supplies an all-graph construction, but the minimal odd exponent for arbitrary simple biconnected graphs is not asserted.
+
+## Controls
+A direct fraction-free reduced-Laplacian inverse, built on every individual blown-up graph rather than on the tree formula, agreed for all 2,129 labelled substitution profiles in the stated small test grid, and for eight lengths in the explicit family. A further 24,696 mixed profiles exercised the odd lower bound and classification, of which 1,296 had odd exponent. No computation is used as a substitute for the analytic proof.
