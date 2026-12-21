@@ -1,0 +1,51 @@
+id	stage	hypothesis	result
+1	1	Five-row repair at width 5	control, all positive
+2	1	Five-row repair at width 6	all 32 positive
+3	1	Five-row repair at width 7	all 80 positive
+4	1	Five-row repair at width 8	all 192 positive
+5	2	Do arbitrary repairs start decreasing at five-row width 9?	refuted in all 448 trials
+6	2	Six-row width 6 and 7 need a different extremizer	refuted in both finite grids
+7	2	At least one six-row repair fails at width 8	refuted in all 192 trials
+8	2	Repairs can tie in tested five- or six-row census	refuted in all 1068 trials
+9	2	Newman's two size-nine full-triangle decreases remain decreases at five rows	refuted by both exact pairs
+10	2	Newman's size-ten survivor decrease remains a decrease at five rows	refuted by the exact pair
+11	3	Binary sign arrays maximize only at alternating bottom	proved for symmetric positive weights
+12	3	Binary one-defect weight depends on location	refuted; exactly half, all locations
+13	3	Two or more defects can tie the binary runner-up	refuted for full-support weights
+14	3	Any repair from two binary defects strictly improves weight	proved by half-weight separation
+15	4	Binary suffix repair has a finite counterexample through sign length 13	refuted in all 90114 comparisons
+16	4	Incident-cell and row-generated threshold kernels disagree	refuted on 172 complement representatives
+17	0	strict increase at every defect / height 5 widths 10–14 exhaustive	not tested
+18	0	strict increase at every defect / height 6 widths 9–13 exhaustive	not tested
+19	0	strict increase at every defect / height 7 all widths	not tested
+20	0	strict increase at every defect / height 8 all widths	not tested
+21	0	strict increase at every defect / height near width	not tested
+22	0	strict increase at every defect / weights with asymmetric top constraints	not tested
+23	0	alternating unique maximum / height 5 widths 10–14 exhaustive	not tested
+24	0	alternating unique maximum / height 6 widths 9–13 exhaustive	not tested
+25	0	alternating unique maximum / height 7 all widths	not tested
+26	0	alternating unique maximum / height 8 all widths	not tested
+27	0	alternating unique maximum / height near width	not tested
+28	0	alternating unique maximum / weights with asymmetric top constraints	not tested
+29	0	worst relative increase bounded away from 1 / height 5 widths 10–14 exhaustive	not tested
+30	0	worst relative increase bounded away from 1 / height 6 widths 9–13 exhaustive	not tested
+31	0	worst relative increase bounded away from 1 / height 7 all widths	not tested
+32	0	worst relative increase bounded away from 1 / height 8 all widths	not tested
+33	0	worst relative increase bounded away from 1 / height near width	not tested
+34	0	worst relative increase bounded away from 1 / weights with asymmetric top constraints	not tested
+35	0	first-defect repair only / height 5 widths 10–14 exhaustive	not tested
+36	0	first-defect repair only / height 6 widths 9–13 exhaustive	not tested
+37	0	first-defect repair only / height 7 all widths	not tested
+38	0	first-defect repair only / height 8 all widths	not tested
+39	0	first-defect repair only / height near width	not tested
+40	0	first-defect repair only / weights with asymmetric top constraints	not tested
+41	0	last-defect repair only / height 5 widths 10–14 exhaustive	not tested
+42	0	last-defect repair only / height 6 widths 9–13 exhaustive	not tested
+43	0	last-defect repair only / height 7 all widths	not tested
+44	0	last-defect repair only / height 8 all widths	not tested
+45	0	last-defect repair only / height near width	not tested
+46	0	last-defect repair only / weights with asymmetric top constraints	not tested
+47	0	two defects at specified separation / height 5 widths 10–14 exhaustive	not tested
+48	0	two defects at specified separation / height 6 widths 9–13 exhaustive	not tested
+49	0	two defects at specified separation / height 7 all widths	not tested
+50	0	two defects at specified separation / height 8 all widths	not tested
