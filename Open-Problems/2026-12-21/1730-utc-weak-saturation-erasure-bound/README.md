@@ -1,0 +1,8 @@
+# Weak saturation with omitted vertices: literature gate (2026-12-21 UTC)
+
+Let (s,t) be the two part sizes and let (N=s+t+j). Every edge addition in a weak (K_{s,t})-saturation sequence is equivalent in the complement to erasing a unique crossing edge between disjoint sides of sizes (s,t), with (j) vertices omitted. Initial freeness is an additional condition on the starting complement.
+
+- Akhmejanova, Vorobyev and Zhukovskii, [arXiv:2508.19435v1](https://arxiv.org/html/2508.19435v1), Theorem 1.3 and §5, states upper and lower bounds for (j\ge2); §6 states a separate balanced conjecture. The proposed scope is the extremal count of fully erasable complements and the consistency of these bounds for unbalanced part sizes. The one-omission results in §§3–4 are not targets.
+- Barritz, [hexagon:2612.03470v1](https://hexagonmath.org/pdf/2612.03470v1), Lemma 2.1 gives the structural one-omission bound (2N-3) and §10 explicitly does not transfer its exact noncoprime proof to two omissions. Its specialized exact claims are candidate preprint claims, not independently accepted here.
+- Kronenberg–Martins–Morrison, [JCTA 178 (2021), 105357](https://doi.org/10.1016/j.jcta.2020.105357), treats other regimes for balanced and nearly balanced complete bipartite targets. Asimow–Roth [generic rigidity](https://doi.org/10.1016/0022-247X(79)90140-6) supplies classical kinematic background, not a claimed novelty.
+- A targeted search for `2508.19435`, omitted-vertex erasures, and generic rigidity did not identify an established all-(j) answer in this scope. The 2026 rotation index was checked for this title and author names. An apparent discrepancy is a hypothesis pending proof and exact certificate replay, not an external priority or peer-review claim.
