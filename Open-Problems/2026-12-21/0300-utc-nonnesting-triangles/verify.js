@@ -263,3 +263,46 @@ for(let a=2;a<=10;a++)for(let b=4;b<=12;b++){
 }
 return {families,tests,probes,maxBlock};
 })());
+
+// Slow: enumerate every anchored branch required to exclude 42 triangles.
+if(process.argv.includes('--order13')) console.log((()=>{
+
+function data(n){
+ let T=[];for(let a=0;a<n;a++)for(let b=a+1;b<n;b++)for(let c=b+1;c<n;c++)T.push([a,b,c]);
+ const B=(i)=>1n<<BigInt(i), idx=new Map(T.map((a,i)=>[a.join(),i])),Q=Array(T.length).fill(0n);
+ for(let v=0;v<n;v++)for(let a=1;a<n;a++)for(let b=a+1;b<n;b++)for(let c=b+1;c<n;c++)for(let d=c+1;d<n;d++){
+ const i=idx.get([v,(v+a)%n,(v+d)%n].sort((a,b)=>a-b).join()),j=idx.get([v,(v+b)%n,(v+c)%n].sort((a,b)=>a-b).join());Q[i]|=B(j);Q[j]|=B(i);}
+ function bad(A,V){return Boolean(Q[idx.get(A.join())]&B(idx.get(V.join())));}
+ const degree=x=>{let s=0;while(x){s++;x&=x-1n;}return s;};
+ const J=T.map((_,i)=>i).sort((a,b)=>degree(Q[b])-degree(Q[a])||b-a);
+ T=J.map(i=>T[i]);return {T,bad,adj:J.map(i=>J.reduce((s,j,k)=>s|(i!==j&&!(Q[i]&B(j))?B(k):0n),0n)),B};
+}
+function run(n,cap){
+ const {T,bad,adj,B}=data(n),N=T.length,all=B(N)-1n,idx=new Map(T.map((_,i)=>[B(i),i]));
+ let best=0,bestT=[],calls=0,stopped=false,pr=0;let goal=Math.floor(n*n/4)-1;
+ for(let shift=0;shift<N;shift++){let Q=all,P=[];for(let j=shift;j<shift+N;j++){let i=j%N;if(Q&B(i)){Q&=adj[i];P.push(i);}}if(P.length>best){best=P.length;bestT=P;}}
+ 
+ const base=T.flatMap((t,i)=>{const a=Math.ceil(n/2)-1;return ((t[0]<a&&t[1]>=a&&t[2]===t[1]+1)||(t[0]>=a&&t[1]===t[0]+1&&t[2]===t[1]+1))?[i]:[];});
+ if(base.length!==goal||base.some((x,i)=>base.slice(0,i).some(y=>bad(T[x],T[y]))))throw Error("reported construction mismatch");if(base.length>best){best=base.length;bestT=base;}
+ function visit(P,C){
+ if(++calls>cap){stopped=true;return;}
+ let seen=[],W=P,bounds=[],color=0;
+ while(W){let L=W;++color;while(L){let a=L&-L,i=idx.get(a);seen.push(i);bounds.push(color);W^=a;L&=W&~adj[i];}}
+ for(let j=seen.length-1;j>=0;j--){
+  if(C.length+bounds[j]<=best){pr++;return;}
+  let i=seen[j],a=B(i),U=P&adj[i];
+  if(U){C.push(i);visit(U,C);C.pop();if(stopped)return;}else if(C.length+1>best){best=C.length+1;bestT=[...C,i];}
+  P^=a;
+ }
+ }
+ const orbit=new Map();
+ for(let i=0;i<N;i++){const t=T[i];const K=[t[1]-t[0],t[2]-t[1],t[0]+n-t[2]].sort((a,b)=>a-b).join();if(!orbit.has(K))orbit.set(K,[]);orbit.get(K).push(i);}
+ const or=[...orbit.values()].sort((a,b)=>b[0]-a[0]);let P=all;
+ for(const O of or){let i=O[0],Q=P&adj[i];visit(Q,[i]);if(stopped)break;for(const j of O)P&=~B(j);}
+ 
+ if(bestT.some((x,i)=>bestT.slice(0,i).some(y=>bad(T[x],T[y]))))throw Error('not witness');
+ return {n,best,goal,calls,pr,stopped,witness:bestT.map(x=>T[x])};
+}
+return [run(13,12000000)];
+
+})());
