@@ -5,12 +5,12 @@ For n=6,...,13 the minimum edge counts are **9, 10, 11, 12, 13, 14, 16, 17**. At
 |---:|---:|---|
 |6|9|`EQjw`|
 |7|10|`FCZbg`|
-|8|11|`G?`\`vBS`|
+|8|11|``G?`vBS``|
 |9|12|`H?AFBo]`|
 |10|13|`I?ABCrOIW`|
 |11|14|`J?AAD?W]?{?`|
 |12|16|`K???C@_u@MBs`|
-|13|17|`L???C@_ECKI`\`i`\``|
+|13|17|`` L???C@_ECKI`i` ``|
 
 In particular an explicit edge list on vertices 0 through 10 is (0,5),(0,7),(1,6),(1,9),(2,7),(2,9),(3,8),(3,9),(3,10),(4,8),(4,9),(4,10),(5,10),(6,10).
 
