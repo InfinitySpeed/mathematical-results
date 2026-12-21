@@ -5,3 +5,7 @@ Literature gate, 21 December 2026 11:00 UTC. [Moreira–Versteegen, arXiv:2612.3
 [Hernández–Hetzel arXiv:2606.07310](https://arxiv.org/abs/2606.07310) use lower asymptotic density one, not lower Banach density one, and obstruct the minimum of two growth quantities rather than fixed finite B. [Bollobás–Janson–Riordan arXiv:0910.3815, Theorem 6.6](https://arxiv.org/html/0910.3815#S6) determine the worst average density of translational covers asymptotically; an average bound on a cover does not automatically give uniformly bounded density on all long intervals independently of the shape's span. Searches for the authors, exact title, questions 9.3/9.5, syndetic two-colouring and locally balanced translational covers found no later resolution of this question. The general covering asymptotic itself is not new.
 
 Target: a span-independent local covering construction and sharp scale for finite k, then a separate explicit two-colour construction; do not identify these with Question 9.4. No experimental result claimed at the gate.
+
+## Outcome
+
+[Proof](RESULT.md): answers Questions 9.3 and 9.5, with uniform density on every sufficiently long interval. Derives the sharp leading cardinality scale ε⁻¹ log(1/ε) for sublinear H, and produces a binary partition with both colours syndetic and simultaneously blocked along gap-specific stages. The infinite-first-summand Banach-density-one Question 9.4 remains open here. Four rounds, 20 investigated, 30 not tested. See [ledger](hypotheses.md) and run `node replay.js`. No claim of external review.
