@@ -1,0 +1,12 @@
+size	rows	certified rank	failures	coverage
+20	4	10143	0	complete
+20	5	49558	0	complete
+20	6	151343	0	complete
+20	7	312792	0	prefix through 160000 and suffix after 130000
+20	8	448300	0	prefix through 420000 and suffix after 140000
+20	9	403950	0	prefix through 270000 and suffix after 120000
+20	10	155682	0	complete
+21	4	13521	0	complete
+22	4	17973	0	complete
+23	4	23375	0	complete
+24	4	30304	0	prefix through 28000 and suffix after 28000
