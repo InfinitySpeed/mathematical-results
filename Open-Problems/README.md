@@ -570,3 +570,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 - **2026-12-21 19:00 UTC — [Uniform codegree-deficit constant](2026-12-21/1900-utc-codegree-deficit-terminal/RESULT.md).** Constructive coefficient 3.1963 vs 3.2; exact continuous certificate, 20 equivalent default configurations and local first-reversal obstruction. Four stages, 15 assessed, 35 not tested. No optimality or phase nonconstancy claimed.
 
 - **2026-12-21 19:30 UTC — [Graceful completion with a prescribed longest edge](2026-12-21/1930-utc-graceful-prescribed-edge/RESULT.md).** Exact parity obstruction and a nonparity example; one- and two-leaf completion through order nine. Four stages, 14 assessed, 36 not tested. No asymptotic improvement or global closure.
+
+- **2026-12-21 20:00 UTC — [Alternating interlacing-strip counts](2026-12-21/2000-utc-alternating-interlacing-triangles/RESULT.md).** Every repair strictly improves in five rows through width nine and six rows through width eight (1,068 exact comparisons). Sharp half-weight runner-up in the separate weighted binary sign model. Four stages, 16 assessed, 34 not tested; all-width labeling question remains open.
