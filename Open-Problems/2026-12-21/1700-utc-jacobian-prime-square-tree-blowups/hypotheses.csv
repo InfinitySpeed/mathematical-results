@@ -1,0 +1,51 @@
+id,round,hypothesis,status,outcome
+1,1,Deviation spaces scalar,proved,D_i
+2,1,Fiber means conductance,proved,a_i a_j
+3,1,Adjacent transfers suffice,proved,Generators of zero-sum divisor lattice
+4,1,Within-fiber divisibility,proved,D_i
+5,1,Nonleaf scaling,proved,a_i D_i
+6,2,Leaf denominator cancels like a nonleaf,refuted,Representative offset must be retained
+7,2,Exact edge correction,proved,Signed leaf offsets
+8,2,Path baseline recovery,proved,Nifa case reproduced
+9,2,Literal inverse replay,verified,2129 substitution cases
+10,3,Biconnectivity criterion,proved,Every internal fiber nonsingleton
+11,3,Prime-square internal sizes,proved,a_i=D_i=p
+12,3,Two internal fibers at prime square,refuted,D_i would exceed p
+13,3,Prime-square mixed leaves,refuted,Size exceeds remaining budget
+14,3,Two-base mixed exponent,proved,a(a+b)
+15,4,Odd exponent with two internal fibers at least 27,proved,Odd multiples of neighbor size
+16,4,Bound at fixed odd exponent below 27,proved,At most one internal fiber
+17,4,Unbounded at 27,proved,Bipartite triple family
+18,4,Exponent 27 mixed profile classification,proved,Internal degree balance
+19,4,Threshold profile and size replays,verified,24696 profiles and eight literal family lengths
+20,,Exact Smith factors for mixed tree substitutions,not_tested,Outside this occurrence
+21,,Exact Smith factors for clique leaves,not_tested,Outside this occurrence
+22,,Monodromy pairing for the 27 family,not_tested,Outside this occurrence
+23,,Diagonalization at primes dividing two fiber sizes,not_tested,Outside this occurrence
+24,,Exact exponent in graphs with unicyclic quotient,not_tested,Outside this occurrence
+25,,Sharp cycle-quotient odd threshold,not_tested,Outside this occurrence
+26,,Odd threshold for arbitrary biconnected graphs,not_tested,Outside this occurrence
+27,,Higher connectivity threshold for odd exponent,not_tested,Outside this occurrence
+28,,Vertex connectivity formula with heterogeneous fibers,not_tested,Outside this occurrence
+29,,Odd exponent with planar graphs and arbitrary order,not_tested,Outside this occurrence
+30,,Treewidth bound for odd exponents below 27,not_tested,Outside this occurrence
+31,,Decomposition at two-vertex separators,not_tested,Outside this occurrence
+32,,Weighted multigraph substitutions,not_tested,Outside this occurrence
+33,,Signed conductance generalizations,not_tested,Outside this occurrence
+34,,Bipartite diameter bound at exponent nine,not_tested,Outside this occurrence
+35,,Prime cube classification outside multiple-internal tree substitutions,not_tested,Outside this occurrence
+36,,Bounded rank at fixed number of leaf fibers,not_tested,Outside this occurrence
+37,,Finite graphs outside tree substitutions at exponent nine,not_tested,Outside this occurrence
+38,,Minimal examples at exponent eleven,not_tested,Outside this occurrence
+39,,Minimal examples at exponent fifteen,not_tested,Outside this occurrence
+40,,Minimal examples at exponent seventeen,not_tested,Outside this occurrence
+41,,Minimal examples at exponent twenty-one,not_tested,Outside this occurrence
+42,,Congruence obstruction for cubic graphs,not_tested,Outside this occurrence
+43,,Group order in heterogeneous substitutions,not_tested,Outside this occurrence
+44,,Effective resistance extrema,not_tested,Outside this occurrence
+45,,Pairing equivalence under local replacement,not_tested,Outside this occurrence
+46,,Sandpile group of repeated clique fibers,not_tested,Outside this occurrence
+47,,Exact cycle-field quotient inverse,not_tested,Outside this occurrence
+48,,Stability under one extra quotient edge,not_tested,Outside this occurrence
+49,,Algorithm for recognizing substitution decompositions,not_tested,Outside this occurrence
+50,,Bounding minimum size for odd exponent examples,not_tested,Outside this occurrence
