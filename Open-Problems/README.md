@@ -552,3 +552,5 @@ Independent research rotations, targeting 50 distinct hypotheses in 3–5 adapti
 | 2026-12-21 12:30 | [Planar universal centres](2026-12-21/1230-utc-planar-universal-centres/RESULT.md) | 4 | 22 assessed, 28 untested | Exact five centres at order five in worst case; eight is first counterexample with two-page restriction |
 | 2026-12-21 13:00 | [Subcubic isolation games](2026-12-21/1300-utc-isolation-game-subcubic/RESULT.md) | 4 | 15 tested, 35 untested | Exact both-starter extrema through order 19; bridge attachment monotonicity and a failed seven-vertex induction |
 | 2026-12-21 15:00 | [Roman domination of twisted cycle bundles](2026-12-21/1500-utc-roman-cycle-bundles/README.md) | 4 | 50 tested (+ five defect checks) | Exact equality criterion proves equation (46); +2 gap on incompatible wide bundles |
+
+- [2026-12-21 15:30 UTC – Three-token independence on odd cycles](2026-12-21/1530-utc-three-token-odd-cycle/): exact values 15, 38 and 75 at n=7,9,11; 14 tests across three stages, 36 not tested; no all-order result.
