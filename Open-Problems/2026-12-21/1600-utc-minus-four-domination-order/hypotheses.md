@@ -1,6 +1,6 @@
 # Hypothesis ledger
 
-Four adaptive rounds, **20 tests or proof targets completed, 30 deferred**. Records with the same structural setup across three orders or many parameter instances count only once below. An exact rejection of an enumerated family is not a rejection of the unrestricted existence problem.
+Four adaptive rounds, **22 tests or proof targets completed, 28 deferred**. Records with the same structural setup across three orders or many parameter instances count only once below. An exact rejection of an enumerated family is not a rejection of the unrestricted existence problem.
 
 | ID | Stage | Hypothesis, dependency and resolution |
 |---|---|---|
@@ -25,4 +25,7 @@ Four adaptive rounds, **20 tests or proof targets completed, 30 deferred**. Reco
 | H19 | 4 | Adding several central leaves to sparsely enumerated connected blocks of orders 10–12 produces a better witness; rejected in the completed sparse catalogues, not globally. |
 | H20 | 4 | Outside those sparse catalogues, moderately denser randomly generated central blocks immediately give a hit; none in 12,600 bounded trials, not an exclusion. |
 
-H21–H50: **not tested**. In particular there is no complete order-13/14 sparse classification in this dossier, no dense general search, and no global minimality certificate.
+| H21 | 4 | Positive control: center splitting reproduces the published 15-vertex polynomial; a sign error in the original implementation was detected and its scans rerun. |
+| H22 | 4 | Deleting one vertex and toggling up to two edges of the reproduced comparator can yield a smaller witness; 24,382 eligible configurations evaluated, none. |
+
+H23–H50: **not tested**. In particular there is no complete order-13/14 sparse classification in this dossier, no dense general search, and no global minimality certificate.
