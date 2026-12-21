@@ -2,7 +2,7 @@
 
 Throughout, a geodesic is a shortest path and maximality is by subpath inclusion. This is a proof and a set of independently reproducible checks, not a claim that unrestricted higher-dimensional tori have been solved.
 
-## 1. Counterexample to the published lower-bound lemma as stated
+## 1. Counterexample to the preprint lower-bound lemma as stated
 In Prabha–Sandhiya–Manuel [arXiv:2612.28229v1](https://arxiv.org/abs/2612.28229), Lemma 4.1 asserts that the sum of the edge geodesic transversal numbers of edge-disjoint induced subgraphs is a lower bound if no ambient maximal geodesic contains two of their maximal geodesics. Take the ladder P_2 square P_m, m≥3, and its m induced rungs. Each rung has transversal number one; every maximal geodesic connects opposite corners, and crosses exactly one rung, since its P_2 projection changes exactly once. But the two parallel edges between successive columns hit every maximal geodesic, and two are necessary: the two maximal paths running along different rails and crossing at opposite ends are disjoint in edges. Thus the stated hypotheses hold and the bound m≤2 fails without limit on the gap. This example does not by itself refute the numerical conclusions of Theorem 6.6; it invalidates a step used to justify their lower bounds. Proposition 2.4 and coordinate-slice upper bounds remain usable. Prabha–Sandhiya–Manuel [arXiv:2610.36821v1](https://arxiv.org/abs/2610.36821) had already given the value 2 for ladders: the novelty candidate is the application as a counterexample to the later lemma, not the ladder value.
 
 ## 2. Rectangular grids and many-dimensional boxes
