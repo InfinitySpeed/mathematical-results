@@ -5,3 +5,7 @@ Baseline gate, 21 December 2026 10:00 UTC. In [Janjić–Kamčev–Tukara, arXiv
 The [Guo–Lu–Peng preceding matching lower bound](https://arxiv.org/html/2612.30376v1#bib.bib17) is cited in the preprint bibliography, and the intersecting-antichain ingredient is Bollobás, *Sperner systems consisting of pairs of complementary subsets* (1965), cited as Theorem 2.2. The older Erdős–Kleitman and Frankl–Kupavskii problems count families or use a different colouring model and are not this ar* problem. Searches for the authors, exact title, alternate rainbow-set-partition terminology, and Question 6.1 did not locate a newer resolution or an exponent improvement. No priority claim beyond the sources checked. Compare to the unrestricted Theorem 1.3, not to the conjectured sharp value as if proved.
 
 Plan: exploit simultaneous exclusion of large representatives and their complements; test layer shadow bounds, parity, and whether the exclusion can reduce the exponential error scale. Nothing claimed solved at the gate.
+
+## Outcome
+
+[Theorem and proof](RESULT.md): equality in Question 6.1 for all even sizes r≥74, also r=68; every extremizer has the prescribed size-pattern form. Earlier paper's global upper error is replaced by the exact published lower correction in that range. Odd sizes and some smaller even cases remain outside this proof. [Ledger](hypotheses.md): four rounds, 18 investigated, 32 not tested. Run `node replay.js`. No claim of external review.
