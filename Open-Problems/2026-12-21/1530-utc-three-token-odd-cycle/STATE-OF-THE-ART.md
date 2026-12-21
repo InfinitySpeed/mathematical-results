@@ -1,0 +1,9 @@
+# Odd-cycle three-token independence: baseline, 2026-12-21
+
+For odd (n=2h+1ge 7), what is the exact independence number of (F_3(C_n))? Two three-subsets are adjacent exactly when one occupied position moves to an empty neighboring cyclic position. The aim here is to test the all-order gap, not to reprove the two-token case.
+
+- [de Alba, Carballosa, Leaños and Rivera (2020), Theorem 1.1](https://arxiv.org/abs/1606.06370) supplies a matching lower bound; its corollary here is α ≤ (binom(n,3)+h)/2. [Rivera (November 17, 2026), Section 5](https://arxiv.org/html/2611.22830v1#S5) gives that bound explicitly, as part of the proof that higher-token independence is strictly below that of the corresponding strong power. Section 3 settles the two-token case, not odd cycles with three tokens.
+- [November 19 AFTD formalization](https://rainwangphy.github.io/aftd-platform/d/three_token_odd_cycle_matching_bound_negation/) shows that universal equality with the matching bound is false already at n=5 (by complementing to two tokens). [Sum-fiber construction](https://rainwangphy.github.io/aftd-platform/d/three_token_cycle_sum_fiber_indep/) shows that pullbacks of independent sets of residues are independent. In particular averaging translates gives at least ceil(h binom(n,3)/n), but that alone does not give optimality.
+- [Dalfó, Fiol, Pavlíková and Širáň](https://www.sciencedirect.com/science/article/pii/S0166218X24004219) give spectral machinery, which is not an exact all-order independence formula here. An initial search under three-token graph, odd cycle, sum fibers, token-graph independence, and higher token matchings surfaced no general exact value. This is a working status, not a priority guarantee.
+
+A new result must either improve the two bounds uniformly on a stated range or certify an exact value beyond these sources. Integer optimization without independently verifiable proof is only a test.
