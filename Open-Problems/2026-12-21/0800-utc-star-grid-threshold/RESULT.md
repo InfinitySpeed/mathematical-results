@@ -4,7 +4,7 @@
 
     N_d <= 36d² − 44d + 9.
 
-The published Theorem 4.6 proof gives the sufficient threshold 8d(1+6d+12 binom(d,2)+8 binom(d,3))+1, of order d^4. For d=10 the two sufficient bounds are 3,169 and 124,881; for d=100 they are 355,609 and 1,082,641,601. These are sufficient common side lengths, not lower bounds or exact thresholds. The original paper supplies the upper bound of d+3 colours. No exact general value of N_d is claimed. The key change is a two-axis local support of O(d) sites and an exact defect budget rather than a whole O(d^3) ball. The local colour identities below are credited to Theorem 4.3; we track their minimal requirements for this argument.
+The public preprint’s Theorem 4.6 proof gives the sufficient threshold 8d(1+6d+12 binom(d,2)+8 binom(d,3))+1, of order d^4. For d=10 the two sufficient bounds are 3,169 and 124,881; for d=100 they are 355,609 and 1,082,880,801. These are sufficient common side lengths, not lower bounds or exact thresholds. The original paper supplies the upper bound of d+3 colours. No exact general value of N_d is claimed. The key change is a two-axis local support of O(d) sites and an exact defect budget rather than a whole O(d^3) ball. The local colour identities below are credited to Theorem 4.3; we track their minimal requirements for this argument.
 
 ## Proof
 
