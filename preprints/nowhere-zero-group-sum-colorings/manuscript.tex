@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,pdftitle={A chromatic-number bound for nowhere-zero group sum colorings},pdfauthor={InfinitySpeed}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\wt}{w}
+\title{A chromatic-number bound for nowhere-zero group sum colorings}
+\author{InfinitySpeed\\\small\href{mailto:thibaultgagnairep@gmail.com}{\texttt{thibaultgagnairep@gmail.com}}}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $G$ be a finite simple graph with no component of order two. We show that for every finite abelian group $B$ of even order at least $\max\{6,2\chi(G)\}$, there is an edge labeling by nonidentity elements of $B$ whose incident sums distinguish adjacent vertices. In particular, every planar graph without a component of order less than three has nowhere-zero group sum chromatic number at most eight, as conjectured by Anholcer, Cichacz and Przyby\l o in 2019. The construction uses a quotient by an involution, followed by a parity correction on the support of a labeling.
+\end{abstract}
+\noindent\textbf{Keywords:} graph labeling; group sum chromatic number; nowhere-zero edge labeling; abelian groups; planar graphs.\\
+\textbf{2020 Mathematics Subject Classification:} 05C15, 05C78.
+
+\section{Introduction}
+Write groups additively. For an edge labeling $F:E(G)\to B$, define
+\[
+\wt_F(v)=\sum_{e\ni v}F(e).
+\]
+A nowhere-zero vertex-coloring $B$-labeling satisfies $F(e)\ne0$ for every edge and $\wt_F(u)\ne\wt_F(v)$ whenever $uv\in E(G)$. The vertex sums may themselves be zero, and adjacent edges may receive the same label. The nowhere-zero group sum chromatic number $\chi_g^{\Sigma *}(G)$ is the least positive integer $s$ for which such a labeling exists over every abelian group of order $s$.
+
+Vertex-coloring edge weightings were introduced by Karo\'nski, \L uczak and Thomason \cite{KLT}. The integer 1--2--3 conjecture in that work was resolved by Keusch \cite{Keusch}; it does not directly imply a result for arbitrary finite abelian groups, since reducing sums modulo a group can introduce equality. Anholcer and Cichacz \cite{AC} determined the group sum chromatic number when edge labels may include zero: for graphs without components of order less than three it is either $\chi(G)$ or $\chi(G)+1$. Anholcer, Cichacz and Przyby\l o \cite{ACP} then considered the nonzero-edge variant. Their Corollary 3.12 gives a bound of 140 for planar graphs without isolated edges; their Conjecture 4.3 asks for eight. Here we prove the following chromatic-number bound, without dependence on maximum degree.
+
+\begin{theorem}\label{thm:main}
+Let $G$ be a finite simple graph with no component of order two. For any finite abelian group $B$ of even order $2k$, with $k\geq\max\{3,\chi(G)\}$, $G$ admits a nowhere-zero vertex-coloring $B$-labeling. In particular,
+\[
+\chi_g^{\Sigma *}(G)\leq\max\{6,2\chi(G)\}.
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:planar}
+For every planar graph $G$ with no component of order less than three, $\chi_g^{\Sigma *}(G)\leq8$. This establishes \cite[Conjecture 4.3]{ACP}.
+\end{corollary}
+Corollary~\ref{cor:planar} follows from the Four Color Theorem \cite{RSST} and Theorem~\ref{thm:main}, by taking $k=4$ for each of the abelian groups of order eight. We do not determine the exact invariant for all graphs, nor resolve the additive-constant bound in \cite[Conjecture 4.2]{ACP}.
+
+\section{Two auxiliary observations}
+It is enough to label connected components independently; isolated vertices impose no conditions. Choose an element $h\in B$ of order two (which exists since $|B|$ is even), write $A=B/\{0,h\}$, and denote the quotient map by $\pi$. Thus $|A|=k$. For an edge labeling $f:E(G)\to A$, zeros are allowed and $\wt_f(v)=\sum_{e\ni v}f(e)$.
+
+\begin{lemma}[Prescribed sums]\label{lem:sum}
+For a connected nonbipartite graph and a function $q:V(G)\to A$, there exists an edge labeling $f:E(G)\to A$ satisfying $\wt_f=q$ if and only if $\sum_v q(v)\in 2A$, where $2A=\{2a:a\in A\}$. For a connected bipartite graph with sides $X,Y$, the corresponding condition is $\sum_Xq=\sum_Yq$.
+\end{lemma}
+The nonbipartite sufficiency statement is \cite[Theorem 2.2]{LYZ}; the following spanning-tree proof gives both criteria.
+\begin{proof}
+Necessity follows by counting edge labels twice, or once on each bipartition side. In the nonbipartite case, choose a spanning tree with bipartition $X,Y$. There is a nontree edge $e$ whose endpoints lie in the same side. Set $D_0=\sum_Xq-\sum_Yq\in2A$. Label $e$ by $z$ with $2z=D_0$ if both endpoints lie in $X$, or $2z=-D_0$ otherwise. Label other nontree edges zero and subtract $z$ from the targets of both endpoints. The residual targets now have equal sums on $X,Y$. In the bipartite case simply label all nontree edges zero. In both cases, successively label a leaf edge by the leaf's current target, subtract this label from the parent target, and delete the leaf. The equal-side-sum condition persists and forces the final root target to be zero.
+\end{proof}
+
+Let $S$ denote the spanning subgraph of edges with $f(e)\ne0$. Lift $f$ to a $B$-labeling $F$ by replacing zero with $h$ and each nonzero value by any of its preimages. Every edge is nonzero and $\pi(\wt_F(v))=\wt_f(v)$. If the quotient sums already distinguish neighbours, so do the lifted sums.
+
+\begin{lemma}[Star correction]\label{lem:star}
+Suppose the equal-quotient edges under $f$ form a nonempty star with center $u$ and leaf set $L$. If each component of $S$ meeting $\{u\}\cup L$ has a vertex outside this vertex set, then $f$ admits a nowhere-zero vertex-coloring lift to $B$.
+\end{lemma}
+\begin{proof}
+In the initial lift, the sums on a star edge are either equal or differ by $h$. Prescribe $t(u)=0$ and, for $v\in L$, set $t(v)=1$ if $\wt_F(v)=\wt_F(u)$ and $t(v)=0$ otherwise. Extend these bits to all vertices so that their sum in every component of $S$ is even: any component meeting the star has a free outside vertex; set bits in remaining components to zero. An even-parity vector on a connected graph is the mod-two incidence vector of an edge subset, as follows by leaf elimination on a spanning tree. Adding $h$ on the corresponding subset of the edges of $S$ changes each vertex sum by $t(v)h$. Support labels retain nonzero quotient and therefore cannot become zero. Edges outside the support retain label $h$. Every star edge is now distinguished, while every unequal-quotient edge remains distinguished.
+\end{proof}
+
+\newpage
+\section{Proof of Theorem~\ref{thm:main}}
+Assume $G$ is connected of order at least three.
+
+\subsection*{Nonbipartite components}
+Let $c=\chi(G)\ge3$. Choose a proper coloring $p:V(G)\to C\subseteq A$ into exactly $c$ colors and put $D=\sum_vp(v)$. If $D\in2A$, Lemma~\ref{lem:sum} realizes $p$ and the direct lift suffices.
+
+Otherwise put $\delta=-D\ne0$. Choose $a\in C$ such that $b=a+\delta\ne0$; at most one choice of $a$ is excluded. If $b\notin C$, recolor any vertex of color $a$ to $b$. This new proper assignment has total zero and can be realized and lifted directly.
+
+Now suppose $b\in C$ and choose $d\in C\setminus\{a,b\}$. Some component of the spanning graph obtained by deleting all bridges of $G$ has chromatic number $c$. Indeed, contracting those components gives a tree, and proper colorings from a common palette of at least two colors can be permuted successively across bridges. Thus their maximum chromatic number, or two if larger, is the chromatic number of $G$. In a component of chromatic number $c$, the restriction of $p$ uses all $c$ colors and contains an edge between every pair of color classes; otherwise two classes could be merged. Every edge in this component belongs to a cycle in $G$.
+
+Take an edge $uv$ there with $p(u)=a$ and $p(v)=d$. Recolor $u$ alone to $b$, obtaining $q$. Its total is zero; the equal-quotient edges form a star at $u$ with leaves whose original color was $b$. If no such edges exist, the direct lift works. Otherwise take an edge labeling $f$ realizing $q$ via Lemma~\ref{lem:sum}. Since $D\notin2A$, doubling on $A$ is not surjective and has a nonzero kernel element $j$ of order two. If $f(uv)=0$, add $j$ to every edge of a simple cycle containing $uv$. All vertex sums are unchanged because each cycle vertex gains $2j=0$, and $f(uv)$ becomes nonzero.
+
+The support component containing $u$ therefore contains $v$, which is outside the star since $q(v)=d\ne b$. Each leaf has quotient sum $b\ne0$, so some support edge meets it. The leaves are independent because they had the same original color. Consequently a support component meeting a leaf but not $u$ cannot consist entirely of leaves; it has a vertex outside the star. All hypotheses of Lemma~\ref{lem:star} are satisfied, completing the nonbipartite case.
+
+\subsection*{Bipartite components}
+Let $X,Y$ be the two sides. Choose an even-sized side if one exists; otherwise choose an odd-sized side of size at least three, possible because the component has at least three vertices. Assign all vertices on the other side target zero. On the selected side use nonzero opposite pairs $x,-x$ of targets, and, if its size is odd, one nonzero zero-sum triple $x,y,-x-y$. Such a triple exists since $|A|\ge3$: choose $x\ne0$ and $y\notin\{0,-x\}$. The two side sums are zero, and all edges join different targets. Lemma~\ref{lem:sum} realizes these targets and the direct lift is proper. This proves Theorem~\ref{thm:main}.
+
+\newpage
+\section*{Scope and verification}
+The proof is constructive once the appropriate vertex coloring and group are given. It uses the quotient by an order-two subgroup even when that extension is not split. In particular, the argument is not restricted to cyclic or elementary abelian groups. The planar corollary invokes the standard Four Color Theorem; no finite search is needed to establish our bound. The accompanying verification program independently checks the construction on all 770 connected labeled graphs on three to five vertices, and every order-two subgroup of the 12 tested abelian groups satisfying the size hypothesis. It completes 35,347 constructions and checks 196,882 final edge inequalities, with no failures. This finite check is not part of the proof.
+
+\paragraph{AI assistance.} This proof and its exposition were developed with AI assistance. The manuscript has not been peer reviewed.
+
+\begin{thebibliography}{9}
+\bibitem{KLT} M. Karo\'nski, T. \L uczak, A. Thomason, Edge weights and vertex colours, \emph{J. Combin. Theory Ser. B} 91 (2004), 151--157. \href{https://doi.org/10.1016/j.jctb.2003.12.001}{doi:10.1016/j.jctb.2003.12.001}.
+\bibitem{Keusch} R. Keusch, A solution to the 1-2-3 conjecture, \emph{J. Combin. Theory Ser. B} 166 (2024), 183--202. \href{https://arxiv.org/abs/2303.02611}{arXiv:2303.02611}.
+\bibitem{AC} M. Anholcer, S. Cichacz, Group sum chromatic number of graphs, \emph{European J. Combin.} 55 (2016), 73--81. \href{https://doi.org/10.1016/j.ejc.2016.02.002}{doi:10.1016/j.ejc.2016.02.002}; \href{https://arxiv.org/abs/1205.2572}{arXiv:1205.2572}.
+\bibitem{ACP} M. Anholcer, S. Cichacz, J. Przyby\l o, Linear bounds on nowhere-zero group irregularity strength and nowhere-zero group sum chromatic number of graphs, \emph{Appl. Math. Comput.} 343 (2019), 149--155. \href{https://doi.org/10.1016/j.amc.2018.09.056}{doi:10.1016/j.amc.2018.09.056}; \href{https://arxiv.org/abs/1805.05204}{arXiv:1805.05204}.
+\bibitem{RSST} N. Robertson, D. Sanders, P. Seymour, R. Thomas, The four-colour theorem, \emph{J. Combin. Theory Ser. B} 70 (1997), 2--44. \href{https://doi.org/10.1006/jctb.1997.1750}{doi:10.1006/jctb.1997.1750}.
+\bibitem{LYZ} H. Lu, Q. Yu, C.-Q. Zhang, Vertex-coloring 2-edge-weighting of graphs, \emph{European J. Combin.} 32 (2011), 21--27. \href{https://arxiv.org/abs/1007.1505}{arXiv:1007.1505}.
+\end{thebibliography}
+\end{document}

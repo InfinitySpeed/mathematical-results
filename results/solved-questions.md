@@ -8,6 +8,7 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Anholcer–Cichacz–Przybyło, Conjecture 4.3](../preprints/nowhere-zero-group-sum-colorings/) | A general chromatic-number theorem implies the nowhere-zero group sum chromatic number of all planar graphs in the conjecture's scope is at most eight. | Separate Conjecture 4.2 and optimality of the bound; external review pending. |
 | [Geelen: first completed shortest cycle](../Open-Problems/2026-12-21/0830-utc-first-shortest-cycle/) | The universal exponent four, with the exact leading coefficient and asymptotic stability. | Finite-order exact minima. |
 | [Moreira–Versteegen, Question 9.3](../Open-Problems/2026-12-21/1100-utc-syndetic-sumset-obstructions/) | Uniform-density obstruction and optimal leading cardinality scale for sublinear H. | Question 9.4, exact finite-ε threshold, or novelty for Question 9.5. |
 | [Lange, Conjecture 26](../graph-theory/domination/petersen-singleton-rainbow-domination/) | The singleton three-rainbow domination formula for every parameter in the stated generalized Petersen family. The new proof handles the previously missing infinite case. | The version allowing multiple colours at a vertex. |

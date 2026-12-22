@@ -8,6 +8,7 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Nowhere-zero group sum coloring](../preprints/nowhere-zero-group-sum-colorings/) | Planar upper bound **140 → 8**, relative to Anholcer–Cichacz–Przybyło (2019), Cor. 3.12; proves Conjecture 4.3. | Same group-labeling model; no optimality or external acceptance claim. |
 | [Abelian quadratic saturation](../Open-Problems/2026-12-14/0700-utc-abelian-quadratic-saturation/BOUND-20.md) | Sufficient alphabet: **1,025 → 66 → 20 letters** | The minimum alphabet is unknown; quadratic growth is uniform over all windows. |
 | [Binary non-overlapping codes](../combinatorics/codes-and-testing/binary-non-overlapping-codes/) | At length 30, upper bound **13,390,727 → 8,966,400**, about 33% tighter | The published lower bound is not changed; not a new optimum. |
 | [Euclidean colouring, dimension 10](../graph-theory/colouring/euclidean-10-colouring/) | Exact certificate for the [original authors’ public 21,609-color candidate](https://github.com/ivaleo/Chromatic), versus their earlier rigorous 45,619 | New certification of that candidate, not discovery of the number or seed; no optimality. |

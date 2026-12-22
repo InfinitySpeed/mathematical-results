@@ -10,6 +10,7 @@ Exact answers, new bounds, and better constructions in mathematics and optimizat
 
 | Result | What changed | What is established |
 | :--- | :--- | :--- |
+| [Nowhere-zero group sum coloring](preprints/nowhere-zero-group-sum-colorings/) | **140 → 8** in the planar bound of Anholcer–Cichacz–Przybyło (2019). | General chromatic-number theorem and proof of their Conjecture 4.3; AI-assisted preprint, not peer reviewed. [Zenodo](https://doi.org/10.5281/zenodo.25538070). |
 | [Binary orientable sequences](combinatorics/codes-and-testing/binary-orientable-sequences/) | **23 exact maxima**, for window sizes 21–43. How long can a circular bit string get before a window repeats, even backwards? | Matching constructions and upper certificates. [Zenodo release](https://doi.org/10.5281/zenodo.25087704). |
 | [The three-colour Ramsey number for an eleven-vertex path](Open-Problems/2026-12-14/1200-utc-three-colour-path-eleven/) | **21 is exact.** Colour every pair among 21 vertices with one of three colours: a single-colour path through 11 vertices is unavoidable. There is a colouring on 20 that avoids it. | One exact Ramsey number, not the general path conjecture. |
 | [Singleton rainbow domination on generalized Petersen graphs](graph-theory/domination/petersen-singleton-rainbow-domination/) | A reduction to seven columns completes **Lange’s Conjecture 26** for every parameter in its statement. | Analytical proof of the remaining infinite family, with earlier cases credited. |

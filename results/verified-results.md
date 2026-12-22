@@ -10,6 +10,7 @@ These results have a written proof, a checkable certificate, or both. This page 
 
 | Dossier | Verified conclusion | Scope |
 | :--- | :--- | :--- |
+| [Nowhere-zero group sum coloring](../preprints/nowhere-zero-group-sum-colorings/) | Every finite abelian group of even order at least max(6,2χ(G)) admits a nowhere-zero vertex-sum-distinguishing edge labeling. | Finite simple graphs without components of order two. Includes Conjecture 4.3; analytic preprint, not peer reviewed. |
 | [Compressible amplification](../combinatorics/words/compressible-amplification/) | Exact cyclic binary-pair compression at error ±2 for every length; Lean-checked generic reduction | Exact scoped formulas and certificates; no universal efficient formula or priority claim. |
 | [Metabelian Cayley graphs](../preprints/metabelian-cayley-cycles/manuscript.pdf) | Sharp uniform guarantees for cycles whose lengths are powers of two | The stated Cayley class and valences, not arbitrary graphs. |
 | [Ordered Cayley towers](../preprints/ordered-cayley-towers/manuscript.pdf) | Cycle lifting and sharp torsion-free nilpotent bounds in classes one through five | Tower assumptions and the specified nilpotent classes. |
