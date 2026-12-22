@@ -1,0 +1,11 @@
+# Shortest binary words with prescribed distinct-subsequence count: near-maximum spectra
+Literature gate, 22 December 2026 01:30 UTC occurrence. No experiments precede this gate.
+
+**Target.** For an integer m, determine the minimum length of a binary word with exactly m distinct subsequences, counting the empty subsequence and identifying equal subsequences. The general fast upper bound / exact length remains unresolved. This pass targets the exact top range of attainable counts at each word length, including rigid gap structure and the resulting optimal inverse lengths. Do not equate exact short inverse lengths in this range with a general logarithmic upper bound.
+
+* [Radosław Żak, Finding binary words with a given number of subsequences](https://arxiv.org/abs/2210.00342), especially Proposition 3 and the length bounds: continued-fraction encoding, unconditional O(log m log log m) and an O(log m) consequence of Zaremba's conjecture. The present target is exact lengths near the extremal count, not the general continued-fraction conjecture.
+* [Flaxman–Harrow–Sorkin, Strings with Maximally Many Distinct Subsequences and Substrings](https://doi.org/10.37236/1761), 2004: classic alternating extremizers and Fibonacci extremal count F_(n+3)-1 (with empty subsequence). No priority claim for the maximum or the recurrence.
+* [Menon–Singh, Subsequence frequency in binary words](https://doi.org/10.1016/j.disc.2024.113928) counts occurrences of a specified pattern; that different invariant does not supply an inverse distinct-count theorem. Similarly exact k-decks and contiguous factors are not used as comparators.
+* Checked the above papers' exact definition, focused searches for second-largest distinct subsequence count, a fixed number of runs, near-Fibonacci spectrum, and revisions or follow-ups to the inverse question. No exact multi-level near-maximum classification was found in the accessible sources. This is not exhaustive novelty certification; known related continuant extremization may overlap.
+
+**Progress gate:** prove and check an exact all-length classification of a quantitatively specified window, distinguish distinct attained counts from multiplicities and words of shorter lengths, and keep the general inverse conjecture open.
