@@ -1,0 +1,11 @@
+# Fixed-size mutual-visibility token slides on cycles: exact metrics
+Literature gate, 22 December 2026 02:00 UTC occurrence. No experiments precede this gate.
+
+**Target.** For the cycle C_n, a configuration is an unordered set of three visible tokens: each pair has a shortest path in the host avoiding the third internally. Adjacency slides one token to a vacant neighbor while keeping feasibility. Determine all pairwise distances and the diameter in this fixed-cardinality layer, not the mixed token-addition/removal metric, and test whether the layer is isometric inside the unrestricted three-token graph. General gap-constrained token slides are a natural strengthening.
+
+* Fresán-Figueroa–Goldfeder–Lozano-Piña, [Reconfiguration graphs of mutual-visibility sets, arXiv:2610.24324v1](https://arxiv.org/html/2610.24324v1), §6: Lemma 6.1 cites the known maximum of three tokens; Lemma 6.2 characterizes legal triple gaps as <= floor(n/2); Theorem 6.3 proves connectivity by balancing gaps. It does not give the exact metric or diameter of the triple layer there. The exact product metric of §5 concerns tree components, and §3 mixed TAR/TS bounds are different.
+* [Fabila-Monroy et al., Token Graphs](https://arxiv.org/abs/0910.4774): unrestricted token graph and its basic parameters, not the mutual-visibility induced subgraph. Standard circular L1 transport formulas, if used, are not treated as novel.
+* [Spectra of cycle token graphs, DOI article](https://www.sciencedirect.com/science/article/pii/S0166218X24004219) gives unrestricted cycle token-graph spectra; unrestricted spectral information does not establish that visible configurations preserve all distances. Earlier maximum-cardinality and mobile-coverage questions are distinct from the fixed-target slide metric.
+* Searched the exact paper title plus diameter, exact distance, cycle, isometric, gap vector, and circular transport and reviewed research-branch index. No exact visible-cycle triple diameter or isometry theorem found in sources checked. This is not a priority guarantee.
+
+**Progress gate:** prove an all-n distance formula/diameter or a general isometry theorem with independent exhaustions or constructive replays. The known feasibility and connectivity facts alone are not new.
