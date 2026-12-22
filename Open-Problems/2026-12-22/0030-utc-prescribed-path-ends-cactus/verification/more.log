@@ -1,0 +1,2 @@
+theta transition oracle: (400, 382)
+split cut checks: {'sampled_cut_vertex_profiles': 5076, 'cut_feasible_slice_profiles': 10380, 'feasible_original_profiles': 4705}
