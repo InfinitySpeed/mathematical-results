@@ -1,0 +1,10 @@
+# Solid partition growth constant: public baseline
+Gate recorded at the 2026-12-22 02:30 UTC occurrence before experiments.
+
+For d>=3 let p_d(n) count finite coordinatewise downsets of cardinality n in the nonnegative integer (d+1)-orthant. The target is a stronger rigorous lower bound for liminf log(p_d(n))/n^(d/(d+1)), particularly d=3, or a determination of the leading constant. An improvement must be all sufficiently large n, not an extrapolation from small enumerations.
+
+- Balakrishnan, Govindarajan and Prabhakar (2012), On the asymptotics of higher-dimensional partitions, are credited with conjecturing equality with the MacMahon product's leading constant, despite finite coefficient disagreement from n=6. This gives about 1.7898 at d=3; equality remains a separate question, not implied by existence.
+- Kalita and Rolen, https://arxiv.org/html/2612.20968v1, Theorems 1.1–1.2 and Sections 2–6, give the existence and a boxed free-energy characterization on 13 December 2026. We do not retarget existence. Section 1.1 records Dai et al.'s rigorous bounds (about 1.2526 and 17.5282) and Yeliussizov's Theorem 1.1 (about 1.2797 and 4.0799). Use the latter lower bound as the comparison supported by the new preprint; priority outside searched sources remains subject to audit. Section 2's corner counts and Section 5's box passage are relevant prior tools.
+- Destainville and Govindarajan, https://arxiv.org/abs/1406.5605, and Mondal, https://arxiv.org/abs/2609.03034, report estimates near 1.82. They are numerical estimates, not lower-bound proofs or a proof that MacMahon's asymptotic constant differs.
+- Searches on December 22 for solid/multidimensional partition growth, diagonal rank layers, antichains, entropy and post-Kalita–Rolen lower bounds did not identify a comparable sharper proof in the checked material. This is a bounded search, not proof of priority.
+- Work direction: independent choices on the ranks around a simplex boundary, with exact entropy accounting and passage to every cardinality. A low-rank numerical experiment alone will not count. The rotation index was checked for duplicates.
