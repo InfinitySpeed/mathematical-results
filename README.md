@@ -4,7 +4,7 @@ Exact answers, new bounds, and better constructions in mathematics and optimizat
 
 **[Browse all results →](results/)** · [Solved questions](results/solved-questions.md) · [Public records](results/records.md) · [Preprints](preprints/)
 
-**Latest audited results:** [Five results on cycles, products, sumsets and partitions](results/verified-2026-12-21.md).
+**Latest audited results:** [Seven dossiers on sequences, balancing, partitions, pebbling and codes](results/verified-2026-12-23.md) · [December 21 results](results/verified-2026-12-21.md).
 
 ## Start here: selected highlights
 

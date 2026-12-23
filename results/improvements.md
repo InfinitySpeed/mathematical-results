@@ -31,3 +31,11 @@ Values below compare the **same scope or instance**. If the competing value is a
 - [Preemptive job shop](../optimization/scheduling/preemptive-job-shop/): 1,716, 1,639 and 1,714 are feasible with preemption. The cited [1,751, 1,655 and 1,743](https://github.com/ScheduleOpt/benchmarks/blob/main/jobshop/README.md) are nonpreemptive. The comparison is not an improvement against a like-for-like benchmark.
 
 [Full numerical comparisons and historical catalogue](reference-catalogue.md)
+
+
+## December 22–23 audited comparisons
+
+- [Davenport–Schinzel construction](../Open-Problems/2026-12-22/1430-utc-large-order-davenport-schinzel/): leading-constant construction for polylogarithmic order rather than the earlier square-root regime.
+- [Crossing-free partitions](../Open-Problems/2026-12-22/1630-utc-crossing-free-linear-lift/): linear-size construction rather than exponential-size in dimension.
+- [Shortest binary palindromic witness](../Open-Problems/2026-12-23/0000-utc-palindromic-sharp-witnesses/): 9n−7 to optimal 9n−12 for n≥7.
+- [Quinary code A₅(11,9)](../combinatorics/codes-and-testing/quinary-a5-11-9/): 25 → 27 explicit codewords; curator acceptance pending.

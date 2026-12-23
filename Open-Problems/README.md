@@ -65,3 +65,8 @@ Dates are the original research passes (UTC). Each entry states its exact scope 
 
 - Erdős–Gyárfás: [pentagon-cap removal and packing](../graph-theory/extremal-graphs/erdos-gyarfas/pentagon-cap-reduction.md) and [weighted triangle-tree lifting](../graph-theory/extremal-graphs/erdos-gyarfas/triangle-tree-port-lifting.md). Neither changes the general conjecture's verified order bound.
 - Kelvin foams: [sharp affine moment bounds in a fixed foam's orbit](../Fifteen-Open-Problems/batches/76-foam-affine-moment-certificate.md) with a [deterministic arithmetic replay](../Fifteen-Open-Problems/batches/76a-foam-affine-moment-replay.js). No claim of global foam optimality.
+
+
+## December 22–23 selection
+
+See the [audited dossier index](../results/verified-2026-12-23.md) for precise scope and literature comparisons.

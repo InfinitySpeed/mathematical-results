@@ -43,3 +43,11 @@
 
 - [Four-dimensional cube](../Open-Problems/2026-12-14/0600-utc-hypercube-word-representation/): an independently checkable proof that the word-representation number is 4. The decisive exclusion of 3 was already published by [Pyatkin and Safarova](https://doi.org/10.33048/daio.2026.33.858); the upper bound 4 was known. Not a new solution.
 - [Snake polyominoes](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/): retain the exact width-13 replay as independent work. [Lyons's dated source](https://github.com/Cameron-Lyons/formal-math-lab/blob/a20173b3a526fa10324c936594dcb7104ca76031/combinatorics/grid-snakes/README.md) already covers widths 13–15; the [subsequent all-rectangle preprint](https://proofxiv.org/papers/c23688b3-0e62-4776-b91e-32a5201fbc2e) also overlaps the broader claims. No current novelty claim for this repository's snake formulas.
+
+
+## Additional exact results (December 22–23)
+
+- [Optimal doubling balance](../Open-Problems/2026-12-22/1600-utc-optimal-doubling-balance/): fourth question in Freudenberg–Schürenberg, §6, all positive integer configurations with at least three piles.
+- [Shortest palindrome witnesses](../Open-Problems/2026-12-23/0000-utc-palindromic-sharp-witnesses/): exact shortest length for all alphabet sizes and n in Khaziev's stated extremal regime.
+- [Complete multipartite target pebbling](../Open-Problems/2026-12-22/2300-utc-complete-multipartite-target-pebbling/): exact criterion and thresholds on this graph class; not a resolution on arbitrary graphs.
+- [Crossing-free partition lift](../Open-Problems/2026-12-22/1630-utc-crossing-free-linear-lift/): exact balanced non-singleton minimum and optimal asymptotic unrestricted non-singleton order for k≥6, d≥3.

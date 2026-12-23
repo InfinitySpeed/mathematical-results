@@ -1,0 +1,162 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,pdftitle={Sharp spectral balancing under conditional expectations},pdfauthor={InfinitySpeed},pdfsubject={Operator inequalities and Gaussian covariance balancing},pdfkeywords={conditional expectations, C*-algebras, von Neumann algebras, Gaussian discrepancy, positive operators, spectral balancing}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\M}{\mathcal M}
+\newcommand{\N}{\mathcal N}
+\newcommand{\E}{\mathsf E}
+\newcommand{\op}{\mathrm{op}}
+\title{Sharp spectral balancing under conditional expectations}
+\author{InfinitySpeed\\\small\href{mailto:thibaultgagnairep@gmail.com}{\texttt{thibaultgagnairep@gmail.com}}}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $\E:\M\to\N$ be a normal conditional expectation between von Neumann algebras and let $B$ be a bounded operator with $B^*B\in\M$. We prove a dimension-free spectral balancing theorem with exact prescribed expectation and a possibly noncommuting positive contraction $Q\in\N$. If $\E(B^*B)\preceq t h(Q)$, where $h(q)=1$ for $0\le q\le1/2$ and $h(q)=4q(1-q)$ for $1/2\le q\le1$, there exists $R\succeq0$ with $\E(R)=I$, $Q^{1/2}RQ^{1/2}\preceq I$, and $BRB^*\preceq tI$. The scalar profile is optimal uniformly over all finite dimensions, already for the normalized trace. The proof uses a scalar spectral cutoff and norm separation in an arbitrary unital C*-algebra. More generally, when $\|Q\|<1$, the same conclusion holds in any unital C*-algebra with $t$ replaced by any $s>t$; this loss at the endpoint cannot always be avoided. Applications include Gaussian block coupling with a covariance budget and extensions of prescribed quantum marginals.
+\end{abstract}
+\noindent\textbf{Keywords:} conditional expectation; spectral balancing; C*-algebra; von Neumann algebra; covariance; Gaussian coupling; operator inequality.\\
+\textbf{2020 Mathematics Subject Classification:} 46L10, 47A63, 60G15, 15A45.
+
+\section{Statement}
+Throughout, $\M\subseteq\mathcal B(H)$ is a unital von Neumann algebra, $\N\subseteq\M$ a unital von Neumann subalgebra and $\E:\M\to\N$ a normal conditional expectation. We use $X\preceq Y$ for the positive order. In particular, $\E$ is positive, unital, fixes $\N$, and satisfies $\E(aXb)=a\E(X)b$ for $a,b\in\N$. No trace or finite-dimensional hypothesis is imposed. Let $B:H\to K$ be bounded with $B^*B\in\M$.
+
+For $q\in[0,1]$ set
+\[
+ h(q)=\begin{cases}1,&q\le 1/2,\\4q(1-q),&q\ge1/2,\end{cases}
+ \qquad C(q)=\frac1{h(q)}\quad(q<1).
+\]
+Continuous functional calculus defines $h(Q)$ for a positive contraction $Q$.
+
+\begin{theorem}[Spectral balancing]\label{main}
+If $0\preceq Q\preceq I$ belongs to $\N$ and $t\ge0$ satisfies $\E(B^*B)\preceq t h(Q)$, there is $R\in\M$ such that
+\[
+ R\succeq0,\qquad \E(R)=I,\qquad Q^{1/2}RQ^{1/2}\preceq I,\qquad BRB^*\preceq tI_K.
+\]
+One may moreover choose $R\preceq2I$. The scalar profile $C$ is sharp uniformly over finite dimensions and conditional expectations: for $0\le q<1$,
+\[
+\sup_{(\M,\N,\E,B)}\ \inf_{\substack{R\succeq0,\ \E(R)=I\\ qR\preceq I}}\|BRB^*\|_{\op}=C(q),
+\tag{1}\label{minimax}
+\]
+\setcounter{equation}{1}
+where the supremum is over finite-dimensional examples with $\|\E(B^*B)\|_{\op}\le1$. For $q=1$ the supremum is infinite.
+\end{theorem}
+The statement differs from prescribing eigenvalues and finding a diagonal, as in Schur--Horn theory \cite{AK,AM,MR}: the operator $B$ is fixed, and the constraint is an upper bound on its congruence action. It also differs from the discrete balance--robustness guarantees in experiment design \cite{HSZS}. Here the unknown is a positive operator, not a distribution on binary signs. The numerical trade-off of the Gram--Schmidt Walk, with robustness cap $1/q$ and output bound $1/(1-q)$ for unit-norm columns, is a useful comparison in its Gaussian relaxation: our optimal bound is $1$ below $q=1/2$ and $1/[4q(1-q)]$ above it. For instance, at $q=3/4$ this is $4/3$ instead of $4$. This is a comparison of guarantees for the relaxed problem, not an improvement to binary rounding or an algorithmic speed claim. Gaussian discrepancy \cite{CGRT} motivates the matrix problem, while Ercan's complete-information and Karcher cancellation theorems \cite[Theorems 16.1--16.3]{Ercan} provide the context for the Gaussian corollary below. Their information conversion is not part of our novelty claim.
+
+\section{Proof}
+\begin{theorem}[C*-algebra extension]\label{cstar}
+Let $\M$ be a unital C*-algebra, $\N$ a unital C*-subalgebra, and $\E:\M\to\N$ a conditional expectation. Let $B\in\M$, $Q\in\N$ with $0\preceq Q$ and $\|Q\|<1$, and $t\ge0$. If $\E(B^*B)\preceq t h(Q)$, then for every $s>t$ some $R\in\M$ satisfies
+\[
+0\preceq R\preceq2I,\qquad \E(R)=I,\qquad
+Q^{1/2}RQ^{1/2}\preceq I,\qquad BRB^*\preceq sI.
+\]
+The threshold $t$ cannot in general be attained in a C*-algebra.
+\end{theorem}
+
+\begin{lemma}[Norm closure and strict lifting]\label{lift}
+For any unital C*-algebra inclusion and conditional expectation as above, put
+$\mathcal C_s=\{L:0\preceq L\preceq I,\ BLB^*\preceq sI\}$, where $s>0$.
+If $0\preceq X\preceq I$ in $\N$ and $\E(B^*B)\preceq4s(I-X)$, then
+$X\in\overline{\E(\mathcal C_s)}^{\|\cdot\|}$. If for some $\delta>0$,
+\[
+\delta I\preceq X\preceq(1-\delta)I,\qquad
+\E(B^*B)\preceq4s(I-X-\delta I),
+\]
+then $X\in\E(\mathcal C_s)$.
+\end{lemma}
+\begin{proof}
+For $u\ge0$, let $g_s(u)=1$ when $u\le s$ and $s/u$ otherwise. We have
+\begin{equation}\label{cutoff}
+ug_s(u)\le s,\qquad 0\le1-g_s(u)\le u/(4s);
+\end{equation}
+the second inequality follows from $(u-2s)^2\ge0$ on $u>s$.
+
+Let $f$ be a continuous real functional on $\N_{\mathrm{sa}}$. We recall a direct proof of positive decomposition: on the subspace formed by pairs $(x+aI,-x+aI)$, define the functional $f(x)+a\|f\|$. Its norm is $\|f\|$ since the maximum of the two order-unit norms is $\|x\|+|a|$. Extend by Hahn--Banach to the full product with the maximum norm. Its value at $(I,I)$ equals its norm, so each coordinate functional is positive (use $\|I-y\|\le1$ for $0\preceq y\preceq I$). This yields $f=f_+-f_-$ and $\|f\|=f_+(I)+f_-(I)$.
+
+For any $\eta>0$, approximate the norm supremum of $f$ on the self-adjoint unit ball and write the approximating element as $2p-I$. Then $0\preceq p\preceq I$ and
+$f_+(I-p)+f_-(p)<\eta$. Set $u=p^2$ and
+\[
+L=p\,g_s(pB^*Bp)\,p.
+\]
+Functional calculus gives $0\preceq L\preceq u$ and $BLB^*\preceq sI$. By \eqref{cutoff} and the bimodule law,
+$\E(L)\succeq u-u^2+uXu\succeq uXu$, while $\E(L)\preceq u$.
+For any $a>0$, the positive square of $u-a(I-u)$ with middle factor $X$ gives, after expansion and using $X\preceq I$,
+\[
+ aX\preceq(a+1)uXu+(a^2+a)(I-u).
+\]
+Since $I-u\preceq2(I-p)$ and $u\preceq p$, applying the two positive functionals yields
+\[
+ f(\E(L))\ge f(X)-\frac{\|f\|}{a+1}-(2a+1)\eta.
+\]
+Choosing $a$ large and then $\eta$ small proves $\sup_{L\in\mathcal C_s} f(\E(L))\ge f(X)$. Real Hahn--Banach separation proves the closure assertion.
+
+Under the strict hypotheses, the entire open norm ball of radius $\delta$ about $X$ is in that closure. The convex image has nonempty interior: it contains $[0,cI]\subset\N_{\rm sa}$ for sufficiently small $c>0$ with $c\le1$ and $c\|B\|^2\le s$, since $\E$ fixes $\N$. A convex set with nonempty interior has the same interior as its closure. Hence $X$ belongs to the image itself.
+\end{proof}
+For von Neumann algebras and normal $\E$, $\mathcal C_s$ is ultraweakly compact, so its image is ultraweakly compact and norm closed. Thus the closure assertion gives exact lifting without strict slack. The rectangular case follows by applying the cutoff to $|B|=(B^*B)^{1/2}$: for positive $L$, the two congruences $BLB^*$ and $|B|L|B|$ have equal norm.
+
+\begin{proof}[Proof of Theorem~\ref{cstar}]
+Put $W=w(Q)$ for $w(q)=\max(q,1/2)$ and $B'=BW^{-1/2}$. Then
+$\E(B'^*B')\preceq4t(I-W)$, and $I-W\succeq dI$ where $d=1-\max(\|Q\|,1/2)>0$.
+Choose
+\[
+\delta=\min\{1/4,d/2,(s-t)d/s\}>0.
+\]
+The strict hypotheses of Lemma~\ref{lift} hold for $X=W$, $B'$ and $s$. Set $R=W^{-1/2}LW^{-1/2}$ for the lifted $L$. The expectation and the three order bounds follow by congruence, using $W\succeq I/2$ and $Q\preceq W$.
+
+For failure of endpoint attainment, take $\M=C([0,1])$, $\E(f)=f(0)I$, $B(x)=x$, $Q=0$ and $t=0$. The hypothesis holds, but a feasible $R$ at $s=0$ would have $R(0)=1$ and $R(x)=0$ for every $x>0$, contradicting continuity.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+First suppose $t>0$. Put $W=\max(Q,I/2)$ by functional calculus; this means applying the scalar function $q\mapsto\max(q,1/2)$, not taking a lattice maximum of unrelated operators. Let $B'=BW^{-1/2}$. The scalar identity $h(q)=4w(q)(1-w(q))$, where $w(q)=\max(q,1/2)$, gives
+\[
+ \E(B'^*B')=W^{-1/2}\E(B^*B)W^{-1/2}\preceq4t(I-W).
+\]
+Apply the norm-closed von Neumann version of Lemma~\ref{lift} to $X=W$ and $s=t$. For the resulting $L$, set $R=W^{-1/2}LW^{-1/2}$. Then $\E(R)=I$, $0\preceq R\preceq W^{-1}\preceq2I$ and $BRB^*\preceq tI_K$. Since $Q$ commutes with $W$, $Q^{1/2}RQ^{1/2}\preceq QW^{-1}\preceq I$. For $t=0$, apply the positive-$t$ case with $t\downarrow0$ and take an ultraweak cluster point in $[0,2I]$. All required inequalities pass to the limit.
+
+For sharpness, take $\M=M_n(\mathbb C)$, $\N=\mathbb C I$ and $\E(X)=\operatorname{tr}(X)I/n$. Given an orthogonal projection $P$ of rank $m$ and $r=n/m$, set $B=\sqrt r\,P$, so $\E(B^*B)=I$. For $q>0$, any feasible $R$ has $\operatorname{tr}R=n$ and $R\preceq I/q$. Hence
+\[
+ \operatorname{tr}(PRP)\ge n-\frac{n-m}{q},\quad
+ \|BRB^*\|_{\op}\ge\frac{r}{q}\bigl(1-(1-q)r\bigr).
+\tag{3}\label{lower}
+\]
+For $1/2<q<1$, the quadratic on the right is maximized at $r=1/[2(1-q)]$, with value $1/[4q(1-q)]$. Ratios $n/m\ge1$ are dense, proving the lower bound. For $0\le q\le1/2$ use $B=I$, where the trace forces $\|R\|_{\op}\ge1$. The upper bound follows from the first part with $Q=qI$ and $t=C(q)$. At $q=1$ the trace forces $R=I$, and the projection examples have unbounded $r$.
+\end{proof}
+
+\section{Consequences and scope}
+\begin{corollary}[Gaussian blocks]\label{gaussian}
+Let $B_i:H_i\to K$ be real finite-dimensional linear maps, $0\le q_i<1$, and $B=[B_1\ \cdots\ B_n]$. There is a jointly Gaussian vector $X=(X_i)$ with $X_i\sim N(0,I_{H_i})$, covariance $R$, and
+\[
+ Q^{1/2}RQ^{1/2}\preceq I,\qquad\operatorname{Cov}(BX)\preceq
+ \left(\max_i C(q_i)\|B_i\|_{\op}^{2}\right) I_K,
+\]
+where $Q=\bigoplus_i q_i I_{H_i}$. For every convex $f$ for which the comparison is meaningful, the expected $f(BX)$ is at most that for a centered Gaussian of the displayed upper covariance.
+\end{corollary}
+\begin{proof}
+Use the block-diagonal conditional expectation. Its image of $B^*B$ has diagonal blocks $B_i^*B_i$. The hypothesis of Theorem~\ref{main} holds with the stated scalar. Real matrices follow by taking the real part of a feasible complex matrix, preserving all constraints. Gaussian covariance domination implies the convex comparison by adding independent Gaussian noise and applying Jensen's inequality.
+\end{proof}
+Arbitrary prescribed Gaussian covariances follow by inserting their square roots in $B_i$. For Gaussian blocks, the constraint $Q^{1/2}RQ^{1/2}\preceq I$ is exactly the complete information region of \cite[Theorem 16.1]{Ercan}; zero weights are omitted. Thus the bound holds on a single Gaussian coupling with the corresponding information guarantee. For sharpness with scalar blocks, take $n$ a power of two and $P$ the projection onto $m$ columns of a normalized Sylvester Hadamard matrix. Its diagonal is $m/n$, so the columns of $B=\sqrt{n/m}P$ have norm one. The same trace argument (3) applies, and these ratios $n/m$ are dense in $[1,\infty)$. This lower bound applies even to non-Gaussian couplings satisfying the covariance cap, which is necessary for the complete information inequality by \cite[Proposition 16.2]{Ercan}. No claim is made for exact binary rounding, for Koml\'os discrepancy, or for jointly optimizing all unrelated physical maps at once.
+
+\begin{corollary}[Several prescribed tests]
+Let $B_j:H\to K_j$ be a finite family and $t_j>0$, with $B_j^*B_j\in\M$. If $\sum_j \E(B_j^*B_j)/t_j\preceq h(Q)$, there is one $R$ as in Theorem~\ref{main} satisfying $B_jRB_j^*\preceq t_jI_{K_j}$ for every $j$.
+\end{corollary}
+\begin{proof}Apply the theorem to the column operator with components $B_j/\sqrt{t_j}$ and $t=1$, and compress its output inequality to each summand.\end{proof}
+
+For a finite tensor product $H=\mathbb C^d\otimes\mathbb C^m$, choose $\E=\operatorname{id}\otimes\operatorname{tr}_m/m$ with its output identified with $\N=M_d\otimes I_m$. Then $\rho=R/(dm)$ is a density matrix with marginal $I_d/d$. With $Q=qI$, $q>0$, its largest eigenvalue is at most $1/(qdm)$, while $B\rho B^*\preceq C(q)\|\E(B^*B)\|_{\op}I/(dm)$. This is an extension with one fixed marginal, not a solution to the general quantum marginal compatibility problem. For another assigned marginal $\sigma$, apply the theorem with $B$ replaced by $B(\sigma^{1/2}\otimes I_m)$ and then set $\rho=(\sigma^{1/2}\otimes I_m)R(\sigma^{1/2}\otimes I_m)/m$. Its first marginal is $\sigma$.
+
+\section*{Reproducibility}
+The accompanying Lean 4.19.0/Mathlib v4.19.0 sources include the sharp scalar and finite matrix results, the order-unit Hahn--Banach decomposition, norm-closure lifting, strict lifting, and the spectral-profile theorem for actual unital C*-algebras. The exact von Neumann endpoint and Gaussian corollaries use conventional proofs here. The optimal factor in (2) is attained at $u=2s$. The construction establishes existence, not an iteration-convergence guarantee.
+
+\noindent\textbf{Disclosure.} AI assistance was used in developing the manuscript and Lean formalization. The accompanying sources and axiom reports make the scope of machine verification explicit. This is a preprint, not a peer-reviewed result.
+
+\begin{thebibliography}{9}
+\bibitem{AK} W. Arveson and R. V. Kadison, Diagonals of self-adjoint operators, \emph{Contemporary Mathematics} 414 (2006), 247--263. \href{https://arxiv.org/abs/math/0508482}{arXiv:math/0508482}.
+\bibitem{AM} M. Argerami and P. Massey, A contractive version of a Schur--Horn theorem in II$_1$ factors, \emph{J. Math. Anal. Appl.} 337 (2008), 231--238. \href{https://doi.org/10.1016/j.jmaa.2007.03.095}{DOI}.
+\bibitem{MR} P. Massey and M. Ravichandran, Multivariable Schur--Horn theorems, \emph{Proc. Lond. Math. Soc.} 112 (2016), 206--234. \href{https://arxiv.org/abs/1411.4457}{arXiv:1411.4457}.
+\bibitem{CGRT} S. Chewi, P. Gerber, P. Rigollet and P. Turner, Gaussian discrepancy: a probabilistic relaxation of vector balancing, \emph{Discrete Applied Mathematics} 322 (2022), 123--141. \href{https://arxiv.org/abs/2109.08280}{arXiv:2109.08280}.
+\bibitem{HSZS} C. Harshaw, F. S\"avje, D. Spielman and P. Zhang, Balancing covariates in randomized experiments with the Gram--Schmidt Walk design, \emph{J. Amer. Statist. Assoc.} 119 (2024), 2934--2946. \href{https://arxiv.org/abs/1911.03071}{arXiv:1911.03071}.
+\bibitem{Ercan} E. Ercan, Gaussian comparison and information inequalities for constrained rounding, preprint, December 2026. \href{https://hexagonmath.org/2612.03701v1}{Hexagon 2612.03701v1}. Its cited companion on Karcher means and positive block completions was not available for comparison.
+\end{thebibliography}
+\end{document}
