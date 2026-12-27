@@ -6,7 +6,7 @@ Codes, extremal families, designs, games and sequences.
 
 | Subject | Dossiers |
 | :--- | ---: |
-| [Algebraic combinatorics](algebraic-combinatorics/) | 6 |
+| [Algebraic combinatorics](algebraic-combinatorics/) | 8 |
 | [Boolean complexity](boolean-complexity/) | 12 |
 | [Coding theory and testing](codes-and-testing/) | 10 |
 | [Designs](designs/) | 8 |

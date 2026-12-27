@@ -8,6 +8,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Faithful trace multiplicities](../algebra-and-number-theory/algebra/faithful-trace-multiplicities/) | Exact linear growth for arbitrary singular CM cylinders; finite strict discrepancy for D_n in every even dimension. | Known one-dimensional and specific block examples credited. |
 | [Double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/) | Quadratic common modulus in TROs; full sharp scalar estimate for W*-TROs and complex von Neumann preduals. | Earlier matrix/trace and JB* uniformity results credited. |
 | [Image multiplication modules](../algebra-and-number-theory/algebra/image-multiplication-modules/) | Sharp all-dimensional square-zero spectrum and extremal classes, local localization counterexample and quotient counts. | Prior general counterexample and dimension-three classification credited. |
 | [Matrix multiplication](../algebra-and-number-theory/algebra/finite-matrix-multiplication/) | Two checked constructions, with no novelty or performance claim. | See dossier. |
@@ -43,6 +44,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Marked Dyck intervals](../combinatorics/algebraic-combinatorics/dyck-marked-intervals/) | Exact marked composition count in every flaw class; hypergeometric independence and continuous analogues. | Original interval simplification solved; wreath decomposition open. |
 | [Tooth-augmented hypergraphs](../combinatorics/algebraic-combinatorics/tooth-augmented-hypergraphs/) | Strict negative 60° zero sector and strict log-concavity for arbitrary hosts with heterogeneous tooth weights ≥4(Δ−1)/3. | Uniform hypercomb theorem credited to Knowledge Sense; general linear hypertree conjecture remains open. |
 | [Exact Jacobi–Stirling root and interlacing certificates through row 50](../combinatorics/algebraic-combinatorics/jacobi-stirling-real-roots/) | See the linked proof for the precise statement. | See dossier. |
 | [MVP parking maxima at sizes 11 and 12](../combinatorics/algebraic-combinatorics/mvp-parking-maxima/) | See the linked proof for the precise statement. | See dossier. |

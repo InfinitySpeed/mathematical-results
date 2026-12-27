@@ -10,6 +10,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Algebra
 
+- [Faithful trace multiplicities](../algebra-and-number-theory/algebra/faithful-trace-multiplicities/)
+
 - [Image multiplication modules](../algebra-and-number-theory/algebra/image-multiplication-modules/)
 
 - [Arithmetic circuits on grids](../algebra-and-number-theory/algebra/arithmetic-hard-core-grid/)
@@ -59,6 +61,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 [Combinatorics overview](../combinatorics/)
 
 ### Algebraic combinatorics
+
+- [Marked intervals in Dyck paths](../combinatorics/algebraic-combinatorics/dyck-marked-intervals/)
 
 - [Tooth-augmented hypergraph sector theorem](../combinatorics/algebraic-combinatorics/tooth-augmented-hypergraphs/)
 

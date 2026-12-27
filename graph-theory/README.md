@@ -9,8 +9,8 @@ Graph structure, extremal problems, colouring and invariants.
 | [Graph colouring and flows](colouring/) | 6 |
 | [Domination](domination/) | 7 |
 | [Embeddings](embeddings/) | 1 |
-| [Extremal graph theory](extremal-graphs/) | 17 |
-| [Graph invariants](graph-invariants/) | 22 |
+| [Extremal graph theory](extremal-graphs/) | 19 |
+| [Graph invariants](graph-invariants/) | 24 |
 | [Graph pebbling](pebbling/) | 2 |
 | [Random walks and dynamics](random-walks/) | 2 |
 | [Tournaments](tournaments/) | 1 |

@@ -8,6 +8,7 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Petr–Turek: interval count simplification](../combinatorics/algebraic-combinatorics/dyck-marked-intervals/) | All-parameter one-term formula, strengthened to all flaw classes. | Wreath decompositions remain open. |
 | [Nie: Conjecture 2](../graph-theory/graph-invariants/equal-gradient-planar-patches/) | Universal equal gradients on arbitrarily many distinct directed edges of simple 3-connected disk maps. | No optimal patch-size constant or priority guarantee. |
 | [Liu: three-move subtraction games](../combinatorics/games/liu-three-move-subtraction/) | Sharp uniform upper bound five on inclusion-minimal tables. | Pure periodicity and shortest cardinality three. |
 | [Si: Conjecture 1.5](../combinatorics/extremal-combinatorics/si-strong-lubell/) | Exact strong Lubell bound, with equality. | The stated induced-poset constraint. |

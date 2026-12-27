@@ -25,6 +25,8 @@ A research catalogue of mathematical theorems, exact classifications, certified 
 | [Si's strong Lubell conjecture](combinatorics/extremal-combinatorics/si-strong-lubell/) | Exact extremal bound and equality classification, with a finite-field analogue. |
 | [Singleton rainbow domination](graph-theory/domination/petersen-singleton-rainbow-domination/) | Proof of Lange's Conjecture 26 for the stated entire generalized Petersen family. |
 | [Three-colour Ramsey number of P₁₁](combinatorics/ramsey-theory/three-colour-path-eleven/) | Exact value **21** for the path on eleven vertices. |
+| [Marked intervals in Dyck paths](combinatorics/algebraic-combinatorics/dyck-marked-intervals/) | Exact all-parameter interval counts in every flaw class; Brownian analogues. |
+| [Equal-gradient planar patches](graph-theory/graph-invariants/equal-gradient-planar-patches/) | Linear-size constructions with arbitrarily many universally equal gradients, answering Nie's Conjecture 2. |
 | [Constant-weight codes](combinatorics/codes-and-testing/constant-weight-a30-14-12/) | A verified **39-word** construction for A(30,14,12); optimality is open. |
 
 ## Publications and evidence

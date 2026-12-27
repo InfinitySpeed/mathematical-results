@@ -1,0 +1,25 @@
+# Finite multiplicity gap on normal isolated D_n singularities
+
+Weaver's Question 5.2 also asks whether the maximum of e(R/tr M) equals e(R/ftr). Earlier unbounded examples already refute finiteness. Here equality itself fails even when the maximum exists, over every complex rational double point D_n for n≥4.
+
+Let R=C[[x,y,z]]/(z²+x²y+y^(n−1)), k=floor(n/2). This is the standard normal isolated rational double point D_n. It is a domain also directly: in the rational function field of C[[x,y]], the y-adic valuation of x²y+y^(n−1) is odd, so its negative cannot be a square; monic division in z gives the desired embedding. The finite classification of indecomposable MCM modules over D_n (Leuschke–Wiegand, Cohen–Macaulay Representations, §9.21; author's [draft §8.20](https://www-users.cse.umn.edu/~reiner/ReadingSeminars/McKaySeminar2016/LeuschkeWiegandBookonMcKay.pdf); explicit matrices in [Benali–Pothagoni–R.G. Proposition 6.8 v1](https://arxiv.org/html/2103.02529v1)) lists R and factorization pairs zI−φ_j,zI+φ_j for j=1,..,n. Use φ_1=[0,−x²−y^(n−2); y,0]. For each j=2,..,n−2 let φ_j=[0,U;V,0], with the following blocks:
+* j=2h: U=[−xy,−y^(n−1−h); −y^h,x], V=[x,y^(n−1−h); y^h,−xy].
+* j=2h+1: U=[−xy,−y^(n−1−h); −y^(h+1),xy], V=[x,y^(n−2−h); y^h,−x].
+* n=2k+1: φ_(n−1)=[i y^k,−x; xy,−i y^k], φ_n=[i y^k,−xy; x,−i y^k].
+* n=2k: φ_(n−1)=[0,−x−i y^(k−1); xy−i y^k,0], φ_n=[0,−x+i y^(k−1); xy+i y^k,0].
+
+Every matrix squares to −(x²y+y^(n−1))I by direct multiplication. By the trace identity proved in matrix-trace-background.md, traces are precisely:
+I_1=(x²,y,z);
+I_j=(x,y^floor(j/2),z) for 2≤j≤n−2;
+odd n: both terminal ideals (x,y^k,z);
+even n: terminal ideals I_±=(x±i y^(k−1),y^k,z).
+For even n, the second nonzero matrix entry combined with y times the first gives 2i y^k, proving the last equality.
+
+All these traces contain J=(x²,xy,y^k,z). Their intersection is exactly J: in R/J the basis is 1,x,y,...,y^(k−1), so for odd n, I_1/J is spanned by y,...,y^(k−1), and the final ideal modulo J is spanned by x. For even n, I_±/J are the distinct lines spanned by x±i y^(k−1), which intersect trivially. The trace of a finite direct sum is its sum of traces; Krull–Schmidt for complete local rings ensures every MCM is such a sum of classified indecomposables. As R is a domain, all nonzero MCM modules are faithful. Hence ftr(R)=J and e(R/ftr)=k+1. Each nonfree indecomposable trace quotient is Artinian. Their lengths are respectively 2, floor(j/2), or k for the final ideals, including the even terminal ideals by substitution x=∓i y^(k−1). Free summands have zero quotient; summation cannot increase length. Thus max e(R/tr M)=k, attained by a final indecomposable, strictly less than k+1.
+
+**Source caution.** The accessible arXiv v1 of Benali–Pothagoni–R.G. Proposition 6.8 prints the intersection omitting xy. This is inconsistent with its listed matrices: xy lies in every trace and is nonzero modulo (x²,y^k,z). The corrected formula J is directly verified above. We did not inspect the inaccessible version of record (Involve 14 (2021), 413–430, DOI 10.2140/involve.2021.14.413), and do not claim an error in that version, priority for the correction, or a novel classification. The independent contribution here is the explicit gap for Weaver's new question, with novelty provisional. The author draft of Leuschke–Wiegand has an evident exponent typo for φ_1; the factorization above uses n−2 and is checked by multiplication.
+
+## Extension to all even dimensions
+For each r≥0 set F=z²+x²y+y^(n−1)+u_1 v_1+...+u_r v_r and R_r=C[[x,y,z,u_1,v_1,...,u_r,v_r]]/(F). These are normal isolated hypersurface domains of dimension 2+2r. For r≥1, the rank of the quadratic initial form is at least 3, giving irreducibility as in multiplicity.md. The Jacobian radical is the maximal ideal, since z,u_i,v_i vanish and the equations xy=0, x²+(n−1)y^(n−2)=0 force x=y=0. Serre's criterion applies.
+
+We use the classical Knörrer periodicity theorem (for algebraically closed characteristic zero complete local hypersurfaces): stable categories of MCM modules for f and f+uv are equivalent via the matrix factorization construction. See the [Branched covers and matrix factorizations](https://doi.org/10.1112/blms.12901) discussion and Knörrer (1987). In block notation the construction takes A,B to C=[A uI; vI −B], D=[B uI; vI −A]; products equal (f+uv)I. Since A,B are reduced, C,D are reduced; their cokernels have no free summands. Krull–Schmidt and the equivalence give all nonfree indecomposable modules in the new ring, up to isomorphism (stable isomorphism lifts to actual isomorphism for modules with no free summands). Their trace is I(A)+I(B)+(u,v). For the original D_n factors, I(A)=I(B) by the explicit list above; for later block factors both entry ideals again agree. Thus all original trace ideals simply gain the new variables. The quotient lengths and their intersection quotient are unchanged, whence for every r≥0 the same exact finite gap holds: max e(R_r/tr M)=floor(n/2), e(R_r/ftr)=floor(n/2)+1. This extension uses periodicity as a known theorem, not as a claim of new representation classification.

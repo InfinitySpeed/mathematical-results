@@ -6,6 +6,6 @@ Algebraic structures, analytic estimates and arithmetic.
 
 | Subject | Dossiers |
 | :--- | ---: |
-| [Algebra](algebra/) | 10 |
-| [Analysis](analysis/) | 3 |
+| [Algebra](algebra/) | 12 |
+| [Analysis](analysis/) | 4 |
 | [Number theory](number-theory/) | 20 |
