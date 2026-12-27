@@ -130,6 +130,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Connected edge partitions](../graph-theory/extremal-graphs/connected-edge-partitions/) | Simple cubic bridgeless obstruction graphs of 5s or 6s edges for the stated ranges. | Earlier existence theorem credited; 3-edge-connected conjecture open. |
 | [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/) | Asymptotic lower coefficient 49/44 → 137/120. | Exact density remains open. |
 | [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/) | Sharp leading high-connectivity constant, exact transversal and symplectic constructions. | Prior overlapping results credited; full finite problem open. |
 | [Equal-gradient planar patches](../graph-theory/graph-invariants/equal-gradient-planar-patches/) | Arbitrarily large universal equal-gradient multiplicities; linear-size constructions. | Nie's Conjecture 2; priority provisional. |

@@ -246,6 +246,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Extremal graph theory
 
+- [Linear-size connected edge partition obstructions](../graph-theory/extremal-graphs/connected-edge-partitions/)
+
 - [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/)
 
 - [Saturation nonconvergence gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/)
