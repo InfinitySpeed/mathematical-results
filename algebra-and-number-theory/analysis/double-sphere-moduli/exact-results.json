@@ -1,0 +1,13 @@
+{
+  "matrixCandidates": 4921073,
+  "matrixContractions": 1647313,
+  "normAttainers": 11433,
+  "nonNormal": 2902,
+  "deltaZero": 304,
+  "deltaPositive": 11129,
+  "traceCandidates": 707962,
+  "traceContractions": 43170,
+  "traceInequality": 43170,
+  "extremePhase": 26775,
+  "transferRational": 11129
+}

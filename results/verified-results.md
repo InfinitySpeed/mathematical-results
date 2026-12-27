@@ -8,6 +8,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/) | Quadratic common modulus in TROs; full sharp scalar estimate for W*-TROs and complex von Neumann preduals. | Earlier matrix/trace and JB* uniformity results credited. |
 | [Image multiplication modules](../algebra-and-number-theory/algebra/image-multiplication-modules/) | Sharp all-dimensional square-zero spectrum and extremal classes, local localization counterexample and quotient counts. | Prior general counterexample and dimension-three classification credited. |
 | [Matrix multiplication](../algebra-and-number-theory/algebra/finite-matrix-multiplication/) | Two checked constructions, with no novelty or performance claim. | See dossier. |
 | [Sixteen-point binary tiles](../algebra-and-number-theory/algebra/fuglede-binary-ten/) | Every such tile has a subspace complement, in any dimension | Exactly sixteen points; not the general Fuglede conjecture. |

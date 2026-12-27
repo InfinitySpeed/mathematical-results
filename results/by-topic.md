@@ -25,6 +25,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Analysis
 
+- [Quantitative double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/)
+
 - [Autocorrelation inequality](../algebra-and-number-theory/analysis/autocorrelation/)
 - [Berry–Tabor round 3: residual nearest-neighbor nonconvergence in 3D rectangular Dirichlet boxes](../algebra-and-number-theory/analysis/rectangular-spectrum-gap-nonconvergence/)
 - [Révész strict descent through degree 430](../algebra-and-number-theory/analysis/revesz-strict-descent/)

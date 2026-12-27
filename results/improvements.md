@@ -8,6 +8,7 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/) | Quartic → quadratic guaranteed modulus in TROs. | Exact optimum in W*-TROs; not all JB*-triples. |
 | [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/) | 49/44 → 137/120 asymptotic lower coefficient. | Excess over n improves by 24.67%; exact density open. |
 | [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/) | Sharp leading constant one at high connectivity relative to clique order. | Earlier order-of-magnitude bound credited. |
 | [Saturation gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/) | Guaranteed gap 1/58 → 1/29, at the same graph. | Not the first disproof of Tuza's conjecture; global limsup open. |
