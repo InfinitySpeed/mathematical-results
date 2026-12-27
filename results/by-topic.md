@@ -10,6 +10,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Algebra
 
+- [Image multiplication modules](../algebra-and-number-theory/algebra/image-multiplication-modules/)
+
 - [Arithmetic circuits on grids](../algebra-and-number-theory/algebra/arithmetic-hard-core-grid/)
 - [A rational matrix multiplication construction with 11,570 products](../algebra-and-number-theory/algebra/finite-matrix-multiplication/)
 - [Binary Fuglede, dimension ten: the sixteen-point branch is closed](../algebra-and-number-theory/algebra/fuglede-binary-ten/)
@@ -236,6 +238,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Extremal graph theory
 
+- [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/)
+
 - [Saturation nonconvergence gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/)
 
 - [Smaller explicit counterexamples to the modulus-six AFK bound](../graph-theory/extremal-graphs/afk-modulus-six/)
@@ -257,6 +261,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Zarankiewicz numbers](../graph-theory/extremal-graphs/zarankiewicz/)
 
 ### Graph invariants
+
+- [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/)
 
 - [Universal equal-gradient planar patches](../graph-theory/graph-invariants/equal-gradient-planar-patches/)
 

@@ -8,6 +8,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Image multiplication modules](../algebra-and-number-theory/algebra/image-multiplication-modules/) | Sharp all-dimensional square-zero spectrum and extremal classes, local localization counterexample and quotient counts. | Prior general counterexample and dimension-three classification credited. |
 | [Matrix multiplication](../algebra-and-number-theory/algebra/finite-matrix-multiplication/) | Two checked constructions, with no novelty or performance claim. | See dossier. |
 | [Sixteen-point binary tiles](../algebra-and-number-theory/algebra/fuglede-binary-ten/) | Every such tile has a subspace complement, in any dimension | Exactly sixteen points; not the general Fuglede conjecture. |
 | [Gui's equivariant log-concavity: exact higher ranks and a larger stable range](../algebra-and-number-theory/algebra/gui-equivariant-logconcavity/README.md) | Exact additional ranks and expanded stable range; the general conjecture remains open. | See dossier. |
@@ -125,6 +126,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/) | Asymptotic lower coefficient 49/44 → 137/120. | Exact density remains open. |
+| [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/) | Sharp leading high-connectivity constant, exact transversal and symplectic constructions. | Prior overlapping results credited; full finite problem open. |
 | [Equal-gradient planar patches](../graph-theory/graph-invariants/equal-gradient-planar-patches/) | Arbitrarily large universal equal-gradient multiplicities; linear-size constructions. | Nie's Conjecture 2; priority provisional. |
 | [Saturation nonconvergence gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/) | Guaranteed gap 1/58 → 1/29, and arbitrarily highly connected forbidden graphs. | Specific Lu–Pan–Zhang graph and extensions; not global optimality. |
 | [Arbitrary five-wire rewiring](../graph-theory/colouring/archdeacon-jaeger/arbitrary-five-wire-twists/README.md) | Uniform verified gluing for arbitrary permutations of the five wires in the stated tower. | See dossier. |

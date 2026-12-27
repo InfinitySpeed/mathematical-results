@@ -8,6 +8,8 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/) | 49/44 → 137/120 asymptotic lower coefficient. | Excess over n improves by 24.67%; exact density open. |
+| [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/) | Sharp leading constant one at high connectivity relative to clique order. | Earlier order-of-magnitude bound credited. |
 | [Saturation gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/) | Guaranteed gap 1/58 → 1/29, at the same graph. | Not the first disproof of Tuza's conjecture; global limsup open. |
 | [Alternating Tverberg](../geometry/discrete-geometry/alternating-tverberg-linear-bound/) | O(dr min(d,r)) → O(dr), jointly in d and r. | Question 3; constant not claimed optimal. |
 | [Exact hyperplane covers](../geometry/discrete-geometry/exact-hyperplane-cover/) | Asymptotic coefficient 2000 → <24.638. | Asymptotic comparison; optimum open. |
