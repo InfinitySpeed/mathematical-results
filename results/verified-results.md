@@ -4,6 +4,8 @@
 
 These results have a written proof, a checkable certificate, or both. This page emphasizes the conclusions and their limits. [Solved questions and exact endpoints](solved-questions.md) are separated from progress on unrestricted conjectures.
 
+[Browse the December 27 verified batch](verified-2026-12-27.md).
+
 [Browse the seven selected December 22–23 dossiers](verified-2026-12-23.md).
 
 [Browse the five audited results of December 21](verified-2026-12-21.md).

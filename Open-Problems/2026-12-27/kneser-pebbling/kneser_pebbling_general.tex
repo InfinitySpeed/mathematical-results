@@ -1,0 +1,289 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Asymptotically Optimal Pebbling of Kneser Graphs},pdfauthor={InfinitySpeed},pdfkeywords={Graph pebbling, Kneser graphs, odd graphs, Class 0, entropy}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\N}{\mathcal N}
+\newcommand{\lgx}{\log_2}
+\title[Asymptotically optimal pebbling of Kneser graphs]{Asymptotically Optimal Pebbling of Kneser Graphs}
+\author{InfinitySpeed}
+\date{December 24, 2026}
+\subjclass[2020]{05C57, 05C76, 05C35}
+\keywords{Graph pebbling, odd graphs, Kneser graphs, weight function lemma, Class 0, entropy}
+\begin{document}
+\begin{abstract}
+Let $O_t=K(2t+1,t)$ be the odd Kneser graph of order $n=\binom{2t+1}{t}$. We prove
+$n\leq \pi(O_t)\leq n+O(n^\beta(\log n)^{\beta/2})$, where $\beta=0.811278\ldots$.
+This answers Adauto et al.'s constant-factor question and proves the quantitative conjecture of Akdogan and Yerger for every $t\geq55$.
+A transfer argument yields $\pi(K(m,t))\leq n+O(n/\sqrt{\log\log n})$ uniformly over all connected Kneser graphs of order $n$. Thus the entire family is asymptotically Class~0. The proof combines prefix-constrained tree strategies with a triangular weight cover and a comparison of orbit distributions. The exact Class~0 conjecture remains open.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+A pebbling move removes two pebbles from a vertex and adds one to an adjacent vertex. The pebbling number $\pi(G)$ is the least integer $M$ such that, for every configuration of $M$ pebbles and every specified root, some sequence of moves places a pebble on that root. The configuration with one pebble on each nonroot vertex and none on the root gives $\pi(G)\geq |V(G)|$. Graphs attaining this lower bound are called Class~0.
+
+For $t\geq1$, the odd graph $O_t$ has the $t$-subsets of a $(2t+1)$-set as vertices, with adjacency defined by disjointness. The Class~0 conjecture for Kneser graphs was raised by Clarke, Hochberg and Hurlbert \cite{clarke} and subsequently discussed by Hurlbert. Adauto et al. \cite[Theorem~10]{adauto} obtained the general upper bound $0.045n^\alpha(\lgx n)^{\alpha/2}$ with $\alpha=\log_4((5e)^{2/3})\approx1.25$. Akdogan and Yerger \cite[Conjecture~2]{ay} proposed replacing $\alpha$ by $1.09$ for $t\geq55$, supported by finite comparisons with the exact sum underlying the previous bound. Their work also establishes $\pi(O_3)=35$ and $\pi(O_4)\leq139$. The existence of any constant-factor bound for odd graphs is explicitly asked in \cite[Problem~22]{adauto}.
+
+Our main result removes the multiplicative asymptotic gap for this infinite family.
+
+\begin{theorem}\label{main}
+Let $H(p)=-p\log p-(1-p)\log(1-p)$, using natural logarithms. Set $J=\lceil t/4\rceil$. For every $t\geq16$,
+\[
+  \pi(O_t)\leq n+32(t+2)\binom{t}{J}\binom{t+1}{J+1}.
+\]
+In particular, for every $\epsilon>0$,
+\[
+  \pi(O_t)\leq n+O_\epsilon(n^{\beta+\epsilon}),
+  \qquad \beta=\frac{2H(1/4)}{\log4}=0.811278124459\ldots.
+\]
+More precisely, $\pi(O_t)\leq n+O(n^\beta(\log n)^{\beta/2})$.
+\end{theorem}
+
+\begin{theorem}\label{uniform}
+For $t\to\infty$, uniformly over all integers $m\geq2t+1$,
+\[
+ 1\leq \frac{\pi(K(m,t))}{\binom mt}
+ \leq 1+O\!\left(\frac1{\sqrt{\log t}}\right).
+\]
+In particular, writing $n=\binom mt$, uniformly over connected Kneser graphs as $n\to\infty$,
+\[
+  \pi(K(m,t))\leq n+O\!\left(\frac{n}{\sqrt{\log\log n}}\right).
+\]
+\end{theorem}
+
+\begin{theorem}\label{conj}
+For every integer $t\geq55$,
+\[
+  \pi(O_t)\leq 0.045n^{1.09}(\lgx n)^{0.545}.
+\]
+\end{theorem}
+
+Theorem~\ref{main} does not imply $\pi(O_t)=n$ for every $t$. It is a sublinear additive bound, rather than a determination of the exact pebbling number.
+
+\section{Prefix-constrained tree strategies}
+We use the Weight Function Lemma \cite{hurlbert}: if a rooted subtree has nonnegative weights $w$, zero at the root and outside the tree, and $w(v^+)\geq2w(v)$ whenever the parent $v^+$ is not the root, then every root-unsolvable configuration $C$ satisfies
+\begin{equation}\label{wfl}
+ \sum_v w(v)C(v)\leq\sum_v w(v).
+\end{equation}
+For completeness, move any pair of pebbles along a parent edge at a positive-weight vertex. If this reaches the root we have solved the configuration; otherwise total weight on the tree does not decrease. Since each move consumes a pebble, the process terminates, and a terminal unsolvable configuration has at most one pebble at every positive-weight vertex. Equation~\eqref{wfl} follows.
+
+Fix a root $R$ of cardinality $t$. Let $N_i$ denote the size of the distance-$i$ layer. The distance formula for odd graphs \cite{distance,adauto} gives
+\[
+ N_i=\binom{t}{\lfloor i/2\rfloor}
+     \binom{t+1}{\lceil i/2\rceil},\qquad 0\leq i\leq t.
+\]
+Indeed, at even distance $2j$ the intersection with $R$ has size $t-j$, and at odd distance $2j+1$ it has size $j$. The permutations preserving $R$ act transitively on each layer.
+
+Choose an element $e\notin R$ and put $S=V_0\setminus(R\cup\{e\})$, where $V_0$ is the ground set. Thus $|S|=t$. The layer vertices reachable by a geodesic starting from $R,S$ can be encoded as
+\[
+\begin{array}{ll}
+ 2j:&(R\setminus X)\cup\{e\}\cup Y,\quad |X|=j,\ |Y|=j-1;\\
+ 2j+1:&X\cup(S\setminus Y),\quad |X|=|Y|=j,
+\end{array}
+\]
+where $X\subseteq R$ and $Y\subseteq S$. Moving outward from an odd to an even layer adds one element to $X$, and from an even to an odd layer adds one to $Y$. Directly, the successive sets are disjoint, so these moves are edges. Whenever an indicated layer index is at most $t$, the distance formula confirms the specified distance.
+
+Fix a terminal layer $d$ and $k=\lfloor d/2\rfloor$. For $d$ large, set $h=\lceil k/2\rceil$ and $D_0=2h+1$. Choose one fixed shortest path through $S$ to the vertex encoded by fixed sets $X_0,Y_0$ of size $h$ at layer $D_0$. Continue from this prefix by including all encoded vertices with $X\supseteq X_0,Y\supseteq Y_0$, through layer $d$. For every such vertex beyond $D_0$ a parent is obtained by deleting a newly added element. Choose any one such parent. Depth decreases along parent edges, so the resulting rooted subgraph is a tree. For small $d$ with $D_0>d$, decrease $h$ to the greatest nonnegative integer for which $D_0\leq d$.
+
+The tree has $A_i=1$ vertices in each layer $1\leq i\leq D_0$, and for $D_0\leq i\leq d$,
+\begin{equation}\label{ai}
+ A_i=\binom{t-h}{\lfloor i/2\rfloor-h}
+     \binom{t-h}{\lceil i/2\rceil-1-h}.
+\end{equation}
+Attach weight $2^{d-i}$ to every selected layer-$i$ vertex. Average the tree inequality over the automorphisms fixing $R$ and divide by the average coefficient at layer $d$. If $C_i$ is the number of pebbles in layer $i$, we obtain
+\begin{equation}\label{normalized}
+ \sum_{i=1}^{d} c_{i,d}C_i\leq
+ \sum_{i=1}^{d} c_{i,d}N_i,\qquad
+ c_{i,d}=\frac{2^{d-i}A_i N_d}{A_d N_i}.
+\end{equation}
+In particular $c_{d,d}=1$. From~\eqref{ai}, in the post-prefix layers the following exact consecutive ratios hold:
+\begin{equation}\label{ratios}
+ \frac{c_{2j,d}}{c_{2j+1,d}}=\frac{2(j-h)}{j+1},\qquad
+ \frac{c_{2j+1,d}}{c_{2j+2,d}}=\frac{2(j-h+1)}{j+1}.
+\end{equation}
+The ratios are taken only where both layers are in the post-prefix range and at most $d$. Since $h\geq k/2$ for the large $d$ of interest, both ratios are at most one.
+
+\section{A triangular cover with an explicit error}
+
+Define multipliers in descending order by
+\begin{equation}\label{greedy}
+ x_i=\max\left(0,1-\sum_{d>i}x_dc_{i,d}\right),
+ \qquad
+ a_i=\sum_{d\geq i}x_dc_{i,d}.
+\end{equation}
+Thus $x_i\in[0,1]$ and $a_i\geq1$. A nonnegative weighted sum of the inequalities~\eqref{normalized} shows that
+\begin{equation}\label{algorithm}
+ \pi(O_t)\leq U_t:=1+\left\lfloor\sum_{i=1}^{t}a_iN_i\right\rfloor.
+\end{equation}
+Let $E_i=a_i-1\geq0$. The key observation is that excess propagates toward the root only through the pre-prefix portion of the strategies.
+
+For $i<t$, put
+\[
+ P_i=\sum_{\substack{d>i:\ i<D_0(d)\text{ or }d=2}} x_dc_{i,d}.
+\]
+The exception $d=2$ accounts for the capped choice of $h$. In all other terms, the post-prefix ratio identities~\eqref{ratios} imply $c_{i,d}\leq c_{i+1,d}$. Therefore
+\[
+ \sum_{d>i}x_dc_{i,d}\leq a_{i+1}+P_i,
+ \qquad E_i\leq E_{i+1}+P_i.
+\]
+As $E_t=0$, this gives $E_i\leq\sum_{j\geq i}P_j$ (put $P_t=0$).
+
+We have $D_0(d)\leq\lfloor t/2\rfloor+2$ for every $d$. Thus $P_j=0$ beyond layer $\lfloor t/2\rfloor+2$. For $t\geq16$ and $2\leq i\leq\lfloor t/2\rfloor+2$, the consecutive layer-size ratio is at least two: for even $i=2j$ and odd $i=2j+1$ it is respectively $(t-j+1)/j$ and $(t+1-j)/(j+1)$. In particular $\sum_{i=1}^jN_i\leq2N_j$ throughout the support of $P$. Interchanging two finite sums gives
+\begin{equation}\label{excess}
+ \sum_{i=1}^t N_i E_i\leq2\sum_jN_jP_j
+ \leq2\sum_{d=1}^t\frac{2^dN_d}{A_d}.
+\end{equation}
+The second inequality follows by expanding $P$, using $x_d\leq1$ and $A_i=1$ before the prefix (including the exceptional $d=2$ term), and summing the geometric series of early weights. This bound uses every terminal layer, without a cutoff.
+
+It remains to estimate the sum on the right. Let $k=\lfloor d/2\rfloor$, $h=\lceil k/2\rceil$ with the small-degree cap above, and
+$B_h=\binom th\binom{t+1}{h+1}$. Direct cancellation of factorials in $N_d$ and $A_d$ gives
+\begin{equation}\label{ratio}
+ \frac{N_d}{A_d}=
+ \begin{cases}
+ \displaystyle \frac{B_h}{\binom kh\binom k{h+1}},&d=2k,\\[6pt]
+ \displaystyle \frac{B_h}{\binom kh\binom{k+1}{h+1}},&d=2k+1.
+ \end{cases}
+\end{equation}
+In the even case $\binom k{h+1}\geq\frac13\binom kh$ (including $k=1,h=0$); in the odd case $\binom{k+1}{h+1}\geq\binom kh$. The elementary central-binomial bound
+$\binom k{\lceil k/2\rceil}\geq 2^k/\sqrt{2(k+1)}$ also holds for the capped even case $k=1$ by symmetry. For example, the even bound follows from $\binom{2m}{m}/4^m\geq1/(2\sqrt m)$ by induction using ratio $(2m+1)/(2m+2)\geq\sqrt{m/(m+1)}$; the odd bound follows from the adjacent even case by the same ratio. Therefore
+\[
+ \frac{2^d N_d}{A_d}\leq6(k+1)B_h\leq3(t+2)B_h.
+\]
+Each value of $h$ occurs for at most four terminal layers, and $h\leq J=\lceil t/4\rceil$. For $1\leq h\leq J$ and $t\geq16$,
+\[
+ \frac{B_h}{B_{h-1}}
+ =\frac{t-h+1}{h}\frac{t+1-h}{h+1}\geq4.
+\]
+Hence $\sum_{h=0}^J B_h\leq(4/3)B_J$. Combining~\eqref{excess}--\eqref{ratio} proves
+\[
+ \sum_{i=1}^tN_i E_i\leq32(t+2)B_J,
+\]
+which, together with $\sum_{i=1}^tN_i=n-1$ and~\eqref{algorithm}, proves the explicit bound in Theorem~\ref{main}.
+
+Finally, $J=t/4+O(1)$ and Stirling's formula yield
+$B_J=O(t^{-1}e^{2H(1/4)t})$, whereas $n=\Theta(4^t/\sqrt t)$. Consequently
+$\pi(O_t)-n=O(e^{2H(1/4)t})=O(n^\beta(\log n)^{\beta/2})$, completing the asymptotic proof.
+
+\section{Exact finite certificates and comparison}
+Equation~\eqref{algorithm} itself provides a much tighter finite certificate than the explicit analytical envelope. Only $t$ compressed strategies, each encoded by binomial counts, and exact rational arithmetic are required. The table compares this construction with the exact tree-strategy sum of Adauto et al. \cite[proof of Theorem~10]{adauto}, not with a weaker general pigeonhole bound. Entries are ratios of certified upper bounds to $n$; they are not estimates of the actual pebbling number.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$t$ & Earlier upper bound$/n$ & $(U_t-n)/n$ & Reduction factor\\
+\midrule
+55 & $459.817$ & $1.952\cdot10^{-5}$ & $459.8$\\
+100 & $9.248\cdot10^4$ & $1.117\cdot10^{-10}$ & $9.247\cdot10^4$\\
+200 & $1.204\cdot10^{10}$ & $6.579\cdot10^{-22}$ & $1.204\cdot10^{10}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These comparisons follow from exact integer or rational calculations. Two independent implementations are supplied; a third program checks the new explicit error estimate.
+
+\section{The conjectured numerical bound for every $t\geq55$}
+Theorem~\ref{conj} is now a direct consequence of the explicit envelope. Let $c=\log4-2H(1/4)=(3/2)\log3-2\log2$.
+The binomial entropy upper bound $\binom mj\leq\exp(mH(j/m))$ and the tangent inequality at $1/4$ give
+\[
+ B_J\leq24e^{2H(1/4)t}.
+\]
+Indeed, $J-t/4\leq3/4$, $J+1-(t+1)/4\leq3/2$, and the tangent slope is $\log3$; the constant is at most $e^{H(1/4)}\,3^{9/4}<24$. Since $n\geq4^t/(2t+1)$ and $e^{-c}=4/(3\sqrt3)<77/100$,
+\[
+ \frac{\pi(O_t)-n}{n}\leq768(t+2)(2t+1)(77/100)^t.
+\]
+At $t=55$ the right side is strictly less than 4, as follows by integer multiplication. It decreases for $t\geq55$ because its consecutive ratio is at most
+$(58/57)(113/111)(77/100)<1$. Thus $\pi(O_t)<5n$ on the entire indicated range. Meanwhile $n\geq4^{55}/111>2^{100}$, so $0.045n^{0.09}(\lgx n)^{0.545}>0.045\cdot2^9>5$. This proves Theorem~\ref{conj}. An independent proof by the exact earlier tree sum, a Gaussian estimate and finite integer comparisons is included in the supplementary verification materials.
+
+\section{Uniform transfer to all connected Kneser graphs}
+
+We first record a bound for one specified terminal layer of an odd graph. For this purpose, use the tree construction of Section~2 with $h=\lfloor2k/3\rfloor$ rather than $\lceil k/2\rceil$. There is an absolute constant $K$ such that
+\begin{equation}\label{single}
+ \sum_{i=1}^{d}2^{d-i}A_i\leq K A_d
+ \qquad(1\leq d\leq t).
+\end{equation}
+To verify this, take $k=\lfloor d/2\rfloor\geq6$, $r_0=k-h=\lceil k/3\rceil$. Successive post-prefix counts increase by ratios at least $(t-k+1)/(k-h)\geq5/2$, so the weighted post-prefix sum is at most $5A_d$. The pre-prefix sum is less than $2^d$. For $b=\lfloor k/3\rfloor$ the terminal count is at least
+\[
+ A_d\geq\frac14\binom{k+r_0}{r_0}^{\!2}
+      \geq\frac14\binom{4b}{b}^{\!2}
+      \geq\frac{(256/27)^{2b}}{4(4b+1)^2}.
+\]
+Both binomial factors are increasing in $t$, so it suffices to take $t=2k$ for the lower bound. The factor $1/4$ in the even case then follows from the adjacent binomial ratio $r_0/(k+1)\geq1/4$; the last inequality follows by evaluating the binomial distribution with parameter $1/4$ at its mode $b$. Since $2^d\leq2^{6b+5}$, the ratio $2^d/A_d$ is at most $128(4b+1)^2(729/1024)^b$, which is uniformly bounded. Bounded $k$ can be handled by a single shortest path. This proves~\eqref{single}, and hence a strategy symmetrized and normalized to coefficient one on any prescribed layer has total cost at most $K N_d$.
+
+Put $s=m-2t\geq1$, $n_s=\binom{2t+s}{t}$, and $n_1=\binom{2t+1}{t}$. Fix a root $R$ with complement $B$ of size $t+s$. The root-stabilizer orbits are indexed by $j=|v\setminus R|$, with sizes
+\[
+ M_s(j)=\binom tj\binom{t+s}j,\qquad j=0,\ldots,t.
+\]
+Each induced odd graph formed by retaining $R$ and a uniformly chosen $(t+1)$-subset of $B$ contains the vertex $v$ with probability
+\[
+ P_j=\frac{\binom{t+1}{j}}{\binom{t+s}{j}}
+     =\prod_{r=2}^{s}\frac{t+r-j}{t+r}.
+\]
+On every such odd subgraph use the nonnegative combination of tree strategies from Theorem~\ref{main}. Its total cost is at most $n_1-1+\Delta_t$, where $\Delta_t=32(t+2)\binom tJ\binom{t+1}{J+1}$, and it has coefficient at least one at every nonroot vertex. Zero extension to the larger graph is valid, because a pebbling unsolvable in the larger graph is unsolvable in each subgraph. Average over all choices and symmetries and scale by $n_s/n_1$. Its cost is at most $n_s(1+\Delta_t/n_1)-n_s/n_1$ and its coefficient at orbit $j\geq1$ is at least
+\[
+ R_s(j)=\frac{n_s}{n_1}P_j
+       =\prod_{r=2}^{s}\frac{(2t+r)(t+r-j)}{(t+r)^2}.
+\]
+This scaling is chosen to match the total vertex mass, rather than the smallest orbit coefficient.
+
+For each orbit whose coefficient is still less than one, add a multiple of the corresponding single-target strategy~\eqref{single}, averaged over induced odd graphs and normalized on that orbit. The corresponding odd distance layer is determined by $j$: its index is $\min(2j,2(t-j)+1)$ (the distance formula in the odd graph). Since $P_j M_s(j)=M_1(j)$, its normalized cost in the larger graph is at most $K M_s(j)$. Summing these corrections therefore bounds the added cost by $K\sum_j M_s(j)(1-R_s(j))_+$, where $(u)_+=\max(u,0)$. The corrected combination has every nonroot coefficient at least one, proving
+\begin{equation}\label{transfer}
+ \frac{\pi(K(2t+s,t))}{n_s}
+ \leq 1+\frac{\Delta_t}{n_1}
+   +K\sum_{j=0}^t\frac{M_s(j)}{n_s}(1-R_s(j))_+.
+\end{equation}
+Here the rounding plus one is absorbed by $n_s/n_1\geq1$. The last sum is exactly the total variation distance between the orbit distributions of the two uniform vertex sets; this identity is not needed for the estimate, but explains the transfer.
+
+For $j\leq t/2$ each factor defining $R_s(j)$ is at least one, since
+$(2t+r)(t/2+r)\geq(t+r)^2$. For $j>t/2$ we have
+\[
+ R_s(j)\geq \prod_{r=2}^s\left(1-\frac{j-t/2}{t/2+r}\right),
+ \qquad
+ (1-R_s(j))_+\leq \frac{2(s-1)}{t}(j-t/2)_+.
+\]
+The latter inequality uses $1-\prod(1-u_r)\leq\sum u_r$ for $0\leq u_r\leq1$.
+Under the distribution $M_s(j)/n_s$, the random variable $j$ is hypergeometric, with mean
+$\mu=t(t+s)/(2t+s)$ and variance at most $t/4$. These facts follow by summing $t$ indicator variables in a sample without replacement, whose pairwise covariances are nonpositive. In particular
+$\mathbb E(j-t/2)_+\leq \mu-t/2+\sqrt{\operatorname{Var}(j)}\leq s/4+\sqrt t/2$.
+Equation~\eqref{transfer} yields the explicit uniform-in-$s$ estimate
+\begin{equation}\label{small}
+ \frac{\pi(K(2t+s,t))}{n_s}
+ \leq1+\frac{\Delta_t}{n_1}
+     +K\left(\frac{s-1}{\sqrt t}+\frac{s(s-1)}{2t}\right).
+\end{equation}
+For $1\leq s\leq10\sqrt{t/\log t}$, the excess is $O(1/\sqrt{\log t})$. For larger $s$ we invoke the established connectivity--diameter criterion of Czygrinow et al. \cite[Theorem~2.1]{chkt}: connectivity at least $2^{2D+3}$ in a diameter-$D$ graph implies Class~0. Kneser graphs have connectivity equal to their degree $\binom{t+s}{s}$ and diameter at most $\lceil(t-1)/s\rceil+1$ \cite{adauto,distance}. At $s_0=\lceil10\sqrt{t/\log t}\rceil$, we have for large $t$
+\[
+ \log\binom{t+s_0}{s_0}\geq s_0\log(t/s_0)
+       \geq4\sqrt{t\log t},
+ \qquad (2D+3)\log2\leq(2t/s_0+7)\log2.
+\]
+The second expression is smaller than the first for large $t$. Larger $s$ only increases connectivity and weakly decreases the diameter bound, so all such graphs are Class~0. Together with~\eqref{small} and the trivial lower bound this proves the estimate uniform in $t$. To express it in terms of $n$, if $m\geq3t-1$ and $t\geq2$, the graph has diameter at most two and connectivity at least three, and is Class~0 by \cite{clarke,adauto}; $t=1$ is complete. Otherwise $m<3t$, so $n\leq 2^{3t}$, which gives $\log t\geq\log\log n-O(1)$. This proves the final statement of Theorem~\ref{uniform}.
+
+\newpage
+\section{A limitation of the pure-tree method}
+The remaining gap is not merely an artifact of a particular choice of prefix. Here is a general obstruction to proofs using only the ordinary tree-strategy inequalities. Let $G$ have $n$ vertices, let $r$ have eccentricity $D\geq2$, and write $N_i$ for the size of its distance-$i$ layer. For a fixed vertex $v$ at distance $D$, every tree-strategy weight function satisfies
+\[
+ \sum_{u\in\N_i(r)} w(u)\geq 2^{D-i} w(v)\qquad (1\leq i<D),
+\]
+where $\N_i(r)$ denotes the corresponding layer. Indeed if $w(v)>0$, follow its tree path to $r$. It intersects every intermediate distance layer, and between its visits to $v$ and a vertex in layer $i$ there are at least $D-i$ edges. Weights at least double along nonroot parent edges. If $w(v)=0$ the inequality is trivial.
+
+Start from the configuration with one pebble at every nonroot vertex. Remove all pebbles in layers where $2^{D-i}>N_i$, and add $\sum_{i:2^{D-i}>N_i}2^{D-i}$ pebbles to $v$. By the displayed inequalities this configuration satisfies \emph{every} pure-tree inequality, irrespective of whether it is actually solvable. Its size is
+\[
+ n-1+\sum_{i=1}^{D-1}(2^{D-i}-N_i)_+.
+\]
+For $O_t$, $N_1=t+1$ and $D=t$, so for $t\geq4$ the ordinary tree inequalities alone cannot certify an upper bound smaller than $n+2^{t-1}-(t+1)$. The known limitations of tree strategies discussed in \cite{hurlbert} motivate non-tree weight functions; this elementary layer obstruction quantifies the issue for our family. It is not a lower bound on $\pi(O_t)$ itself.
+
+\section{Conclusion}
+The prefix restriction separates the expensive early path from a large collection of terminal vertices. The triangular combination avoids charging high layers repeatedly. The distributional transfer establishes uniform asymptotic optimality for all connected Kneser graphs. Together these results give a sublinear additive error over the Class~0 lower bound, and the explicit numerical comparison is much stronger than the recent proposed exponent reduction. An exact Class~0 theorem for all odd graphs would require eliminating the remaining additive term; it is not claimed here.
+
+\paragraph{Reproducibility.}
+The accompanying Python and JavaScript programs independently implement the exact rational bound and finite comparisons. The proof was developed with AI assistance; the manuscript and all numerical statements remain subject to independent review.
+
+\begin{thebibliography}{9}
+\bibitem{adauto} M. Adauto, V. Bardenova, M. da Cruz, C. de Figueiredo, G. Hurlbert and D. Sasaki, Pebbling in Kneser graphs, in \emph{LATIN 2024: Theoretical Informatics}, LNCS 14579, Springer (2024), 46--60. \href{https://doi.org/10.1007/978-3-031-55601-2_4}{doi:10.1007/978-3-031-55601-2\_4}.
+\bibitem{ay} S. D. Akdogan and C. Yerger, Advances on Class 0 pebbling properties in Kneser graphs, arXiv:2612.37687v1 (2026). \url{https://arxiv.org/abs/2612.37687}.
+\bibitem{clarke} T. Clarke, R. Hochberg and G. Hurlbert, Pebbling in diameter two graphs and products of paths, \emph{J. Graph Theory} 25 (1997), 119--128.
+\bibitem{hurlbert} G. Hurlbert, The Weight Function Lemma for graph pebbling, \emph{J. Comb. Optim.} 34 (2017), 343--361. \href{https://doi.org/10.1007/s10878-016-9993-z}{doi:10.1007/s10878-016-9993-z}.
+\bibitem{chkt} A. Czygrinow, G. Hurlbert, H. A. Kierstead and W. T. Trotter, A note on graph pebbling, \emph{Graphs Combin.} 18 (2002), 219--225. \url{https://trotter.math.gatech.edu/papers/115.pdf}.
+\bibitem{distance} M. Valencia-Pabon and J.-C. Vera, On the diameter of Kneser graphs, \emph{Discrete Math.} 305 (2005), 383--385. \href{https://doi.org/10.1016/j.disc.2005.10.001}{doi:10.1016/j.disc.2005.10.001}.
+\end{thebibliography}
+\end{document}

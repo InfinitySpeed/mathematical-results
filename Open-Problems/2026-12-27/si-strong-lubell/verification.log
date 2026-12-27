@@ -1,0 +1,28 @@
+{
+  counts: {
+    booleanDP: 120,
+    booleanTerms: 8783390,
+    internal: 8214569,
+    gaussianDP: 232,
+    gaussianTerms: 287680,
+    gaussianRatios: 287680,
+    bruteFamilies: 0,
+    legalFamilies: 8028887,
+    legalNodes: 0,
+    weighted: 60,
+    weightedLiteral: 142656
+  },
+  result: [
+    { n: 1, N: 0, legal: 1, max: '0/1', ties: 1 },
+    { n: 2, N: 2, legal: 4, max: '2/2', ties: 1 },
+    { n: 3, N: 6, legal: 30, max: '3/3', ties: 8 },
+    { n: 4, N: 14, legal: 374, max: '14/12', ties: 6 },
+    { n: 5, N: 30, legal: 11479, max: '11/10', ties: 20 },
+    { n: 6, N: 62, legal: 7977308, max: '64/60', ties: 30 },
+    { q: 2, n: 2, N: 3, legal: 8, max: '3/3', ties: 1 },
+    { q: 2, n: 3, N: 14, legal: 535, max: '7/7', ties: 2 },
+    { q: 3, n: 2, N: 4, legal: 16, max: '4/4', ties: 1 },
+    { q: 3, n: 3, N: 26, legal: 39068, max: '13/13', ties: 2 },
+    { q: 5, n: 2, N: 6, legal: 64, max: '6/6', ties: 1 }
+  ]
+}

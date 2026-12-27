@@ -8,6 +8,11 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Liu: three-move subtraction games](../Open-Problems/2026-12-27/liu-three-move-subtraction/) | Sharp uniform upper bound five on inclusion-minimal tables. | Pure periodicity and shortest cardinality three. |
+| [Si: Conjecture 1.5](../Open-Problems/2026-12-27/si-strong-lubell/) | Exact strong Lubell bound, with equality. | The stated induced-poset constraint. |
+| [Roldán-Pensado: Question 3](../Open-Problems/2026-12-27/alternating-tverberg-linear-bound/) | Joint order O(dr), including tolerance bound. | Questions 1 and 2 remain open. |
+| [Geneson–Lu–Worley: Question 8.3](../Open-Problems/2026-12-27/grid-resolving-profiles/) | Exact rectangular-grid profiles and waiting times. | Not Question 8.1. |
+| [Adauto et al.: Problem 22](../Open-Problems/2026-12-27/kneser-pebbling/) | Universal constant-factor Kneser pebbling bound, asymptotically sharp. | Exact Class 0 remains open. |
 | [Anholcer–Cichacz–Przybyło, Conjecture 4.3](../preprints/nowhere-zero-group-sum-colorings/) | A general chromatic-number theorem implies the nowhere-zero group sum chromatic number of all planar graphs in the conjecture's scope is at most eight. | Separate Conjecture 4.2 and optimality of the bound; external review pending. |
 | [Geelen: first completed shortest cycle](../Open-Problems/2026-12-21/0830-utc-first-shortest-cycle/) | The universal exponent four, with the exact leading coefficient and asymptotic stability. | Finite-order exact minima. |
 | [Moreira–Versteegen, Question 9.3](../Open-Problems/2026-12-21/1100-utc-syndetic-sumset-obstructions/) | Uniform-density obstruction and optimal leading cardinality scale for sublinear H. | Question 9.4, exact finite-ε threshold, or novelty for Question 9.5. |

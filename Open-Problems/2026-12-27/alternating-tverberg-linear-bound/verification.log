@@ -1,0 +1,12 @@
+{
+  rationalInequalities: 62500,
+  blocks: 468,
+  integerProjections: 374400,
+  eligibleCandidates: 3695200,
+  dominanceEvents: 67884,
+  negativeStart: 0,
+  polynomialExamples: 5760,
+  polynomialChecks: 109440,
+  crossingChecks: 46080,
+  blockChecks: 162896
+}

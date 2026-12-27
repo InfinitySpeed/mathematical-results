@@ -8,6 +8,9 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Alternating Tverberg](../Open-Problems/2026-12-27/alternating-tverberg-linear-bound/) | O(dr min(d,r)) → O(dr), jointly in d and r. | Question 3; constant not claimed optimal. |
+| [Exact hyperplane covers](../Open-Problems/2026-12-27/exact-hyperplane-cover/) | Asymptotic coefficient 2000 → <24.638. | Asymptotic comparison; optimum open. |
+| [Kneser pebbling](../Open-Problems/2026-12-27/kneser-pebbling/) | Uniform asymptotic ratio one, with sublinear error on odd graphs. | Exact Class 0 conjecture open. |
 | [Nowhere-zero group sum coloring](../preprints/nowhere-zero-group-sum-colorings/) | Planar upper bound **140 → 8**, relative to Anholcer–Cichacz–Przybyło (2019), Cor. 3.12; proves Conjecture 4.3. | Same group-labeling model; no optimality or external acceptance claim. |
 | [Abelian quadratic saturation](../Open-Problems/2026-12-14/0700-utc-abelian-quadratic-saturation/BOUND-20.md) | Sufficient alphabet: **1,025 → 66 → 20 letters** | The minimum alphabet is unknown; quadratic growth is uniform over all windows. |
 | [Binary non-overlapping codes](../combinatorics/codes-and-testing/binary-non-overlapping-codes/) | At length 30, upper bound **13,390,727 → 8,966,400**, about 33% tighter | The published lower bound is not changed; not a new optimum. |
