@@ -4,9 +4,9 @@ Sharper certified coefficient and moment filters; no Mahler-measure lower bound 
 
 Proof and replay files:
 
-- [77-lehmer-reciprocal-envelopes.md](77-lehmer-reciprocal-envelopes.md)
-- [77a-lehmer-reciprocal-envelopes.js](77a-lehmer-reciprocal-envelopes.js)
-- [79-lehmer-fixed-trace.md](79-lehmer-fixed-trace.md)
-- [79a-lehmer-fixed-trace.js](79a-lehmer-fixed-trace.js)
-- [85-lehmer-grid-trace.md](85-lehmer-grid-trace.md)
-- [85a-lehmer-grid-trace.js](85a-lehmer-grid-trace.js)
+- [lehmer-reciprocal-envelopes.md](lehmer-reciprocal-envelopes.md)
+- [lehmer-reciprocal-envelopes.js](lehmer-reciprocal-envelopes.js)
+- [lehmer-fixed-trace.md](lehmer-fixed-trace.md)
+- [lehmer-fixed-trace.js](lehmer-fixed-trace.js)
+- [lehmer-grid-trace.md](lehmer-grid-trace.md)
+- [lehmer-grid-trace.js](lehmer-grid-trace.js)

@@ -1,4 +1,10 @@
-# Colouring
+# Graph colouring and flows
 
+[Graph theory](../README.md) · [All subjects](../../results/by-topic.md)
+
+- [Archdeacon jaeger](archdeacon-jaeger/)
 - [Dichromatic graphs](dichromatic/)
-- [Euclidean colouring in higher dimensions](euclidean-10-colouring/)
+- [An asymptotic 4/3 lower bound for equitable coloring of block graphs](equitable-block-multiplicative/)
+- [Exact bounds for Euclidean graph colouring](euclidean-10-colouring/)
+- [Flower-snark complex flow infimum](flower-complex-flow/)
+- [Strong six-edge-colourings of generalized Petersen and other I-graph truncations](strong-igraph-truncations/)

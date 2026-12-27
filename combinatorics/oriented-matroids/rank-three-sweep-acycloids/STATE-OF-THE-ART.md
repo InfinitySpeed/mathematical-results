@@ -1,4 +1,4 @@
-# Primary literature baseline — 2026-12-13 UTC
+# Primary literature baseline
 
 [Padrol and Philippe, Combinatorica 44 (2024), 63–123, Question 7.21](https://doi.org/10.1007/s00493-023-00062-3) ask whether every sweep acycloid is an oriented matroid. In the full support/no parallel case investigated here, a nonempty reversal-closed set S of permutations whose adjacent-swap graph is isometric for inversion distance meets their simple allowable graph axioms. The comparisons are transitive because they come from words. The scope of rank here is VC dimension of pair comparisons, as in the modern baseline. For general acycloids with parallel classes one must also check their additional intersection and parallelism axioms; a census of simple moves alone does not cover that more general model.
 

@@ -1,5 +1,4 @@
-# Literature gate: the perfect cuboid (12 December 2026)
-
+# Literature review: the perfect cuboid
 A perfect cuboid is a rectangular box with three positive integer side lengths, integer diagonals on all faces, and an integer body diagonal. Primitive means the three side lengths have gcd one. None of the consulted sources establishes general existence or nonexistence.
 
 - [Cipollini (2026)](https://arxiv.org/abs/2609.14526) reports exclusion of the remaining 968 of 2,040 admissible parameter pairs in a bounded parameter slice, not all fibers.

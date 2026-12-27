@@ -1,4 +1,4 @@
-# Literature gate, 13 December 2026 UTC: three item types and EFX0
+# Literature review: three item types and EFX0
 
 Given n agents with nonnegative additive valuations on a multiset with at most three types of goods, copies of a type are equivalent for every agent; weights may otherwise differ. A complete allocation is EFX0 if for every ordered pair i,j, i values its own bundle at least as highly as j's bundle after deleting any one item, including one of zero value. Does such an allocation always exist? It is the item-type question, not the agent-type one. [Gorantla, Marwaha and Velusamy (SODA 2023)](https://arxiv.org/abs/2202.05186) prove the two-type case and pose the higher-type question. [Davidiuk et al. (AAAI 2026)](https://arxiv.org/abs/2601.03438) additionally obtain Pareto optimality for two types; [Prakash et al.](https://arxiv.org/abs/2410.13580) establish EFX for at most three types of *agents*, a different restriction.
 

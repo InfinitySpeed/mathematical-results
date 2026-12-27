@@ -1,9 +1,11 @@
-# Algebra and number theory
+# Algebra, analysis and number theory
 
-**Navigation:** [By status](../results/) · [All subject folders](../results/by-topic.md) · [Home](../README.md)
+[Home](../README.md) · [Complete subject directory](../results/by-topic.md)
 
-| Open | What is inside |
-| :--- | :--- |
-| [**Algebra**](algebra/) | Hadamard matrices, polynomial rank and arithmetic grids |
-| [**Number theory**](number-theory/) | Collatz, Goldbach and Romanoff density |
-| [**Analysis**](analysis/) | Autocorrelation |
+Algebraic structures, analytic estimates and arithmetic.
+
+| Subject | Dossiers |
+| :--- | ---: |
+| [Algebra](algebra/) | 10 |
+| [Analysis](analysis/) | 3 |
+| [Number theory](number-theory/) | 20 |

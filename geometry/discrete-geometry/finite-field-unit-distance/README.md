@@ -47,7 +47,7 @@ After fixing the two large fibers, separate all remaining candidate points into 
 4. Try to beat the 76 construction by local one-for-two improvements and random perturbations. No 77-point construction obtained in the bounded pass; this is not an exclusion (1 investigated question).
 5. Probe whether an integer line-population Fourier minimum by itself excludes size 98. A numerical relaxation did not exclude it and is not used as evidence in the theorem (1 investigated question).
 
-Total: 12 scoped hypotheses/statements investigated, 38 of the requested 50 not tested. Character and finite configuration counts are not inflated into hypothesis counts. Replay with Node.js:
+Total: 12 scoped hypotheses/statements investigated. Character and finite configuration counts are not inflated into hypothesis counts. Replay with Node.js:
 
     node spectral.js
     node trig-check.js

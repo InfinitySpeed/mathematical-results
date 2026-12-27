@@ -292,4 +292,4 @@ The 13 ORTEC Monocost improvements were published by MAMUT as incumbent-verified
 Excluded as public improvements: matches to already published values, superseded entries when reporting current status, restricted experiments without a changed global bound, unsupported claims, and constructions weaker than a known theorem. They are not added to a record count.
 
 
-**Current scope and priority checks:** [December 17 public-baseline audit](public-baseline-audit-2026-12-17.md). Older numbers on this archival page are pinned comparisons, not a current best-known list.
+**Current scope and priority checks:** [Literature comparisons](literature-comparisons.md). Older numbers on this archival page are pinned comparisons, not a current best-known list.

@@ -1,5 +1,4 @@
-# Literature gate: Aldous–Fill stationary cover-time conjecture (13 December 2026 UTC)
-
+# Literature review: Aldous–Fill stationary cover-time conjecture
 For every finite irreducible reversible discrete-time chain on N states, including nonnegative holding probabilities, the conjecture is E_pi[C] >= (N-1) H_{N-1}, where time zero is counted as a visited state and the start is stationary. Original [Open Problem 6.30](https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S6.html). The uniform loopless K_N gives equality. This differs from a best-start statement, refuted by original Example 6.29.
 
 [Goel, December 8, Theorems 1.1–1.6](https://hexagonmath.org/2612.00837v1) reports the sharp weighted asymptotic and exact weighted trees, cycles, unicyclic graphs, rank-one cliques, and additional specific graph classes. The exact unrestricted N>=5 case is declared open. Small N=3,4 is credited to Shmalo. The December 9 [Kron-gap counterexample and strict local minimum](https://hexagonmath.org/2612.00978v1) refutes Goel's proposed general vertex-elimination inequality, not the conjecture. Do not equate exact asymptotics, the conjecture and its suggested sufficient condition.

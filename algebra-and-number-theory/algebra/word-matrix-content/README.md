@@ -1,6 +1,6 @@
 # Exact higher-rank word-matrix content in two cases
 
-**Status.** Computer-assisted all-time formulas for multiplicity unit t=1 at ranks 3 and 4, plus a general proof of eventual periodicity of the correction to the exponent. The exact sequences for arbitrary rank and multiplicity remain unresolved here. See [the literature gate](literature-gate.md), especially McBee, Theorem 2 and its scope paragraph; this is a follow-up to that preprint, not a claim about Rota's conjecture or its exterior transfer.
+**Status.** Computer-assisted all-time formulas for multiplicity unit t=1 at ranks 3 and 4, plus a general proof of eventual periodicity of the correction to the exponent. The exact sequences for arbitrary rank and multiplicity remain unresolved here. See [the literature review](literature-gate.md), especially McBee, Theorem 2 and its scope paragraph; this is a follow-up to that preprint, not a claim about Rota's conjecture or its exterior transfer.
 
 Write c_m for the positive gcd of the entries of T^(m+1)−T^m. For t=1:
 
@@ -27,4 +27,4 @@ For arbitrary a≥2 and positive prime-power t+1=p^s, the map B/p acts on the fi
 
 1. Orbit enumeration and exact gcd discovery: Ten parameter pairs evaluated through m=12, plus a separate capped attempt at rank 5, t=1. Both a uniform lower-endpoint and a uniform upper-endpoint formula are false; same-prime invariance across t was observed at rank 3 for sampled prime powers (not proved). Sampled formulas at other primes are not claimed.
 2. Modular-lift hypotheses: rank 3 and 4 modulo 4 pure vector periods 8 and 48 survived and were promoted to all-time results. Short-period direct modulo-p² matches for several other parameters did not certify; no inference of nonperiodicity. A separate exact finite-state argument proves eventual periodicity for all a,t, not pure periodicity.
-3. Independent replay: 113 labelled-word time checks, no disagreement; 273 vector congruences seed induction, and 56 residue checks establish the valuation patterns. These checks are not 442 separate mathematical hypotheses. The run did not complete 50 distinct hypotheses, solve all parameter values, or verify priority beyond the literature gate.
+3. Independent replay: 113 labelled-word time checks, no disagreement; 273 vector congruences seed induction, and 56 residue checks establish the valuation patterns. These checks are not 442 separate mathematical hypotheses. The run did not complete 50 distinct hypotheses, solve all parameter values, or verify priority beyond the literature review.

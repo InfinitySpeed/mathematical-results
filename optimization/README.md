@@ -1,10 +1,17 @@
 # Optimization
 
-**Navigation:** [By status](../results/) · [All subject folders](../results/by-topic.md) · [Home](../README.md)
+[Home](../README.md) · [Complete subject directory](../results/by-topic.md)
 
-| Open | What is inside |
-| :--- | :--- |
-| [**Routing**](routing/) | Vehicle routing, delivery windows and robust route plans |
-| [**Scheduling**](scheduling/) | Railway and other scheduling benchmarks |
-| [**Logic synthesis**](logic-synthesis/) | FPGA circuits and equivalence certificates |
-| [**Assignment**](assignment/) | Assignment benchmarks and solutions |
+Algorithms, exact certificates and benchmark solutions.
+
+| Subject | Dossiers |
+| :--- | ---: |
+| [Approximation](approximation/) | 1 |
+| [Assignment](assignment/) | 1 |
+| [Benchmarks](benchmarks/) | 1 |
+| [Fair division](fair-division/) | 1 |
+| [Game theory](game-theory/) | 1 |
+| [Integer programming](integer-programming/) | 1 |
+| [Logic synthesis](logic-synthesis/) | 1 |
+| [Routing](routing/) | 4 |
+| [Scheduling](scheduling/) | 1 |

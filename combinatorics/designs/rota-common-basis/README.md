@@ -1,7 +1,6 @@
 # Rota's basis conjecture: completion around a common reference basis
 
-## Literature gate — 2026-12-12, 15:00 UTC
-
+## Related work
 In rank n, given n pairwise disjoint bases of a finite matroid (or n bases of a vector space, keeping labeled parallel copies), can their elements be partitioned into n bases each meeting every given basis once? This is the exact matroid version of Rota's basis conjecture; general exact completion remains open in the primary literature checked. This run does not presume representability.
 
 - [Bucić, Kwan, Pokrovskiy, Sudakov, “Halfway to Rota's Basis Conjecture”](https://people.math.ethz.ch/~sudakovb/rota-conjecture.pdf): historical formulation and transversal-base packing approach.
@@ -21,7 +20,7 @@ Test named parallel copies of a common reference basis with a few changed entrie
 - **An arbitrary last row:** preplace the other n−1 one-edit rows when their mark-type count is k≥3 and n≥4k−4, via acyclic routing and matching. Two types work for every n≥4 by direct construction; three types work for every n≥4 after checking the remaining small profiles. The preplacement accepts any last basis in any rank-preserving matroid extension. Acyclic routing itself fails for distinct marks in rank 3; that is not a Rota counterexample.
 - **Shared common basis part:** contraction and coloop padding give an exact transfer from a semigroup of available local ranks. In particular with residual rank 3 the common-core case is covered for n=3,4 and every n≥6 by ranks 3 and 4.
 
-[Proof](proofs/completion.md) · [12 tested statements / five rounds / 38 untested](https://github.com/InfinitySpeed/mathematical-results/blob/c0c6ad4e17c2b5c6c563264c71db1e684f9712a6/Open-Problems/2026-12-12/1500-utc-rota-common-basis/hypotheses.md) · [exact replay](verification/replay.js).
+[Proof](proofs/completion.md) · [Computational notes](https://github.com/InfinitySpeed/mathematical-results/blob/c0c6ad4e17c2b5c6c563264c71db1e684f9712a6/Open-Problems/2026-12-12/1500-utc-rota-common-basis/hypotheses.md) · [exact replay](verification/replay.js).
 
 Replay: 9,470 reduced Latin squares through n=6 and a five-square rank-seven witness prefix; 24 successful small profiles tested on 384 binary last bases. The general construction was tested for 1,368 profiles in ranks 8–22 using 5,472 additional binary last bases. 2,204 rank-two determinant controls across four fields agree, including 289 degenerate initial colliding pairs for which the swap is valid. These are control counts, not new conjecture verification at any unrestricted rank. No priority claim.
 

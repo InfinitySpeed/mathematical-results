@@ -1,280 +1,349 @@
-# Browse by subject
+# Subject directory
 
-[← Results catalogue](README.md)
+[Home](../README.md) · [Results catalogue](README.md)
 
-This index covers the active topical folders on the default branch. The linked folders retain their original proof, data and replay paths. The old `legacy` paths are preserved for historical links, but are not listed as duplicate projects.
-
-[Algebra and number theory](#algebra-analysis-and-number-theory) · [Combinatorics](#combinatorics) · [Geometry](#geometry) · [Graph theory](#graph-theory) · [Optimization](#optimization) · [Research archives](#preprints-and-research-archives)
+Browse the research dossiers by mathematical discipline. Each entry links to its statement and accompanying material.
 
 ## Algebra, analysis and number theory
 
-[Original subject index](../algebra-and-number-theory/)
+[Algebra, analysis and number theory overview](../algebra-and-number-theory/)
 
 ### Algebra
 
-[Section overview](../algebra-and-number-theory/algebra/)
-
-- [Arithmetic hard core grid](../algebra-and-number-theory/algebra/arithmetic-hard-core-grid/)
-- [Finite matrix multiplication](../algebra-and-number-theory/algebra/finite-matrix-multiplication/)
-- [Gui: equivariant log-concavity](../algebra-and-number-theory/algebra/gui-equivariant-logconcavity/)
-- [Hadamard 2676](../algebra-and-number-theory/algebra/hadamard-2676/)
-- [Polynomial rank](../algebra-and-number-theory/algebra/polynomial-rank/)
-- [Split graph ehrhart interlacing](../algebra-and-number-theory/algebra/split-graph-ehrhart-interlacing/)
-- [Word matrix content](../algebra-and-number-theory/algebra/word-matrix-content/)
+- [Arithmetic circuits on grids](../algebra-and-number-theory/algebra/arithmetic-hard-core-grid/)
+- [A rational matrix multiplication construction with 11,570 products](../algebra-and-number-theory/algebra/finite-matrix-multiplication/)
+- [Binary Fuglede, dimension ten: the sixteen-point branch is closed](../algebra-and-number-theory/algebra/fuglede-binary-ten/)
+- [Gui's equivariant log-concavity: exact higher ranks and a larger stable range](../algebra-and-number-theory/algebra/gui-equivariant-logconcavity/)
+- [Rigidity and block-lift obstructions at Hadamard order 2676](../algebra-and-number-theory/algebra/hadamard-2676/)
+- [Polynomial multiplication rank](../algebra-and-number-theory/algebra/polynomial-rank/)
+- [Sparse binary determinant at average line degree 15](../algebra-and-number-theory/algebra/sparse-determinant-density15/)
+- [Complete split Ehrhart interlacing through 120 singleton parts](../algebra-and-number-theory/algebra/split-graph-ehrhart-interlacing/)
+- [The Reiner–Roichman upper bound in type B through rank four](../algebra-and-number-theory/algebra/type-b-braid-diameter/)
+- [Exact higher-rank word-matrix content in two cases](../algebra-and-number-theory/algebra/word-matrix-content/)
 
 ### Analysis
 
-[Section overview](../algebra-and-number-theory/analysis/)
-
-- [Autocorrelation](../algebra-and-number-theory/analysis/autocorrelation/)
-- [Rectangular spectrum gap nonconvergence](../algebra-and-number-theory/analysis/rectangular-spectrum-gap-nonconvergence/)
-- [Revesz strict descent](../algebra-and-number-theory/analysis/revesz-strict-descent/)
+- [Autocorrelation inequality](../algebra-and-number-theory/analysis/autocorrelation/)
+- [Berry–Tabor round 3: residual nearest-neighbor nonconvergence in 3D rectangular Dirichlet boxes](../algebra-and-number-theory/analysis/rectangular-spectrum-gap-nonconvergence/)
+- [Révész strict descent through degree 430](../algebra-and-number-theory/analysis/revesz-strict-descent/)
 
 ### Number theory
 
-[Section overview](../algebra-and-number-theory/number-theory/)
-
+- [A sharper finite-field gadget for the Erdős–Turán additive-basis problem](../algebra-and-number-theory/number-theory/additive-basis-quadratic-gadget/)
 - [Collatz cycle shapes](../algebra-and-number-theory/number-theory/collatz-cycle-shapes/)
-- [Consecutive sums unit gap](../algebra-and-number-theory/number-theory/consecutive-sums-unit-gap/)
-- [Context free additive bases](../algebra-and-number-theory/number-theory/context-free-additive-bases/)
-- [Erdős–Straus denominator restrictions](../algebra-and-number-theory/number-theory/erdos-straus-denominator-restrictions/)
-- [Finite gilbreath extension width](../algebra-and-number-theory/number-theory/finite-gilbreath-extension-width/)
+- [Sharp leading term for the unit-gap consecutive-sum extremum](../algebra-and-number-theory/number-theory/consecutive-sums-unit-gap/)
+- [Erdős–Turán: additive representations in automatic and context-free sets](../algebra-and-number-theory/number-theory/context-free-additive-bases/)
+- [Erdős–Straus: denominator restrictions and certified search barriers](../algebra-and-number-theory/number-theory/erdos-straus-denominator-restrictions/)
+- [Nine-source interval product covers: a sharp mixed-class result](../algebra-and-number-theory/number-theory/erdos-suranyi-nine/)
+- [Near-minimum valid-extension widths of finite Gilbreath sequences](../algebra-and-number-theory/number-theory/finite-gilbreath-extension-width/)
 - [Goldbach method barriers](../algebra-and-number-theory/number-theory/goldbach-method-barriers/)
-- [Lehmer reciprocal filters](../algebra-and-number-theory/number-theory/lehmer-reciprocal-filters/)
-- [Lonely runner two deletions](../algebra-and-number-theory/number-theory/lonely-runner-two-deletions/)
-- [Odd covering systems marked crt](../algebra-and-number-theory/number-theory/odd-covering-systems-marked-crt/)
-- [Perfect cuboid local obstructions](../algebra-and-number-theory/number-theory/perfect-cuboid-local-obstructions/)
-- [Prouhet ideal constant divisibility](../algebra-and-number-theory/number-theory/prouhet-ideal-constant-divisibility/)
-- [Romanoff density](../algebra-and-number-theory/number-theory/romanoff-density/)
+- [Exact reciprocal-polynomial filters for Lehmer search](../algebra-and-number-theory/number-theory/lehmer-reciprocal-filters/)
+- [Lonely Runner: exact two-deletion spectrum](../algebra-and-number-theory/number-theory/lonely-runner-two-deletions/)
+- [An exact improved lower bound for minimal Hamming multiples](../algebra-and-number-theory/number-theory/minimal-hamming-multiple/)
+- [Joint double-sumset spectrum of eight-element sets](../algebra-and-number-theory/number-theory/nathanson-eight-element-joint-sumsets/)
+- [Odd distinct covering systems: why local CRT fiber capacity cannot certify a simultaneous lift](../algebra-and-number-theory/number-theory/odd-covering-systems-marked-crt/)
+- [Perfect cuboid: complete prime-local exceptions and their limits](../algebra-and-number-theory/number-theory/perfect-cuboid-local-obstructions/)
+- [A residue-trie test for the ideal Prouhet–Tarry–Escott constant](../algebra-and-number-theory/number-theory/prouhet-ideal-constant-divisibility/)
+- [Romanoff upper-density certificate](../algebra-and-number-theory/number-theory/romanoff-density/)
+- [Erdős #273: shifted-prime covering beyond 72,000 and all 17-smooth moduli excluded](../algebra-and-number-theory/number-theory/shifted-prime-covering/)
+- [Exact four-support Davenport constant in the three-dimensional integer box](../algebra-and-number-theory/number-theory/spatial-box-davenport/)
+- [Uniform-density obstructions to large summands](../algebra-and-number-theory/number-theory/syndetic-sumset-obstructions/)
+- [Exact zero-sum quadruple obstruction in finite abelian groups](../algebra-and-number-theory/number-theory/zero-sum-quadruple-partition/)
 
 ## Combinatorics
 
-[Original subject index](../combinatorics/)
+[Combinatorics overview](../combinatorics/)
 
 ### Algebraic combinatorics
 
-- [Stanley tree cut depth](../combinatorics/algebraic-combinatorics/stanley-tree-cut-depth/)
+- [A finite extension of Jacobi–Stirling descent real-rootedness](../combinatorics/algebraic-combinatorics/jacobi-stirling-real-roots/)
+- [The unique maximum MVP parking fibers at sizes 11 and 12](../combinatorics/algebraic-combinatorics/mvp-parking-maxima/)
+- [Exact two-step dilation valuations for 5, 9 and 15 colored binary partitions](../combinatorics/algebraic-combinatorics/odd-colored-binary-partitions/)
+- [Gamma positivity for polar symmetric edge polytopes of complete multipartite graphs](../combinatorics/algebraic-combinatorics/polar-edge-gamma/)
+- [Polytopal order transfers and eventual polygon Ehrhart signs](../combinatorics/algebraic-combinatorics/polytopal-order-transfer/)
+- [Stanley’s tree-distinguishing problem: exact cut-depth transfer](../combinatorics/algebraic-combinatorics/stanley-tree-cut-depth/)
 
 ### Boolean complexity
 
-[Section overview](../combinatorics/boolean-complexity/)
+- [Non-chain mechanism digraphs: exact spectra, word costs, and extremal laws](../combinatorics/boolean-complexity/arc-generated-dag-transformations/)
+- [Weighted disjoint-block bound for every Boolean gate of arity at most five](../combinatorics/boolean-complexity/five-input-disjoint-blocks.md)
+- [The weighted fractional block-sensitivity composition theorem at fan-in five](../combinatorics/boolean-complexity/five-input-fractional-composition.md)
+- [One five-input obstruction family is closed for all weights](../combinatorics/boolean-complexity/five-input-one-family-closed.md)
+- [Fractional capacity packing: roots with at least two sensitive singleton flips](../combinatorics/boolean-complexity/five-input-overlapping-minimal-blocks.md)
+- [Partial five-input spectral closure: three singleton directions and one disjoint pair](../combinatorics/boolean-complexity/five-input-singletons-and-pair.md)
+- [Fractional capacity packing at five inputs: zero or one sensitive singleton flip](../combinatorics/boolean-complexity/five-input-zero-and-one-singleton.md)
+- [A weighted arity-four composition theorem](../combinatorics/boolean-complexity/four-input-spectral-composition.md)
+- [A direct square-root-degree construction for continuous robust AND](../combinatorics/boolean-complexity/robust-and-polynomials/)
+- [Six-input Boolean functions with two lateral pairs](../combinatorics/boolean-complexity/six-input-two-pairs/)
+- [Six-input weighted packing, no rooted singleton — closed](../combinatorics/boolean-complexity/six-input-zero-singleton.md)
+- [weighted certificates with at most two binate coordinates](../combinatorics/boolean-complexity/two-binate-certificates/)
 
-- [Arc generated dag transformations](../combinatorics/boolean-complexity/arc-generated-dag-transformations/)
-- [Six input two pairs](../combinatorics/boolean-complexity/six-input-two-pairs/)
-- [Two binate certificates](../combinatorics/boolean-complexity/two-binate-certificates/)
+### Coding theory and testing
 
-### Codes and group testing
-
-[Section overview](../combinatorics/codes-and-testing/)
-
-- [Binary non overlapping codes](../combinatorics/codes-and-testing/binary-non-overlapping-codes/)
+- [Binary non-overlapping codes](../combinatorics/codes-and-testing/binary-non-overlapping-codes/)
 - [Binary orientable sequences](../combinatorics/codes-and-testing/binary-orientable-sequences/)
+- [A binary constant-weight code of size 39 for A(30,14,12)](../combinatorics/codes-and-testing/constant-weight-a30-14-12/)
 - [Constant weight codes](../combinatorics/codes-and-testing/constant-weight-codes/)
-- [Covering code](../combinatorics/codes-and-testing/covering-code/)
+- [Covering codes](../combinatorics/codes-and-testing/covering-code/)
 - [Group testing](../combinatorics/codes-and-testing/group-testing/)
-- [Locating dominating codes](../combinatorics/codes-and-testing/locating-dominating-codes/)
+- [Locating-dominating codes](../combinatorics/codes-and-testing/locating-dominating-codes/)
+- [The minimum local identifying code in the binary nine-cube is 64](../combinatorics/codes-and-testing/nine-cube-local-identifying/)
+- [27-word quinary code of length 11 and distance 9](../combinatorics/codes-and-testing/quinary-a5-11-9/)
+- [Exact ternary double covers in dimension four](../combinatorics/codes-and-testing/ternary-double-cover/)
 
 ### Designs
 
-[Section overview](../combinatorics/designs/)
-
-- [Configuration 75 9](../combinatorics/designs/configuration-75-9/)
+- [Only a cyclic 3-lift can realize the open symmetric configuration 75_9](../combinatorics/designs/configuration-75-9/)
 - [Covering arrays](../combinatorics/designs/covering-arrays/)
 - [Covering designs](../combinatorics/designs/covering-designs/)
-- [Four block lotto coverings](../combinatorics/designs/four-block-lotto-coverings/)
-- [Rota common basis](../combinatorics/designs/rota-common-basis/)
-- [Social golfer](../combinatorics/designs/social-golfer/)
+- [Four exact lotto design numbers and the four-block threshold](../combinatorics/designs/four-block-lotto-coverings/)
+- [An improved certified upper bound for the order-10 Latin determinant](../combinatorics/designs/latin-determinant-order10/)
+- [Maximal orthogonal partial Latin pairs of order 18 require at least 112 entries](../combinatorics/designs/orthogonal-partial-latin-order18/)
+- [Rota's basis conjecture: completion around a common reference basis](../combinatorics/designs/rota-common-basis/)
+- [Social Golfer schedules](../combinatorics/designs/social-golfer/)
 
 ### Extremal combinatorics
 
-- [Cylinder bootstrap percolation](../combinatorics/extremal-combinatorics/cylinder-bootstrap-percolation/)
+- [Five-row interlacing strips: exact arbitrary-defect repair through width nine](../combinatorics/extremal-combinatorics/alternating-interlacing-triangles/)
+- [The exact three-neighbour bootstrap percolation minimum on every cylinder](../combinatorics/extremal-combinatorics/cylinder-bootstrap-percolation/)
+- [Ding's width-two branch: a seven-vertex exclusion and two structural reductions](../combinatorics/extremal-combinatorics/ding-clutter-width-two/)
 - [Finite percolation strips](../combinatorics/extremal-combinatorics/finite-percolation-strips/)
-- [Frankl cyclic generators](../combinatorics/extremal-combinatorics/frankl-cyclic-generators/)
-- [Interlacing interval rigidity](../combinatorics/extremal-combinatorics/interlacing-interval-rigidity/)
-- [Projective line percolation](../combinatorics/extremal-combinatorics/projective-line-percolation/)
-- [Snake polyomino width 13 (archived reproduction)](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/)
+- [Frankl on cyclic translations of span-five generators](../combinatorics/extremal-combinatorics/frankl-cyclic-generators/)
+- [Which bottom orders are rigid under interval containment?](../combinatorics/extremal-combinatorics/interlacing-interval-rigidity/)
+- [The second-order gap in projective-plane line percolation](../combinatorics/extremal-combinatorics/projective-line-percolation/)
+- [Exact Lubell bound for induced (2+1)-free families](../combinatorics/extremal-combinatorics/si-strong-lubell/)
+- [Six-set partial shattering: thinner joint orders](../combinatorics/extremal-combinatorics/six-set-partial-shattering/)
+- [Archived reproduction: width-13 snake polyominoes](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/)
+- [Sharp thin and wide boxes for 2-comparable triples](../combinatorics/extremal-combinatorics/strict-two-comparable-triples/)
 
 ### Fair division
 
-- [Efx robust cheapest goods](../combinatorics/fair-division/efx-robust-cheapest-goods/)
+- [Valuation-oblivious EFX0: sharp abundance and valuation radius](../combinatorics/fair-division/efx-robust-cheapest-goods/)
 
 ### Games
 
-- [Four colour bipartite hats](../combinatorics/games/four-colour-bipartite-hats/)
-- [Vector subtraction periods](../combinatorics/games/vector-subtraction-periods/)
+- [Four-color hat guessing on K_(3,n): six suffice](../combinatorics/games/four-colour-bipartite-hats/)
+- [Three moves cannot hide arbitrarily large minimal subtraction tables](../combinatorics/games/liu-three-move-subtraction/)
+- [Uniform dominant-pile period two in Version C OOOOOOB](../combinatorics/games/oooooob-six-pile/)
+- [Exact optimal balancing under the doubling move](../combinatorics/games/optimal-doubling-balance/)
+- [Exact new linear bands for three-move vector subtraction games](../combinatorics/games/vector-subtraction-periods/)
+- [The two exceptional families in Zhang's Remark 7](../combinatorics/games/zhang-four-move-bipartite/)
 
 ### Matching
 
-- [Cyclic stable matching six](../combinatorics/matching/cyclic-stable-matching-six/)
+- [Cyclic three-sided matching: exact systems of tops and size-six robustness](../combinatorics/matching/cyclic-stable-matching-six/)
 
 ### Oriented matroids
 
-- [Rank three sweep acycloids](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/)
+- [Rank-three sweep acycloids and the sharp six-letter obstruction](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/)
 
 ### Permutations
 
-- [2413 permutation packing](../combinatorics/permutations/2413-permutation-packing/)
+- [Exact finite packing of 2413 and an all-order bound](../combinatorics/permutations/2413-permutation-packing/)
+- [Binary X-rays at bounded Landau slack](../combinatorics/permutations/binary-xrays-landau-slack/)
+- [Exact minimum distinct products of permutations, orders 45–54](../combinatorics/permutations/distinct-products-permutation/)
+- [Unique Lucas-sum permutations: a full classification](../combinatorics/permutations/fibonacci-sum-permutation-growth/)
+- [Algebraic versus non-D-finite separable mesh distributions](../combinatorics/permutations/separable-mesh-distributions/)
+
+### Probability
+
+- [Letac's unfair-dice conjecture through 14 total support labels](../combinatorics/probability/letac-unfair-dice/)
 
 ### Puzzles
 
-- [Odd hanoi cubes](../combinatorics/puzzles/odd-hanoi-cubes/)
-- [Prescribed square polyomino tilings](../combinatorics/puzzles/prescribed-square-polyomino-tilings/)
+- [Locked octomino tilings require both sides to be at least six](../combinatorics/puzzles/locked-octomino-narrow-strips/)
+- [Odd Hanoi cubes, unrestricted exclusions, and arithmetic progressions](../combinatorics/puzzles/odd-hanoi-cubes/)
+- [Prescribed numbers of polyomino tilings of a square](../combinatorics/puzzles/prescribed-square-polyomino-tilings/)
 
 ### Ramsey theory
 
-[Section overview](../combinatorics/ramsey-theory/)
-
-- [Density hales jewett](../combinatorics/ramsey-theory/density-hales-jewett/)
-- [Rado fourteen](../combinatorics/ramsey-theory/rado-fourteen/)
-- [Ramsey](../combinatorics/ramsey-theory/ramsey/)
-- [Van der waerden](../combinatorics/ramsey-theory/van-der-waerden/)
+- [Anti van der waerden dominating](../combinatorics/ramsey-theory/anti-van-der-waerden-dominating/)
+- [Density Hales–Jewett](../combinatorics/ramsey-theory/density-hales-jewett/)
+- [Exact five-colour threshold for 2x+7y=14z](../combinatorics/ramsey-theory/rado-fourteen/)
+- [The error term for the anti-Ramsey number of set partitions](../combinatorics/ramsey-theory/rainbow-partition-deficit/)
+- [Ramsey numbers](../combinatorics/ramsey-theory/ramsey/)
+- [The three-colour Ramsey number of the eleven-vertex path is 21](../combinatorics/ramsey-theory/three-colour-path-eleven/)
+- [Van der Waerden numbers](../combinatorics/ramsey-theory/van-der-waerden/)
+- [A 30-flip local obstruction at the Rabung witness for W(2,7)](../combinatorics/ramsey-theory/van-der-waerden-boundary/)
 
 ### Randomized algorithms
 
-- [Quadratic bernoulli factory](../combinatorics/randomized-algorithms/quadratic-bernoulli-factory/)
+- [Two exact reflection subclasses of the fixed coin-flipping-degree problem](../combinatorics/randomized-algorithms/coin-flipping-degree-seven/)
+- [Jointly optimal time and space for a quadratic Bernoulli factory](../combinatorics/randomized-algorithms/quadratic-bernoulli-factory/)
 
-### Reference
+### Words and sequences
 
-- [Catalogue](../combinatorics/reference/catalogue/)
-- [Cross family evidence](../combinatorics/reference/cross-family-evidence/)
-- [Legacy](../combinatorics/reference/legacy/)
-- [Portfolio](../combinatorics/reference/portfolio/)
-
-### Words
-
-- [Makela missing factors](../combinatorics/words/makela-missing-factors/)
-- [Shortest lcs saturation](../combinatorics/words/shortest-lcs-saturation/)
+- [Abelian quadratic saturation on 66 letters](../combinatorics/words/abelian-quadratic-saturation/)
+- [Compressible amplification: bounded linear queries on cyclic words](../combinatorics/words/compressible-amplification/)
+- [Large-order Davenport–Schinzel sequences](../combinatorics/words/large-order-davenport-schinzel/)
+- [Sharp local digram obligations in Mäkelä's ternary avoidance problem](../combinatorics/words/makela-missing-factors/)
+- [Exact shortest palindromic-length witnesses](../combinatorics/words/palindromic-sharp-witnesses/)
+- [Shortest words attaining the maximum number of longest common subsequences](../combinatorics/words/shortest-lcs-saturation/)
 
 ## Geometry
 
-[Original subject index](../geometry/)
+[Geometry overview](../geometry/)
 
 ### Discrete geometry
 
-[Section overview](../geometry/discrete-geometry/)
-
-- [Finite field unit distance](../geometry/discrete-geometry/finite-field-unit-distance/)
-- [Hadwiger–Nelson](../geometry/discrete-geometry/hadwiger-nelson/)
-- [Heilbronn](../geometry/discrete-geometry/heilbronn/)
+- [A joint linear bound for alternating Tverberg partitions](../geometry/discrete-geometry/alternating-tverberg-linear-bound/)
+- [Linear-dimensional isolated crossing-free partitions](../geometry/discrete-geometry/crossing-free-linear-lift/)
+- [A smaller asymptotic constant for exact hyperplane covers of the cube](../geometry/discrete-geometry/exact-hyperplane-cover/)
+- [Integer second moments for finite-field unit-distance graphs](../geometry/discrete-geometry/finite-field-unit-distance/)
+- [Exact four-dimensional cheese cuts for side lengths 4 through 8](../geometry/discrete-geometry/four-dimensional-cheese-cut/)
+- [Hadwiger–Nelson problem](../geometry/discrete-geometry/hadwiger-nelson/)
+- [Heilbronn triangle problem](../geometry/discrete-geometry/heilbronn/)
 - [Lattice squares](../geometry/discrete-geometry/lattice-squares/)
-- [No isosceles](../geometry/discrete-geometry/no-isosceles/)
-- [Unit distance](../geometry/discrete-geometry/unit-distance/)
+- [Coordinate-level restrictions for eight-dimensional Manhattan equilateral sets](../geometry/discrete-geometry/manhattan-equilateral-eight/)
+- [Grids without isosceles triples](../geometry/discrete-geometry/no-isosceles/)
+- [Rational realizations of bipartite penny graphs](../geometry/discrete-geometry/rational-penny-realizations/)
+- [Arbitrary-width spherical zone–inradius bounds from signed Gram blocks](../geometry/discrete-geometry/spherical-zone-inradius/)
+- [Unit-distance graphs](../geometry/discrete-geometry/unit-distance/)
 
 ### Packing
 
-[Section overview](../geometry/packing/)
-
-- [Packomania](../geometry/packing/packomania/)
+- [A sharp moment certificate and affine optimization for Kelvin foams](../geometry/packing/foam-affine-moment/)
+- [Packomania: 30 verified candidate improvements](../geometry/packing/packomania/)
 - [Spherical 17d twist jamming](../geometry/packing/spherical-17d-twist-jamming/)
 - [Unit squares](../geometry/packing/unit-squares/)
 
 ## Graph theory
 
-[Original subject index](../graph-theory/)
+[Graph theory overview](../graph-theory/)
 
-### Colouring
+### Graph colouring and flows
 
-[Section overview](../graph-theory/colouring/)
-
-- [Archdeacon–Jaeger](../graph-theory/colouring/archdeacon-jaeger/)
-- [Dichromatic](../graph-theory/colouring/dichromatic/)
-- [Euclidean 10 colouring](../graph-theory/colouring/euclidean-10-colouring/)
-- [Strong igraph truncations](../graph-theory/colouring/strong-igraph-truncations/)
+- [Archdeacon jaeger](../graph-theory/colouring/archdeacon-jaeger/)
+- [Dichromatic graphs](../graph-theory/colouring/dichromatic/)
+- [An asymptotic 4/3 lower bound for equitable coloring of block graphs](../graph-theory/colouring/equitable-block-multiplicative/)
+- [Exact bounds for Euclidean graph colouring](../graph-theory/colouring/euclidean-10-colouring/)
+- [Flower-snark complex flow infimum](../graph-theory/colouring/flower-complex-flow/)
+- [Strong six-edge-colourings of generalized Petersen and other I-graph truncations](../graph-theory/colouring/strong-igraph-truncations/)
 
 ### Domination
 
-- [Integer grid domination](../graph-theory/domination/integer-grid-domination/)
-- [Petersen singleton rainbow domination](../graph-theory/domination/petersen-singleton-rainbow-domination/)
+- [Sublinear Grundy total domination at arbitrary prescribed girth](../graph-theory/domination/grundy-total-projective-planes/)
+- [Integer domination on grid strips: a Lucas-number obstruction and new exact widths](../graph-theory/domination/integer-grid-domination/)
+- [Singleton three-rainbow domination of generalized Petersen graphs](../graph-theory/domination/petersen-singleton-rainbow-domination/)
+- [52,665 vertices: two explicit domination-polynomial valleys](../graph-theory/domination/small-domination-valleys/)
+- [Multiple domination on Cartesian tori](../graph-theory/domination/toroidal-multiple-domination/)
+- [Width-five toroidal paired domination](../graph-theory/domination/width-five-paired-domination/)
+- [Total domination of the width-six toroidal mesh: baseline](../graph-theory/domination/width-six-total-domination/)
 
 ### Embeddings
 
-- [Markoff graph genus](../graph-theory/embeddings/markoff-graph-genus/)
+- [Exact genus of the Markoff graph modulo 5](../graph-theory/embeddings/markoff-graph-genus/)
 
-### Extremal graphs
+### Extremal graph theory
 
-[Section overview](../graph-theory/extremal-graphs/)
-
-- [Afk modulus six](../graph-theory/extremal-graphs/afk-modulus-six/)
-- [Caccetta haeggkvist circulant extensions](../graph-theory/extremal-graphs/caccetta-haeggkvist-circulant-extensions/)
-- [Conway 99](../graph-theory/extremal-graphs/conway-99/)
+- [Smaller explicit counterexamples to the modulus-six AFK bound](../graph-theory/extremal-graphs/afk-modulus-six/)
+- [Caccetta–Häggkvist: weighted extensions of the extremal circulant](../graph-theory/extremal-graphs/caccetta-haeggkvist-circulant-extensions/)
+- [Conway’s 99-graph: at most 111 rook grids](../graph-theory/extremal-graphs/conway-99/)
 - [Degree eight girth seven](../graph-theory/extremal-graphs/degree-eight-girth-seven/)
-- [Erdős–Gyárfás](../graph-theory/extremal-graphs/erdos-gyarfas/)
-- [Girth five cages](../graph-theory/extremal-graphs/girth-five-cages/)
-- [Hadwiger degree seven](../graph-theory/extremal-graphs/hadwiger-degree-seven/)
-- [Tuza irregular spokes](../graph-theory/extremal-graphs/tuza-irregular-spokes/)
+- [Erdős–Gyárfás power-of-two cycles](../graph-theory/extremal-graphs/erdos-gyarfas/)
+- [The first shortest cycle in a random edge ordering](../graph-theory/extremal-graphs/first-shortest-cycle/)
+- [Girth-five cages](../graph-theory/extremal-graphs/girth-five-cages/)
+- [Degree-seven Hadwiger restrictions](../graph-theory/extremal-graphs/hadwiger-degree-seven/)
+- [Fixed-end Hamilton-path exceptions](../graph-theory/extremal-graphs/hamilton-path-exceptions/)
+- [Hamiltonicity dimension of products of regular graphs](../graph-theory/extremal-graphs/hamiltonian-product-dimension/)
+- [Inducibility of the four-vertex path](../graph-theory/extremal-graphs/induced-four-path/)
+- [Diko–Mazák Conjecture 5: a second all-orders degree-eight family](../graph-theory/extremal-graphs/odd-circulant-even-cycle-index/)
+- [Cycle-count spectrum of simple 3-connected graphs](../graph-theory/extremal-graphs/three-connected-cycle-spectrum/)
+- [Tree packing: prescribed-star completion, localized cut obstructions, and exact cactus counting](../graph-theory/extremal-graphs/tree-packing-star-completion/)
+- [Tuza's conjecture: triangle packing and covers with irregular spokes](../graph-theory/extremal-graphs/tuza-irregular-spokes/)
 - [Weak saturation](../graph-theory/extremal-graphs/weak-saturation/)
-- [Zarankiewicz](../graph-theory/extremal-graphs/zarankiewicz/)
+- [Zarankiewicz numbers](../graph-theory/extremal-graphs/zarankiewicz/)
 
 ### Graph invariants
 
-[Section overview](../graph-theory/graph-invariants/)
-
-- [Bilu linial](../graph-theory/graph-invariants/bilu-linial/)
-- [Cubic domination](../graph-theory/graph-invariants/cubic-domination/)
+- [Bilu–Linial signings](../graph-theory/graph-invariants/bilu-linial/)
+- [Domination in cubic graphs](../graph-theory/graph-invariants/cubic-domination/)
+- [Diameter laplacian cycle deficiency](../graph-theory/graph-invariants/diameter-laplacian-cycle-deficiency/)
+- [Ordinary mutual visibility in Fibonacci cubes: dimension seven and a uniform bound](../graph-theory/graph-invariants/fibonacci-cube-mutual-visibility/)
 - [Fractional zero forcing](../graph-theory/graph-invariants/fractional-zero-forcing/)
-- [Independent set sperner](../graph-theory/graph-invariants/independent-set-sperner/)
+- [Exact resolving profiles and probabilistic metric dimensions of rectangular grids](../graph-theory/graph-invariants/grid-resolving-profiles/)
+- [The eight-cube general position number is 10](../graph-theory/graph-invariants/hypercube-general-position/)
+- [Archived reproduction: the four-dimensional cube](../graph-theory/graph-invariants/hypercube-word-representation/)
+- [Paths and cycles near Sperner; the smallest vertex-transitive obstruction](../graph-theory/graph-invariants/independent-set-sperner/)
+- [Straightening arbitrary trees of two-cut blocks](../graph-theory/graph-invariants/induced-connected-cut-vertices/)
 - [Integer domination](../graph-theory/graph-invariants/integer-domination/)
-- [Paley universal extension](../graph-theory/graph-invariants/paley-universal-extension/)
-- [Parity block isomorphism](../graph-theory/graph-invariants/parity-block-isomorphism/)
-- [Szeged equality](../graph-theory/graph-invariants/szeged-equality/)
-- [Truncated simplex treewidth](../graph-theory/graph-invariants/truncated-simplex-treewidth/)
+- [Exact persistent liminal-burning thresholds on small square paths](../graph-theory/graph-invariants/liminal-burning-square-paths/)
+- [Additive gap between line-graph equivalence covers and orientation covers](../graph-theory/graph-invariants/line-graph-orientation-gap/)
+- [Log concavity subcubic complements](../graph-theory/graph-invariants/log-concavity-subcubic-complements/)
+- [Nine-path burning: state of the art](../graph-theory/graph-invariants/nine-path-burning/)
+- [Exact universal extension thresholds of Paley graphs](../graph-theory/graph-invariants/paley-universal-extension/)
+- [Color-preserving isomorphism with sparse errors around parity blocks](../graph-theory/graph-invariants/parity-block-isomorphism/)
+- [Szeged–Wiener equality](../graph-theory/graph-invariants/szeged-equality/)
+- [Exact maximum treewidth of vertex-truncated simplices](../graph-theory/graph-invariants/truncated-simplex-treewidth/)
 - [Twin class reconstruction](../graph-theory/graph-invariants/twin-class-reconstruction/)
+- [Minimum pairwise distance preservers: the two-hub boundary](../graph-theory/graph-invariants/two-hub-distance-preservers/)
+- [Upper Matching Conjecture: finite coefficients and cubic orders](../graph-theory/graph-invariants/upper-matching-finite-coefficients/)
 
-### Random walks
+### Graph pebbling
 
-- [Bipartite rank one cover time](../graph-theory/random-walks/bipartite-rank-one-cover-time/)
+- [Exact arbitrary-demand pebbling on complete multipartite graphs](../graph-theory/pebbling/complete-multipartite-target-pebbling/)
+- [Asymptotically optimal pebbling of Kneser graphs](../graph-theory/pebbling/kneser-pebbling/)
+
+### Random walks and dynamics
+
+- [Stationary cover time for rank-one bipartite walks](../graph-theory/random-walks/bipartite-rank-one-cover-time/)
+- [Worst-case consensus time on degree-bounded graphs](../graph-theory/random-walks/worst-case-consensus-time/)
 
 ### Tournaments
 
-- [Tournament triangle completions](../graph-theory/tournaments/tournament-triangle-completions/)
+- [Directed triangles in tournament completions: exact spectra and complexity](../graph-theory/tournaments/tournament-triangle-completions/)
 
 ## Optimization
 
-[Original subject index](../optimization/)
+[Optimization overview](../optimization/)
 
 ### Approximation
 
-- [Tsp neighbour pruning](../optimization/approximation/tsp-neighbour-pruning/)
+- [Sharp losses from nearest-neighbour pruning](../optimization/approximation/tsp-neighbour-pruning/)
 
 ### Assignment
-
-[Section overview](../optimization/assignment/)
 
 - [Quadratic assignment](../optimization/assignment/quadratic-assignment/)
 
 ### Benchmarks
 
-- [Supportcase30 local certificates](../optimization/benchmarks/supportcase30-local-certificates/)
+- [supportcase30: translation quotient and exact 1,002-row partial cover](../optimization/benchmarks/supportcase30-local-certificates/)
+
+### Fair division
+
+- [Exact core reduction for two-agent competitive equilibrium](../optimization/fair-division/additive-market-overlap/)
+
+### Game theory
+
+- [The exact logarithmic-response equilibrium count for 2-by-m games](../optimization/game-theory/logit-qre-2xm/)
 
 ### Integer programming
 
-- [Cubic orthant approximation](../optimization/integer-programming/cubic-orthant-approximation/)
+- [Exponential approximation hardness for cubic minimization on the integer orthant](../optimization/integer-programming/cubic-orthant-approximation/)
 
 ### Logic synthesis
 
-[Section overview](../optimization/logic-synthesis/)
-
-- [EPFL integer square root](../optimization/logic-synthesis/epfl-sqrt/)
+- [EPFL 128-bit integer square root (LUT-6)](../optimization/logic-synthesis/epfl-sqrt/)
 
 ### Routing
 
-[Section overview](../optimization/routing/)
-
-- [CVRPLib XTW-n280](../optimization/routing/cvrplib-xtw-n280/)
-- [ORTEC2022 vehicle routing](../optimization/routing/ortec2022-vrptw/)
-- [Poryos2026 Lyon](../optimization/routing/poryos2026-lyon/)
-- [Poryos2026 San Francisco](../optimization/routing/poryos2026-san-francisco/)
+- [CVRPLib XTW-n280: official result and historical witness](../optimization/routing/cvrplib-xtw-n280/)
+- [Four improved ORTEC2022 VRPTW MonoCost solutions](../optimization/routing/ortec2022-vrptw/)
+- [Poryos2026: poryos-lyon-n500-poi](../optimization/routing/poryos2026-lyon/)
+- [Poryos2026: San Francisco, 1,000 customers](../optimization/routing/poryos2026-san-francisco/)
 
 ### Scheduling
 
-[Section overview](../optimization/scheduling/)
+- [Preemptive job-shop scheduling](../optimization/scheduling/preemptive-job-shop/)
 
-- [Preemptive job shop](../optimization/scheduling/preemptive-job-shop/)
+## Preprints
 
-## Preprints and research archives
+[Manuscripts, formal proofs and reproducibility packages](../preprints/)
 
-- [Preprints and reproducibility archives](../preprints/)
-- [Selected results and stated scopes](../SELECTED-RESEARCH-RESULTS.md)
-- [Open-problem chronology with pinned sources](../Open-Problems/)
-- [Earlier verified result snapshots](../VERIFIED-RESULTS-2026-12-12.md)
-- [Fifteen-problem batches](../Fifteen-Open-Problems/batches/)
+## Result status
+
+- [Verified results](verified-results.md)
+- [Solved questions](solved-questions.md)
+- [Bound and benchmark improvements](improvements.md)
+- [Externally recorded results](records.md)
+- [Open problems](research.md)

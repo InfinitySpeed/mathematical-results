@@ -1,6 +1,6 @@
 # Sharp local digram obligations in Mäkelä's ternary avoidance problem
 
-**Status:** exact finite theorems and a necessary condition on every infinite witness. The original infinite-existence question remains open. See [dated literature gate](STATE-OF-THE-ART.md); no worldwide priority claim is made.
+**Status:** exact finite theorems and a necessary condition on every infinite witness. The original infinite-existence question remains open. See [literature review](STATE-OF-THE-ART.md); no worldwide priority claim is made.
 
 A ternary word is admissible here if it has no two consecutive equally long blocks with the same letter counts and with half-length at least two. The three doubles 00, 11, and 22 are therefore allowed. A digram is an ordered factor of length two.
 

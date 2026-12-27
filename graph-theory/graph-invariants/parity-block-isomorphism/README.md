@@ -1,6 +1,6 @@
 # Color-preserving isomorphism with sparse errors around parity blocks
 
-11:45 UTC bounded pass, lane #4. Two scoped hypotheses: polynomial recognition and isomorphism for the class below (proved), and uniqueness even at the 4d square boundary (refuted). The 937,216 finite calculations are replay controls, not hypotheses. No priority claim, no general graph-isomorphism result.
+Two scoped hypotheses: polynomial recognition and isomorphism for the class below (proved), and uniqueness even at the 4d square boundary (refuted). The 937,216 finite calculations are replay controls, not hypotheses. No priority claim, no general graph-isomorphism result.
 
 ## Theorem
 
@@ -24,7 +24,7 @@ For d≥1 use a 4d by 4d matrix with halves of size 2d on both axes. Let B=0 and
 
 ## Replay
 
-Run `node 70a-parity-block-replay.js`. It enumerates every distinct parity matrix and every residual matching for shapes 3×5, 4×5, and 5×5 at d=1, and verifies the explicit ambiguity construction for d=1 through 8. Expected: 17,408 + 128,256 + 791,552 = 937,216 reconstructions, plus eight constructive ambiguity controls. The proof, not sampling, gives the unrestricted-in-order statement above.
+Run `node parity-block-replay.js`. It enumerates every distinct parity matrix and every residual matching for shapes 3×5, 4×5, and 5×5 at d=1, and verifies the explicit ambiguity construction for d=1 through 8. Expected: 17,408 + 128,256 + 791,552 = 937,216 reconstructions, plus eight constructive ambiguity controls. The proof, not sampling, gives the unrestricted-in-order statement above.
 
 
 Source: [pinned research dossier](https://github.com/InfinitySpeed/mathematical-results/blob/f40967d697453e54aa2e64f607dcd7816d3ef57b/Fifteen-Open-Problems/batches/70-parity-block-isomorphism.md).

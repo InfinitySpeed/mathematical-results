@@ -1,6 +1,6 @@
-# Literature gate: Kardoš's strong six-colouring question
+# Literature review: Kardoš's strong six-colouring question
 
-Date: 2026-12-13, occurrence 09:30 UTC. [Problem 4.1 of the 33rd Workshop on Cycles and Colourings](https://arxiv.org/abs/2511.02892) asks about strong six-edge-colourability of cubic truncations, and distinguishes graph versus multigraph only by interpretation. The live target here is whether all **simple connected bridgeless cubic bases** have strong chromatic index six after replacing every vertex by a triangle. Strong means each colour is an induced matching; this is unrelated to singleton rainbow domination of the same graph family.
+[Problem 4.1 of the 33rd Workshop on Cycles and Colourings](https://arxiv.org/abs/2511.02892) asks about strong six-edge-colourability of cubic truncations, and distinguishes graph versus multigraph only by interpretation. The live target here is whether all **simple connected bridgeless cubic bases** have strong chromatic index six after replacing every vertex by a triangle. Strong means each colour is an induced matching; this is unrelated to singleton rainbow domination of the same graph family.
 
 * [Lin–Lin](https://arxiv.org/abs/2207.10264) prove a universal claw-free subcubic upper bound of seven except for the triangular prism.
 * [Tanwar, 26 July 2026](https://arxiv.org/abs/2607.23462), Theorem 1 and §4, gives a diamond-free 18-vertex example needing seven whose cubic *base* has parallel edges; together with the triangular prism of the triple-edge base this rules out the unrestricted multigraph reading but not the simple-base one.

@@ -20,4 +20,4 @@ console.log(out);
 
 ## Reproduce the checks
 
-Run `node verify.js`. The argument above, not the finite checks, proves the formula for every dimension d≥2. The [research source](https://github.com/InfinitySpeed/mathematical-results/blob/53383b369e5282208443aa22d62f453357a68356/Fifteen-Open-Problems/batches/43-treewidth-tsp-upper.md#7-exact-extremal-treewidth) includes the provenance; unrelated tour experiments remain in the research branch.
+Run `node verify.js`. The argument above, not the finite checks, proves the formula for every dimension d≥2. The [research source](https://github.com/InfinitySpeed/mathematical-results/blob/53383b369e5282208443aa22d62f453357a68356/Fifteen-Open-Problems/batches/43-treewidth-tsp-upper.md#7-exact-extremal-treewidth) includes the provenance; unrelated tour experiments remain in the earlier analysis.

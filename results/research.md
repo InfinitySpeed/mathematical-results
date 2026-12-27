@@ -4,7 +4,7 @@
 
 This page separates completed reductions from conjectures that are still open. Follow the dossier for precise hypotheses, what a failed test actually excludes, and reproducibility instructions.
 
-| Campaign | What is proved here | What remains |
+| Problem | What is proved here | What remains |
 | :--- | :--- | :--- |
 | [Erdős–Gyárfás](../graph-theory/extremal-graphs/erdos-gyarfas/) | Order-41 slices remain partial internal replays; [Lyons's prior public computation](https://github.com/Cameron-Lyons/formal-math-lab/blob/a20173b3a526fa10324c936594dcb7104ca76031/erdos/64-power-of-two-cycles/notes/order-41.md) covers all of order 41 and has not been fully replayed here. The [5/7-factor reduction](../graph-theory/extremal-graphs/erdos-gyarfas/mixed-cubic-support-transfer/) is a separate structural result. | Unrestricted conjecture. |
 | [Erdős–Straus](../algebra-and-number-theory/number-theory/erdos-straus-denominator-restrictions/) | Denominator restrictions and exact obstructions to selected search recipes | Three unit fractions for every denominator. |
@@ -15,11 +15,4 @@ This page separates completed reductions from conjectures that are still open. F
 | [Lehmer](../algebra-and-number-theory/number-theory/lehmer-reciprocal-filters/) | Exact filters for reciprocal-polynomial searches | A uniform positive gap above Mahler measure one. |
 | [Hadamard order 2676](../algebra-and-number-theory/algebra/hadamard-2676/) | Rigidity and lift restrictions in specified construction classes | Existence at order 2676 is not decided by these restrictions. |
 
-## Explore the working archives
-
-- [Chronological reports and pinned research sources](../Open-Problems/README.md)
-- [Selected results promoted to topical dossiers](../SELECTED-RESEARCH-RESULTS.md)
-- [Fifteen-problem batch files](../Fifteen-Open-Problems/batches/)
-- [Open-problem research branch](https://github.com/InfinitySpeed/mathematical-results/tree/research/open-problems) · [Fifteen-problem research branch](https://github.com/InfinitySpeed/mathematical-results/tree/research/fifteen-open-problems) · [Jaeger research branch](https://github.com/InfinitySpeed/mathematical-results/tree/research/archdeacon-jaeger)
-
-Branch logs include unproved hypotheses and failed approaches. They are not listed as solved results or records.
+[Browse all mathematical subjects](by-topic.md) · [Verified partial results](verified-results.md)

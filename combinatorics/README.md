@@ -1,12 +1,23 @@
 # Combinatorics
 
-**Navigation:** [By status](../results/) · [All subject folders](../results/by-topic.md) · [Home](../README.md)
+[Home](../README.md) · [Complete subject directory](../results/by-topic.md)
 
-| Open | What is inside |
-| :--- | :--- |
-| [**Binary orientable sequences**](codes-and-testing/binary-orientable-sequences/) | Exact maxima, witnesses and upper certificates |
-| [**Covering designs**](designs/covering-designs/) | Block counts and checked constructions |
-| [**Codes and group testing**](codes-and-testing/) | Covering, non-overlapping and locating-dominating codes |
-| [**Ramsey theory**](ramsey-theory/) | Ramsey, van der Waerden and density Hales–Jewett |
-| [**Other designs**](designs/) | Configurations and the social golfer problem |
-| [**Boolean complexity**](boolean-complexity/) | Verified weighted spectral bounds for restricted classes of Boolean gates |
+Codes, extremal families, designs, games and sequences.
+
+| Subject | Dossiers |
+| :--- | ---: |
+| [Algebraic combinatorics](algebraic-combinatorics/) | 6 |
+| [Boolean complexity](boolean-complexity/) | 12 |
+| [Coding theory and testing](codes-and-testing/) | 10 |
+| [Designs](designs/) | 8 |
+| [Extremal combinatorics](extremal-combinatorics/) | 11 |
+| [Fair division](fair-division/) | 1 |
+| [Games](games/) | 6 |
+| [Matching](matching/) | 1 |
+| [Oriented matroids](oriented-matroids/) | 1 |
+| [Permutations](permutations/) | 5 |
+| [Probability](probability/) | 1 |
+| [Puzzles](puzzles/) | 3 |
+| [Ramsey theory](ramsey-theory/) | 8 |
+| [Randomized algorithms](randomized-algorithms/) | 2 |
+| [Words and sequences](words/) | 6 |

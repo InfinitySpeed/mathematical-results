@@ -1,5 +1,4 @@
-# State of the art: Frankl’s union-closed sets conjecture (12 December 2026)
-
+# State of the art: Frankl’s union-closed sets conjecture
 A nontrivial finite union-closed family of sets has an element that belongs to at least half the members, conjecturally. “Nontrivial” means there is a nonempty member, and this work samples distinct unions, not representations as unions.
 
 - [Gilmer, arXiv:2211.09055](https://arxiv.org/abs/2211.09055) established the first absolute positive frequency bound via entropy. [Costa and Sadhu, arXiv:2610.02295](https://arxiv.org/abs/2610.02295) sharpened the two-copy entropy landscape. [Astronage, 4 December 2026](https://hexagonmath.org/2612.00374v1) reports a strict 0.3850905 family-wise bound and a Lean formalization; the accompanying strict-infimum step is separately argued. This is the strongest applicable general frequency claim located in the present search, not an accepted closure or a locally rebuilt Lean audit.

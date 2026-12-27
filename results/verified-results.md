@@ -1,34 +1,208 @@
-# Verified mathematical results
+# Verified results
 
-[← Results catalogue](README.md)
+[Home](../README.md) · [Browse by subject](by-topic.md) · [Solved questions](solved-questions.md) · [Improvements](improvements.md)
 
-These results have a written proof, a checkable certificate, or both. This page emphasizes the conclusions and their limits. [Solved questions and exact endpoints](solved-questions.md) are separated from progress on unrestricted conjectures.
+The catalogue distinguishes proved statements, exact finite certificates and scoped advances. Each dossier records its assumptions, evidence and references. Research is AI-assisted and not peer reviewed; novelty and external acceptance are not inferred from inclusion.
 
-[Browse the December 27 verified batch](verified-2026-12-27.md).
+## Algebra, analysis and number theory
 
-[Browse the seven selected December 22–23 dossiers](verified-2026-12-23.md).
-
-[Browse the five audited results of December 21](verified-2026-12-21.md).
-
-[Browse the additional verified results of December 17](verified-2026-12-17.md). See the [dated public baseline audit](public-baseline-audit-2026-12-17.md#second-literature-pass-older-headline-claims) for exact comparators and attribution.
-
-| Dossier | Verified conclusion | Scope |
+| Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
-| [Nowhere-zero group sum coloring](../preprints/nowhere-zero-group-sum-colorings/) | Every finite abelian group of even order at least max(6,2χ(G)) admits a nowhere-zero vertex-sum-distinguishing edge labeling. | Finite simple graphs without components of order two. Includes Conjecture 4.3; analytic preprint, not peer reviewed. |
-| [Compressible amplification](../combinatorics/words/compressible-amplification/) | Exact cyclic binary-pair compression at error ±2 for every length; Lean-checked generic reduction | Exact scoped formulas and certificates; no universal efficient formula or priority claim. |
-| [Metabelian Cayley graphs](../preprints/metabelian-cayley-cycles/manuscript.pdf) | Sharp uniform guarantees for cycles whose lengths are powers of two | The stated Cayley class and valences, not arbitrary graphs. |
-| [Ordered Cayley towers](../preprints/ordered-cayley-towers/manuscript.pdf) | Cycle lifting and sharp torsion-free nilpotent bounds in classes one through five | Tower assumptions and the specified nilpotent classes. |
-| [Reachability for DAG transformations](../combinatorics/boolean-complexity/arc-generated-dag-transformations/) | Polynomial-time decision at height at most two; NP-completeness already at height three | The stated map-composition system, not a separation of complexity classes. |
+| [Matrix multiplication](../algebra-and-number-theory/algebra/finite-matrix-multiplication/) | Two checked constructions, with no novelty or performance claim. | See dossier. |
+| [Sixteen-point binary tiles](../algebra-and-number-theory/algebra/fuglede-binary-ten/) | Every such tile has a subspace complement, in any dimension | Exactly sixteen points; not the general Fuglede conjecture. |
+| [Gui's equivariant log-concavity: exact higher ranks and a larger stable range](../algebra-and-number-theory/algebra/gui-equivariant-logconcavity/README.md) | Exact additional ranks and expanded stable range; the general conjecture remains open. | See dossier. |
+| [Sparse binary determinants at density 15](../algebra-and-number-theory/algebra/sparse-determinant-density15/) | Uniform all-order upper bound strictly below the projective-plane rate. | See dossier. |
+| [Complete split Ehrhart interlacing through 120 singleton parts](../algebra-and-number-theory/algebra/split-graph-ehrhart-interlacing/README.md) | Strict interlacing for every n≥1 through k=120; no claim beyond 120. | See dossier. |
+| [Reiner–Roichman upper bound in type B through rank four](../algebra-and-number-theory/algebra/type-b-braid-diameter/) | See the linked proof for the precise statement. | See dossier. |
+| [Exact higher-rank word-matrix content in two cases](../algebra-and-number-theory/algebra/word-matrix-content/README.md) | All-time formulas in ranks three and four for multiplicity one, and eventual periodicity in the stated general setting. | See dossier. |
+| [Rectangular-box gap nonconvergence](../algebra-and-number-theory/analysis/rectangular-spectrum-gap-nonconvergence/berry-tabor-residual-gaps.md) | Residual null family with no unfolded nearest-neighbor law; not an almost-everywhere Berry–Tabor counterexample. | See dossier. |
+| [Révész strict descent through degree 430](../algebra-and-number-theory/analysis/revesz-strict-descent/README.md) | 150 additional exact adjacent inequalities, through degree 430, and a tighter limiting-value enclosure. | See dossier. |
+| [Six-plane dispatch and sharper finite-field additive-basis gadgets](../algebra-and-number-theory/number-theory/additive-basis-quadratic-gadget/) | See the linked proof for the precise statement. | See dossier. |
+| [Distinct consecutive sums](../algebra-and-number-theory/number-theory/consecutive-sums-unit-gap/README.md) | Sharp leading correction 2√a at unit gap; not the unrestricted larger-gap asymptotic. | See dossier. |
 | [Context-free additive bases](../algebra-and-number-theory/number-theory/context-free-additive-bases/) | Power-law growth of maximum representation counts for the stated language class | A special class of Erdős–Turán, not all sets of integers. |
-| [Integer domination](../graph-theory/domination/integer-grid-domination/) | An exact Lucas-number criterion for when strip and cylinder weights match a continuous bound, plus exact strip formulas | The stated strip/cylinder settings; arbitrary finite rectangles are not classified. |
-| [Tuza on forest cores](../graph-theory/extremal-graphs/tuza-irregular-spokes/) | An exact packing–covering theorem for arbitrary selected triangle lists on forest cores | Not general Tuza. |
+| [Context-free additive bases](../algebra-and-number-theory/number-theory/context-free-additive-bases/README.md) | Polynomial-power two-sum multiplicity maxima for the stated language class; not unrestricted Erdős–Turán. | See dossier. |
+| [Erdős–Straus denominator restrictions](../algebra-and-number-theory/number-theory/erdos-straus-denominator-restrictions/README.md) | Sharp Type II endpoint in the six classes; exact obstructions to selected search recipes. Not a proof of the conjecture. | See dossier. |
+| [Sharp nine-input interval product cover in the stated mixed class](../algebra-and-number-theory/number-theory/erdos-suranyi-nine/) | See the linked proof for the precise statement. | See dossier. |
+| [Finite Gilbreath extension stability](../algebra-and-number-theory/number-theory/finite-gilbreath-extension-width/README.md) | All-length classification at extension width at most nine; not the prime conjecture. | See dossier. |
+| [Exact reciprocal-polynomial filters for Lehmer search](../algebra-and-number-theory/number-theory/lehmer-reciprocal-filters/README.md) | Sharper certified coefficient and moment filters; no Mahler-measure lower bound or conjecture closure. | See dossier. |
 | [Lonely Runner](../algebra-and-number-theory/number-theory/lonely-runner-two-deletions/) | Exact spectrum after removing two speeds from an initial interval | This family only. |
-| [Rank-one bipartite walks](../graph-theory/random-walks/bipartite-rank-one-cover-time/) | Stationary cover-time theorem | Rank-one model, not unrestricted Aldous–Fill. |
-| [Truncated simplices](../graph-theory/graph-invariants/truncated-simplex-treewidth/) | Exact maximum treewidth **⌊d²/4⌋+d−1** | Graphs obtained by vertex truncation of a simplex, not general polytopes. |
-| [Robust AND](../Open-Problems/2026-12-14/1430-utc-robust-and-polynomials/) | Explicit continuous robust approximation of square-root degree | A direct construction matching the asymptotic order, not an exact finite-degree optimum or priority claim. |
-| [Four-support Davenport constant](../Open-Problems/2026-12-15/0230-utc-spatial-box-davenport/) | Exact maximum and unique extremizers at every radius in dimension three | Exactly four support points; not the unrestricted problem. |
-| [Burning nine disjoint paths](../Open-Problems/2026-12-15/0400-utc-nine-path-burning/) | Exact shortest-path threshold **78** | Nine path components and square total size; computer-assisted. |
-| [Worst-case consensus time](../Open-Problems/2026-12-15/0500-utc-worst-case-consensus-time/) | Sharp order `N³ Δ^abs(2α−1)` across the full degree-interpolated copying family | Neutral graph copying; leading constants and exact maximizers not determined. |
-| [Sixteen-point binary tiles](../Open-Problems/2026-12-15/0530-utc-fuglede-binary-ten/) | Every such tile has a subspace complement, in any dimension | Exactly sixteen points; not the general Fuglede conjecture. |
+| [Lonely Runner after two deletions](../algebra-and-number-theory/number-theory/lonely-runner-two-deletions/README.md) | Exact formula for two omitted speeds in an initial interval, plus the stated terminal replacement regime. | See dossier. |
+| [Improved explicit lower bound for minimal Hamming multiples](../algebra-and-number-theory/number-theory/minimal-hamming-multiple/) | See the linked proof for the precise statement. | See dossier. |
+| [Nathanson: eight-element joint sumsets](../algebra-and-number-theory/number-theory/nathanson-eight-element-joint-sumsets/) | Exact **89** feasible pairs of restricted and unrestricted double-sumset sizes, with all minimum diameters. | Eight-element sets of integers only; larger cardinalities remain open. |
+| [Odd distinct covering systems: why local CRT fiber capacity cannot certify a simultaneous lift](../algebra-and-number-theory/number-theory/odd-covering-systems-marked-crt/README.md) | Universal finite-hypergraph encoding and NP-completeness in the marked CRT model. | See dossier. |
+| [Perfect cuboid: complete prime-local exceptions and their limits](../algebra-and-number-theory/number-theory/perfect-cuboid-local-obstructions/README.md) | Complete finite-field local exception lists; does not decide the perfect cuboid problem. | See dossier. |
+| [Ideal Prouhet–Tarry–Escott](../algebra-and-number-theory/number-theory/prouhet-ideal-constant-divisibility/README.md) | Sixteen strict divisibility improvements against the named general-integer table; existence unchanged. | See dossier. |
+| [Erdős #273: shifted-prime covering restrictions](../algebra-and-number-theory/number-theory/shifted-prime-covering/) | See the linked proof for the precise statement. | See dossier. |
+| [Four-support Davenport constant](../algebra-and-number-theory/number-theory/spatial-box-davenport/) | Exact maximum and unique extremizers at every radius in dimension three | Exactly four support points; not the unrestricted problem. |
+| [Moreira–Versteegen: uniform-density sumset obstruction](../algebra-and-number-theory/number-theory/syndetic-sumset-obstructions/) | Answers Question 9.3; sharp leading scale **ε⁻¹ log(1/ε)** for sublinear H. | Exact finite-ε threshold, density-one Question 9.4. No novelty claim for Question 9.5.; [24 works](../algebra-and-number-theory/number-theory/syndetic-sumset-obstructions/LITERATURE.md) |
+| [Zero-sum quadruple partitions](../algebra-and-number-theory/number-theory/zero-sum-quadruple-partition/) | Complete classification of the least obstruction for each finite abelian group. | See dossier. |
 
-For the complete set of indexed reports, follow the [topical proof catalogue](../SELECTED-RESEARCH-RESULTS.md), [dated certified dossiers](../VERIFIED-RESULTS-2026-12-12.md), and [chronological open-problem index](../Open-Problems/).
+## Combinatorics
+
+| Result | Established conclusion | Scope and qualifications |
+| :--- | :--- | :--- |
+| [Exact Jacobi–Stirling root and interlacing certificates through row 50](../combinatorics/algebraic-combinatorics/jacobi-stirling-real-roots/) | See the linked proof for the precise statement. | See dossier. |
+| [MVP parking maxima at sizes 11 and 12](../combinatorics/algebraic-combinatorics/mvp-parking-maxima/) | See the linked proof for the precise statement. | See dossier. |
+| [Exact valuations for 5, 9 and 15 colored binary partitions](../combinatorics/algebraic-combinatorics/odd-colored-binary-partitions/) | See the linked proof for the precise statement. | See dossier. |
+| [Gamma-positivity of polar symmetric-edge polytopes for complete multipartite graphs](../combinatorics/algebraic-combinatorics/polar-edge-gamma/) | See the linked proof for the precise statement. | See dossier. |
+| [Polygon order polytopes](../combinatorics/algebraic-combinatorics/polytopal-order-transfer/) | All-order transfer formulas and eventual signs at any fixed coefficient degree. | See dossier. |
+| [Stanley’s tree-distinguishing problem: exact cut-depth transfer](../combinatorics/algebraic-combinatorics/stanley-tree-cut-depth/README.md) | Exact marker-depth transfer on decorated trees; not the general chromatic-symmetric-function conjecture. | See dossier. |
+| [Reachability for DAG transformations](../combinatorics/boolean-complexity/arc-generated-dag-transformations/) | Polynomial-time decision at height at most two; NP-completeness already at height three | The stated map-composition system, not a separation of complexity classes. |
+| [Reachability in arc-generated DAG systems](../combinatorics/boolean-complexity/arc-generated-dag-transformations/README.md) | Polynomial at height at most two and NP-complete at height three, already for one sink and maximum outdegree three. | See dossier. |
+| [Robust AND](../combinatorics/boolean-complexity/robust-and-polynomials/) | Explicit continuous robust approximation of square-root degree | A direct construction matching the asymptotic order, not an exact finite-degree optimum or priority claim. |
+| [Six-input Boolean functions with two lateral pairs](../combinatorics/boolean-complexity/six-input-two-pairs/README.md) | Exact orbit-complete verification in the stated six-input class. | See dossier. |
+| [Weighted Boolean certificates](../combinatorics/boolean-complexity/two-binate-certificates/boolean-two-binate.md) | Certificate and fractional sensitivity bounds at arbitrary finite arity with at most two binate directions. | See dossier. |
+| [Constant-weight A(30,14,12)](../combinatorics/codes-and-testing/constant-weight-a30-14-12/) | Explicit **39** words, above Brouwer's listed 36 and the located independent 37 construction. | Lower bound, not optimum; submitted to maintainer, adoption pending. |
+| [Weight-15 codes](../combinatorics/codes-and-testing/constant-weight-codes/a32-d12-w15/) | Exact local exchange bounds around two 646-word witnesses. | See dossier. |
+| [Weight-six code, length 37](../combinatorics/codes-and-testing/constant-weight-codes/a37-d10-w6-involutions/) | Two surviving involution profiles under the all-leaves-block assumption. | See dossier. |
+| [Weight-six code, length 40](../combinatorics/codes-and-testing/constant-weight-codes/a40-d10-w6/) | Up to nine deletions ruled out around the published 45-word reference; only a slice at ten. | See dossier. |
+| [Nine-cube local identifying code: exact cardinality 64](../combinatorics/codes-and-testing/nine-cube-local-identifying/) | See the linked proof for the precise statement. | See dossier. |
+| [Quinary code](../combinatorics/codes-and-testing/quinary-a5-11-9/) | A₅(11,9)≥27 vs Brouwer's listed lower bound 25. | Explicit 27 words, two verifiers; curator notified, acceptance pending, optimum not known. |
+| [Ternary double covers: one exact value and improved lower bounds](../combinatorics/codes-and-testing/ternary-double-cover/) | See the linked proof for the precise statement. | See dossier. |
+| [Binary covering array](../combinatorics/designs/covering-arrays/strength-9-20-binary/) | CAN(9,20,2) ≤ 3,492; every projection-pattern requirement checked. | See dossier. |
+| [Four exact lotto design numbers](../combinatorics/designs/four-block-lotto-coverings/README.md) | Four catalogue entries require five blocks; also gives the asymptotic threshold for four blocks. No absolute priority claim. | See dossier. |
+| [Improved universal upper bound for the order-10 Latin determinant](../combinatorics/designs/latin-determinant-order10/) | See the linked proof for the precise statement. | See dossier. |
+| [Orthogonal partial Latin pairs at order 18](../combinatorics/designs/orthogonal-partial-latin-order18/) | See the linked proof for the precise statement. | See dossier. |
+| [Rota with one change per basis](../combinatorics/designs/rota-common-basis/README.md) | Exact completion in every matroid rank under the common-reference one-edit condition. | See dossier. |
+| [Interlacing strips: height-eight repair counterexample](../combinatorics/extremal-combinatorics/alternating-interlacing-triangles/) | See the linked proof for the precise statement. | See dossier. |
+| [Three-neighbour bootstrap percolation on cylinders](../combinatorics/extremal-combinatorics/cylinder-bootstrap-percolation/README.md) | Exact minimum for every circumference and length in Bushaw–Clifton Question 3.2; analytic halving equivalence and computer-verified base constructions. | See dossier. |
+| [Width-two Ding clutters: finite exclusion and all-order restrictions](../combinatorics/extremal-combinatorics/ding-clutter-width-two/) | See the linked proof for the precise statement. | See dossier. |
+| [Inhomogeneous percolation strips](../combinatorics/extremal-combinatorics/finite-percolation-strips/percolation-periodic-alignment-gap.md) | Exact ladder alignment, smallest 3×3 failure beyond ladders, exponential periodic loss and fixed-width expansion; no p_c bound. | See dossier. |
+| [Frankl on cyclic translations of span-five generators](../combinatorics/extremal-combinatorics/frankl-cyclic-generators/README.md) | Frequency at least 3023/5137 in the specified full translated span-five family. | See dossier. |
+| [Which bottom orders are rigid under interval containment?](../combinatorics/extremal-combinatorics/interlacing-interval-rigidity/README.md) | Exact all-size characterization of which ascent–descent patterns can obstruct interval-containment enlargement. | See dossier. |
+| [Projective-plane line percolation](../combinatorics/extremal-combinatorics/projective-line-percolation/README.md) | Sharp order of the threshold-q deficit on square orders; corrects the second-order estimate in the cited arXiv version, not its leading theorem. | See dossier. |
+| [Si: strong Lubell conjecture](../combinatorics/extremal-combinatorics/si-strong-lubell/) | Exact bound **1+1/binom(n,2)**, equality classification and weighted and finite-field extensions. | Induced (2+1)-free families of nonempty proper subsets. |
+| [Partial shattering on six points](../combinatorics/extremal-combinatorics/six-set-partial-shattering/) | Reduces the log-log exponent from 1 to 1/7 for 32 restrictions. | See dossier. |
+| [2-comparable triples in boxes](../combinatorics/extremal-combinatorics/strict-two-comparable-triples/) | Exact at every thin 2-by-b-by-c box and in a complementary wide regime. | See dossier. |
+| [Valuation-oblivious EFX0: sharp abundance and valuation radius](../combinatorics/fair-division/efx-robust-cheapest-goods/README.md) | Sharp robust abundance and valuation radius for oblivious allocations; not general EFX. | See dossier. |
+| [Four-color hat guessing on K_(3,n): six suffice](../combinatorics/games/four-colour-bipartite-hats/README.md) | Six right vertices suffice; six are necessary in the specified verified restricted models. | See dossier. |
+| [Liu: three-move subtraction games](../combinatorics/games/liu-three-move-subtraction/) | **5 is sharp** for the largest inclusion-minimal realizing table when a purely periodic nim sequence has shortest realization of size three. | Answers Liu's final question in the negative. |
+| [Dominant-pile periodicity in OOOOOOB](../combinatorics/games/oooooob-six-pile/) | See the linked proof for the precise statement. | See dossier. |
+| [Exact optimal balancing under the doubling move](../combinatorics/games/optimal-doubling-balance/) | The smallest reachable maximum-minus-minimum for every positive integer configuration with at least three piles is 0, gcd(a), or 2 gcd(a), with explicit conditions. This answers the fourth open question in Freudenberg–Schürenberg (2026), §6. | 21 works/documents inspected (14 direct, 7 adjacent). Prior fair-state existence criteria are credited. The other questions in the paper and shortest-path complexity are not settled. |
+| [Exact new linear bands for three-move vector subtraction games](../combinatorics/games/vector-subtraction-periods/README.md) | Seventeen exact infinite linear-period bands for three-move vector subtraction games. | See dossier. |
+| [Two all-parameter exceptional families in Zhang’s Remark 7](../combinatorics/games/zhang-four-move-bipartite/) | See the linked proof for the precise statement. | See dossier. |
+| [Cyclic three-sided matching: exact systems of tops and size-six robustness](../combinatorics/matching/cyclic-stable-matching-six/README.md) | Exact prefix stability obstructions and exhaustive one-list replacement results; not full size-six closure. | See dossier. |
+| [Rank-three sweep acycloids and the sharp six-letter obstruction](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/README.md) | All-order, computer-assisted rank-three determination of the Padrol–Philippe question. | See dossier. |
+| [Exact finite packing of 2413 and an all-order bound](../combinatorics/permutations/2413-permutation-packing/README.md) | Exact finite packing counts at specified new orders and an all-order bound. | See dossier. |
+| [Tournament score X-rays through prefix slack 18](../combinatorics/permutations/binary-xrays-landau-slack/) | See the linked proof for the precise statement. | See dossier. |
+| [Exact permutation product counts at 45–54](../combinatorics/permutations/distinct-products-permutation/) | See the linked proof for the precise statement. | See dossier. |
+| [Exact classification of unique Lucas-sum permutations](../combinatorics/permutations/fibonacci-sum-permutation-growth/) | See the linked proof for the precise statement. | See dossier. |
+| [Algebraicity classification and scalar forms for separable mesh distributions](../combinatorics/permutations/separable-mesh-distributions/) | See the linked proof for the precise statement. | See dossier. |
+| [Letac dice: counterexample support at least 15](../combinatorics/probability/letac-unfair-dice/) | See the linked proof for the precise statement. | See dossier. |
+| [Locked octomino tilings: short sides at most five excluded](../combinatorics/puzzles/locked-octomino-narrow-strips/) | See the linked proof for the precise statement. | See dossier. |
+| [Odd Hanoi cubes, unrestricted exclusions, and arithmetic progressions](../combinatorics/puzzles/odd-hanoi-cubes/README.md) | Exact exclusions and constructive families in the stated odd-side Hanoi cube model. | See dossier. |
+| [Prescribed numbers of polyomino tilings of a square](../combinatorics/puzzles/prescribed-square-polyomino-tilings/README.md) | Every positive number of solution tilings is attained in the specified square-puzzle model. | See dossier. |
+| [Rainbow progression thresholds](../combinatorics/ramsey-theory/anti-van-der-waerden-dominating/) | Sharp thresholds for arbitrary numbers of universal vertices. | See dossier. |
+| [Exact five-colour threshold for 2x+7y=14z](../combinatorics/ramsey-theory/rado-fourteen/README.md) | Exact five-colour avoiding threshold for 2x+7y=14z; distinct reverse equation remains open. | See dossier. |
+| [Janjić–Kamčev–Tukara: rainbow partition avoidance](../combinatorics/ramsey-theory/rainbow-partition-deficit/) | Exact optimum and extremal structure for **68 and all even sizes ≥74**. | Odd sizes and other even cases; earlier lower construction and cyclic formula credited.; [20 works](../combinatorics/ramsey-theory/rainbow-partition-deficit/LITERATURE.md) |
+| [Exact three-colour Ramsey number for the eleven-vertex path](../combinatorics/ramsey-theory/three-colour-path-eleven/) | See the linked proof for the precise statement. | See dossier. |
+| [A 30-flip local obstruction at the W(2,7) witness](../combinatorics/ramsey-theory/van-der-waerden-boundary/) | See the linked proof for the precise statement. | See dossier. |
+| [Two exact reflection subclasses of the fixed coin-flipping-degree problem](../combinatorics/randomized-algorithms/coin-flipping-degree-seven/) | See the linked proof for the precise statement. | See dossier. |
+| [Jointly optimal time and space for a quadratic Bernoulli factory](../combinatorics/randomized-algorithms/quadratic-bernoulli-factory/README.md) | Matching asymptotic toss and state counts for the specified quadratic factory. | See dossier. |
+| [Abelian quadratic saturation on 66 letters](../combinatorics/words/abelian-quadratic-saturation/) | See the linked proof for the precise statement. | See dossier. |
+| [Compressible amplification](../combinatorics/words/compressible-amplification/) | Exact cyclic binary-pair compression at error ±2 for every length; Lean-checked generic reduction | Exact scoped formulas and certificates; no universal efficient formula or priority claim. |
+| [Large-order Davenport–Schinzel sequences](../combinatorics/words/large-order-davenport-schinzel/) | For H = ceil(log₂ m)+1 and s ≥ 1201 H³, λ(s,m) ≥ (s+1−40H) binom(m,2)+1. The standard upper bound is s binom(m,2)+1. This extends Geneson’s leading-constant regime s/√m → ∞ to polylogarithmic order. It also gives an all-m deterministic diagonal construction with deficit O(m² log m). | 21 primary works inspected, with targeted passages and abstracts. Credit Geneson’s earlier diagonal leading constant, and Wellman–Pettie for the upper bound. Optimal polylogarithmic threshold is open. |
+| [Sharp local digram obligations in Mäkelä's ternary avoidance problem](../combinatorics/words/makela-missing-factors/README.md) | Sharp forbidden-factor window lengths 64 and 93, and exact smallest half-length sets for the stated model. | See dossier. |
+| [Shortest palindromic-length witnesses](../combinatorics/words/palindromic-sharp-witnesses/) | Exact binary minimum 9n−12 for n≥7, exact six small values, and 3n−2 for alphabets of size at least three. | Answers Khaziev §5; 22 works screened; finite-state and literal verifier. |
+| [Shortest words attaining the maximum number of longest common subsequences](../combinatorics/words/shortest-lcs-saturation/README.md) | Exact shortest-length saturation characterization for arbitrary deficits in the stated model. | See dossier. |
+
+## Geometry
+
+| Result | Established conclusion | Scope and qualifications |
+| :--- | :--- | :--- |
+| [Alternating Tverberg](../geometry/discrete-geometry/alternating-tverberg-linear-bound/) | Joint dependence **O(dr)** instead of O(dr min(d,r)); threshold at most rt+12d(r−1)+1. | Answers Question 3; not Questions 1 and 2. |
+| [Linear-dimensional isolated crossing-free partitions](../geometry/discrete-geometry/crossing-free-linear-lift/) | For general-position isolated k-partitions, k≥6, d≥3, a construction with at most min(k ceil((d+1)/2)−1_{d even}, 2k+6(d−3)) points improves the authors' exponential-size construction k 2^(d−2). The balanced non-singleton minimum is exact; the unrestricted non-singleton class has optimal order Θ(k+d). | 24 primary works screened. The source's surrounded six-line system and stability argument are credited. No solution of k=4,5 or exact unequal-part optimum is claimed. Earlier talk material was not accessible. |
+| [Exact hyperplane covers](../geometry/discrete-geometry/exact-hyperplane-cover/) | Worst-case asymptotic upper coefficient **<24.638**, versus published explicit 2000. | Asymptotic comparison; optimal constant remains open. |
+| [Finite-field unit distances](../geometry/discrete-geometry/finite-field-unit-distance/README.md) | Exact 99→98 upper bound on the independence number of U₁₉ against Hughes’s display; no Euclidean claim. | See dossier. |
+| [Exact four-dimensional cheese cuts for sides 4–8](../geometry/discrete-geometry/four-dimensional-cheese-cut/) | See the linked proof for the precise statement. | See dossier. |
+| [Eight-dimensional Manhattan equilateral sets: coordinate-gap obstruction](../geometry/discrete-geometry/manhattan-equilateral-eight/) | See the linked proof for the precise statement. | See dossier. |
+| [Bipartite penny-graph rational grids](../geometry/discrete-geometry/rational-penny-realizations/) | Single-prime grid criterion under the stated cycle-space hypothesis; unrestricted open. | See dossier. |
+| [Scoped spherical zone bounds from signed Gram blocks](../geometry/discrete-geometry/spherical-zone-inradius/) | See the linked proof for the precise statement. | See dossier. |
+| [17-dimensional spherical twist family](../geometry/packing/spherical-17d-twist-jamming/spherical-all-twists-jammed.md) | Analytic jamming, at least 69 nonisometric members of the 5,730-point construction; no increase in kissing number. | See dossier. |
+| [53 unit squares](../geometry/packing/unit-squares/n-053-third-insertion/) | Historical strict lower bound 7.6399974997; superseded by [T-440](https://squaremath.org/result/t-440.html); both axes of the rational certificate replayed. | See dossier. |
+
+## Graph theory
+
+| Result | Established conclusion | Scope and qualifications |
+| :--- | :--- | :--- |
+| [Arbitrary five-wire rewiring](../graph-theory/colouring/archdeacon-jaeger/arbitrary-five-wire-twists/README.md) | Uniform verified gluing for arbitrary permutations of the five wires in the stated tower. | See dossier. |
+| [Arbitrary small-snark substitutions](../graph-theory/colouring/archdeacon-jaeger/arbitrary-snark-substitutions/README.md) | All 375 disjoint Sn7 pairs and their three wirings, and the stated assembly consequences. | See dossier. |
+| [Archdeacon–Jaeger boundary gluing](../graph-theory/colouring/archdeacon-jaeger/boundary-gluing/README.md) | Arbitrary pairing of planar disk 4-poles and explicit universal balanced boundary fragments. | See dossier. |
+| [Archdeacon–Jaeger at cutwidth at most six](../graph-theory/colouring/archdeacon-jaeger/cutwidth-six/README.md) | All orders of loopless bridgeless cubic multigraphs in this class; 85,293 checked transitions. | See dossier. |
+| [Cyclically six-connected snarks with unbounded oddness](../graph-theory/colouring/archdeacon-jaeger/cyclic-six-unbounded-oddness/README.md) | Orientable five-covers in the stated unbounded-oddness superposition family. | See dossier. |
+| [A 20% repair barrier for fixed five-flows](../graph-theory/colouring/archdeacon-jaeger/fixed-flow-distance/README.md) | Exact one-fifth edge-label distance to a liftable flow in a cyclically six-edge-connected bipartite cubic family; not a counterexample to the cover conjecture. | See dossier. |
+| [Opposite lifting outcomes for the same optimal zero set](../graph-theory/colouring/archdeacon-jaeger/same-optimal-matching-opposite-flows/README.md) | Exponentially many paired fixed flows with the same optimal minimum zero set; the global cover conjecture is unaffected. | See dossier. |
+| [Unbounded colour deficit in five-edge-connected snarks](../graph-theory/colouring/archdeacon-jaeger/unbounded-deficit-cyclic5/README.md) | Exact omission count 2m−1 per colour in the explicit family; not a counterexample to the cover conjecture. | See dossier. |
+| [Unbounded oriented fifth-colour cost](../graph-theory/colouring/archdeacon-jaeger/unbounded-orientation-cost/README.md) | Exact cost p5=L+3 while four-flow resistance stays three, in the stated family. | See dossier. |
+| [Equitable coloring of block graphs](../graph-theory/colouring/equitable-block-multiplicative/) | Raises the unbounded-L asymptotic obstruction from 5/4 to 4/3. | See dossier. |
+| [Flower snarks: complex-flow lower bound](../graph-theory/colouring/flower-complex-flow/) | Answers Mattiolo–Rajník’s proposed infimum negatively; the exact infimum remains open. | See dossier. |
+| [Strong six-edge-colourings of generalized Petersen and other I-graph truncations](../graph-theory/colouring/strong-igraph-truncations/README.md) | Exact strong chromatic index six for the stated infinite families of truncations. | See dossier. |
+| [Sublinear Grundy total domination at prescribed girth](../graph-theory/domination/grundy-total-projective-planes/) | See the linked proof for the precise statement. | See dossier. |
+| [Integer domination](../graph-theory/domination/integer-grid-domination/) | An exact Lucas-number criterion for when strip and cylinder weights match a continuous bound, plus exact strip formulas | The stated strip/cylinder settings; arbitrary finite rectangles are not classified. |
+| [Integer domination on grid strips: a Lucas-number obstruction and new exact widths](../graph-theory/domination/integer-grid-domination/README.md) | All-height Lucas criterion for the stated strip problem, with exact finite-width formulas. | See dossier. |
+| [Exact integer domination on three-row strips and fractional-tight cylinders](../graph-theory/domination/integer-grid-domination/three-row-strips/) | See the linked proof for the precise statement. | See dossier. |
+| [Singleton three-rainbow domination of generalized Petersen graphs](../graph-theory/domination/petersen-singleton-rainbow-domination/README.md) | Seven-column compression proves Lange’s Conjecture 26 for singleton three-rainbow domination. | See dossier. |
+| [Domination-polynomial counterexamples](../graph-theory/domination/small-domination-valleys/) | Smaller exact split and bipartite witnesses: 52,665 vertices instead of 70,949; minimum open. | See dossier. |
+| [Multiple domination on tori](../graph-theory/domination/toroidal-multiple-domination/) | Exact width-five formulas and rigidity of prime-size exact covers. | See dossier. |
+| [Paired domination on width-five tori](../graph-theory/domination/width-five-paired-domination/) | Exact 2 ceil(2n/3) at every length and counting refinements. | See dossier. |
+| [Total domination on width-six tori](../graph-theory/domination/width-six-total-domination/) | Exact formula at every length, with two exceptional residue classes. | See dossier. |
+| [Exact genus of the Markoff graph modulo 5](../graph-theory/embeddings/markoff-graph-genus/README.md) | Exact orientable genus of the Markoff graph modulo 5 and certified edge deletions. | See dossier. |
+| [AFK modulo six](../graph-theory/extremal-graphs/afk-modulus-six/README.md) | Smaller explicit counterexamples: orders 178, 790 and 1,447 versus Ning’s named constructions; not minimum orders. | See dossier. |
+| [Caccetta–Häggkvist: weighted extensions of the extremal circulant](../graph-theory/extremal-graphs/caccetta-haeggkvist-circulant-extensions/README.md) | Sharp weighted girth result for the specified circulant extensions, not the general conjecture. | See dossier. |
+| [Conway's 99-graph](../graph-theory/extremal-graphs/conway-99/) | At most 112 induced rook grids by a [direct spectral argument](../graph-theory/extremal-graphs/conway-99/BOUND-112.md); graph existence remains open. | See dossier. |
+| [Degree eight, girth seven](../graph-theory/extremal-graphs/degree-eight-girth-seven/local-exchanges/) | Four particular 754-vertex graphs cannot be repaired by up to three edge replacements. | See dossier. |
+| [Erdős–Gyárfás: cubic 5/7 support transfer](../graph-theory/extremal-graphs/erdos-gyarfas/mixed-cubic-support-transfer/) | Every counterexample under the factor and support hypotheses contracts to a smaller one;  | See dossier. |
+| [Erdős–Gyárfás at order 41](../graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices/) | Specified slices excluded, now including all h=10, B=43 types; order 41 is not closed. See the [fixed-auxiliary continuation](../graph-theory/extremal-graphs/erdos-gyarfas/order-41-certified-slices/fixed-auxiliary/). | See dossier. |
+| [Erdős–Gyárfás at pathwidth at most five](../graph-theory/extremal-graphs/erdos-gyarfas/pathwidth-five/README.md) | Lengths 4, 8 or 16 suffice; a 33-vertex width-four witness shows 16 is needed in this scope. No general order-41 claim. | See dossier. |
+| [Geelen: first completed shortest cycle](../graph-theory/extremal-graphs/first-shortest-cycle/) | Answers the explicit c/n⁴ question; sharp asymptotic coefficient **11.4321747658…** and stability of asymptotic extremizers. | Exact minimum at each finite order.; [21 works](../graph-theory/extremal-graphs/first-shortest-cycle/LITERATURE.md) |
+| [Liu–Yang–Zeng: fixed-end Hamilton paths](../graph-theory/extremal-graphs/hamilton-path-exceptions/) | Closed composition, existence of limiting coefficient, public lower coefficient **2 → at least 4**. | Exact coefficient.; [21 works](../graph-theory/extremal-graphs/hamilton-path-exceptions/LITERATURE.md) |
+| [Geisler: Cartesian products](../graph-theory/extremal-graphs/hamiltonian-product-dimension/) | Sharp deterministic Hamiltonicity dimension **½ log₂ m + O(1)** for arbitrary regular factors of orders 2 through m. | Exact threshold and separate random hitting-time question.; [22 works](../graph-theory/extremal-graphs/hamiltonian-product-dimension/LITERATURE.md) |
+| [Scoped optimality and local stability of the 32-vertex induced-path construction](../graph-theory/extremal-graphs/induced-four-path/) | See the linked proof for the precise statement. | See dossier. |
+| [Exact even-cycle-decomposition index for all odd C_n(1,2,3,5)](../graph-theory/extremal-graphs/odd-circulant-even-cycle-index/) | See the linked proof for the precise statement. | See dossier. |
+| [Cycle counts of simple 3-connected graphs](../graph-theory/extremal-graphs/three-connected-cycle-spectrum/) | All 21 proposed exclusions are absolute; exact spectrum through 30,000. | See dossier. |
+| [Prescribed stars: cut obstructions and exact cactus counting](../graph-theory/extremal-graphs/tree-packing-star-completion/) | See the linked proof for the precise statement. | See dossier. |
+| [Tuza on forest cores](../graph-theory/extremal-graphs/tuza-irregular-spokes/) | An exact packing–covering theorem for arbitrary selected triangle lists on forest cores | Not general Tuza. |
+| [Tuza on irregular spoke lists](../graph-theory/extremal-graphs/tuza-irregular-spokes/README.md) | Exact forest min–max result and sharp active-cycle-rank defect in the stated class. | See dossier. |
+| [Laplacian multiplicity near the diameter bound](../graph-theory/graph-invariants/diameter-laplacian-cycle-deficiency/) | Exact circular-caterpillar classification and a uniform bound at fixed cycle rank. | See dossier. |
+| [Mutual visibility in Fibonacci cubes](../graph-theory/graph-invariants/fibonacci-cube-mutual-visibility/) | Exact at dimension seven and a strictly improved uniform upper bound. | See dossier. |
+| [Resolving profiles of rectangular grids](../graph-theory/graph-invariants/grid-resolving-profiles/) | Exact all-size resolving profiles and stopping-time formulas, with standard and edge resolving families identical. | Question 8.3 of Geneson–Lu–Worley; not Question 8.1. |
+| [Exact general-position number of Q8](../graph-theory/graph-invariants/hypercube-general-position/) | See the linked proof for the precise statement. | See dossier. |
+| [Paths and cycles near Sperner; the smallest vertex-transitive obstruction](../graph-theory/graph-invariants/independent-set-sperner/README.md) | Certified smallest vertex-transitive obstruction and structured positive classes. | See dossier. |
+| [Chain minimizers in the two-port-block class](../graph-theory/graph-invariants/induced-connected-cut-vertices/) | See the linked proof for the precise statement. | See dossier. |
+| [Seven exact persistent liminal-burning thresholds](../graph-theory/graph-invariants/liminal-burning-square-paths/) | See the linked proof for the precise statement. | See dossier. |
+| [Line-graph orientation covers](../graph-theory/graph-invariants/line-graph-orientation-gap/) | Optimal universal additive constant two; connected +1 question remains open. | See dossier. |
+| [Log-concavity in subcubic complements](../graph-theory/graph-invariants/log-concavity-subcubic-complements/) | New 35-vertex counterexample; minimal under the component-size cap. | See dossier. |
+| [Burning nine disjoint paths](../graph-theory/graph-invariants/nine-path-burning/) | Exact shortest-path threshold **78** | Nine path components and square total size; computer-assisted. |
+| [Exact universal extension thresholds of Paley graphs](../graph-theory/graph-invariants/paley-universal-extension/README.md) | Exact 5-existential closure classification for Paley graphs; computational finite range and analytic tail. | See dossier. |
+| [Isomorphism with sparse errors around parity blocks](../graph-theory/graph-invariants/parity-block-isomorphism/README.md) | Exact recognition and polynomial-time colour-preserving isomorphism for fixed error bound d in the stated class; not general graph isomorphism. | See dossier. |
+| [Truncated simplices](../graph-theory/graph-invariants/truncated-simplex-treewidth/) | Exact maximum treewidth **⌊d²/4⌋+d−1** | Graphs obtained by vertex truncation of a simplex, not general polytopes. |
+| [Twin-class deck reconstruction](../graph-theory/graph-invariants/twin-class-reconstruction/twin-class-threshold-2t-plus-one.md) | Sufficient class size 2t+1 for t-deleted decks, against arbitrary competitors; restricted theorem. | See dossier. |
+| [Minimum pairwise distance preservers](../graph-theory/graph-invariants/two-hub-distance-preservers/) | Exact polynomial algorithm at vertex cover two; known hardness starts at three. | See dossier. |
+| [Upper matching polynomial coefficients](../graph-theory/graph-invariants/upper-matching-finite-coefficients/) | Exact sixth/seventh coefficient comparisons in the stated regular graph classes. | See dossier. |
+| [Exact arbitrary-demand pebbling on complete multipartite graphs](../graph-theory/pebbling/complete-multipartite-target-pebbling/) | An exact reachability criterion and exact universal pebbling number for arbitrary nonnegative demands, complete multipartite graphs, and uniform integer move cost b≥2. The strong target bound holds on this class; the theorem also answers Xia–Hong's Problem 3.5 for this class. | 28 primary works and follow-up checks; previously known positive-demand, rooted, all-one and complete-minus-matching cases credited. No all-graph theorem or arbitrary edge-cost claim. |
+| [Kneser pebbling](../graph-theory/pebbling/kneser-pebbling/) | Uniform asymptotic ratio **1** across Kneser graphs as subset size grows; exact sublinear error on odd graphs. | Resolves the constant-factor question and the stated numerical bound, not the exact Class 0 conjecture. |
+| [Rank-one bipartite walks](../graph-theory/random-walks/bipartite-rank-one-cover-time/) | Stationary cover-time theorem | Rank-one model, not unrestricted Aldous–Fill. |
+| [Stationary cover time for rank-one bipartite walks](../graph-theory/random-walks/bipartite-rank-one-cover-time/README.md) | Stationary cover-time theorem for rank-one bipartite walks; not unrestricted Aldous–Fill. | See dossier. |
+| [Worst-case consensus time](../graph-theory/random-walks/worst-case-consensus-time/) | Sharp order `N³ Δ^abs(2α−1)` across the full degree-interpolated copying family | Neutral graph copying; leading constants and exact maximizers not determined. |
+| [Directed triangles in tournament completions: exact spectra and complexity](../graph-theory/tournaments/tournament-triangle-completions/README.md) | Exact spectra and complexity results for tournament completions in the stated classes. | See dossier. |
+
+## Optimization
+
+| Result | Established conclusion | Scope and qualifications |
+| :--- | :--- | :--- |
+| [Sharp losses from nearest-neighbour pruning](../optimization/approximation/tsp-neighbour-pruning/README.md) | Sharp worst-case losses in two specified Euclidean sparsification regimes, including arbitrarily narrow strips. | See dossier. |
+| [supportcase30](../optimization/benchmarks/supportcase30-local-certificates/) | Exact upper bounds in 16 restricted refits; the 1,002-row partial witness is not a MIPLIB solution. | See dossier. |
+| [Dominant-core reduction for additive competitive equilibrium](../optimization/fair-division/additive-market-overlap/) | See the linked proof for the precise statement. | See dossier. |
+| [Besevic's conjecture: exact maximum logit equilibria in 2-by-m games](../optimization/game-theory/logit-qre-2xm/) | See the linked proof for the precise statement. | See dossier. |
+| [Cubic optimization on the integer orthant](../optimization/integer-programming/cubic-orthant-approximation/README.md) | Answers Question 10.4: approximation within an exponential factor is NP-hard over three nonnegative integers. | See dossier. |
+
+## Preprints
+
+| Result | Established conclusion | Scope and qualifications |
+| :--- | :--- | :--- |
+| [Cayley-graph preprints](../preprints/) | Links to the final Zenodo releases; historical GitHub snapshots retained. | See dossier. |
+| [Cylinder and surface manuscript v1.1](../preprints/cylinder-bootstrap-percolation/README.md) | Adds the marked-forest surface reduction and a replayable optimal seed constructor to the cylinder dossier. | See dossier. |
+| [Metabelian Cayley graphs](../preprints/metabelian-cayley-cycles/manuscript.pdf) | Sharp uniform guarantees for cycles whose lengths are powers of two | The stated Cayley class and valences, not arbitrary graphs. |
+| [Nowhere-zero group sum coloring](../preprints/nowhere-zero-group-sum-colorings/) | Every finite abelian group of even order at least max(6,2χ(G)) admits a nowhere-zero vertex-sum-distinguishing edge labeling. | Finite simple graphs without components of order two. Includes Conjecture 4.3; analytic preprint, not peer reviewed. |
+| [Ordered Cayley towers](../preprints/ordered-cayley-towers/manuscript.pdf) | Cycle lifting and sharp torsion-free nilpotent bounds in classes one through five | Tower assumptions and the specified nilpotent classes. |
+| [Sharp spectral balancing](../preprints/spectral-balancing/) | Conditional expectation balancing in operator algebras. | [Published AI-assisted preprint and Lean archive](https://doi.org/10.5281/zenodo.25543558); see manuscript for exact formal coverage. |

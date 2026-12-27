@@ -1,5 +1,5 @@
 # Near-minimum valid-extension widths of finite Gilbreath sequences
-**Scope.** An all-length antidiagonal classification for the question in §16(5) of Leila Muney, [arXiv:2606.23721v2](https://arxiv.org/html/2606.23721v2#S16). See the [dated literature gate](STATE-OF-THE-ART.md). This is not a result about primes or the original Proth–Gilbreath conjecture.
+**Scope.** An all-length antidiagonal classification for the question in §16(5) of Leila Muney, [arXiv:2606.23721v2](https://arxiv.org/html/2606.23721v2#S16). See the [literature review](STATE-OF-THE-ART.md). This is not a result about primes or the original Proth–Gilbreath conjecture.
 
 ## Theorem
 Let S=(s₁,…,sₙ) be strictly increasing, start with (2,3), and have leftmost entry 1 in every row below the top of its iterated absolute-difference triangle. Let K(S) consist of **all integers** k for which appending k to S keeps that property. Let eⱼ be the rightmost entry in row j of S (row 0 is S), for 1≤j≤n−1. Form the word C by reading (eₙ₋₂,…,e₁) in that order, dividing each entry by 2, and deleting zeros.

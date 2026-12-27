@@ -1,6 +1,6 @@
 # Perfect cuboid: complete prime-local exceptions and their limits
 
-## Literature gate (before experiments)
+## literature review (before experiments)
 
 A perfect cuboid has positive rational sides a,b,c and rational four diagonal lengths, equivalently positive integer lengths after clearing denominators. This exact problem is independent of the fifteen and no accepted complete solution was found in the checked primary literature. Cipollini, https://arxiv.org/abs/2609.14526 (Sep 2026), excludes all 2,040 admissible master fibers m≤100, using Peschmann's earlier result https://arxiv.org/abs/2604.28072 and reduction https://arxiv.org/abs/2604.09328 . The scope is expressly bounded fibers. Paulsen https://www.cambridge.org/core/services/aop-cambridge-core/content/view/07722A7F85568D37E8A8AEC20E184B06/S0004972717000697a.pdf is a distinct number-field solvability result. Plick, INTEGERS 17 (2017), https://math.colgate.edu/~integers/r3/r3.pdf and earlier Glasnik https://web.math.pmf.unizg.hr/glasnik/50.2/50%282%29-02.pdf already record the familiar mandatory prime divisors of products of integer lengths. In particular don't advertise rediscovery of those small primes as a new divisibility condition. We prove/test completeness of two finite-field exception lists, a stronger all-seven distinction refinement, and genuinely local shadowing only. No rational cuboid construction or record claim.
 

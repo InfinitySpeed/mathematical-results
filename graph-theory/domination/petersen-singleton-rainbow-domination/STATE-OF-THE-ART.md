@@ -1,6 +1,6 @@
-# Literature gate: singleton three-rainbow domination of generalized Petersen graphs
+# Literature review: singleton three-rainbow domination of generalized Petersen graphs
 
-Date: 2026-12-13, occurrence 09:00 UTC. In P(6t,t), assign each vertex no color or one color from {1,2,3}; every uncolored vertex must see all three. Minimize colored vertices. Exact target is the last line of Piotr Lange's [Conjecture 26](https://arxiv.org/html/2610.06906v1#S6.SS2): minimum 6t+6 for every t=3 mod 6 and t>=9. The t=3 minimum 22 is a separate finite claim.
+In P(6t,t), assign each vertex no color or one color from {1,2,3}; every uncolored vertex must see all three. Minimize colored vertices. Exact target is the last line of Piotr Lange's [Conjecture 26](https://arxiv.org/html/2610.06906v1#S6.SS2): minimum 6t+6 for every t=3 mod 6 and t>=9. The t=3 minimum 22 is a separate finite claim.
 
 * [Erveš–Žerovnik, 2021](https://doi.org/10.3390/sym13101860): exact singleton optima 6t for t=1,5 mod 6, 6t+3 for even t, and 6t<optimum<=6t+6 for t=3 mod 6; 21–23 at t=3. Their related ordinary multicolored-label parameter is not interchangeable.
 * [Rupnik Poklukar–Žerovnik, 2022](https://doi.org/10.3390/sym14102086), Theorems 2–3: wider P(ct,t) family, reiterates the critical missing lower bound and confirms the upper construction for this congruence class.

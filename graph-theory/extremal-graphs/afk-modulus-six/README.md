@@ -1,6 +1,6 @@
 # Smaller explicit counterexamples to the modulus-six AFK bound
 
-The Alon–Friedland–Kalai conjecture at modulus six was already disproved by [Bo Ning, arXiv:2612.06621v1](https://arxiv.org/html/2612.06621v1), using zero-sum-free sequences of [Gao–Geroldinger–Wang–Zeng](https://arxiv.org/abs/2611.24775). Here we lower the orders in Ning's Theorem 3. No minimum-order or worldwide-priority claim is made. See the [dated literature gate](STATE-OF-THE-ART.md).
+The Alon–Friedland–Kalai conjecture at modulus six was already disproved by [Bo Ning, arXiv:2612.06621v1](https://arxiv.org/html/2612.06621v1), using zero-sum-free sequences of [Gao–Geroldinger–Wang–Zeng](https://arxiv.org/abs/2611.24775). Here we lower the orders in Ning's Theorem 3. No minimum-order or worldwide-priority claim is made. See the [literature review](STATE-OF-THE-ART.md).
 
 | Graph class | Ning's vertices / edges | This construction |
 |---|---:|---:|

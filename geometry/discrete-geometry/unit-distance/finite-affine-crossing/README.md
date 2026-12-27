@@ -14,7 +14,7 @@ and not an improved asymptotic exponent.
 | 100,000 | 8,372,424 | 8,307,857 | 8,293,473 |
 | 1,000,000 | 185,239,756 | 183,933,053 | 183,361,365 |
 
-The comparison is against [our earlier finite crossing method](../finite-exact-sampling),
+The comparison is against [our earlier finite crossing method](../finite-exact-sampling/),
 evaluated at these sizes and with every exact sample size tested. It is not a
 claim that anyone had published a separate table at these seven sizes. At one
 million points the decrease relative to the earlier calculation is 1,306,703

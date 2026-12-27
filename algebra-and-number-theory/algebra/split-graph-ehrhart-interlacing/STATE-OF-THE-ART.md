@@ -1,4 +1,4 @@
-# Literature gate, 13 December 2026: complete split graph Ehrhart interlacing
+# Literature review: complete split graph Ehrhart interlacing
 
 The final sentence of [Kölbl's Conjecture 4.8](https://arxiv.org/html/2404.02136#Thmconjecture4.8) asks: for k,n>=1, do the Ehrhart polynomials of the symmetric edge polytopes of complete multipartite K_{1^k,n} and K_{1^{k+1},n} interlace on Re z=−1/2? We investigate strict interlacing, including simplicity and all roots on that line. This is the singleton addition statement for one nonsingleton part, not the older, broader Higashitani–Kummer–Michałek conjecture whose reported counterexamples of Ziegler and Davis have multiple nonsingleton parts (cited by Kim).
 

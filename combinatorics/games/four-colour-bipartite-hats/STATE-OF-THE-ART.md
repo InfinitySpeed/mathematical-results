@@ -1,4 +1,4 @@
-# Literature gate, 13 December 2026: four-color threshold on K_(3,n)
+# Literature review: four-color threshold on K_(3,n)
 
 Let n_4 be the least n such that K_(3,n) is 4-solvable in the deterministic worst-case simultaneous hat game: every vertex guesses its own hat from the opposite part and at least one must be correct on every coloring. Distinguish the unrestricted threshold from a threshold with right-side functions affine over F4, left-side functions arbitrary. Fully affine strategies on *both* sides are already impossible for any n over F4 by [Alon–Ben-Eliezer–Shangguan–Tamo, Theorem 1.11](https://arxiv.org/html/1812.09752); this is not an open target, and applies to the unbalanced graph by padding to a balanced one.
 

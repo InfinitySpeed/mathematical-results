@@ -12,7 +12,7 @@ The complete receipt in [results.json](results.json) gives detailed cell totals 
 
 These two rules, symmetry and the standard saturation bound reduce every position to a finite window (cf. [Chakrawar, Corollary 14](https://hexagonmath.org/pdf/2611.01142v1#page=10)). Each listed m covers all a, all integer b in its band and infinitely many distinct primitive ratios; it is not a collection of bounded-a examples. The right edge of the consecutive all-a linear bands moves from b/a=28 to b/a=62. This is not a statement about the intervening quadratic ranges. The eventual full conjecture, for all m, remains open. No claim is made about the least periods beyond what follows from the displayed translation invariances.
 
-[Chakrawar, Theorem 15](https://hexagonmath.org/pdf/2611.01142v1#page=11) covered all a when 2≤m≤14, and previously treated all m with a≤3 and individual pairs with larger m. See the [dated literature gate](STATE-OF-THE-ART.md).
+[Chakrawar, Theorem 15](https://hexagonmath.org/pdf/2611.01142v1#page=11) covered all a when 2≤m≤14, and previously treated all m with a≤3 and individual pairs with larger m. See the [literature review](STATE-OF-THE-ART.md).
 
 In the complementary quadratic bands, the proposed shift, margin and onset in Conjecture 3 also hold at T(2,b) for b=45,49,53,57,61 (m=11–15). Those are five individual new primitive pairs beyond Proposition 17's m≤10 cutoff, not a quadratic-band theorem. They and their positive integer scalings are covered by known floor rescaling; no general quadratic conjecture is resolved here.
 

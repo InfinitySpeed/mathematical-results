@@ -1,5 +1,4 @@
-# Literature gate: Stanley’s tree-distinguishing problem (12 December 2026)
-
+# Literature review: Stanley’s tree-distinguishing problem
 **Target.** For all finite trees T and T′, does equality of their chromatic symmetric functions imply T ≅ T′? In the tree case the power-sum coefficients, after removing their known signs, count edge-deletion forests by the multiset of component sizes. Restricting that encoding to at most k cuts is strictly weaker; it is not the full question.
 
 - [Stanley (1995), §2](https://sites.math.washington.edu/~billey/classes/Hopf.algebra/bulletins/stanley.1995.pdf): the power-sum identity and tree question. For trees, the known sign depends only on the number of components, so one can instead work with nonnegative counts.

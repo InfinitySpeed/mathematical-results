@@ -1,9 +1,16 @@
 # Graph theory
 
-**Navigation:** [By status](../results/) · [All subject folders](../results/by-topic.md) · [Home](../README.md)
+[Home](../README.md) · [Complete subject directory](../results/by-topic.md)
 
-| Open | What is inside |
-| :--- | :--- |
-| [**Extremal graphs**](extremal-graphs/) | Cages, Zarankiewicz and related bounds |
-| [**Graph colouring**](colouring/) | Colouring constructions and certificates |
-| [**Graph invariants**](graph-invariants/) | Domination, treewidth and related invariants |
+Graph structure, extremal problems, colouring and invariants.
+
+| Subject | Dossiers |
+| :--- | ---: |
+| [Graph colouring and flows](colouring/) | 6 |
+| [Domination](domination/) | 7 |
+| [Embeddings](embeddings/) | 1 |
+| [Extremal graph theory](extremal-graphs/) | 17 |
+| [Graph invariants](graph-invariants/) | 22 |
+| [Graph pebbling](pebbling/) | 2 |
+| [Random walks and dynamics](random-walks/) | 2 |
+| [Tournaments](tournaments/) | 1 |

@@ -1,5 +1,4 @@
-# Adaptive ledger
-
+# Experimental notes
 Four stages, 17 materially distinct questions investigated. Finite cases and solver reruns are not counted as separate hypotheses. The target of 50 was not reached; the other 33 were not tested.
 
 | ID | Stage | Question | Disposition |

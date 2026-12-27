@@ -8,17 +8,17 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
-| [Liu: three-move subtraction games](../Open-Problems/2026-12-27/liu-three-move-subtraction/) | Sharp uniform upper bound five on inclusion-minimal tables. | Pure periodicity and shortest cardinality three. |
-| [Si: Conjecture 1.5](../Open-Problems/2026-12-27/si-strong-lubell/) | Exact strong Lubell bound, with equality. | The stated induced-poset constraint. |
-| [Roldán-Pensado: Question 3](../Open-Problems/2026-12-27/alternating-tverberg-linear-bound/) | Joint order O(dr), including tolerance bound. | Questions 1 and 2 remain open. |
-| [Geneson–Lu–Worley: Question 8.3](../Open-Problems/2026-12-27/grid-resolving-profiles/) | Exact rectangular-grid profiles and waiting times. | Not Question 8.1. |
-| [Adauto et al.: Problem 22](../Open-Problems/2026-12-27/kneser-pebbling/) | Universal constant-factor Kneser pebbling bound, asymptotically sharp. | Exact Class 0 remains open. |
+| [Liu: three-move subtraction games](../combinatorics/games/liu-three-move-subtraction/) | Sharp uniform upper bound five on inclusion-minimal tables. | Pure periodicity and shortest cardinality three. |
+| [Si: Conjecture 1.5](../combinatorics/extremal-combinatorics/si-strong-lubell/) | Exact strong Lubell bound, with equality. | The stated induced-poset constraint. |
+| [Roldán-Pensado: Question 3](../geometry/discrete-geometry/alternating-tverberg-linear-bound/) | Joint order O(dr), including tolerance bound. | Questions 1 and 2 remain open. |
+| [Geneson–Lu–Worley: Question 8.3](../graph-theory/graph-invariants/grid-resolving-profiles/) | Exact rectangular-grid profiles and waiting times. | Not Question 8.1. |
+| [Adauto et al.: Problem 22](../graph-theory/pebbling/kneser-pebbling/) | Universal constant-factor Kneser pebbling bound, asymptotically sharp. | Exact Class 0 remains open. |
 | [Anholcer–Cichacz–Przybyło, Conjecture 4.3](../preprints/nowhere-zero-group-sum-colorings/) | A general chromatic-number theorem implies the nowhere-zero group sum chromatic number of all planar graphs in the conjecture's scope is at most eight. | Separate Conjecture 4.2 and optimality of the bound; external review pending. |
-| [Geelen: first completed shortest cycle](../Open-Problems/2026-12-21/0830-utc-first-shortest-cycle/) | The universal exponent four, with the exact leading coefficient and asymptotic stability. | Finite-order exact minima. |
-| [Moreira–Versteegen, Question 9.3](../Open-Problems/2026-12-21/1100-utc-syndetic-sumset-obstructions/) | Uniform-density obstruction and optimal leading cardinality scale for sublinear H. | Question 9.4, exact finite-ε threshold, or novelty for Question 9.5. |
+| [Geelen: first completed shortest cycle](../graph-theory/extremal-graphs/first-shortest-cycle/) | The universal exponent four, with the exact leading coefficient and asymptotic stability. | Finite-order exact minima. |
+| [Moreira–Versteegen, Question 9.3](../algebra-and-number-theory/number-theory/syndetic-sumset-obstructions/) | Uniform-density obstruction and optimal leading cardinality scale for sublinear H. | Question 9.4, exact finite-ε threshold, or novelty for Question 9.5. |
 | [Lange, Conjecture 26](../graph-theory/domination/petersen-singleton-rainbow-domination/) | The singleton three-rainbow domination formula for every parameter in the stated generalized Petersen family. The new proof handles the previously missing infinite case. | The version allowing multiple colours at a vertex. |
 | [Cubic optimization, Question 10.4](../optimization/integer-programming/cubic-orthant-approximation/) | The stated exponential-factor approximation is NP-hard over three nonnegative integers. | Hardness statements outside the specified model. |
-| [Zhang, Remark 7](../Open-Problems/2026-12-14/1400-utc-zhang-four-move-bipartite/) | Exact periods in both stated exceptional families of four-move subtraction games. | Classification for other four-move games. |
+| [Zhang, Remark 7](../combinatorics/games/zhang-four-move-bipartite/) | Exact periods in both stated exceptional families of four-move subtraction games. | Classification for other four-move games. |
 | [Mojallal, Questions 6.1 and 6.2](../graph-theory/graph-invariants/fractional-zero-forcing/) | Explicit bounded-degree families answer both questions: degree at most 14 for 6.1 and 6 for 6.2, compared with independent public solutions at [70](https://www.trureturing.org/research/mojallal-2026-connected-fractional-zero-forcing-gap/) and [15](https://www.trureturing.org/research/mojallal-2026-q62-connected-zero-forcing-gap/). | Exclusive priority, optimal degree, or Question 6.3. |
 | [Tanaka: five-colour threshold for 2x+7y=14z](../combinatorics/ramsey-theory/rado-fourteen/) | Four colours force a monochromatic positive solution; a specific five-colouring avoids one. | The distinct reverse equation. |
 
@@ -26,33 +26,33 @@
 
 | Dossier | Exact result |
 | :--- | :--- |
-| [Three-colour Ramsey number for P11](../Open-Problems/2026-12-14/1200-utc-three-colour-path-eleven/) | **21**, for the path on eleven vertices. The claimed delta is the upper bound; the lower construction was known. |
+| [Three-colour Ramsey number for P11](../combinatorics/ramsey-theory/three-colour-path-eleven/) | **21**, for the path on eleven vertices. The claimed delta is the upper bound; the lower construction was known. |
 | [Binary orientable sequences](../combinatorics/codes-and-testing/binary-orientable-sequences/) | 23 exact maxima for orders **21–43**, not all orders. |
-| [Eight-dimensional cube](../Open-Problems/2026-12-14/1330-utc-hypercube-general-position/) | Exactly **10** vertices with no three on a common shortest path. The ten-point lower bound was already public. |
-| [Nine-dimensional cube](../Open-Problems/2026-12-13/2030-utc-nine-cube-local-identifying/) | Minimum local identifying code size **64**. The 64-word construction was public; the delta is exclusion of 62 and 63. |
+| [Eight-dimensional cube](../graph-theory/graph-invariants/hypercube-general-position/) | Exactly **10** vertices with no three on a common shortest path. The ten-point lower bound was already public. |
+| [Nine-dimensional cube](../combinatorics/codes-and-testing/nine-cube-local-identifying/) | Minimum local identifying code size **64**. The 64-word construction was public; the delta is exclusion of 62 and 63. |
 | [Markoff graph modulo 5](../graph-theory/embeddings/markoff-graph-genus/) | Orientable and nonorientable genus **4** in this finite case. |
 | [Paley graph extension threshold](../graph-theory/graph-invariants/paley-universal-extension/) | Exact five-existential closure classification for Paley graphs. |
 | [Cylinder bootstrap percolation](../preprints/cylinder-bootstrap-percolation/) | A computer-assisted exact threshold-three formula for the cylinder model. Priority is not established by this audit. |
-| [Liminal burning on square paths](../Open-Problems/2026-12-14/1600-utc-liminal-burning-square-paths/) | Seven exact persistent thresholds in the instances proved. |
+| [Liminal burning on square paths](../graph-theory/graph-invariants/liminal-burning-square-paths/) | Seven exact persistent thresholds in the instances proved. |
 | [Vector subtraction games](../combinatorics/games/vector-subtraction-periods/) | Seventeen new infinite bands with exact linear periods; the unrestricted conjectures remain open. |
-| [Nine-path burning](../Open-Problems/2026-12-15/0400-utc-nine-path-burning/) | **78** is the exact shortest-path threshold for nine path components at square total size. |
+| [Nine-path burning](../graph-theory/graph-invariants/nine-path-burning/) | **78** is the exact shortest-path threshold for nine path components at square total size. |
 
 ## Scoped exact results on named questions
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
-| [Janjić–Kamčev–Tukara, Question 6.1 (large even range)](../Open-Problems/2026-12-21/1000-utc-rainbow-partition-deficit/) | Exact values and extremizers at 68 and all even sizes ≥74. | Odd sizes and other even cases. |
+| [Janjić–Kamčev–Tukara, Question 6.1 (large even range)](../combinatorics/ramsey-theory/rainbow-partition-deficit/) | Exact values and extremizers at 68 and all even sizes ≥74. | Odd sizes and other even cases. |
 | [Padrol–Philippe: rank-three sweep acycloids](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/) | Finite exclusions through six letters and a sharp six-letter obstruction, with the witness credited to Hughes. | The general rank-three case beyond six letters. |
 
 ## Independent reproductions and prior solutions
 
-- [Four-dimensional cube](../Open-Problems/2026-12-14/0600-utc-hypercube-word-representation/): an independently checkable proof that the word-representation number is 4. The decisive exclusion of 3 was already published by [Pyatkin and Safarova](https://doi.org/10.33048/daio.2026.33.858); the upper bound 4 was known. Not a new solution.
+- [Four-dimensional cube](../graph-theory/graph-invariants/hypercube-word-representation/): an independently checkable proof that the word-representation number is 4. The decisive exclusion of 3 was already published by [Pyatkin and Safarova](https://doi.org/10.33048/daio.2026.33.858); the upper bound 4 was known. Not a new solution.
 - [Snake polyominoes](../combinatorics/extremal-combinatorics/snake-polyomino-width-13/): retain the exact width-13 replay as independent work. [Lyons's dated source](https://github.com/Cameron-Lyons/formal-math-lab/blob/a20173b3a526fa10324c936594dcb7104ca76031/combinatorics/grid-snakes/README.md) already covers widths 13–15; the [subsequent all-rectangle preprint](https://proofxiv.org/papers/c23688b3-0e62-4776-b91e-32a5201fbc2e) also overlaps the broader claims. No current novelty claim for this repository's snake formulas.
 
 
-## Additional exact results (December 22–23)
+## Further exact results
 
-- [Optimal doubling balance](../Open-Problems/2026-12-22/1600-utc-optimal-doubling-balance/): fourth question in Freudenberg–Schürenberg, §6, all positive integer configurations with at least three piles.
-- [Shortest palindrome witnesses](../Open-Problems/2026-12-23/0000-utc-palindromic-sharp-witnesses/): exact shortest length for all alphabet sizes and n in Khaziev's stated extremal regime.
-- [Complete multipartite target pebbling](../Open-Problems/2026-12-22/2300-utc-complete-multipartite-target-pebbling/): exact criterion and thresholds on this graph class; not a resolution on arbitrary graphs.
-- [Crossing-free partition lift](../Open-Problems/2026-12-22/1630-utc-crossing-free-linear-lift/): exact balanced non-singleton minimum and optimal asymptotic unrestricted non-singleton order for k≥6, d≥3.
+- [Optimal doubling balance](../combinatorics/games/optimal-doubling-balance/): fourth question in Freudenberg–Schürenberg, §6, all positive integer configurations with at least three piles.
+- [Shortest palindrome witnesses](../combinatorics/words/palindromic-sharp-witnesses/): exact shortest length for all alphabet sizes and n in Khaziev's stated extremal regime.
+- [Complete multipartite target pebbling](../graph-theory/pebbling/complete-multipartite-target-pebbling/): exact criterion and thresholds on this graph class; not a resolution on arbitrary graphs.
+- [Crossing-free partition lift](../geometry/discrete-geometry/crossing-free-linear-lift/): exact balanced non-singleton minimum and optimal asymptotic unrestricted non-singleton order for k≥6, d≥3.

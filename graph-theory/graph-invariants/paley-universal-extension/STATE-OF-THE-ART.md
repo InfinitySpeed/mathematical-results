@@ -1,5 +1,4 @@
-# Dated prior-art check: 2026-12-13 03:30 UTC
-
+# prior-art check
 **Target:** the uniform existential-closure threshold of the Paley graph on an odd prime power q≡1 mod 4. For k prescribed vertices, does **every** one of their 2^k adjacency patterns have a witness outside the prescribed vertices? Determine the first/last exceptions for k=4, the first/last exceptions at k=5, and look for new uniform upper or lower constraints. This universal property is not the maximum-size VC-dimension conjecture, for which [Berg's December 1 preprint](https://hexagonmath.org/2611.01518v1) announces a complete asymptotic result.
 
 - Blass–Exoo–Harary and Bollobás–Thomason (1981) prove eventual k-existential closure. The often quoted rough cutoff is q>k²4^(k−1); see [Bonato's survey](https://math.ryerson.ca/~abonato/papers/necsurvey.pdf). A sharper published sufficient cutoff used here is q>((k−3)2^(k−1)+2)√q+(k+1)2^(k−1)−1; see the earlier result quoted in [A note on graphs with a prescribed adjacency property](https://doi.org/10.1017/S000497270001385X), §2. This analytic cutoff is not new.

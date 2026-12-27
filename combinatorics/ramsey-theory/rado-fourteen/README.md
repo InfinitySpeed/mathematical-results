@@ -1,6 +1,6 @@
 # Exact five-colour threshold for 2x+7y=14z
 
-**13 December 2026, 11:00 UTC rotation.** This dossier concerns two distinct questions in [Toru Tanaka, §9](https://hexagonmath.org/pdf/2612.00973v1#page=28), and uses [Fox–Kleitman](https://www.sciencedirect.com/science/article/pii/S0097316505001287) and [Ben Green, Problem 21](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf) as context. The prior-art gate is in [STATE-OF-THE-ART.md](STATE-OF-THE-ART.md).
+This dossier concerns two distinct questions in [Toru Tanaka, §9](https://hexagonmath.org/pdf/2612.00973v1#page=28), and uses [Fox–Kleitman](https://www.sciencedirect.com/science/article/pii/S0097316505001287) and [Ben Green, Problem 21](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf) as context. The prior-art gate is in [STATE-OF-THE-ART.md](STATE-OF-THE-ART.md).
 
 ## Results
 

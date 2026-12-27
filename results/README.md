@@ -1,17 +1,22 @@
 # Results catalogue
 
-[← Repository home](../README.md)
+[Home](../README.md)
 
-Choose by **what was established**, not by which field it belongs to. Proofs, code and data remain in their original dossiers. For prior, superseded or incomparable claims, see the [December 17 public-baseline audit](public-baseline-audit-2026-12-17.md) and [December 21 cleanup and corrections](public-baseline-audit-2026-12-21-cleanup.md).
+The primary organization is by mathematical subject. The following views provide alternative ways to locate theorems, certificates and benchmark results.
 
-| Section | What belongs here | Start with |
-| :--- | :--- | :--- |
-| [Solved questions](solved-questions.md) | A named question, exact finite instance, or entire specified family that is settled | Lange’s Conjecture 26; the eleven-vertex path Ramsey number |
-| [Verified results](verified-results.md) | Proven theorems, exact values, counterexamples and exact exclusions that need not close a named question | Binary sequences; the Markoff graph; Cayley graph cycles |
-| [Improvements](improvements.md) | A better bound or feasible solution against a named, like-for-like reference | Binary codes; Euclidean coloring; packing candidates |
-| [Public records](records.md) | A best-known entry recorded by an external benchmark or catalogue; historical entries labelled separately | MAMUT routing; Leaps in Bounds; CVRPLib |
-| [Research and open problems](research.md) | Open campaigns, with the strongest result and what is missing kept distinct | Erdős–Gyárfás; Erdős–Straus; Conway 99; Jaeger |
+| View | Contents |
+| :--- | :--- |
+| [Subject directory](by-topic.md) | All active research dossiers by discipline |
+| [Verified results](verified-results.md) | Theorems, exact values, counterexamples and certified exclusions |
+| [Solved questions](solved-questions.md) | Named questions and exact results within their stated scope |
+| [Improvements](improvements.md) | Like-for-like improvements over named bounds and benchmarks |
+| [Public records](records.md) | Results recorded by independent catalogue and benchmark maintainers |
+| [Open problems](research.md) | Established partial results and remaining questions |
+| [Preprints](../preprints/) | Manuscripts and associated reproducibility material |
 
-**Need a topic rather than a status?** Use the [subject directory](by-topic.md), [preprints](../preprints/), or the [detailed comparison archive](reference-catalogue.md).
+## References and standards
 
-The same dossier may belong to more than one view. For example, a certified exact value can also improve a published bound. Cross-links are not additional results. [Classification and contribution rules](editorial-guide.md)
+- [Detailed numerical comparisons](reference-catalogue.md)
+- [Literature comparisons](literature-comparisons.md)
+- [Corrections and comparative evidence](corrections-and-comparisons.md)
+- [Evidence and classification standards](editorial-guide.md)

@@ -1,5 +1,4 @@
-# Dated literature gate: 2026-12-12 23:30 UTC
-
+# Literature review
 Open target: sharp quantitative growth of f(a,K), the largest possible final term of a strictly increasing positive integer sequence starting at a, with gaps at most K and all nonempty interval sums distinct. Erdős #1213 asks only whether a finite bound exists; that original yes/no question was solved by Hegyvári in 1986. Do not claim to solve it. We target the leading asymptotic for K=1 and general progression lower bounds, then test how much these constructions miss at K>=2.
 
 - Norbert Hegyvári, [On consecutive sums in sequences](https://doi.org/10.1007/BF01949064), Acta Math. Hungar. 48 (1986), 193–200, Theorems 2–3. The archival theorem notes and page transcription report constants 2 and 5 for the square-root correction in f(a,1); the leading constant is the target of this run. The same paper proves a finite upper bound exponential in K. The underlying result is not new.

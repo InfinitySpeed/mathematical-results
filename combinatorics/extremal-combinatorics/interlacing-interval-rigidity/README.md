@@ -35,4 +35,4 @@ Finite controls separately enumerate **13,528** constructed rigid orders through
 
 ## Verified strip counts and a stricter limitation
 
-[Exact strip counts](STRIP-COUNTS.md) establish alternation at height five through width ten and show that the published width-nine suffix-repair failure is already present with only eight rows. Neither result resolves the full conjecture. See the [dated literature gate](STATE-OF-THE-ART.md) and [hypothesis ledger](HYPOTHESES.md).
+[Exact strip counts](STRIP-COUNTS.md) establish alternation at height five through width ten and show that the published width-nine suffix-repair failure is already present with only eight rows. Neither result resolves the full conjecture. See the [literature review](STATE-OF-THE-ART.md) and [hypothesis ledger](HYPOTHESES.md).

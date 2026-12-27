@@ -1,6 +1,6 @@
 # Four adaptive passes and hypothesis ledger
 
-An exact finite test does not imply the conjecture in unrestricted rank. Previously known formulas are credited in the literature gate and marked as controls here. Scanning many parameter values does not increase the count of distinct structural routes.
+An exact finite test does not imply the conjecture in unrestricted rank. Previously known formulas are credited in the literature review and marked as controls here. Scanning many parameter values does not increase the count of distinct structural routes.
 
 | ID | Distinct test or mathematical route | Outcome |
 |---|---|---|
@@ -33,6 +33,6 @@ An exact finite test does not imply the conjecture in unrestricted rank. Previou
 | 27 | Full signed-cycle scans extend type B and type D beyond the published rank 12. | Exact complete checks through rank 15. |
 | 28 | A largest-cycle dependency cutoff allows lossless retention of only selected earlier character columns. | Proven reduction and exact replay at the largest diagonal endpoint. |
 
-The four passes were literature gate and character method; full-rank extension; analytical and fixed-gap boundary improvements; and independent cross-checks plus the B/D correction argument. **28** genuinely distinct tested or proved routes.
+The four passes were literature review and character method; full-rank extension; analytical and fixed-gap boundary improvements; and independent cross-checks plus the B/D correction argument. **28** genuinely distinct tested or proved routes.
 
 These related items were not completed or used to claim new results: full type-A strong conjecture; type-A exact eventual rank threshold for every pair; rank-uniform all-degree monotonicity; an explicit equivariant injection for every pair; positivity for all larger fixed gaps without a new check; a converse optimality theorem for the fixed-gap cutoff; adjacent positivity by universally valid polarizations; removal of computational input from every extra type-A degree; explicit rank stability of all multiplicity polynomials; a closed formula for the first failure of monotonicity; irreducible multiplicity unimodality from Gui's separate question; ordinary adjacency for arbitrary complex reflection groups; full type-B conjecture; full type-D conjecture; type-B degree (n+3) analytical effectivity; type-D degree (n+3) analytical effectivity; large-rank results in complex (G(r,p,n)) beyond the scope here; fixed-gap colored profile stability; exact thresholds as the color order grows; reconstruction of exceptional full counterexample classification; other rank-dependent stable Schur formulas; equivariant total positivity of all higher minors; geometric Lefschetz maps on the double coinvariant tensor product; full rectangular-strength sign criteria; and a maximization theorem for actual certificate memory.

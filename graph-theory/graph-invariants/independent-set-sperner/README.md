@@ -1,6 +1,6 @@
 # Paths and cycles near Sperner; the smallest vertex-transitive obstruction
 
-**08:00 UTC, 13 December 2026.** This is a separate open-problem rotation. The distinct title question is Falgas-Ravry’s still-open exact largest-layer conjecture for the independence posets of paths and cycles. See [the literature gate](STATE-OF-THE-ART.md) and [the structural-test ledger](HYPOTHESES.md).
+this investigation. The distinct title question is Falgas-Ravry’s still-open exact largest-layer conjecture for the independence posets of paths and cycles. See [the literature review](STATE-OF-THE-ART.md) and [the structural-test ledger](HYPOTHESES.md).
 
 ## Results
 

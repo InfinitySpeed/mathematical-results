@@ -1,4 +1,4 @@
-# Dated primary baseline — 2026-12-13 UTC
+# Dated primary baseline
 
 For positive n, three sets A,B,C of n agents carry arbitrary complete strict cyclic preference lists: A ranks B, B ranks C, C ranks A. Ask whether every size-six profile admits a partition into six triples with no strictly blocking triple (every involved agent strictly prefers the proposed successor). This is weak stability, not strong stability, incomplete lists, or arbitrary three-way preference lists.
 
@@ -6,6 +6,6 @@ For positive n, three sets A,B,C of n agents carry arbitrary complete strict cyc
 
 Planned targets: independent reproduction of deletion controls, exact neighborhoods not limited to completed cores, and a structural certificate for stability under simultaneous uncertainty in complete ranking lists. Random or bounded searches will not be represented as a proof of the general six-case.
 
-## Pre-experiment update: author’s December 13 v2.1 materials
+## Author’s version 2.1 materials
 
-Before running any mathematical experiments, we additionally read the [author’s v2.1 verification manifest](https://github.com/tatashbar/cyclic-three-sided-small-instances/blob/3db9a9ebee4cf0e4baca26b2bf6558c101eb738e/verification_v21/README.md), at repository head stamped 2026-12-13 00:33 UTC. It reports a second nonisomorphic size-seven obstruction, regenerated accepted LRAT certificates for all 24 size-six core classes, and a 27-class exclusion of all nonidentity symmetries at size six. These more recent author results supersede the numerical certificate count and one-example description above. General size six still remains undecided. Our new work will not treat symmetric size-six or core-containing availability as new.
+The related sources include the [author’s v2.1 verification manifest](https://github.com/tatashbar/cyclic-three-sided-small-instances/blob/3db9a9ebee4cf0e4baca26b2bf6558c101eb738e/verification_v21/README.md), at repository head stamped 2026-12-13 00:33 UTC. It reports a second nonisomorphic size-seven obstruction, regenerated accepted LRAT certificates for all 24 size-six core classes, and a 27-class exclusion of all nonidentity symmetries at size six. These more recent author results supersede the numerical certificate count and one-example description above. General size six still remains undecided. Our new work will not treat symmetric size-six or core-containing availability as new.

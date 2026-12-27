@@ -1,8 +1,21 @@
-# Extremal graphs
+# Extremal graph theory
 
+[Graph theory](../README.md) · [All subjects](../../results/by-topic.md)
+
+- [Smaller explicit counterexamples to the modulus-six AFK bound](afk-modulus-six/)
+- [Caccetta–Häggkvist: weighted extensions of the extremal circulant](caccetta-haeggkvist-circulant-extensions/)
+- [Conway’s 99-graph: at most 111 rook grids](conway-99/)
+- [Degree eight girth seven](degree-eight-girth-seven/)
 - [Erdős–Gyárfás power-of-two cycles](erdos-gyarfas/)
+- [The first shortest cycle in a random edge ordering](first-shortest-cycle/)
 - [Girth-five cages](girth-five-cages/)
 - [Degree-seven Hadwiger restrictions](hadwiger-degree-seven/)
+- [Fixed-end Hamilton-path exceptions](hamilton-path-exceptions/)
+- [Hamiltonicity dimension of products of regular graphs](hamiltonian-product-dimension/)
+- [Inducibility of the four-vertex path](induced-four-path/)
+- [Diko–Mazák Conjecture 5: a second all-orders degree-eight family](odd-circulant-even-cycle-index/)
+- [Cycle-count spectrum of simple 3-connected graphs](three-connected-cycle-spectrum/)
+- [Tree packing: prescribed-star completion, localized cut obstructions, and exact cactus counting](tree-packing-star-completion/)
+- [Tuza's conjecture: triangle packing and covers with irregular spokes](tuza-irregular-spokes/)
 - [Weak saturation](weak-saturation/)
 - [Zarankiewicz numbers](zarankiewicz/)
-- [Conway’s 99-graph](conway-99/): historical bounds and separate structural restrictions; no existence result.

@@ -1,4 +1,4 @@
-# Primary literature baseline — 2026-12-13 UTC
+# Primary literature baseline
 
 An input is a finite oriented graph D with immutable observed arcs, and its missing-pair graph H. A completion gives a strict direction to each missing pair. Let c3(T) count unordered vertex triples that are cyclic.
 

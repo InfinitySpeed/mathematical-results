@@ -31,7 +31,7 @@ An exact finite test is not a proof over all words. The binomial upper bound, eq
 | 25 | Small diagonal values for d=4 can be determined at n=11,12,13 without using the shortest-length theorem. | Exact 26,36,50 by distinct exhaustive computations. |
 | 26 | A greedy earliest-symbol recurrence and literal generated subsequences independently confirm the finite saturation patterns. | Exact verification; report actual evaluated canonical representatives and weighted labelled coverage separately. |
 
-Four adaptive passes: (1) literature gate and exact small examples; (2) mismatch reductions and sharp constructions; (3) structure of all equality cases and multi-alphabet checks; (4) independent near-threshold controls and certificate replay. Total **26 distinct investigated structural routes**, not 50.
+Four adaptive passes: (1) literature review and exact small examples; (2) mismatch reductions and sharp constructions; (3) structure of all equality cases and multi-alphabet checks; (4) independent near-threshold controls and certificate replay. Total **26 distinct investigated structural routes**, not 50.
 
 The following 24 separate extensions were not completed or used to claim an advance:
 

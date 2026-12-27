@@ -1,5 +1,4 @@
-# Iterations in the 06:00 UTC run
-
+# Experimental notes
 1. **Literal window.** Use the primary reduction and compute original-coordinate mex tables for controls. The largest tables grow with absolute move sizes, making an all-parameter proof impossible by dense enumeration alone.
 2. **Normalize the phase.** Shift to the two move directions as an index basis. Bound the negative indices and classify exact slope and phase chambers. Trial comparisons with no window-feasibility check hit spurious discrepancies; replacing sample-and-hope by affine feasibility rejects them mathematically. Both uncropped and cropped implementations prove m=15.
 3. **Make the whole-band calculation smaller.** Intersect current legal constraints with the query rectangle, then use an earlier saturation anchor. This reduces 21 to 13 slope chambers and certifies the listed larger m values. The approach is still parameter-by-parameter in m; no eventual stabilization is inferred.

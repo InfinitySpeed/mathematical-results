@@ -1,5 +1,4 @@
-# Dated prior-art check: 2026-12-13 04:00 UTC
-
+# prior-art check
 **Open target:** the optimal input-toss scale at central biases for exact deterministic finite-state factories producing $f_m(p)=1/[2(1+2^m(2p-1)^2)]$ simultaneously with the known sharp-order state scale. The parameter $m$ is fixed at compilation. Every transient state consumes one $p$-coin input and every state used for fair extraction, control or arithmetic is charged.
 
 - Robert Barritz, [Sharp state complexity for a quadratic Bernoulli factory](https://hexagonmath.org/2612.01252v1), December 11 deposition of the October 28 Version 2 text. In Theorem 1, the state complexity is already $\Theta(2^{m/2})$. Its faster Theorem 2 uses the same state order but bounds mean input cost by $O(2^{2m})$ uniformly on $[1/4,3/4]$ and $O(2^{3m/2})$ at $1/2$. Section 7 explicitly leaves optimal toss complexity and sharper joint constants open. Its positive profile and part of the coefficient sampler can be reused, with credit.

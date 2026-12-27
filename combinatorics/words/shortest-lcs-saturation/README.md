@@ -1,6 +1,6 @@
 # Shortest words attaining the maximum number of longest common subsequences
 
-**08:30 UTC, 13 December 2026.** The problem of this rotation is the shortest possible witness for the known binomial LCS multiplicity bound, not an already-resolved larger-radius deletion-ball conjecture.
+The problem of this rotation is the shortest possible witness for the known binomial LCS multiplicity bound, not an already-resolved larger-radius deletion-ball conjecture.
 
 For two words with LCS length \(u\) and input lengths \(u+a,u+b\) where \(a,b>0\), the known upper bound on the number of **distinct** optimal common words is \(\binom{a+b}{a}\). The shortest possible \(u\) at equality is exactly:
 
@@ -18,7 +18,7 @@ All shortest pairs are classified. On a binary alphabet, the word with the small
 - An exact Boolean equality recognizer uses local head-crossing and the two recursive suffix branches without counting the entire LCS set.
 - Two independent exact pair enumerations give binary diagonal values \(N(11,4,4)=26\), \(N(12,4,4)=36\), and \(N(13,4,4)=50\); the bound 70 first becomes reachable at 14. They also independently reproduce 4 at \((n,d)=(5,2)\) and 15 at \((9,3)\).
 - At binary length \(4d-3\) one explicit family has exactly \(\binom{2d}{d}-\binom{2d-2}{d-1}\) optimal words. This is a general construction, not an all-orders maximum (it is not optimal for \(d=3\)). The general exact off-threshold maximum is not determined here.
-- The separate binary formula at radius at least five is not the subject of this result; see the [literature gate](STATE-OF-THE-ART.md) for the later counterexamples and exact radius-five analysis.
+- The separate binary formula at radius at least five is not the subject of this result; see the [literature review](STATE-OF-THE-ART.md) for the later counterexamples and exact radius-five analysis.
 
 ## Verification
 

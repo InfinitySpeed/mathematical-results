@@ -2,6 +2,8 @@
 
 A binary orientable sequence is a circular binary word whose windows of a specified length do not repeat, even when read backwards, and are not palindromes.
 
+**Exact results for orders 21–43:** [Published preprint and certificate archive (Zenodo)](https://doi.org/10.5281/zenodo.25087704). The largest order with a certified exact maximum in this release is [order 43](order-43/): **4,398,002,549,166 bits**.
+
 | Order | Exact maximum period | Attribution and scope |
 |---:|---:|---|
 | 1–4 | None | No positive period is possible; [exhaustive check](#orders-1-to-4). |
@@ -53,9 +55,9 @@ The solver starts without a supplied witness or a list of marked classes. It fir
 
 The [fast upper-bound engine](upper-bound-engine/) includes the source, paired benchmarks, and the independent checker. It does not replace the per-order proof archives.
 
-## Batches from order 39
+## Extended certificate archive
 
-See the [orders 39–100 batch ledger](batches-39-100/) for rigorous intervals and numerical updates. An interval is not an exact result.
+See the [orders 39–100 certificate archive](batches-39-100/) for rigorous intervals and numerical updates. An interval is not an exact result.
 
 ## Archived independent checks
 

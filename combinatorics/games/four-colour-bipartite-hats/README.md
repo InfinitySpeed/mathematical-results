@@ -18,7 +18,7 @@ Neither optimality result restricts an arbitrary nonlinear right family reading 
 4. Exhaust the finite affine/product subproblems: 764 blockers exclude at most five of 150 bit-product/unary maps, independently checked using all 551,300 triples and 11,175 pairs. For the 27 balanced product model, check every 80,730 five-subset and 296,010 six-subset against the 850 explicit blockers and the exact winner tests. For full right F2 affinity, use the larger 1,041-blocker certificate and check all ten symmetry representatives (20,185,444 exact set-cover search nodes in the certificate replay). No restriction is imposed on the left strategy in these exclusions.
 5. Sharp rank argument and exact minimal-blocker census: 2,352,038 search states, 1,874,619 minimal blockers containing zero; convert to global statistics by translation double counting.
 
-See the [dated primary literature gate](STATE-OF-THE-ART.md) and [ledger](hypotheses.csv). The experiments/certificates are exact where labeled. The unrestricted five-player mutation search was only exploratory, and the unrestricted threshold remains open here.
+See the [dated primary literature review](STATE-OF-THE-ART.md) and [ledger](hypotheses.csv). The experiments/certificates are exact where labeled. The unrestricted five-player mutation search was only exploratory, and the unrestricted threshold remains open here.
 
 ## Reproduce
 

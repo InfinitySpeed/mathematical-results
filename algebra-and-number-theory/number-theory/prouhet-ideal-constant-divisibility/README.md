@@ -53,7 +53,7 @@ At size 19 a hypothetical v=4 forces residue masses (4,4,4,4,3). Let e be the lo
 
 ## 4. Replay and scope of work
 
-Five iterations, 12 distinct investigated statements, 38 of the requested 50 not tested:
+Five iterations, 12 distinct investigated statements:
 
 1. Each row and column of the cross-valuation matrix sums to v; equal-mass recursive branching and zero-score terminal separation follow (three separately proved structural statements).
 2. The reduction of normalized factors gives a terminal split constant; stripping Frobenius leaves degree at most p−1 (two statements).

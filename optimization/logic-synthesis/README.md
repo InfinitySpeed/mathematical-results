@@ -1,3 +1,5 @@
 # Logic synthesis
 
-- [EPFL integer square-root circuit](epfl-sqrt/): exact 128-bit integer arithmetic mapped to LUT-6.
+[Optimization](../README.md) · [All subjects](../../results/by-topic.md)
+
+- [EPFL 128-bit integer square root (LUT-6)](epfl-sqrt/)

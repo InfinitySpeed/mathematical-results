@@ -1,5 +1,4 @@
-# Dated literature gate: 2026-12-13 00:30 UTC
-
+# Literature review
 **Correction (21 December 2026):** The original search below missed [Lyons’s November result](https://github.com/Cameron-Lyons/formal-math-lab/commit/9a4297785bca26287a0f82c59af5f640f642b89b), which covers the very same width and all positive lengths. Do not treat this dated note as current.
 
 

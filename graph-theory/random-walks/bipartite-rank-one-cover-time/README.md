@@ -1,6 +1,6 @@
 # Stationary cover time for rank-one bipartite walks
 
-This work addresses a special case of [Aldous–Fill, Open Problem 6.30](https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S6.html), not the unrestricted conjecture. See the [dated primary literature gate](STATE-OF-THE-ART.md). The proofs are independent of the proposed Kron reduction and use the exact first-visit identity and holding comparison of [Goel, Lemmas 2.2 and 2.4](https://hexagonmath.org/pdf/2612.00837v1).
+This work addresses a special case of [Aldous–Fill, Open Problem 6.30](https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S6.html), not the unrestricted conjecture. See the [dated primary literature review](STATE-OF-THE-ART.md). The proofs are independent of the proposed Kron reduction and use the exact first-visit identity and holding comparison of [Goel, Lemmas 2.2 and 2.4](https://hexagonmath.org/pdf/2612.00837v1).
 
 - For every fixed complete bipartite graph, among all positive product cross-conductances and arbitrary holding, its unique stationary-cover minimizing transition matrix is the simple loopless walk. Its exact optimal value is computed by a two-side rational recurrence.
 - For N=m+n that value exceeds the universal conjectured lower bound by at least 1/2−1/N+(n−m)²/(2N), so the conclusion is strict unless N=2.

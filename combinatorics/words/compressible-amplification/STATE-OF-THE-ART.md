@@ -1,4 +1,4 @@
-# Public comparison, 2026-12-17
+# Public comparison
 
 The exact model uses cyclic blocks, all bounded real linear queries, one deterministic state map independent of the query, and adversarial worst-case absolute error. Do not equate it with compression of the original word, counting necklaces, noncyclic k-abelian equivalence, or pairwise separation of codewords.
 

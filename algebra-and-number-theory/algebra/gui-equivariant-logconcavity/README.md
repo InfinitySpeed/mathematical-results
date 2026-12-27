@@ -1,6 +1,6 @@
 # Gui's equivariant log-concavity: exact higher ranks and a larger stable range
 
-**10:00 UTC, 13 December 2026.** [Gui's original conjecture](https://arxiv.org/abs/2205.05408) is a diagonal comparison for the \(S_n\)-coinvariant algebra. This dossier strengthens the **adjacent** comparison in several verified ranges. The all-ranks, all-degrees conjecture remains open.
+[Gui's original conjecture](https://arxiv.org/abs/2205.05408) is a diagonal comparison for the \(S_n\)-coinvariant algebra. This dossier strengthens the **adjacent** comparison in several verified ranges. The all-ranks, all-degrees conjecture remains open.
 
 | Scope | Previous primary baseline located | This dossier |
 | --- | --- | --- |

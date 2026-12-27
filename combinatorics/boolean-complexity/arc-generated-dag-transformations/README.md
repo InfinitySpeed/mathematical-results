@@ -1,6 +1,6 @@
 # Non-chain mechanism digraphs: exact spectra, word costs, and extremal laws
 
-**13 December 2026, 11:30 UTC rotation.** This dossier addresses the mathematical part of [Poyi Liu's non-chain mechanism question, §8 Problem 1](https://hexagonmath.org/pdf/2612.00930v2). [The literature gate](STATE-OF-THE-ART.md) distinguishes the known direct-chain and cycle structures, and the known worst-case word lengths over unrestricted acyclic digraphs, from the results below. No priority claim beyond the focused literature search.
+This dossier addresses the mathematical part of [Poyi Liu's non-chain mechanism question, §8 Problem 1](https://hexagonmath.org/pdf/2612.00930v2). [The literature review](STATE-OF-THE-ART.md) distinguishes the known direct-chain and cycle structures, and the known worst-case word lengths over unrestricted acyclic digraphs, from the results below. No priority claim beyond the focused literature search.
 
 ## Main results
 
@@ -14,7 +14,7 @@
 
 ## Check the results
 
-[Layered proofs](LAYERED-PROOFS.md) / [Height-three hardness](HEIGHT-THREE-HARDNESS.md) / [Spectra proofs](SPECTRA-PROOFS.md) / [56 scoped investigations](https://github.com/InfinitySpeed/mathematical-results/tree/01f94cb3ae099ae4644826310d83a1ce775d818e/Open-Problems/2026-12-13/1130-utc-layered-flow-semigroups/hypotheses.md).
+[Layered proofs](LAYERED-PROOFS.md) / [Height-three hardness](HEIGHT-THREE-HARDNESS.md) / [Spectra proofs](SPECTRA-PROOFS.md) / [56 scoped investigations](hypotheses.md).
 
 ```sh
 node verify-right.js > right.local.jsonl

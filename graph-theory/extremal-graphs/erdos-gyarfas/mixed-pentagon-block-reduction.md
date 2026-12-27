@@ -37,7 +37,7 @@ This consistency condition is an exact signed-graph test: one Boolean value choo
 
 There is also a quantitative restriction even without a spanning packing. Write $p$ for the number of packed $P$ blocks and $z$ for the number of packed $Z$ blocks. Keep only the $P,Z$ blocks in the quotient. By Section 1 their quotient is simple and power-free, hence 2-degenerate if $G$ is a smallest unrestricted counterexample. There are $5p+3z$ original exterior incidences at these blocks. For $p+z\ge19$ the [dense 2-degenerate lemma](order-41-certified-slices/dense-degenerate-edge-cap/README.md) bounds twice the number staying within the retained quotient by $4(p+z)-20$. Thus at least $p-z+20$ incidences go outside the retained blocks. If a packing by $P,T,Z$ spans and contains $q$ theta blocks, this gives $5q\ge p-z+20$. Also the $Z$-only quotient is a forest: every ordinary cycle of length $r\ge2$ would lift to all lengths from $3r$ to $7r$, containing a power of two (the pure $Z$ observation is Fang's).
 
-## Relation to the earlier research branch
+## Relation to previous results
 
 The full mixed-block lift table, exceptional turns, and the compatible-three-port idea were already explored in [batch 68, tests 11–14](https://github.com/InfinitySpeed/mathematical-results/blob/f40967d697453e54aa2e64f607dcd7816d3ef57b/Fifteen-Open-Problems/batches/68-erdos-gyarfas-closure-dossier/TWENTY-TESTS.md). This file brings those reductions onto main, spells out the simple-quotient reduction and the signed consistency test, and replaces the elementary additive constant 6 in the good-block edge estimate by 20 using the later dense-degenerate lemma. It is not a new priority claim for the lift table.
 
