@@ -1,0 +1,1 @@
+{'host_weight_cases': 882, 'independent_conflict_graph_equalities': 882, 'strict_log_concavity_inequalities': 7200}

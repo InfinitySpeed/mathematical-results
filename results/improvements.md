@@ -8,6 +8,7 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Tooth-augmented hypergraphs](../combinatorics/algebraic-combinatorics/tooth-augmented-hypergraphs/) | Uniform path sector theorem → arbitrary bounded-degree host graphs, heterogeneous weights. | Not a claim of optimal threshold. |
 | [Double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/) | Quartic → quadratic guaranteed modulus in TROs. | Exact optimum in W*-TROs; not all JB*-triples. |
 | [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/) | 49/44 → 137/120 asymptotic lower coefficient. | Excess over n improves by 24.67%; exact density open. |
 | [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/) | Sharp leading constant one at high connectivity relative to clique order. | Earlier order-of-magnitude bound credited. |

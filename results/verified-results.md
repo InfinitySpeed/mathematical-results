@@ -43,6 +43,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Tooth-augmented hypergraphs](../combinatorics/algebraic-combinatorics/tooth-augmented-hypergraphs/) | Strict negative 60° zero sector and strict log-concavity for arbitrary hosts with heterogeneous tooth weights ≥4(Δ−1)/3. | Uniform hypercomb theorem credited to Knowledge Sense; general linear hypertree conjecture remains open. |
 | [Exact Jacobi–Stirling root and interlacing certificates through row 50](../combinatorics/algebraic-combinatorics/jacobi-stirling-real-roots/) | See the linked proof for the precise statement. | See dossier. |
 | [MVP parking maxima at sizes 11 and 12](../combinatorics/algebraic-combinatorics/mvp-parking-maxima/) | See the linked proof for the precise statement. | See dossier. |
 | [Exact valuations for 5, 9 and 15 colored binary partitions](../combinatorics/algebraic-combinatorics/odd-colored-binary-partitions/) | See the linked proof for the precise statement. | See dossier. |

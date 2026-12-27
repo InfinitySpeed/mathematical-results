@@ -60,6 +60,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Algebraic combinatorics
 
+- [Tooth-augmented hypergraph sector theorem](../combinatorics/algebraic-combinatorics/tooth-augmented-hypergraphs/)
+
 - [A finite extension of Jacobi–Stirling descent real-rootedness](../combinatorics/algebraic-combinatorics/jacobi-stirling-real-roots/)
 - [The unique maximum MVP parking fibers at sizes 11 and 12](../combinatorics/algebraic-combinatorics/mvp-parking-maxima/)
 - [Exact two-step dilation valuations for 5, 9 and 15 colored binary partitions](../combinatorics/algebraic-combinatorics/odd-colored-binary-partitions/)
