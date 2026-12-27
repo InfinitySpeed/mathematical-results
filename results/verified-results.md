@@ -125,6 +125,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Equal-gradient planar patches](../graph-theory/graph-invariants/equal-gradient-planar-patches/) | Arbitrarily large universal equal-gradient multiplicities; linear-size constructions. | Nie's Conjecture 2; priority provisional. |
+| [Saturation nonconvergence gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/) | Guaranteed gap 1/58 → 1/29, and arbitrarily highly connected forbidden graphs. | Specific Lu–Pan–Zhang graph and extensions; not global optimality. |
 | [Arbitrary five-wire rewiring](../graph-theory/colouring/archdeacon-jaeger/arbitrary-five-wire-twists/README.md) | Uniform verified gluing for arbitrary permutations of the five wires in the stated tower. | See dossier. |
 | [Arbitrary small-snark substitutions](../graph-theory/colouring/archdeacon-jaeger/arbitrary-snark-substitutions/README.md) | All 375 disjoint Sn7 pairs and their three wirings, and the stated assembly consequences. | See dossier. |
 | [Archdeacon–Jaeger boundary gluing](../graph-theory/colouring/archdeacon-jaeger/boundary-gluing/README.md) | Arbitrary pairing of planar disk 4-poles and explicit universal balanced boundary fragments. | See dossier. |

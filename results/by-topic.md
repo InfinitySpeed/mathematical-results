@@ -236,6 +236,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Extremal graph theory
 
+- [Saturation nonconvergence gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/)
+
 - [Smaller explicit counterexamples to the modulus-six AFK bound](../graph-theory/extremal-graphs/afk-modulus-six/)
 - [Caccetta–Häggkvist: weighted extensions of the extremal circulant](../graph-theory/extremal-graphs/caccetta-haeggkvist-circulant-extensions/)
 - [Conway’s 99-graph: at most 111 rook grids](../graph-theory/extremal-graphs/conway-99/)
@@ -255,6 +257,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Zarankiewicz numbers](../graph-theory/extremal-graphs/zarankiewicz/)
 
 ### Graph invariants
+
+- [Universal equal-gradient planar patches](../graph-theory/graph-invariants/equal-gradient-planar-patches/)
 
 - [Bilu–Linial signings](../graph-theory/graph-invariants/bilu-linial/)
 - [Domination in cubic graphs](../graph-theory/graph-invariants/cubic-domination/)

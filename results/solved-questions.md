@@ -8,6 +8,7 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Nie: Conjecture 2](../graph-theory/graph-invariants/equal-gradient-planar-patches/) | Universal equal gradients on arbitrarily many distinct directed edges of simple 3-connected disk maps. | No optimal patch-size constant or priority guarantee. |
 | [Liu: three-move subtraction games](../combinatorics/games/liu-three-move-subtraction/) | Sharp uniform upper bound five on inclusion-minimal tables. | Pure periodicity and shortest cardinality three. |
 | [Si: Conjecture 1.5](../combinatorics/extremal-combinatorics/si-strong-lubell/) | Exact strong Lubell bound, with equality. | The stated induced-poset constraint. |
 | [Roldán-Pensado: Question 3](../geometry/discrete-geometry/alternating-tverberg-linear-bound/) | Joint order O(dr), including tolerance bound. | Questions 1 and 2 remain open. |

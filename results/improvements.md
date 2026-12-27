@@ -8,6 +8,7 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Saturation gap](../graph-theory/extremal-graphs/saturation-gap-counterexample/) | Guaranteed gap 1/58 → 1/29, at the same graph. | Not the first disproof of Tuza's conjecture; global limsup open. |
 | [Alternating Tverberg](../geometry/discrete-geometry/alternating-tverberg-linear-bound/) | O(dr min(d,r)) → O(dr), jointly in d and r. | Question 3; constant not claimed optimal. |
 | [Exact hyperplane covers](../geometry/discrete-geometry/exact-hyperplane-cover/) | Asymptotic coefficient 2000 → <24.638. | Asymptotic comparison; optimum open. |
 | [Kneser pebbling](../graph-theory/pebbling/kneser-pebbling/) | Uniform asymptotic ratio one, with sublinear error on odd graphs. | Exact Class 0 conjecture open. |
