@@ -6,5 +6,6 @@ Discrete geometry, convexity and packings.
 
 | Subject | Dossiers |
 | :--- | ---: |
-| [Discrete geometry](discrete-geometry/) | 13 |
+| [Discrete geometry](discrete-geometry/) | 15 |
 | [Packing](packing/) | 4 |
+| [Convexity](convexity/) | 1 |
