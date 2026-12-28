@@ -2,7 +2,7 @@
 
 AI-assisted mathematical preprint, strengthened edition. Not peer reviewed.
 
-[Manuscript (PDF)](manuscript.pdf) · [LaTeX source](manuscript.tex) · [Formal proofs](lean/) · [Verification scope](verification.md)
+[Manuscript (PDF)](manuscript.pdf) · [LaTeX source](manuscript.tex) · [Formal proofs](lean/) · [Verification scope](verification.md) · [Zenodo v1](https://doi.org/10.5281/zenodo.25722724)
 
 ## Main theorem
 
