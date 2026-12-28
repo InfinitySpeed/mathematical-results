@@ -1,0 +1,19 @@
+function assert(x,m){if(!x)throw Error(m)}
+function perms(n){let out=[],used=new Uint8Array(n),p=[];function f(){if(p.length===n){out.push(p.slice());return}for(let i=0;i<n;i++)if(!used[i]){used[i]=1;p.push(i);f();p.pop();used[i]=0}}f();return out}
+function minimal(P,S){let r=P[0].length;for(let i=0;i<r-1;i++){let ok=true;for(let j=0;j<P.length;j++)ok&&=(S[j][i]===S[j][i+1]&&P[j][i+1]-P[j][i]===S[j][i]);if(ok)return false}return true}
+function expand(P,S,C){const r=C.length,n=C.reduce((a,b)=>a+b,0),A=[];for(let j=0;j<P.length;j++){let off=new Int32Array(r);for(let i=0;i<r;i++)for(let k=0;k<r;k++)if(P[j][k]<P[j][i])off[i]+=C[k];const row=[];for(let i=0;i<r;i++)for(let x=0;x<C[i];x++)row.push(off[i]+(S[j][i]===1?x:C[i]-1-x));assert(row.length===n&&new Set(row).size===n,"permutation");A.push(row)}return A}
+function runCounts(A){const n=A[0].length;if(!n)return[];let out=[],start=0;for(let i=0;i<n-1;i++)if(A.some(v=>Math.abs(v[i+1]-v[i])!==1)){out.push(i+1-start);start=i+1}out.push(n-start);return out}
+function comps(n,r,fn,cur=[]){if(r===1){if(n>=2)fn(cur.concat(n));return}for(let x=2;x<=n-2*(r-1);x++)comps(n-x,r-1,fn,cur.concat(x))}
+function cellgrid(P,S,anchor){const r=P[0].length,d=P.length+1,W=100,axis=[anchor.slice()];for(let j=0;j<d-1;j++)axis.push(anchor.map(x=>{let i=Math.floor(x/W),z=x-i*W;return P[j][i]*W+(S[j][i]===1?z:W-z)}));
+const sorted=axis.map(a=>a.slice().sort((x,y)=>x-y)),id=(x,A)=>A.filter(z=>z<x).length,out=new Set();let cuts=0;
+for(let i=0;i<r;i++){let cut=[0,W];for(let x of axis[0])if(x>i*W&&x<(i+1)*W)cut.push(x-i*W);for(let j=0;j<d-1;j++)for(let y of sorted[j+1])if(y>P[j][i]*W&&y<(P[j][i]+1)*W){let z=y-P[j][i]*W;cut.push(S[j][i]===1?z:W-z)}cut=[...new Set(cut)].sort((a,b)=>a-b);for(let a=0;a<cut.length-1;a++){const x=(cut[a]+cut[a+1])/2,coords=[id(i*W+x,sorted[0])];for(let j=0;j<d-1;j++)coords.push(id(P[j][i]*W+(S[j][i]===1?x:W-x),sorted[j+1]));out.add(coords.join(","));cuts++}}
+const rank=axis.slice(1).map(A=>A.map(x=>id(x,sorted[axis.indexOf(A)])));const runs=runCounts(rank);
+return{e:out.size,cuts,runs:runs.length}}
+let templates=0,minimalCases=0,compositions=0,rankEntries=0,grids=0,rows=[];
+for(let r=1;r<=5;r++){let ctr=[0,0,0,0];for(let p of perms(r))for(let mask=0;mask<1<<r;mask++){templates++;ctr[0]++;let s=Array.from({length:r},(_,i)=>mask&(1<<i)?1:-1),P=[p],S=[s];if(!minimal(P,S))continue;minimalCases++;ctr[1]++;const g=cellgrid(P,S,Array.from({length:r},(_,i)=>100*i+50));assert(g.e===2*r,"grid exact "+[r,p,s,g.e]);grids++;ctr[2]++;
+for(let n=2*r;n<=2*r+3;n++)comps(n,r,C=>{const R=expand(P,S,C),D=runCounts(R);assert(D.join()===C.join(),"recover "+[p,s,C,D]);compositions++;ctr[3]++;rankEntries+=n})}rows.push({r,ctr})}
+let seed=8138;function rand(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+function permRandom(n){let a=Array.from({length:n},(_,i)=>i);for(let i=n-1;i>0;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+let randomCases=0,randomGrids=0;for(let it=0;it<500;it++){let r=2+rand(12),d=2+rand(4),P=Array.from({length:d-1},()=>permRandom(r)),S=Array.from({length:d-1},()=>Array.from({length:r},()=>rand(7)<3?1:-1));if(!minimal(P,S))continue;let C=Array.from({length:r},()=>2+rand(10)),R=expand(P,S,C);assert(runCounts(R).join()===C.join(),"joint runs");randomCases++;rankEntries+=C.reduce((a,b)=>a+b,0)*(d-1);
+let mid=Array.from({length:r},(_,i)=>100*i+50),g=cellgrid(P,S,mid);assert(g.e===2*r,"joint exact grid");randomGrids++;let k=2+rand(Math.min(30,r*10)),A=new Set();while(A.size<k){let x=rand(100*r);if(x%100!==0)A.add(x)}let h=cellgrid(P,S,[...A].sort((a,b)=>a-b));assert(h.e>=k+h.runs&&h.e<=k+r,"joint arbitrary lower/upper "+JSON.stringify({d,r,k,h}));randomGrids++}
+console.log(JSON.stringify({templates,minimalCases,compositions,rankEntries,grids,randomCases,randomGrids,rows}));
