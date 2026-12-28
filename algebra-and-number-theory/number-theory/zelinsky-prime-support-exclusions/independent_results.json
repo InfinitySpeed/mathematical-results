@@ -1,0 +1,282 @@
+{
+  "1200ind5-9": {
+    "start": [
+      5
+    ],
+    "k": 9,
+    "count": [
+      0,
+      1,
+      4,
+      8,
+      12,
+      10,
+      14,
+      28,
+      0,
+      0
+    ],
+    "prefixTests": 130,
+    "tailRoots": 29,
+    "boxes": 29,
+    "rootX": "956",
+    "excluded": "954",
+    "scans": "2",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind5-10": {
+    "start": [
+      5
+    ],
+    "k": 10,
+    "count": [
+      0,
+      1,
+      5,
+      11,
+      14,
+      17,
+      28,
+      65,
+      427,
+      0,
+      0
+    ],
+    "prefixTests": 1037,
+    "tailRoots": 421,
+    "boxes": 421,
+    "rootX": "793045",
+    "excluded": "792941",
+    "scans": "104",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind5-11": {
+    "start": [
+      5
+    ],
+    "k": 11,
+    "count": [
+      0,
+      1,
+      5,
+      12,
+      24,
+      37,
+      63,
+      131,
+      797,
+      162854,
+      0,
+      0
+    ],
+    "prefixTests": 276387,
+    "tailRoots": 162784,
+    "boxes": 226093,
+    "rootX": "291138974474",
+    "excluded": "291138033057",
+    "scans": "941417",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind3-11-9": {
+    "start": [
+      3,
+      11
+    ],
+    "k": 9,
+    "count": [
+      0,
+      0,
+      1,
+      5,
+      22,
+      78,
+      386,
+      6342,
+      0,
+      0
+    ],
+    "prefixTests": 9283,
+    "tailRoots": 6282,
+    "boxes": 25797,
+    "rootX": "66682559",
+    "excluded": "65243145",
+    "scans": "1439414",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind3-13-9": {
+    "start": [
+      3,
+      13
+    ],
+    "k": 9,
+    "count": [
+      0,
+      0,
+      1,
+      5,
+      14,
+      33,
+      74,
+      267,
+      0,
+      0
+    ],
+    "prefixTests": 577,
+    "tailRoots": 251,
+    "boxes": 263,
+    "rootX": "12128",
+    "excluded": "4164",
+    "scans": "7964",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind3-17-9": {
+    "start": [
+      3,
+      17
+    ],
+    "k": 9,
+    "count": [
+      0,
+      0,
+      1,
+      4,
+      6,
+      5,
+      7,
+      8,
+      0,
+      0
+    ],
+    "prefixTests": 38,
+    "tailRoots": 7,
+    "boxes": 7,
+    "rootX": "31",
+    "excluded": "13",
+    "scans": "18",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind3-19-9": {
+    "start": [
+      3,
+      19
+    ],
+    "k": 9,
+    "count": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefixTests": 7,
+    "tailRoots": 0,
+    "boxes": 0,
+    "rootX": "0",
+    "excluded": "0",
+    "scans": "0",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind3-23-9": {
+    "start": [
+      3,
+      23
+    ],
+    "k": 9,
+    "count": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefixTests": 3,
+    "tailRoots": 0,
+    "boxes": 0,
+    "rootX": "0",
+    "excluded": "0",
+    "scans": "0",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind3-29-9": {
+    "start": [
+      3,
+      29
+    ],
+    "k": 9,
+    "count": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefixTests": 1,
+    "tailRoots": 0,
+    "boxes": 0,
+    "rootX": "0",
+    "excluded": "0",
+    "scans": "0",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  },
+  "1200ind3-31-9": {
+    "start": [
+      3,
+      31
+    ],
+    "k": 9,
+    "count": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefixTests": 0,
+    "tailRoots": 0,
+    "boxes": 0,
+    "rootX": "0",
+    "excluded": "0",
+    "scans": "0",
+    "divhits": 0,
+    "candidates": [],
+    "unknown": 0
+  }
+}
