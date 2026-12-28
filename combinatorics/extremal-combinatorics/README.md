@@ -14,3 +14,6 @@
 - [Archived reproduction: width-13 snake polyominoes](snake-polyomino-width-13/)
 - [Sharp thin and wide boxes for 2-comparable triples](strict-two-comparable-triples/)
 - [Sharp minimal vertex-cover weight by deficit](minimal-vertex-cover-weights/)
+- [Sequential Harper flow](sequential-harper-flow/)
+- [Hypercube bootstrap tree census](hypercube-bootstrap-tree-census/)
+- [Nonmixed gap periodicity](nonmixed-gap-periodicity/)
