@@ -9,3 +9,6 @@
 - [Polytopal order transfers and eventual polygon Ehrhart signs](polytopal-order-transfer/)
 - [Stanley’s tree-distinguishing problem: exact cut-depth transfer](stanley-tree-cut-depth/)
 - [Pattern-avoiding injective-word complexes](pattern-avoiding-injective-words/)
+- [Circulant greedy shelling](circulant-greedy-shelling/)
+- [Marked intervals in Dyck paths](dyck-marked-intervals/)
+- [Tooth-augmented hypergraph sector theorem](tooth-augmented-hypergraphs/)
