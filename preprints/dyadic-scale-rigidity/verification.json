@@ -1,0 +1,25 @@
+{
+  "three": [
+    {
+      "order": 4,
+      "options": 5,
+      "total": 15625,
+      "valid": 1341
+    },
+    {
+      "order": 5,
+      "options": 4,
+      "total": 1048576,
+      "valid": 15116
+    }
+  ],
+  "quotient": {
+    "order": 5,
+    "total": 1048576,
+    "valid": 50985,
+    "nontrivial": 35705
+  },
+  "gap": {
+    "randomLists": 50000
+  }
+}
