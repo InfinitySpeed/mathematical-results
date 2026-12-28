@@ -10,6 +10,10 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Algebra
 
+- [Bounded-class power equations](../algebra-and-number-theory/algebra/bounded-class-power-equation-gaps/)
+- [Simultaneous Brauer splitting](../algebra-and-number-theory/algebra/simultaneous-brauer-splitting/)
+- [Rootless determinant spectra](../algebra-and-number-theory/algebra/rootless-determinant-spectra/)
+
 - [Multiplicative-basis counts in Cⁿ](../algebra-and-number-theory/algebra/multiplicative-basis-counts/)
 
 - [Multiple tilings of symmetric groups](../algebra-and-number-theory/algebra/symmetric-group-tilings/)
@@ -41,6 +45,11 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Number theory
 
+- [Fixed-parity continued fractions](../algebra-and-number-theory/number-theory/fixed-parity-continued-fraction-products/)
+- [Binomial multishift sieve](../algebra-and-number-theory/number-theory/binomial-multishift-sieve/)
+- [Zelinsky prime-support exclusions](../algebra-and-number-theory/number-theory/zelinsky-prime-support-exclusions/)
+- [Practical divisor representation length](../algebra-and-number-theory/number-theory/practical-divisor-representation-length/)
+
 - [A sharper finite-field gadget for the Erdős–Turán additive-basis problem](../algebra-and-number-theory/number-theory/additive-basis-quadratic-gadget/)
 - [Collatz cycle shapes](../algebra-and-number-theory/number-theory/collatz-cycle-shapes/)
 - [Sharp leading term for the unit-gap consecutive-sum extremum](../algebra-and-number-theory/number-theory/consecutive-sums-unit-gap/)
@@ -67,6 +76,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 [Combinatorics overview](../combinatorics/)
 
 ### Algebraic combinatorics
+
+- [Circulant greedy shelling](../combinatorics/algebraic-combinatorics/circulant-greedy-shelling/)
 
 - [Pattern-avoiding injective-word complexes](../combinatorics/algebraic-combinatorics/pattern-avoiding-injective-words/)
 
@@ -98,6 +109,10 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Coding theory and testing
 
+- [Hexagonal de Bruijn tori](../combinatorics/codes-and-testing/hexagonal-de-bruijn/)
+- [Ternary separating codes](../combinatorics/codes-and-testing/ternary-separating-codes/)
+- [Fix-free Kraft extensions](../combinatorics/codes-and-testing/fix-free-kraft-extensions/)
+
 - [Binary non-overlapping codes](../combinatorics/codes-and-testing/binary-non-overlapping-codes/)
 - [Binary orientable sequences](../combinatorics/codes-and-testing/binary-orientable-sequences/)
 - [A binary constant-weight code of size 39 for A(30,14,12)](../combinatorics/codes-and-testing/constant-weight-a30-14-12/)
@@ -111,6 +126,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Designs
 
+- [Orthogonal-array existence threshold](../combinatorics/designs/orthogonal-array-threshold/)
+
 - [Only a cyclic 3-lift can realize the open symmetric configuration 75_9](../combinatorics/designs/configuration-75-9/)
 - [Covering arrays](../combinatorics/designs/covering-arrays/)
 - [Covering designs](../combinatorics/designs/covering-designs/)
@@ -121,6 +138,10 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Social Golfer schedules](../combinatorics/designs/social-golfer/)
 
 ### Extremal combinatorics
+
+- [Sequential Harper flow](../combinatorics/extremal-combinatorics/sequential-harper-flow/)
+- [Hypercube bootstrap tree census](../combinatorics/extremal-combinatorics/hypercube-bootstrap-tree-census/)
+- [Nonmixed gap periodicity](../combinatorics/extremal-combinatorics/nonmixed-gap-periodicity/)
 
 - [Sharp minimal vertex-cover weight by deficit](../combinatorics/extremal-combinatorics/minimal-vertex-cover-weights/)
 
@@ -153,11 +174,17 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 - [Cyclic three-sided matching: exact systems of tops and size-six robustness](../combinatorics/matching/cyclic-stable-matching-six/)
 
+### Matroid theory
+
+- [Non-entropic matroid faces](../combinatorics/matroids/non-entropic-matroid-faces/)
+
 ### Oriented matroids
 
 - [Rank-three sweep acycloids and the sharp six-letter obstruction](../combinatorics/oriented-matroids/rank-three-sweep-acycloids/)
 
 ### Permutations
+
+- [Nonlifted Ulam anticodes](../combinatorics/permutations/ulam-outsider-anticodes/)
 
 - [Exact finite packing of 2413 and an all-order bound](../combinatorics/permutations/2413-permutation-packing/)
 - [Binary X-rays at bounded Landau slack](../combinatorics/permutations/binary-xrays-landau-slack/)
@@ -166,6 +193,9 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Algebraic versus non-D-finite separable mesh distributions](../combinatorics/permutations/separable-mesh-distributions/)
 
 ### Probability
+
+- [Three-level sampling log-concavity](../combinatorics/probability/three-level-sampling-logconcavity/)
+- [Permuton sampling entropy](../combinatorics/probability/permuton-sampling-entropy/)
 
 - [Letac's unfair-dice conjecture through 14 total support labels](../combinatorics/probability/letac-unfair-dice/)
 
@@ -176,6 +206,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Prescribed numbers of polyomino tilings of a square](../combinatorics/puzzles/prescribed-square-polyomino-tilings/)
 
 ### Ramsey theory
+
+- [Wild matching block transfer](../combinatorics/ramsey-theory/wild-matching-block-transfer/)
 
 - [Anti van der waerden dominating](../combinatorics/ramsey-theory/anti-van-der-waerden-dominating/)
 - [Density Hales–Jewett](../combinatorics/ramsey-theory/density-hales-jewett/)
@@ -206,6 +238,9 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Discrete geometry
 
+- [Positive bases of size 2n−2](../geometry/discrete-geometry/positive-bases-cosine-measure/)
+- [Spanned-plank bounds](../geometry/discrete-geometry/spanned-plank-bounds/)
+
 - [A joint linear bound for alternating Tverberg partitions](../geometry/discrete-geometry/alternating-tverberg-linear-bound/)
 - [Linear-dimensional isolated crossing-free partitions](../geometry/discrete-geometry/crossing-free-linear-lift/)
 - [A smaller asymptotic constant for exact hyperplane covers of the cube](../geometry/discrete-geometry/exact-hyperplane-cover/)
@@ -220,6 +255,10 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Arbitrary-width spherical zone–inradius bounds from signed Gram blocks](../geometry/discrete-geometry/spherical-zone-inradius/)
 - [Unit-distance graphs](../geometry/discrete-geometry/unit-distance/)
 
+### Convexity
+
+- [Three-body Godbersen equality](../geometry/convexity/three-body-godbersen-equality/)
+
 ### Packing
 
 - [A sharp moment certificate and affine optimization for Kelvin foams](../geometry/packing/foam-affine-moment/)
@@ -233,6 +272,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Graph colouring and flows
 
+- [Stable hypergraph recolouring](../graph-theory/colouring/hypergraph-stable-recolouring/)
+
 - [Archdeacon jaeger](../graph-theory/colouring/archdeacon-jaeger/)
 - [Dichromatic graphs](../graph-theory/colouring/dichromatic/)
 - [An asymptotic 4/3 lower bound for equitable coloring of block graphs](../graph-theory/colouring/equitable-block-multiplicative/)
@@ -241,6 +282,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Strong six-edge-colourings of generalized Petersen and other I-graph truncations](../graph-theory/colouring/strong-igraph-truncations/)
 
 ### Domination
+
+- [Unbalanced three-token domination](../graph-theory/domination/unbalanced-three-token-domination/)
 
 - [Sublinear Grundy total domination at arbitrary prescribed girth](../graph-theory/domination/grundy-total-projective-planes/)
 - [Integer domination on grid strips: a Lucas-number obstruction and new exact widths](../graph-theory/domination/integer-grid-domination/)
@@ -255,6 +298,9 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Exact genus of the Markoff graph modulo 5](../graph-theory/embeddings/markoff-graph-genus/)
 
 ### Extremal graph theory
+
+- [Connected cubic edge partitions](../graph-theory/extremal-graphs/connected-cubic-edge-partitions/)
+- [Balanced three-partitions of triangle-free graphs](../graph-theory/extremal-graphs/balanced-three-partitions/)
 
 - [Linear-size connected edge partition obstructions](../graph-theory/extremal-graphs/connected-edge-partitions/)
 
@@ -281,6 +327,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Zarankiewicz numbers](../graph-theory/extremal-graphs/zarankiewicz/)
 
 ### Graph invariants
+
+- [Eulerian arborescence fluctuations](../graph-theory/graph-invariants/eulerian-arborescence-fluctuations/)
 
 - [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/)
 
@@ -321,6 +369,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Tournaments
 
+- [Shifted transitive tournament partitions](../graph-theory/tournaments/shifted-transitive-partitions/)
+
 - [Directed triangles in tournament completions: exact spectra and complexity](../graph-theory/tournaments/tournament-triangle-completions/)
 
 ## Optimization
@@ -348,6 +398,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [The exact logarithmic-response equilibrium count for 2-by-m games](../optimization/game-theory/logit-qre-2xm/)
 
 ### Integer programming
+
+- [Totally equimodular matrices](../optimization/integer-programming/totally-equimodular-matrices/)
 
 - [Exponential approximation hardness for cubic minimization on the integer orthant](../optimization/integer-programming/cubic-orthant-approximation/)
 
