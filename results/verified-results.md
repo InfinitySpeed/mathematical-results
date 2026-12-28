@@ -8,6 +8,13 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Fixed-parity continued fractions](../algebra-and-number-theory/number-theory/fixed-parity-continued-fraction-products/) | Explicit rational target families for products with even digits two | Unrestricted real problem open. |
+| [Bounded-class power equations](../algebra-and-number-theory/algebra/bounded-class-power-equation-gaps/) | Prime-sensitive gap D_p(c), sharp for stated p-power classes | Class/exponent conditions apply. |
+| [Binomial multishift sieve](../algebra-and-number-theory/number-theory/binomial-multishift-sieve/) | Stronger complementary-divisor restrictions and certified finite rectangle | Erdős #1094 remains open. |
+| [Zelinsky prime-support exclusions](../algebra-and-number-theory/number-theory/zelinsky-prime-support-exclusions/) | ≤11 primes require 3; nine-prime supports start 3,5 or 3,7 | Restricted finite exclusions only. |
+| [Practical divisor representation length](../algebra-and-number-theory/number-theory/practical-divisor-representation-length/) | Sharp-scale maximum and stronger uniform lower bound | Exact maximum remains conditional at indicated endpoints. |
+| [Simultaneous Brauer splitting](../algebra-and-number-theory/algebra/simultaneous-brauer-splitting/) | Exact alternating-form detector number r; three classes suffice and are necessary in odd rank | Stated finite-field and exponent conditions. |
+| [Rootless determinant spectra](../algebra-and-number-theory/algebra/rootless-determinant-spectra/) | Exact rank 3,4,22,23 spectra and symmetry obstruction | Classical constructions credited; read precise conditions. |
 | [Exact three-row odd permanent ratio](../algebra-and-number-theory/analysis/odd-permanent-ratio/) | Unique optimizing orbit, with 2.69577193915 < C₃ < 2.69577193921. | Computer-assisted global certificate; Nguyen’s numerical candidate credited, general odd dimensions open. |
 | [Multiplicative-basis counts in Cⁿ](../algebra-and-number-theory/algebra/multiplicative-basis-counts/) | Exact all-n affine-diagram enumeration; N(C⁶)=267075; N(Cⁿ)=2^{Θ(n^{3/2})}. | Source semilattice description credited; equality with maximal M(n) remains open. |
 | [Multiple tilings of symmetric groups](../algebra-and-number-theory/algebra/symmetric-group-tilings/) | Complete classification of conjugacy-class/subgroup multiple tilings in Sₙ; exact full-cycle wreath-product enumeration. | Fang–Yang Problem 1.1; Problem 1.2 remains open, priority provisional. |
@@ -47,6 +54,19 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Hexagonal de Bruijn tori](../combinatorics/codes-and-testing/hexagonal-de-bruijn/) | Construction for every prime power and every maximal hexagonal anticode | Etzion–Chee §IX existence question. |
+| [Non-entropic matroid faces](../combinatorics/matroids/non-entropic-matroid-faces/) | Explicit two-dimensional face with non-entropic extreme rays and entropic interior segment | Both He–Chen existence questions; q≥291 construction. |
+| [Sequential Harper flow](../combinatorics/extremal-combinatorics/sequential-harper-flow/) | Sharp central edge asymptotic ((3/2)log n+O(1))/n | Sequential product flow, not halving flow. |
+| [Ternary separating codes](../combinatorics/codes-and-testing/ternary-separating-codes/) | Case I exponential upper base 2.683445→2.5872 | Not general sunflower closure. |
+| [Three-level sampling log-concavity](../combinatorics/probability/three-level-sampling-logconcavity/) | Exact iff A²≥BC, weighted extension and equality | Three-level populations only. |
+| [Wild matching block transfer](../combinatorics/ramsey-theory/wild-matching-block-transfer/) | Root-universal block and apex-forest transfer, prism criterion | Earlier special cases credited; conjecture open. |
+| [Nonlifted Ulam anticodes](../combinatorics/permutations/ulam-outsider-anticodes/) | Exact maximum 6(n−2) for n≥24789; equality and n=5…12 | Intermediate orders open. |
+| [Hypercube bootstrap tree census](../combinatorics/extremal-combinatorics/hypercube-bootstrap-tree-census/) | 199 tree-shape classification, sharp thresholds for 129 productive shapes | Generic single-copy scope; prior shapes credited. |
+| [Nonmixed gap periodicity](../combinatorics/extremal-combinatorics/nonmixed-gap-periodicity/) | Exact minimum optimal period and rigidity at adjacent residues | Known density formula credited. |
+| [Circulant greedy shelling](../combinatorics/algebraic-combinatorics/circulant-greedy-shelling/) | Exact s=16 verification and obstruction to raw uniform contextual lex priorities | Adaptive greedy conjecture not refuted. |
+| [Permuton sampling entropy](../combinatorics/probability/permuton-sampling-entropy/) | Rényi logarithmic-growth classification and mixture phase separation | Prior Shannon results excluded. |
+| [Fix-free Kraft extensions](../combinatorics/codes-and-testing/fix-free-kraft-extensions/) | Two-length seed extension in enlarged gap band and quadratic adjacent-layer threshold | Universal three-quarter conjecture open. |
+| [Orthogonal-array existence threshold](../combinatorics/designs/orthogonal-array-threshold/) | Uniform OA(3,5,v) sufficient threshold 160,677,359→153,848,699 | New resolved family; not the optimal threshold. |
 | [Pattern-avoiding injective-word complexes](../combinatorics/algebraic-combinatorics/pattern-avoiding-injective-words/) | All-length lexicographic shelling for 3142, full length-2/3 purity and rectangular direct/skew-sum families. | Elizalde–Hanlon–Hersh Q12.2 and scoped Q12.4; arbitrary patterns not classified. |
 | [Sharp minimal vertex-cover weight by deficit](../combinatorics/extremal-combinatorics/minimal-vertex-cover-weights/) | Exact sharp 2-uniform minimum 2^{−⌊δ/2⌋}(3/4)^{δ mod 2}, with equality characterization. | Conjecture 8.2 for s=2 only; previously published finite choice thresholds excluded. |
 | [Marked Dyck intervals](../combinatorics/algebraic-combinatorics/dyck-marked-intervals/) | Exact marked composition count in every flaw class; hypergeometric independence and continuous analogues. | Original interval simplification solved; wreath decomposition open. |
@@ -120,6 +140,9 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Positive bases of size 2n−2](../geometry/discrete-geometry/positive-bases-cosine-measure/) | Exact optimal cosine measure 1/√(n+4) and equality classification | n≥5 extension; n=4 classical. |
+| [Spanned-plank bounds](../geometry/discrete-geometry/spanned-plank-bounds/) | Stronger explicit lower bounds in all dimensions and refined low-dimensional constants | Asymptotic π/2 and four-point conjectures open. |
+| [Three-body Godbersen equality](../geometry/convexity/three-body-godbersen-equality/) | Exact facial incidence, endpoints and simple-polytope classification | Nonsimple intermediate shape classification open. |
 | [Alternating Tverberg](../geometry/discrete-geometry/alternating-tverberg-linear-bound/) | Joint dependence **O(dr)** instead of O(dr min(d,r)); threshold at most rt+12d(r−1)+1. | Answers Question 3; not Questions 1 and 2. |
 | [Linear-dimensional isolated crossing-free partitions](../geometry/discrete-geometry/crossing-free-linear-lift/) | For general-position isolated k-partitions, k≥6, d≥3, a construction with at most min(k ceil((d+1)/2)−1_{d even}, 2k+6(d−3)) points improves the authors' exponential-size construction k 2^(d−2). The balanced non-singleton minimum is exact; the unrestricted non-singleton class has optimal order Θ(k+d). | 24 primary works screened. The source's surrounded six-line system and stability argument are credited. No solution of k=4,5 or exact unequal-part optimum is claimed. Earlier talk material was not accessible. |
 | [Exact hyperplane covers](../geometry/discrete-geometry/exact-hyperplane-cover/) | Worst-case asymptotic upper coefficient **<24.638**, versus published explicit 2000. | Asymptotic comparison; optimal constant remains open. |
@@ -135,6 +158,12 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Connected cubic edge partitions](../graph-theory/extremal-graphs/connected-cubic-edge-partitions/) | Every 3-edge-connected cubic graph admits connected 6-edge pieces with at most one remainder | Positive classes; unrestricted conjecture refuted elsewhere. |
+| [Shifted transitive tournament partitions](../graph-theory/tournaments/shifted-transitive-partitions/) | New odd-k exact exclusions and residue/divisor restrictions | No unrestricted closure. |
+| [Unbalanced three-token domination](../graph-theory/domination/unbalanced-three-token-domination/) | Exact fixed-shore size three, uniform second-order asymptotic | All-aspect leading term credited elsewhere. |
+| [Stable hypergraph recolouring](../graph-theory/colouring/hypergraph-stable-recolouring/) | Exact weighted precedence formula, sharp diameter, hardness | Unlimited-palette and stated rank conditions. |
+| [Eulerian arborescence fluctuations](../graph-theory/graph-invariants/eulerian-arborescence-fluctuations/) | Uniform variance O(max⁻²), joint little-o improvement, exact fixed-width laws and maxima | Prior asymmetric counterexample credited; sharp joint rate open. |
+| [Balanced three-partitions of triangle-free graphs](../graph-theory/extremal-graphs/balanced-three-partitions/) | Exact optimum for all fixed 1≤p≤2, bipartite optimizer and eventual large-p formula | Fixed-p large-order caveat; no blanket endpoint rule. |
 | [Connected edge partitions](../graph-theory/extremal-graphs/connected-edge-partitions/) | Simple cubic bridgeless obstruction graphs of 5s or 6s edges for the stated ranges. | Earlier existence theorem credited; 3-edge-connected conjecture open. |
 | [Seven-cycle saturation](../graph-theory/extremal-graphs/seven-cycle-saturation/) | Asymptotic lower coefficient 49/44 → 137/120. | Exact density remains open. |
 | [Total clique isolation](../graph-theory/graph-invariants/total-clique-isolation/) | Sharp leading high-connectivity constant, exact transversal and symplectic constructions. | Prior overlapping results credited; full finite problem open. |
@@ -205,6 +234,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Totally equimodular matrices](../optimization/integer-programming/totally-equimodular-matrices/) | Strongly polynomial integer optimization for symmetric TE matrices, and sparse recognition classes | Pisanu §6 optimization question; general TE recognition open. |
 | [Sharp losses from nearest-neighbour pruning](../optimization/approximation/tsp-neighbour-pruning/README.md) | Sharp worst-case losses in two specified Euclidean sparsification regimes, including arbitrarily narrow strips. | See dossier. |
 | [supportcase30](../optimization/benchmarks/supportcase30-local-certificates/) | Exact upper bounds in 16 restricted refits; the 1,002-row partial witness is not a MIPLIB solution. | See dossier. |
 | [Dominant-core reduction for additive competitive equilibrium](../optimization/fair-division/additive-market-overlap/) | See the linked proof for the precise statement. | See dossier. |
