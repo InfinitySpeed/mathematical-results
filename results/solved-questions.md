@@ -8,6 +8,13 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Fang–Yang: Problem 1.1](../algebra-and-number-theory/algebra/symmetric-group-tilings/) | Complete multiple-tiling classification for arbitrary subgroups. | Problem 1.2 remains open. |
+| [Etzion–Chee: §IX](../combinatorics/codes-and-testing/hexagonal-de-bruijn/) | Every maximal hexagonal anticode admits the stated punctured torus over every prime-power alphabet. | Other torus window models not claimed. |
+| [Palaisti: §7](../algebra-and-number-theory/algebra/simultaneous-brauer-splitting/) | Exact detector size and exact number of Brauer classes in the stated odd-rank regime. | Other rank and exponent regimes as stated in the dossier. |
+| [He–Chen: §IV-E](../combinatorics/matroids/non-entropic-matroid-faces/) | Both non-entropic face existence questions answered with explicit witnesses. | No global entropy-cone classification. |
+| [Elizalde–Hanlon–Hersh: Question 12.2](../combinatorics/algebraic-combinatorics/pattern-avoiding-injective-words/) | All-order lex shelling of 3142-avoiding injective words. | Other pattern families not all settled. |
+| [Ashkenazi: Remark 4.7](../combinatorics/extremal-combinatorics/sequential-harper-flow/) | Sharp logarithmic factor of the central sequential Harper flow. | Different halving flow already known. |
+| [Pisanu: §6 symmetric TE optimization](../optimization/integer-programming/totally-equimodular-matrices/) | Strongly polynomial integer optimization for symmetric totally equimodular matrices. | General recognition remains open. |
 | [Petr–Turek: interval count simplification](../combinatorics/algebraic-combinatorics/dyck-marked-intervals/) | All-parameter one-term formula, strengthened to all flaw classes. | Wreath decompositions remain open. |
 | [Nie: Conjecture 2](../graph-theory/graph-invariants/equal-gradient-planar-patches/) | Universal equal gradients on arbitrarily many distinct directed edges of simple 3-connected disk maps. | No optimal patch-size constant or priority guarantee. |
 | [Liu: three-move subtraction games](../combinatorics/games/liu-three-move-subtraction/) | Sharp uniform upper bound five on inclusion-minimal tables. | Pure periodicity and shortest cardinality three. |
