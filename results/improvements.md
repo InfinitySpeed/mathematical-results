@@ -26,7 +26,6 @@ Values below compare the **same scope or instance**. If the competing value is a
 | [Unit distances in the plane](../geometry/discrete-geometry/unit-distance/) | With 27, 28, 29 and 30 points: upper bounds **85 → 84**, **91 → 89**, **97 → 95**, **103 → 101** | The finite cases and source assumptions are stated; the general asymptotic exponent is not improved. |
 | [Binary orientable sequences](../combinatorics/codes-and-testing/binary-orientable-sequences/) | At order 21, published construction **1,037,322 → 1,038,614**, with a matching upper certificate | At other orders, distinguish published rows from internal extensions; see dossier. |
 
-| [Binary constant-weight code A(30,14,12)](../combinatorics/codes-and-testing/constant-weight-a30-14-12/) | **36 → 39** relative to Brouwer’s table; independently checked public construction 37. | Explicit 39-word construction; submitted to the table maintainer, acceptance pending. |
 
 ## Checked candidates and internal improvements
 
