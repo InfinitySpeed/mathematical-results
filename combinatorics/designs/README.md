@@ -10,3 +10,4 @@
 - [Maximal orthogonal partial Latin pairs of order 18 require at least 112 entries](orthogonal-partial-latin-order18/)
 - [Rota's basis conjecture: completion around a common reference basis](rota-common-basis/)
 - [Social Golfer schedules](social-golfer/)
+- [Orthogonal-array existence threshold](orthogonal-array-threshold/)
