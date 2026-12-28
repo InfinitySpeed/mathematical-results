@@ -1,0 +1,16 @@
+const notify=()=>{};const run=(()=>{const D=1n<<27n,S=1n<<47n,K=60n,CE=60n*D;
+function floor(a,b){return a>=0n?a/b:-((-a+b-1n)/b)}function ceil(a,b){return a>=0n?(a+b-1n)/b:a/b}
+function series(n,d){let z0=floor(S*n,d),z1=ceil(S*n,d),l=z0,u=z1,L=0n,U=0n;for(let k=1n;k<=K;k++){L+=floor(l,k);U+=ceil(u,k);l=floor(l*z0,S);u=ceil(u*z1,S)}return[L,U+2n]}
+const log2=series(1n,2n);function log(n,d){let e=0n;while(n<d){n*=2n;e--}while(n>=2n*d){d*=2n;e++}let [a,b]=series(2n*d-n,2n*d),i=e+1n;return i>=0n?[i*log2[0]-b,i*log2[1]-a]:[i*log2[1]-b,i*log2[0]-a]}
+function per(A,B,C){return (A[0]*B[1]+A[1]*B[0])*C[2]+(A[0]*B[2]+A[2]*B[0])*C[1]+(A[1]*B[2]+A[2]*B[1])*C[0]}
+function polygon(q){let [x0,x1,y0,y1]=q,M=new Map;function add(x,y){if(x>=x0&&x<=x1&&y>=y0&&y<=y1&&x+y<=D&&x>=0&&y>=0)M.set(x+','+y,[x,y,D-x-y])}for(let x of [x0,x1]){for(let y of [y0,y1])add(x,y);add(x,D-x)}for(let y of [y0,y1])add(D-y,y);return[...M.values()]}
+const cache=new Map;function data(q){let k=q.join(','),z=cache.get(k);if(z!==undefined)return z;let P=polygon(q);if(!P.length)return null;let L=BigInt(P.length);let C=[0,1,2].map(i=>60n/L*P.reduce((s,p)=>s+p[i],0n));let grad=C.map(x=>log(CE-x,CE)),H=C.reduce((s,x,i)=>s+ceil(-(CE-x)*grad[i][0],CE),0n);let v=P.map(p=>p.reduce((s,x,i)=>{let d=60n*x-C[i];return s+ceil(d*(d<0n?grad[i][0]:grad[i][1]),CE)},0n));let out={P,C,H,v};if(cache.size>150000)cache.clear();cache.set(k,out);return out}
+function target(){let A=[[134n,33n,33n],[33n,134n,33n],[33n,33n,134n]],d=200n;return log(per(...A),d**3n)[0]+A.flat().reduce((s,x)=>s+floor(-(d-x)*log(d-x,d)[1],d),0n)}
+function range(P,i){let l=P[0][i],h=l;for(let v of P){if(v[i]<l)l=v[i];if(v[i]>h)h=v[i]}return[l,h]}
+function run(limit){let orig=[0n,D,0n,D],stack=[[orig,orig,orig]],nodes=0,discard=0,pruned=0,local=0,margin=null,tar=target(),F=[[134n,33n,33n],[33n,134n,33n],[33n,33n,134n]];
+while(stack.length&&nodes<limit){nodes++;let Q=stack.pop();if(nodes%100000===0)notify({nodes,discard,pruned,local,stack:stack.length});let I=[];let ok=true;for(let q of Q){if(q[0]+q[2]>=D){ok=false;break}let z=data(q);if(!z){ok=false;break}I.push(z)}if(!ok){discard++;continue}let [lo,mx]=range(I[0].P,0);if(I.some(t=>[0,1,2].some(j=>range(t.P,j)[0]>mx))||range(I[0].P,1)[1]<range(I[0].P,2)[0]||range(I[1].P,1)[1]<range(I[2].P,1)[0]){discard++;continue}
+if(I.every((t,i)=>t.P.every(v=>v.every((x,j)=>{let z=200n*x-D*F[i][j];return (z<0n?-z:z)<=D})))){local++;continue}
+let P0=per(...I.map(t=>t.C));if(!P0)throw Error('zero center');let u=log(P0,CE**3n)[1]+I.reduce((s,t)=>s+t.H,0n),M=null;for(let i=0;i<I[0].P.length;i++)for(let j=0;j<I[1].P.length;j++)for(let k=0;k<I[2].P.length;k++){let z=ceil(S*(60n**3n*per(I[0].P[i],I[1].P[j],I[2].P[k])-P0),P0)+I[0].v[i]+I[1].v[j]+I[2].v[k];if(M===null||z>M)M=z}u+=M;if(u<tar){pruned++;let m=tar-u;if(margin===null||m<margin)margin=m;continue}
+let r=0,c=0,w=-1n;for(let i=0;i<3;i++)for(let j of [0,2]){let z=Q[i][j+1]-Q[i][j];if(z>w){w=z;r=i;c=j}}if(w<2n)throw Error('resolution');let m=(Q[r][c]+Q[r][c+1])/2n,A=Q.slice(),B=Q.slice();A[r]=Q[r].slice();B[r]=Q[r].slice();A[r][c+1]=m;B[r][c]=m;stack.push(A,B)}
+return{nodes,discard,pruned,local,left:stack.length,margin:String(margin),scale:String(S),target:String(tar)}}
+return run;})();console.log(run(500000));
