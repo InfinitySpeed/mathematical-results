@@ -8,3 +8,4 @@
 - [Gamma positivity for polar symmetric edge polytopes of complete multipartite graphs](polar-edge-gamma/)
 - [Polytopal order transfers and eventual polygon Ehrhart signs](polytopal-order-transfer/)
 - [Stanley’s tree-distinguishing problem: exact cut-depth transfer](stanley-tree-cut-depth/)
+- [Pattern-avoiding injective-word complexes](pattern-avoiding-injective-words/)
