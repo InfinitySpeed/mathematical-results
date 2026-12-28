@@ -1,15 +1,10 @@
 # A binary constant-weight code of size 39 for A(30,14,12)
 
-**Construction.** A(30,14,12) ≥ 39. The attached code has 39 distinct
-binary words of length 30, all of weight 12, with minimum Hamming distance
-14. In particular this improves the lower bound of 36 listed in
-[Brouwer's table](https://aeb.win.tue.nl/codes/Andw.html) (distance 14,
-row 30, column 12, checked December 27, 2026) and the independently
-machine-checked 37-word [Cairn Commons construction C-179](https://cairn-commons.com/claims/C-179)
-of Kyle McCormick, December 14, 2026.
+**Verified reproduction, not a new record.** The attached code has 39 distinct binary words of length 30, all of weight 12, with minimum Hamming distance 14.
 
-The construction was obtained by AI-assisted search. Direct verification of
-all 741 unordered pairs gives the distribution:
+[Brouwer's current table](https://aeb.win.tue.nl/codes/Andw.html) gives 39–62; the 39-word lower bound is attributed to Eli Krenzke (email of December 24, 2026). The construction in this directory is coordinate-equivalent to the [Krenzke code in the table](https://aeb.win.tue.nl/codes/cwc/d14/a30.14.12.39H), as verified by the explicit permutation in [equivalence.md](equivalence.md). The earlier 36 and [Cairn Commons 37-word construction C-179](https://cairn-commons.com/claims/C-179) are historical comparisons only. No independent record, novelty, optimum or priority is claimed.
+
+Direct verification of all 741 unordered pairs gives the distribution:
 
 | Distance | Pairs |
 |---:|---:|
@@ -19,8 +14,4 @@ all 741 unordered pairs gives the distribution:
 | 20 | 39 |
 | 22 | 12 |
 
-Run `python3 verify.py` in this directory; `code.txt` is the complete
-explicit construction. The table maintainer has been sent the construction.
-External adoption is pending. No optimality or universally exhaustive
-priority claim is made. The independently published upper bound of 62 is
-not changed by this construction.
+Run `python3 verify.py` to check the explicit code in `code.txt`. The upper bound 62 is unchanged.
