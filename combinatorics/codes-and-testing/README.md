@@ -12,3 +12,6 @@
 - [The minimum local identifying code in the binary nine-cube is 64](nine-cube-local-identifying/)
 - [27-word quinary code of length 11 and distance 9](quinary-a5-11-9/)
 - [Exact ternary double covers in dimension four](ternary-double-cover/)
+- [Hexagonal de Bruijn tori](hexagonal-de-bruijn/)
+- [Ternary separating codes](ternary-separating-codes/)
+- [Fix-free Kraft extensions](fix-free-kraft-extensions/)
