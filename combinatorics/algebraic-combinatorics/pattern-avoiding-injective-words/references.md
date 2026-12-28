@@ -1,0 +1,7 @@
+# Prior work and verification
+
+- Elizalde, Hanlon and Hersh, [Complexes of pattern-avoiding injective words](https://arxiv.org/html/2610.07303v1), §6, §9 and Questions 12.2, 12.4. The source proves purity for length at most four, shellability except 3142/2413, computational shellability for those through n=10, and states descent-endpoint blockers. These are credited; the new shelling argument is the all-order forcing step.
+- Elizalde, [A non-pure complex of pattern-avoiding injective words](https://arxiv.org/abs/2612.40442v1), establishes 325614 as a nonpure singleton. Our claims do not classify all singleton patterns or arbitrary collections.
+- Jonsson and Welker, [Complexes of injective words and their commutation classes](https://msp.org/pjm/2009/243-2/pjm-v243-n2-p07-p.pdf), Pacific J. Math. 243 (2009), gives broader injective-word shelling theory; not a 3142 avoidance result.
+
+Targeted title, author, 3142/2413, shelling, purity, Github and Zenodo searches found no direct matching all-order proof in the consulted sources. Priority remains provisional. Replay of shelling through n=8: 4,351,370 face comparisons; collection census: all 64 length-three forbidden sets, 32 with finite nonextendability witnesses; direct-sum replay through n=6: 424,747 insertions across 81 pattern pairs. The archived full scripts extend these tests. No claim of peer review.
