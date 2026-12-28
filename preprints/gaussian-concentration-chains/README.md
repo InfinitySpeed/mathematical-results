@@ -2,7 +2,7 @@
 
 With an application to exact parallel sampling. AI-assisted preprint, not peer reviewed.
 
-[PDF](manuscript.pdf) · [LaTeX](manuscript.tex) · [Lean sources](lean/)
+[PDF](manuscript.pdf) · [LaTeX](manuscript.tex) · [Lean sources](lean/) · [Zenodo](https://doi.org/10.5281/zenodo.25704728)
 
 - **Theorem A.** Gaussian concentration for finite-alphabet chains with probabilities
   bounded below and variation at distance k at most C(k+1)^(-β), for every β > 1/2,
