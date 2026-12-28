@@ -1,0 +1,443 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=.78in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\EG}{Erd\H{o}s--Gy\'arf\'as}
+\newcommand{\Pow}{\{2^j:j\geq 2\}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\title[Contraction rigidity for Erd\H{o}s--Gy\'arf\'as]{Contraction Rigidity for Erd\H{o}s--Gy\'arf\'as}
+\author{InfinitySpeed}
+\date{December 28, 2026. Version 2.}
+\begin{document}
+\begin{abstract}
+We give two types of contraction obstruction for the \EG\ conjecture.
+In every smallest counterexample on $n$ vertices, each vertex of degree $d$ lies on a cycle of length $2^j+2\le n-d+2$, and on at least $\lceil d/2\rceil$ cycles of length $2^j+1$ or $2^j+2$. A packing of disjoint contractible edges and triangles of size at least $\lceil n/5\rceil$, combined with the Alon--F\"uredi cube-cover theorem, forces at least that many distinct near-power cycles. More generally, a deficiency of contraction profiles yields exponentially many contractions that remain counterexamples. For compatible multiscale path systems, we retain the sharp three-scale inequality and obtain an exact cross-weight spectrum for arbitrary positive weights. Bipartite extreme-overlap components induce a signed quotient with a mixed-weight theta obstruction; its short-edge count is $O(q^{5/4})$ on $q$ quotient vertices. The universal restrictions do not require multiscale projections. The general conjecture remains open.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+The \EG\ conjecture asks whether every finite simple graph of minimum degree at least three contains a simple cycle whose length is a power of two \cite{Erdos,Bloom}. Ducoffe and Dumitru \cite{DD} give structural restrictions on a smallest counterexample using projections onto the vertices of degree at least four. Davis \cite{Davis} couples projections at two dyadic scales and analyzes variable-length lifts. We study the overlap of several compatible projections, rather than their separate densities.
+
+The first part concerns arbitrary smallest counterexamples, without any compatible-projection assumption. The second part revises and extends the three-scale analysis of the first edition: the overlap restrictions remain sharp for private path systems, while a more general cross-weight formula produces additional signed obstructions. The two levels of generality are kept separate.
+
+\emph{Convention.} All graphs are finite and simple unless otherwise specified. A graph is dyadic-free if it has no simple cycle of length in $\Pow$. A smallest counterexample minimizes order and then size.
+
+
+\section{A global contraction obstruction}
+Throughout, let \(G\) be a smallest counterexample to the \EG{}
+conjecture, with ties broken by the number of edges. Thus \(G\) contains no
+power-of-two cycle, every smaller simple graph of minimum degree at least
+three does, and no two vertices of degree at least four are adjacent \cite[Lemma 3.2]{DD}:
+deleting their common edge would contradict the tie-breaking condition.
+Write \(n=|V(G)|\).
+
+\begin{theorem}[Rooted near-power witnesses]
+Let \(v\in V(G)\). The graph \(G[N(v)]\) is a matching together with
+isolated vertices. Write \(k_v\) for the number of its components.
+There are at least \(k_v\) distinct simple cycles through \(v\), each of
+length \(P+1\) or \(P+2\) for a power of two \(P\ge4\).
+In particular, \(v\) belongs to a cycle of length \(P+2\le n-d(v)+2\).
+\end{theorem}
+\begin{proof}
+A vertex of \(N(v)\) with two neighbours in \(N(v)\) would produce a
+four-cycle through \(v\). Take any nonempty union \(S\) of the components
+of \(G[N(v)]\), and contract \(\{v\}\cup S\) to one vertex.
+No outside vertex has two contacts with this set: an omitted neighbour
+of \(v\) has no edges to \(S\), while any non-neighbour with two contacts
+would give a four-cycle. If \(S\) contains \(p\) pairs, the boundary has
+size at least \(3(|S|+1)-2(|S|+p)=|S|+3-2p\ge3\).
+Thus the contraction is simple and has minimum degree at least three.
+It has a simple cycle of dyadic length \(P\), necessarily through the merged vertex (otherwise it is already present in \(G\)). The two contacts at the
+contracted vertex must be distinct, since otherwise the cycle lifts
+unchanged. Joining these contacts through \(v\) adds one or two edges
+and creates a simple cycle of \(G\) through \(v\).
+For \(S=N(v)\), both contacts are neighbours of \(v\), so the addition
+is exactly two and \(P\le n-d(v)\).
+
+On the \(k_v\) components, put an edge between distinct components when
+some \(P+1\)-cycle through \(v\) has its two cycle-neighbours in them.
+Let this graph have \(c\) components. Its edges represent distinct
+odd witnesses and number at least \(k_v-c\).
+For any one of these \(c\) components, contract the union of its
+neighbour blocks as above. The lift cannot add exactly one edge:
+that would yield an odd witness crossing the component. Hence it adds
+two edges; both cycle-neighbours lie in that component. This gives
+\(c\) distinct even witnesses, proving the bound. In particular every connected component of the odd-witness graph contains both ports of an even witness.
+\end{proof}
+
+\begin{theorem}[Simultaneous contraction cover]
+Let \(D_1,\ldots,D_t\) be pairwise disjoint gadgets, each either a
+triangle or an edge in no triangle. There exist at least \(t\) distinct
+simple cycles of \(G\) of lengths \(P+d\), with \(P\) a power of two,
+\(P\ge4\) and \(1\le d\le t\).
+More precisely, for every nonempty \(T\subseteq [t]\), at least \(|T|\)
+distinct eligible contraction profiles on \(T\) are necessary.
+\end{theorem}
+\begin{proof}
+Any subfamily of the gadgets may be contracted simultaneously. Outside
+contacts with an edge gadget are unique because the edge lies in no
+triangle; outside contacts with a triangle are unique by four-cycle
+exclusion. Two inter-gadget edges with distinct endpoints would form
+a four-cycle using their internal edges. Hence the quotient is simple,
+and its merged vertices have at least four external edges for an edge
+gadget and at least three for a triangle.
+For each nonempty subfamily, its quotient has a simple dyadic cycle
+of length \(P\). Lift it by using a direct internal edge precisely at
+the gadgets visited through distinct contacts. This gives a simple
+cycle of length \(m=P+d\) with \(1\le d<P\), since \(d=0\) or \(d=P\)
+would give a forbidden cycle of \(G\). In particular \(P\) is the
+unique largest power below \(m\).
+
+For a cycle \(C\) of this kind, let \(A(C)\) be the gadgets met in
+exactly two vertices whose connecting edge belongs to \(C\); let
+\(B(C)\) be the remaining gadgets met in at least two vertices.
+The cycle \(C\) is a direct-edge lift of a dyadic simple cycle in the
+contraction of subfamily \(S\) exactly when \(|S\cap A|=d\) and \(S\cap B=\varnothing\).
+Thus all nonzero Boolean vectors in \(T\) are covered by the hyperplanes
+\[
+  \sum_{i\in A\cap T}x_i+(d+1)\sum_{j\in B\cap T}x_j=d.
+\]
+None contains the origin. By the Alon--F\"uredi cube-cover theorem
+\cite{AF}, at least \(|T|\) distinct eligible profiles
+\((A\cap T,B\cap T,d)\) are needed; each arises from a distinct cycle
+after choosing one representative per profile. Take \(T=[t]\).
+\end{proof}
+
+\begin{theorem}[Linear abundance]
+There exists such a disjoint gadget family of size
+\(t\ge\lceil n/5\rceil\). Consequently \(G\) contains at least
+\(\lceil n/5\rceil\) distinct simple near-dyadic cycles as above.
+\end{theorem}
+\begin{proof}
+Choose a maximum-cardinality gadget family and let \(Y\) be its
+covered vertices, \(U=V(G)\setminus Y\).
+Every \(u\in U\) has at least two neighbours in \(Y\): each nontriangle
+incident edge must meet \(Y\), and each triangle through \(u\) has
+at least one other vertex in \(Y\). The incident triangles use disjoint
+pairs of neighbours.
+
+Call \(y\in Y\) available if it lies in an eligible gadget whose other
+vertices all lie in \(U\).
+A nonavailable high-degree vertex \(h\) has every neighbour \(u\in U\)
+in some triangle \(huy\) with \(y\in Y\) cubic: otherwise \(hu\) or the
+triangle would certify availability. For each \(u\in U\), choose two
+neighbours in \(Y\), using the pair \(h,y\) just described if \(u\)
+has any nonavailable high neighbour, and an arbitrary pair otherwise.
+Join the chosen pair in a projection \(J\) on \(Y\). The projection
+has no parallel edges by four-cycle exclusion; its edges lift to
+private paths of length two. Therefore its induced graph on available
+high vertices is 2-degenerate by the uniform-subdivision descent of
+Ducoffe--Dumitru \cite[Theorem 3.8]{DD}.
+Every high-high edge of \(J\) joins available high vertices. Their
+number is at most twice the number of such vertices.
+All remaining edges can be charged to an incident cubic vertex; the
+charge is no larger than its number of neighbours in \(U\).
+It follows that
+\[
+ n\le |Y|+2\,|\{\text{available high vertices of }Y\}|
+      +\sum_{y\in Y,\ d(y)=3}|N(y)\cap U|.
+\]
+We bound the right side gadget by gadget. In an edge gadget, its two
+endpoints have disjoint \(U\)-neighbourhoods because the edge is in no
+triangle. Both endpoints cannot be available, or their two new gadgets
+would replace the old one. A cubic endpoint with two neighbours in
+\(U\) is available: either an incident nontriangle edge works, or its
+two \(U\)-neighbours form a triangle with it. If both endpoints are
+cubic, their total charge is at most three, giving contribution at most
+five. If one is high, its own contribution including availability is
+at most three: when it is available the cubic endpoint has charge at
+most one, and when unavailable the cubic endpoint has charge at most
+two. Again the total is at most five.
+
+For a triangle gadget, at most one edge from its cubic vertices enters
+\(U\). Otherwise these distinct external edges are nontriangle edges
+with distinct \(U\)-endpoints (four-cycle exclusion), and replace the
+triangle by two gadgets. There is at most one high vertex. If it is
+available and there is a cubic edge into \(U\), its alternative gadget
+and the cubic edge are disjoint, since distinct triangle vertices have
+disjoint \(U\)-neighbourhoods; this is again impossible. Consequently
+a triangle contributes at most \(3+\max(1,2)=5\) to the right side.
+Thus \(n\le5t\). Apply the simultaneous contraction cover theorem.
+\end{proof}
+
+\paragraph{Prior work.}
+The one-edge contraction argument of Ducoffe--Dumitru
+\cite[Lemma 2.1]{DD} already forces an odd near-power
+cycle through every edge. Their Theorem 3.8 proves the
+uniform power-of-two subdivision descent used above. Fang's
+\cite[Theorem 4.4]{Fang} contracts special disjoint triangles and
+determines their exact lifting interval. The simultaneous
+Boolean-profile cover and the maximum mixed-gadget packing are the
+additional graph-theoretic ingredients here; the cube cover itself
+is classical.
+
+
+\begin{corollary}[Quantitative descent]\label{cor:descent}
+Let $G$ be any dyadic-free simple graph of minimum degree at least three, and consider a disjoint family of $t$ gadgets as in the simultaneous contraction theorem. If these gadgets admit only $r<t$ different eligible profiles, then at least $2^{t-r}-1$ nonempty subfamilies contract to strictly smaller counterexamples.
+\end{corollary}
+\begin{proof}
+The product of the $r$ affine factors defining the profiles is nonzero at the origin and vanishes exactly on the covered Boolean vectors. A nonzero function on $\{0,1\}^t$ represented by a polynomial of degree at most $r$ has support size at least $2^{t-r}$. To see this, multilinearize the polynomial and, if its degree is positive, write it as $a+x_i b$ for a variable with $b\ne0$. Induction applied to $b$, of degree at most $r-1$, gives at least $2^{t-r}$ pairs of points on which the two values differ; each pair contains a nonzero value. The constant case is immediate. The origin accounts for one uncovered vector. A nonempty uncovered vector gives an admissible contraction without a dyadic cycle, since any such cycle would have a direct-edge lift and therefore a profile. This proves the assertion.
+\end{proof}
+
+For each fixed size $k$, the Boolean cover also implies
+\[
+ \sum_{(A,B,d)}\binom{|A|}{d}\binom{t-|A|-|B|}{k-d}\ge\binom tk,
+\]
+where the sum ranges over all distinct eligible profiles, and binomial coefficients with out-of-range lower index are zero. This makes the simultaneous obstruction countable without considering the contracted cycles one at a time.
+
+\begin{corollary}[Cubic and triangle-free cases]
+If the smallest counterexample is cubic or triangle-free, a family of at least $\lceil n/4\rceil$ gadgets exists; if it is both cubic and triangle-free, the family can be chosen with $n/2$ gadgets.
+\end{corollary}
+\begin{proof}
+If $G$ is triangle-free, the argument of the linear abundance theorem also gives $n\le4t$: all gadgets are edges, availability is equivalent to having an uncovered neighbour, and at most one endpoint of a selected edge is available. Each gadget then has charge at most four. In a cubic $C_4$-free graph all triangles are vertex-disjoint. Select all $a$ triangles, then a maximal matching of $b$ edges in the remaining graph. Uncovered vertices $W$ are independent. Counting their incident edges gives $3|W|\le3a+4b$, hence $n=3a+2b+|W|\le4(a+b)$. If there are no triangles, use a perfect matching: the graph has no bridge by \cite[Corollary 2.2]{DD}, so Petersen's theorem \cite{Petersen} applies.
+\end{proof}
+
+\begin{corollary}[Simultaneous even witnesses]
+If $T$ is a set of vertices at pairwise distance at least four in a smallest counterexample, then there are at least $|T|$ distinct simple cycles of lengths $P+2d$, with $P$ dyadic, $1\le d\le |T|$ and $2d<P$. In the cubic case one can take $|T|\ge\lceil n/22\rceil$.
+\end{corollary}
+\begin{proof}
+Contract any nonempty subfamily of the closed neighbourhoods of $T$. These sets are disjoint and anticomplete, so by the rooted-contraction argument every quotient is simple and has minimum degree at least three. Lift a quotient dyadic cycle by joining its distinct contacts through their centre whenever necessary. The total addition is $2d$. The contracted vertices are independent in the quotient, so $d\le P/2$. Since $G$ is dyadic-free, $d>0$ and equality is impossible. A lifted cycle meets every selected neighbourhood either in at most one vertex or in the centre and its two consecutive cycle-neighbours. As in the simultaneous contraction cover, put $A$ equal to the indices of these clean centre passages and $B$ equal to the other indices with at least two cycle vertices; the profile equation is $\sum_{i\in A}x_i+(d+1)\sum_{j\in B}x_j=d$. The Alon--F\"uredi theorem again gives the count. A greedy distance-four packing in a cubic graph removes at most $1+3+6+12=22$ vertices at each step.
+\end{proof}
+
+\section{Three consecutive scales}
+Let $P_0,P_1,P_2$ be simple graphs on a common set $S$ of $h$ branch vertices. Fix $L=2^j$, $j\geq1$. An edge of $P_i$ represents a route of length $2^iL$. We require the following \emph{joint lifting property}: for every simple cycle in the union, and each choice of an available scale for every edge, a physical simple cycle of the total chosen length exists in the host graph. This holds, for example, if the representing paths have private interiors, all outside $S$, mutually disjoint across edges and scales. The assumption also accommodates cycle-wise flexible routes whenever total lengths and disjointness have been proved.
+
+Let $B$ consist of all edges present in at least two of the three graphs. Write $A$ for edges available at an adjacent pair of scales (including triple overlaps), and $C=E(B)\setminus A$ for edges available only at the extremes. Let $\kappa$ count the components of $B$, including isolates.
+
+\begin{theorem}[Three-scale rigidity]\label{thm:three}
+In a dyadic-free host satisfying joint lifting, every edge of $A$ is a bridge of $B$, and every simple cycle of $(S,C)$ has length divisible by three. In particular,
+\[
+\boxed{3|A|+2|C|\leq3(h-\kappa).}
+\]
+If a host consists exactly of the internally private paths representing the edges of $B$, with at most one path of each available length per edge, these two structural conditions are also sufficient for dyadic-freeness. The bound is sharp in this model.
+\end{theorem}
+
+The arithmetic underlying the theorem is as follows. All lengths in the next lemma are normalized by $L$.
+
+\begin{lemma}\label{lem:arith}
+For nonnegative integers $a,b,c$ with $a+b+c\geq3$, consider all sums obtained from $a$ choices in $\{1,2\}$, $b$ choices in $\{2,4\}$ and $c$ choices in $\{1,4\}$. If $a+b>0$, at least one sum is a power of two. If $a+b=0$, no sum is a power of two exactly when $3\mid c$.
+\end{lemma}
+\begin{proof}
+The attainable sums are
+\[
+m+i+2j+3k,\quad m=a+2b+c,\qquad
+0\leq i\leq a,\ 0\leq j\leq b,\ 0\leq k\leq c.
+\]
+If $a+b=0$, the sums range from $c$ to $4c$ in increments three. The interval contains two consecutive powers of two; their residues modulo three are 1 and 2, so a power of two is attained precisely when $3\nmid c$.
+
+Assume henceforth $a+b>0$, and let $P$ be the least power of two at least $m$. If $c=0$, the attainable sums fill $[m,2m]$ when $a>0$, and the even points of that interval otherwise. Both include $P$. If $c>0$ and either $a\geq2$ or $a,b\geq1$, the increments fill their entire integer interval. Indeed, in increasing denomination order each coin is at most one plus the total of its predecessors. The largest available sum is at least $2m$, so $P$ is attained.
+
+If $a=1,b=0$, the increments in $[0,3c+1]$ have residues 0 and 1 modulo three. When $P=m$ we are done. Otherwise $P\leq2m-2$ and both $P$ and $2P$ lie in the available interval $[m,2+4c]$. Their residues modulo three differ, so one has an allowed increment residue.
+
+If $a=0,b\geq2,c\geq1$, put $T=2b+3c$. The increments contain 0, $T$ and every integer from 2 to $T-2$. To see this, the case $(b,c)=(2,1)$ gives the interval $[2,5]$; adding a coin of value 2 or 3 preserves the assertion by taking the union with its translate. Since $0\leq P-m\leq m\leq T-2$, the only possible obstruction is $P-m=1$. In that event $2P-m=m+2$, which belongs to $[2,T-2]$ for $c\geq2$ and equals $T$ for $c=1$.
+
+Finally, if $a=0,b=1,c\geq1$, the increments in $[0,3c+2]$ have residues 0 and 2 modulo three. Unless $P=m$, the even power $P$ satisfies $P\leq2m-2$; hence $P$ and $2P$ both lie in $[m,4+4c]$. One of their increment residues is allowed. This covers every case.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:three}]
+On any simple cycle of $B$, assign an edge present at all three scales to type $\{1,2\}$. With the other edges classified by their available pairs, Lemma~\ref{lem:arith} and joint lifting rule out every cycle containing an adjacent-scale edge. The same lemma forces every remaining cycle to have order divisible by three.
+
+A graph all of whose cycles have length divisible by three has at most $3(v-k)/2$ edges, where $v$ is its order and $k$ its number of components \cite[Theorem 2]{AJMF}. For completeness, in each nontrivial 2-connected block, take an open ear decomposition. The initial cycle has length at least three; an ear of length $t$ together with two internally disjoint earlier paths of lengths $p,q$ gives $p+q,p+t,q+t\equiv0\pmod3$, so $3\mid t$. Thus each further ear adds at least two vertices. Each block satisfies $e\leq3(v-1)/2$; bridges do also, and summing over blocks and components proves the estimate. This ear observation is also used by Debski et al. \cite[Section 2.1]{DGNS}.
+Removing $|A|$ bridges from $B$ produces $\kappa+|A|$ components, consisting only of $C$ edges, and so
+\[
+|C|\leq\tfrac32(h-\kappa-|A|).
+\]
+This proves the displayed inequality.
+
+In the private-path model every simple cycle either uses two paths for a single branch edge, with total length $3L$, $5L$ or $6L$, or projects to a simple branch cycle, with one path per edge. In the latter case the bridge condition forces all edges to be of type $\{L,4L\}$, and the cycle has order divisible by three. Its normalized length is divisible by three, hence is not a power of two. This proves sufficiency.
+
+For sharpness, take a cactus of $t$ triangles sharing only cut vertices, with every triangle edge of type $\{L,4L\}$. Connect additional vertices by $a$ bridges of adjacent type. In the connected case $h=1+2t+a$ and $|C|=3t$, so equality holds. Adding isolates gives any component count; one additional extreme-type bridge gives the integer floor bound when $h-\kappa-a$ is odd. The sufficiency argument verifies the physical constructions. They have degree-two internal vertices, and are not minimal counterexamples to the conjecture.
+\end{proof}
+
+\begin{corollary}[Exact equality and block slack]
+Let $b_0$ count the bridges of $(S,C)$ and $q_0$ count its nontriangle cyclic blocks. Then
+\[
+3(h-\kappa)-3|A|-2|C|\geq b_0+3q_0.
+\]
+In particular equality in Theorem~\ref{thm:three} occurs exactly when every nontrivial block of $(S,C)$ is a triangle.
+\end{corollary}
+\begin{proof}
+After deleting the $A$ bridges, sum $3(v-1)-2e$ over blocks of the remaining graph. A bridge contributes 1. For a cyclic block an open ear decomposition starting at a cycle of length $r$ contributes $(r-3)+\sum_i(t_i-3)$, with each $t_i$ divisible by three as above. A cyclic block containing a triangle cannot be larger than that triangle, for the first additional ear would join two distinct triangle vertices whose two old paths have lengths 1 and 2. Their sum is divisible by three, but they cannot both be zero modulo three as the ear congruences require. Thus any nontriangle cyclic block begins with a cycle of length at least six. The resulting slack is at least 3 in that block. This refines the credited block estimate of \cite{AJMF,DGNS}.
+\end{proof}
+
+\begin{corollary}[Four scales]\label{cor:four}
+Suppose four consecutive dyadic projections satisfy joint lifting. The graph of edges available at at least three of the four scales is a forest.
+\end{corollary}
+\begin{proof}
+A cycle in that graph uses edges each available at least twice in the first three-scale window. Theorem~\ref{thm:three} would force each to occur only at the two extreme scales of that window. Availability at three of the four scales therefore forces the pattern $\{L,4L,8L\}$ on every cycle edge. In the second three-scale window each edge then has adjacent options $4L,8L$, again impossible.
+\end{proof}
+Thus if $n_{\geq3}$ counts these edges and their graph has $\kappa_3$ components, $n_{\geq3}\leq h-\kappa_3$. More generally for a three-scale window, let $o_{ij}=|E(P_i)\cap E(P_j)|$ and $t=|\bigcap_i E(P_i)|$. The sharp inequality becomes
+\[
+3(o_{01}+o_{12})+2o_{02}-5t\leq3(h-\kappa).
+\]
+These inequalities may be summed over overlapping windows in any hierarchy with joint lifting.
+
+\section{Arbitrary binary scale choices}
+The consecutive-window restriction does not imply that all overlaps across arbitrarily separated scales form a forest. A branch triangle with private options $\{L,2L\}$, $\{8L,16L\}$, $\{8L,16L\}$ is a counterexample in the private-path model: its normalized cycle sums are $17,18,25,26,33,34$, and parallel-option cycles have lengths $3,24$ in units of $L$.
+
+A more general exact test is available. For a branch cycle with each edge offering $2^{a_i}$ and $2^{a_i+1}$ in common dyadic units, put $M=\sum_i2^{a_i}$ and let $P$ be the least power of two at least $M$. For each $j\geq0$ put $M_j=\sum_{a_i<j}2^{a_i}$.
+
+\begin{theorem}[Scale-gap criterion]\label{thm:gap}
+A dyadic length is attainable on this cycle if and only if, for every $j\leq\log_2P$,
+\[
+M_j=0\quad\text{or}\quad M_j\geq 2^{j-1}.
+\]
+At $j=0$ interpret the condition simply as $M_0=0$.
+Consequently a dyadic-free compatible system requires a scale gap $0<M_j<2^{j-1}$ on every such cycle.
+\end{theorem}
+\begin{proof}
+The possible sums are $M$ plus subset sums of the base denominations $2^{a_i}$. The only power of two in $[M,2M]$ is $P$, except when $M$ itself is a power of two, in which case it is already attained. For a multiset of binary denominations of total $M$, a nonnegative integer $u\leq M$ is representable if and only if
+\[
+u\bmod 2^j\leq M_j
+\]
+for every $j$. Necessity follows by reduction modulo $2^j$. For sufficiency, greedily take the largest available denominations up to the target. At a level where the supply is exhausted, the sum remaining suffices by the preceding step; when the supply is not exhausted, the remainder is exactly the target residue at that level, covered by the lower-supply inequality. Continue down to unit denominations. For $u=P-M$, the residue at levels $j\leq\log_2P$ is $-M_j$ modulo $2^j$, and the inequality is equivalent to the condition stated. Higher levels are automatic since $u\leq M$. 
+\end{proof}
+
+As an immediate consequence, a cycle whose chosen base exponents contain every integer between their minimum and maximum is forbidden. For a common pair of levels with ratio $2^k$, the exact possible normalized sums on a branch cycle of order $\ell$ are $\ell+(2^k-1)i$, $0\leq i\leq\ell$. The interval $[\ell,2^k\ell]$ contains $k$ consecutive dyadic powers representing all the residues $2^r$ modulo $2^k-1$ for $0\leq r<k$. Thus such a cycle is forbidden exactly when its order is congruent to one of these residues. In particular the ratio-four case is the all-cycle-lengths-divisible-by-three condition.
+
+\section{A signed quotient for two projections}
+Let $M,F$ now denote two jointly liftable projections at lengths $L,2L$. Let $T=M\cap F$ on $h$ branch vertices, let $q$ be the number of components of $T$, and put $\sigma=2h-|E(M)|$. Contract all components of $T$ to obtain the quotient $Q$ of short edges outside $T$.
+
+\begin{theorem}[Signed overlap quotient]\label{thm:signed}
+The graph $T$ is a forest, each component is induced in both projections, and $Q$ is simple. Its edges admit binary labels such that every triangle has even label sum and every quadrilateral has odd label sum. Consequently $Q$ is diamond-free and $K_{2,3}$-free. Furthermore, let $d$ count the unordered pairs of contracted components supporting both a short and a long edge. With $e=|E(Q)|=h+q-\sigma$,
+\[
+\boxed{\frac{2e^2}{q}\leq q(q-1)-d}
+\quad(q\geq1).
+\]
+In particular, if $h>\sigma$, then $h-\sigma\leq q(\sqrt{(q-1)/2}-1)$ and $q\geq (\sqrt2(h-\sigma))^{2/3}$.
+\end{theorem}
+\begin{proof}
+On a simple branch cycle with $a$ short-only edges, $b$ long-only edges and $k$ overlap edges, the attainable normalized lengths are every integer of $[A+k,A+2k]$, where $A=a+2b$. When $A=0$, this forces a power of two, so $T$ is a forest. When $A>0$, the interval avoids powers of two exactly when
+\[
+ k=2^j-A+t,\qquad 1\leq t<A/2
+\]
+for some integer $j\geq0$ and nonnegative $k$. Indeed, the interval must lie strictly between consecutive powers $2^j$ and $2^{j+1}$; put $t=A+k-2^j$. There is no solution for $A=1,2$; for $A=3$ the value of $k$ is even, while for $A=4$ it is odd. In these cases $j\geq1$ by nonnegativity.
+
+An extra short or long edge inside an overlap tree would close a cycle with $A=1$ or 2. Two short edges between the same pair of components would close a cycle with $A=2$. Therefore the components are induced and $Q$ is simple. Colour each overlap tree with binary bipartition labels and label a cross edge by the sum modulo two of its endpoint colours. For two cross edges between the same pair of trees, their label sum is the parity of the total length of the two connecting tree paths. Hence two long edges have different labels ($A=4$) and a short and a long edge have equal labels ($A=3$). There are at most two long edges between any pair of components, and if there are two, there is no short edge on that pair.
+
+In every simple quotient cycle, expand each tree vertex into its unique connecting path, of length zero if the two cross edges meet. Distinct tree components ensure a simple cycle. The parity of $k$ is the sum of the cross-edge labels. For short-only quotient triangles and quadrilaterals, $A=3$ and $A=4$ respectively, giving the opposite parity conditions. Two triangles sharing an edge contradict them, as their symmetric difference is a quadrilateral. The three quadrilaterals of $K_{2,3}$ also contradict them, since their symmetric sum is empty. Finally, no edge of a short quotient triangle supports a long cross edge: replacing it by the equally labelled long edge changes $A$ from 3 to 4 without changing label parity.
+
+Thus any two nonadjacent vertices of $Q$ have at most two common neighbours, adjacent vertices at most one, and each of the $d$ short-plus-long pairs zero. Counting common neighbours and applying Cauchy's inequality yields
+\[
+\frac{2e^2}{q}-e
+\leq \sum_{v\in V(Q)}\binom{\deg_Q(v)}2
+\leq 2\binom q2-e-d.
+\]
+Since exactly $h-q$ forest edges were contracted, $e=h+q-\sigma$. The claimed bounds follow.
+\end{proof}
+
+The last estimate gives an explicit component-count obstruction of order $h^{2/3}$ when $\sigma=o(h)$, strengthening the bare overlap-forest restriction. It does not by itself give a new unconditional bound for minimal counterexamples.
+
+
+\section{Extreme-overlap contraction}\label{sec:extreme-quotient}
+The next theorem extends the overlap obstruction to edges available at a single scale. Put $F=P_0\cap P_2$ and remove all its bridges. Let $H_1,\ldots,H_q$ be the resulting connected components, including isolates, and let $c_*$ be the number of nonbridge edges of $F$. On contraction of the $H_i$, retain the cross edges of $P_0$ and $P_1$ in graphs $U,V$, respectively.
+
+\begin{lemma}[Exact cross-weight spectrum]\label{lem:crossweight}
+For integers $r\ge0$ and $w\ge1$, let $m=r+w$. The progression
+\[
+ \{m+3i:0\le i\le r\}
+\]
+contains a positive power of two if and only if $3\nmid m$ and there is no integer $j\ge1$ with $4j<w$ for which $m-3j$ is a positive power of two. In particular, for $w\le8$ the only extra obstruction beyond divisibility is $w\ge5$ and $m-3$ a positive power of two.
+\end{lemma}
+\begin{proof}
+If $3\mid m$ no power of two is possible. Otherwise let $Q$ be the least power of two at least $m$ with the same residue modulo three. Failure means $Q>4r+w=4m-3w$. It then follows that $Q\ge4$ and its predecessor in this residue class, $X=Q/4$, satisfies $X<m$. Write $m-X=3j$ with $j\ge1$. The failure inequality is exactly $4j<w$. Conversely, such an $X=m-3j$ is a power of two below $m$ with the correct residue, and its successor $4X$ exceeds $4m-3w\ge m$. Thus no power of the required residue lies in the progression.
+\end{proof}
+
+\begin{theorem}[Induced blocks and mixed density]\label{thm:extremequotient}
+Under the hypotheses of Theorem~\ref{thm:three}, each $H_i$ is induced in $P_0\cup P_1\cup P_2$ and all its edges have exactly the options $\{L,4L\}$. Both $U$ and $V$ are simple, $U$ is $C_4$-free, and no edge of $V$ joins the endpoints of a two-edge path of $U$. For every quotient vertex $u$,
+\[
+ d_V(u)+\sum_{v\in N_U(u)}(d_U(v)-1)\leq q-1.
+\]
+Writing $e_0=|E(P_0)|-c_*$ and $e_1=|E(P_1)|$, we obtain
+\[
+\boxed{\frac{2e_0^2}{q}-e_0+e_1\leq\binom q2}
+\quad(q\geq1),\qquad c_*\leq\tfrac32(h-q).
+\]
+\end{theorem}
+\begin{proof}
+For $1\le w\le4$, Lemma~\ref{lem:crossweight} states that the progression of possible lengths contains a power of two exactly when $3\nmid r+w$.
+
+Every cycle of $F$ has length divisible by three. Between any two vertices of a component $H_i$ there are two simple paths whose lengths sum to zero modulo three. For distinct ports, edge-Menger gives two edge-disjoint simple paths in the bridgeless component. Their concatenation (with one path reversed) is a closed trail, decomposable into edge-disjoint simple cycles of $F$. Hence its length is divisible by three. Equal ports use the zero-length path.
+
+Consider a simple quotient cycle with fixed cross-edge weights of total $w$, allowing a two-component cycle with two distinct cross edges. Expand its vertices through their $H_i$ using the preceding paths. For a total of $r$ internal edges the normalized lifts give the displayed progression. Two complementary choices produce $r,r'$ with $r+r'\equiv0\pmod3$. If $w=1,2,4$, then $r+w,r'+w$ cannot both vanish modulo three. One expanded cycle therefore has a dyadic lift. The same argument applies to an extra edge within a component, with its endpoints as the ports. The expanded branch cycles are simple; for two cross edges at least one connecting path is nonempty.
+
+An edge joining two vertices of $H_i$ but absent from $F$ is thus impossible. A triple-option edge of $F$ within $H_i$ lies on an $F$-cycle; choosing its middle option and the extreme options on the remaining $r$ edges gives $r+2\equiv1\pmod3$, again impossible. Hence the inducedness assertion follows. Two distinct short cross edges on the same component pair have total $w=2$, and two middle ones have $w=4$, proving simplicity. A short square or a triangle with two short edges and one middle edge likewise has $w=4$.
+
+For fixed $u$ the sets $N_U(v)\setminus\{u\}$ for $v\in N_U(u)$ are disjoint by square-freeness, and they avoid $N_V(u)$ by the mixed-triangle prohibition. They all lie among the $q-1$ other vertices. Sum the local inequality over $u$ and use $\sum d_U^2\geq4e_0^2/q$ and the handshaking identity. The last bound follows by summing the all-cycles-divisible-by-three bound over the $H_i$.
+\end{proof}
+
+\begin{corollary}[Exact three-unit port condition]
+For a cyclic chain of distinct $H_i$ with compatible cross-edge choices of total normalized length three, all lifts through these components avoid dyadic lengths if and only if every simple connecting path between its two ports in each $H_i$ has length divisible by three.
+\end{corollary}
+\begin{proof}
+The progression claim says that every choice of internal routes must have combined length zero modulo three. Vary one component at a time: each port-path residue is constant. The complementary pair shows that this constant is zero; the converse follows by summation.
+\end{proof}
+
+The new obstruction is strictly stronger than the overlap-only test. Take four disjoint extreme-option triangles connected by four short-only edges forming a quotient square, using the same port at three triangles and distinct ports at the fourth. Each projection separately avoids dyadic cycles (the short projection has cycles only of lengths three, five and six), and the overlap graph passes Theorem~\ref{thm:three}. Yet using the extreme edge of weight four between the distinct ports and the four cross edges gives a cycle of normalized length eight.
+
+\section{Weighted signed quotient obstruction}\label{sec:weighted}
+Assume, in addition to the hypotheses of Theorem~\ref{thm:extremequotient}, that each component $H_i$ obtained by deleting the bridges of the extreme overlap is bipartite. Fix a binary bipartition colour on each component. For a cross edge, assign the sign $(-1)^s$, where $s$ is the sum of its endpoint colours. A quotient cycle may use cross edges of any of the three normalized weights $1,2,4$, provided that they represent distinct physical edges. Its weight is their sum.
+
+\begin{theorem}[Mixed-weight theta obstruction]\label{thm:weighted}
+Every simple quotient cycle of weight five or seven has positive sign; every one of weight eight has negative sign. No theta whose three pairwise path-weight sums all lie in $\{5,7,8\}$ can occur. In particular, with $q$ quotient vertices,
+\[
+ e(U)=O(q^{5/4}),\qquad
+ e(V)\le\frac q4(1+\sqrt{8q-7}) .
+\]
+More explicitly, $e(U)\le6q^{5/4}+24q+6q^{3/4}$ for $q\ge2$.
+\end{theorem}
+\begin{proof}
+Expand the vertices of a simple quotient cycle through the corresponding components. The proof of Theorem~\ref{thm:extremequotient} supplies two choices of total internal route length $r,r'$ with $r+r'\equiv0\pmod3$. Bipartiteness makes the two lengths have the same parity, namely the sum of the cross-edge labels. If the total cross weight $w$ belongs to $\{5,7,8\}$, at least one of $r+w,r'+w$ is not divisible by three. Absence of dyadic lifts and Lemma~\ref{lem:crossweight} force that nondivisible sum to be $2^j+3$. Here $2^j\ge2$. Its internal route length therefore has even parity for $w=5,7$, and odd parity for $w=8$.
+
+Let the three positive integer path weights of a theta be $a\le b\le c$. If each of $a+b,a+c,b+c$ belongs to $\{5,7,8\}$, the possibilities are
+\[
+ (1,4,4),\quad(2,3,5),\quad(3,4,4),\quad(4,4,4).
+\]
+In each case an odd number of the pairwise sums equals eight. But the product of the signs of the three theta cycles is positive, since every edge occurs twice. This contradicts their required signs.
+
+The simple short quotient is thus $\Theta_{4,3}$-free, where the subscript means three internally disjoint paths of length four with common endpoints. The classical theta bound of Faudree and Simonovits \cite{FS} gives the stated exponent; alternatively the direct signed Tur\'an bound of Wang and Yu \cite[Theorem 3.2]{WY} gives the explicit estimate. The middle quotient has negative sign on each quadrilateral and is therefore $K_{2,3}$-free. Counting common neighbours gives the displayed middle-edge estimate, equivalently Wang and Yu's signed quadrilateral bound \cite[Theorem 4.1]{WY}.
+\end{proof}
+
+The parity obstruction for signed graphs is classical, and the extremal bounds just invoked are established results. The additional ingredient is the forced signing of the extreme-overlap quotient and the mixed-weight restriction. Earlier EG gadget spectra also yield parity constraints on fixed cores \cite{Colsen}. We do not assert sharpness of the new exponent within these particular quotients or a corresponding density bound for all minimum counterexamples.
+
+\section{Recognition and verification}
+The characterization in Theorem~\ref{thm:three} gives a practical recognition test for the exact private-path model. Bridge testing is linear in the size of the branch graph. To test whether all cycles of the extreme-only subgraph have lengths divisible by three, take any binary fundamental-cycle basis and form its edge-signature columns (one bit per basis cycle). The condition is equivalent to the multiplicity of each nonzero column being divisible by three. Indeed every cycle-space word is an edge-disjoint union of cycles. The repetition theorem for divisible codes whose divisor is coprime to the field size \cite{Kurz} gives the column condition, or one may multiply the weight equations by the binary characters and use their orthogonality modulo three; $2^\beta$ is invertible modulo three, where $\beta$ is the cycle-space dimension. Zero columns correspond to bridges and are unrestricted. This known algebraic principle makes the recognition test polynomial in the branch graph's size rather than requiring enumeration of all simple cycles.
+
+The analytic proofs above apply to unbounded orders. The supplied independent checker exhausts $15{,}625$ labelled four-vertex and $1{,}048{,}576$ five-vertex three-scale option networks, $1{,}048{,}576$ five-vertex two-scale networks, and $50{,}000$ lists of binary denominations. The extreme-overlap supplement additionally checks 10,277,769 option networks (158,908 dyadic-free), 4,000,004 arithmetic instances and 986,017 port configurations. No violation was found. These checks are not substitutes for the proofs.
+
+The Lean 4.19 companion checks the unbounded arithmetic lemma, the private path cycle-lift, the three-scale necessity theorem, the corresponding cycle-wise lifting theorem, and the four-scale cycle obstruction. A separate Lean module proves the signed triangle and square parity consequences, and rules out diamonds and $K_{2,3}$ under the explicit signed-cycle premise. The converse is also checked for a literal indexed private-path network: the cycle-parsing lemma is derived from the geometric route hypotheses, not assumed. The exact characterization is therefore machine-checked in this model, including the construction of private routing directly from the literal geometric data. The extreme-overlap module checks the progression lemma, closed-trail divisibility, complementary-route and three-unit implications, and the finite simple-graph local and global quotient bounds (including Cauchy's inequality and actual handshaking). The use of edge-Menger and passage from physical paths to the quotient conditions are the written proof above. The extremal ear-counting step, sharp constructions, scale-gap criterion, signed quotient and algorithmic corollary are written proofs unless specifically identified as machine-checked in the accompanying verification manifest. No custom axioms or admitted proofs are used in the checked files.
+
+In this second edition, an independent exact maximum-packing replay on 1,200 square-free graphs (302 cubic and 898 irregular, with independent high-degree vertices) verifies the gadget-charge inequalities. There were no discrepancies. An independent direct power enumeration checks 1,280,128 arbitrary-weight arithmetic cases. The new companion modules check the affine-cover lower bound on integer Boolean profiles, exact profile membership, the exact arbitrary-positive-cross-weight spectrum, weighted-theta sign cancellation and the middle-quotient signed quadratic estimate. The global graph packing and lift arguments, the quantitative support-count argument, and the graph-theoretic transfer of the weighted signs are written proofs, not claimed to be fully encoded in the Lean kernel. The earlier and new finite checkers test the geometric and arithmetic mechanisms, not the truth of the conjecture.
+
+\smallskip
+\noindent\textbf{Code and formal material.} The companion archive includes the Lean sources and replay instructions; the first-edition repository is \url{https://github.com/InfinitySpeed/mathematical-results/tree/main/preprints/dyadic-scale-rigidity}.
+
+\smallskip
+\noindent\textbf{Scope.} The \EG\ conjecture remains open. In particular these results neither prove the existence of three such projections in every hypothetical smallest counterexample, nor exclude all cubic graphs. The contribution is universal near-power witness abundance for smallest counterexamples, together with exact and signed restrictions for compatible route systems. No finite upper bound on the order of a counterexample is proved.
+
+\smallskip
+\noindent\textbf{Research disclosure.} This work was developed using AI-assisted mathematical research and independent computational and formal checks; it has not undergone peer review.
+
+\begin{thebibliography}{99}
+\bibitem{Erdos} P. Erd\H{o}s, Some old and new problems in various branches of combinatorics, \emph{Discrete Mathematics} \textbf{165--166} (1997), 227--231. \href{https://doi.org/10.1016/S0012-365X(96)00173-2}{DOI}.
+\bibitem{Bloom} T. F. Bloom, \emph{Erd\H{o}s Problems}, Problem 64. \url{https://www.erdosproblems.com/64}.
+\bibitem{DD} G. Ducoffe and B. Dumitru, Towards a more structured search for Erd\H{o}s--Gy\'arf\'as counter-examples, 2026. \href{https://arxiv.org/abs/2609.28594}{arXiv:2609.28594}.
+\bibitem{Davis} C. Davis and collaborating research agents, Coupled projections at two dyadic scales, research note, 12 December 2026. \href{https://github.com/1337isnot1337/solved-conjectures/blob/825d8f1ec69cfbe7a3cc6e887dadc264814c8a5a/research/erdos-gyarfas-conjecture/MIXED-LENGTH-SUBDIVISIONS.md}{Immutable source}.
+\bibitem{AJMF} S. Akbari, M. Jamaali, A. Mahmoody and S. A. Seyed Fakhari, On the size of graphs whose cycles have length divisible by a fixed integer, \emph{Australasian Journal of Combinatorics} \textbf{45} (2009), 67--72. \href{https://cs.brown.edu/people/am104/dlfi.pdf}{Article}.
+\bibitem{DGNS} M. Debski, J. Grytczuk, P. Naroski and M. Sleszynska-Nowak, Strongly proper connected coloring of graphs, \emph{Annals of Combinatorics} \textbf{28} (2024), 797--817. \href{https://doi.org/10.1007/s00026-023-00676-w}{DOI}.
+\bibitem{Kurz} S. Kurz, Lengths of divisible codes -- the missing cases, 2024. \href{https://arxiv.org/abs/2311.01947}{arXiv:2311.01947}; \href{https://doi.org/10.1007/s10623-024-01398-7}{DOI}.
+
+\bibitem{AF} N. Alon and Z. F\"uredi, Covering the cube by affine hyperplanes, \emph{European J. Combin.} \textbf{14} (1993), 79--83. \href{https://doi.org/10.1006/eujc.1993.1011}{DOI}.
+\bibitem{Fang} MathLab (C. Fang, research sponsor), Power-of-two cycles in Petersen covers and sparse graphs, 10 December 2026. \href{https://hexagonmath.org/pdf/2612.01080v1}{Hexagon:2612.01080v1}.
+\bibitem{FS} R. J. Faudree and M. Simonovits, On a class of degenerate extremal graph problems, \emph{Combinatorica} \textbf{3} (1983), 83--93. \href{https://doi.org/10.1007/BF02579343}{DOI}.
+\bibitem{WY} L. Wang and X. Yu, Balanced even cycles in signed graphs: Tur\'an bounds, double covers, and parity obstructions, 2026. \href{https://arxiv.org/abs/2609.10975}{arXiv:2609.10975}.
+\bibitem{Colsen} M. Colsen, Fixed-core parity obstructions, research archive. \href{https://github.com/mcolsen/erdos-gyarfas/blob/9a6cf9b78a30671806d5a72b6849e2889852e3b2/chat/docs/07-fixed-core-parity-obstructions.md}{Source}.
+\bibitem{Petersen} J. Petersen, Die Theorie der regul\"aren graphs, \emph{Acta Math.} \textbf{15} (1891), 193--220. \href{https://doi.org/10.1007/BF02392606}{DOI}.
+\end{thebibliography}
+\end{document}
