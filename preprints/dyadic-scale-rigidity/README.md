@@ -1,6 +1,6 @@
 # 1:2:4 Rigidity for Erdős–Gyárfás
 
-AI-assisted mathematical preprint, December 28, 2026. Not peer reviewed.
+AI-assisted mathematical preprint, strengthened edition. Not peer reviewed.
 
 [Manuscript (PDF)](manuscript.pdf) · [LaTeX source](manuscript.tex) · [Formal proofs](lean/) · [Verification scope](verification.md)
 
@@ -12,14 +12,14 @@ For three jointly liftable dyadic projections of lengths L, 2L, and 4L, an edge 
 3a + 2c ≤ 3(h − κ).
 ```
 
-The condition is necessary and sufficient in the literal internally private path model; this characterization is checked in Lean 4.19. The paper also proves a four-scale forest theorem, exact binary scale-gap criterion, a signed overlap quotient obstruction, and a sharp-case block characterization.
+The condition is necessary and sufficient in the literal internally private path model; this characterization is checked in Lean 4.19. The paper also proves a four-scale forest theorem, exact binary scale-gap criterion, a signed overlap quotient obstruction, and a sharp-case block characterization. The strengthened edition adds induced bridgeless extreme-overlap blocks, simple quotient graphs, a square-free short quotient, a mixed-triangle obstruction, an exact three-unit port condition and a coupled local/global density inequality.
 
 The general Erdős–Gyárfás conjecture remains open. The paper does not claim to solve the cubic case, or to prove that arbitrary graphs admit the simultaneous projections assumed here.
 
 ## Reproduce
 
 - Build the manuscript with `pdflatex manuscript.tex` twice.
-- Run `node verify.mjs` for finite exact checks independently of Lean.
+- Run `node verify.mjs`, `node verify-quotient-networks.mjs`, and `node verify-quotient-arithmetic.mjs` for exact finite checks independently of Lean.
 - Use Lean 4.19.0 to run each standalone file in `lean/` separately, as documented in [verification.md](verification.md).
 
 ## Attribution

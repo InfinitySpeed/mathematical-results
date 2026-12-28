@@ -1,0 +1,4 @@
+{ n: 4, count: 262144, valid: 22330 }
+{ n: 5, count: 9765625, valid: 136570 }
+{ n: 6, count: 250000, valid: 8 }
+{ total: 10277769, valid: 158908 }

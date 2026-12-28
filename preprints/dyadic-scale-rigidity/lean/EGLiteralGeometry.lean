@@ -1140,6 +1140,171 @@ theorem literal_network_characterization {A B : Adj} {V W : List Nat} {kind : Na
     (¬HasDyadic A V) ↔ CycleCondition B W kind :=
   pure_network_characterization hL R (literal_cycle_parsing N)
 
+def routeInteriorForward {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) (r : Nat) : List Nat :=
+    (List.range (N.len r-1)).map (fun i=>N.pt r (i+1))
+def routeInteriorBackward {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) (r : Nat) : List Nat :=
+    (List.range (N.len r-1)).map (fun i=>N.pt r (N.len r-(i+1)))
+
+theorem literal_forward_walk {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r : Nat} (hr : r∈N.ids)
+    (i d : Nat) (hb : i+d≤N.len r) :
+    Walk A (N.pt r i) (N.pt r (i+d)) ((List.range d).map (fun j=>N.pt r (i+j))) := by
+  induction d generalizing i with
+  | zero => simpa using Walk.nil (A:=A) (N.pt r i)
+  | succ d ih =>
+    rw [List.range_succ_eq_map]
+    simp only [List.map_cons,List.map_map,Function.comp_def,Nat.add_zero]
+    have he : (List.range d).map (fun j=>N.pt r (i+(j+1))) =
+      (List.range d).map (fun j=>N.pt r (i+1+j)) := by
+      apply List.map_congr_left
+      intro j _
+      congr 1 <;> omega
+    rw [he,show i+(d+1)=i+1+d from by omega]
+    exact .step ((N.adjacency _ _).mpr ⟨r,hr,i,by omega,Or.inl ⟨rfl,rfl⟩⟩)
+      (ih (i+1) (by omega))
+
+theorem literal_backward_walk {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r : Nat} (hr : r∈N.ids)
+    (i d : Nat) (hb : d≤i) (hi : i≤N.len r) :
+    Walk A (N.pt r i) (N.pt r (i-d)) ((List.range d).map (fun j=>N.pt r (i-j))) := by
+  induction d generalizing i with
+  | zero => simpa using Walk.nil (A:=A) (N.pt r i)
+  | succ d ih =>
+    rw [List.range_succ_eq_map]
+    simp only [List.map_cons,List.map_map,Function.comp_def,Nat.sub_zero]
+    have he : (List.range d).map (fun j=>N.pt r (i-(j+1))) =
+      (List.range d).map (fun j=>N.pt r (i-1-j)) := by
+      apply List.map_congr_left
+      intro j _
+      congr 1 <;> omega
+    rw [he,show i-(d+1)=i-1-d from by omega]
+    have hadj : A (N.pt r i) (N.pt r (i-1)) := by
+      apply (N.adjacency _ _).mpr
+      exact ⟨r,hr,i-1,by omega,Or.inr ⟨by rw [show i-1+1=i from by omega],rfl⟩⟩
+    exact .step hadj (ih (i-1) (by omega) (by omega))
+
+theorem literal_forward_full {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r : Nat} (hr : r∈N.ids) :
+    Walk A (N.pt r 0) (N.pt r (N.len r)) (N.pt r 0::routeInteriorForward N r) := by
+  have hp:=N.length_pos r hr
+  have h:=literal_forward_walk N hr 0 (N.len r) (by omega)
+  have he : N.len r=(N.len r-1)+1 := by omega
+  have he' : (List.range (N.len r)).map (fun j=>N.pt r (0+j))=N.pt r 0::routeInteriorForward N r := by
+    conv => lhs;rw [he,List.range_succ_eq_map]
+    simp [routeInteriorForward,List.map_map,Function.comp_def,Nat.add_comm]
+  rw [he'] at h
+  simpa using h
+
+theorem literal_backward_full {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r : Nat} (hr : r∈N.ids) :
+    Walk A (N.pt r (N.len r)) (N.pt r 0) (N.pt r (N.len r)::routeInteriorBackward N r) := by
+  have hp:=N.length_pos r hr
+  have h:=literal_backward_walk N hr (N.len r) (N.len r) (by omega) (by omega)
+  have he : N.len r=(N.len r-1)+1 := by omega
+  have he' : (List.range (N.len r)).map (fun j=>N.pt r (N.len r-j))=
+      N.pt r (N.len r)::routeInteriorBackward N r := by
+    conv => lhs;arg 2;rw [he,List.range_succ_eq_map]
+    simp [routeInteriorBackward,List.map_map,Function.comp_def,Nat.add_comm]
+  rw [he'] at h
+  simpa using h
+
+theorem route_forward_mem {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r z : Nat} (hz : z∈routeInteriorForward N r) :
+    ∃i,0<i ∧ i<N.len r ∧ z=N.pt r i := by
+  obtain ⟨i,hi,rfl⟩:=List.mem_map.mp hz
+  have hh:=List.mem_range.mp hi
+  exact ⟨i+1,by omega,by omega,rfl⟩
+
+theorem route_backward_mem {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r z : Nat} (hz : z∈routeInteriorBackward N r) :
+    ∃i,0<i ∧ i<N.len r ∧ z=N.pt r i := by
+  obtain ⟨i,hi,rfl⟩:=List.mem_map.mp hz
+  have hh:=List.mem_range.mp hi
+  exact ⟨N.len r-(i+1),by omega,by omega,rfl⟩
+
+theorem forward_nodup {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r : Nat} (hr : r∈N.ids) :
+    (routeInteriorForward N r).Nodup := by
+  unfold routeInteriorForward
+  apply List.pairwise_map.mpr
+  apply List.nodup_range.imp_of_mem
+  intro i j hi hj hne he
+  have hi':=List.mem_range.mp hi
+  have hj':=List.mem_range.mp hj
+  have h:=N.point_inj r hr (i+1) (j+1) (by omega) (by omega) he
+  omega
+
+theorem backward_nodup {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) {r : Nat} (hr : r∈N.ids) :
+    (routeInteriorBackward N r).Nodup := by
+  unfold routeInteriorBackward
+  apply List.pairwise_map.mpr
+  apply List.nodup_range.imp_of_mem
+  intro i j hi hj hne he
+  have hi':=List.mem_range.mp hi
+  have hj':=List.mem_range.mp hj
+  have h:=N.point_inj r hr (N.len r-(i+1)) (N.len r-(j+1)) (by omega) (by omega) he
+  omega
+
+def LiteralRoute {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) (e : Nat×Nat) (n : Nat) (p : List Nat) : Prop :=
+    ∃r∈N.ids,N.len r=L*n ∧
+      ((e.1=N.pt r 0 ∧ e.2=N.pt r (N.len r) ∧ p=routeInteriorForward N r) ∨
+       (e.1=N.pt r (N.len r) ∧ e.2=N.pt r 0 ∧ p=routeInteriorBackward N r))
+
+def LiteralOptions {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) : Prop :=
+    ∀u v,B u v→∀n,(kind (u,v)).Allowed n→∃r∈N.ids,N.len r=L*n ∧ EndsOf N r u v
+
+def literal_private_routing {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (N : LiteralNetwork A B V W kind L) (O : LiteralOptions N) (hWV : W⊆V)
+    (hPV : ∀r∈N.ids,∀i,i≤N.len r→N.pt r i∈V) : PrivateRouting A B V W kind L := by
+  refine ⟨LiteralRoute N,hWV,?_,?_,?_⟩
+  · intro u v hb n hn
+    obtain ⟨r,hr,hl,he⟩:=O u v hb n hn
+    rcases he with ⟨h1,h2⟩|⟨h1,h2⟩
+    · exact ⟨_,r,hr,hl,Or.inl ⟨h1,h2,rfl⟩⟩
+    · exact ⟨_,r,hr,hl,Or.inr ⟨h1,h2,rfl⟩⟩
+  · intro e n p hp
+    obtain ⟨r,hr,hl,he⟩:=hp
+    have hpos:=N.length_pos r hr
+    rcases he with ⟨h1,h2,rfl⟩|⟨h1,h2,rfl⟩
+    · refine ⟨by rw [h1,h2];exact literal_forward_full N hr,forward_nodup N hr,?_,?_⟩
+      · simp [routeInteriorForward];omega
+      · intro z hz
+        obtain ⟨i,hi,hlt,rfl⟩:=route_forward_mem N hz
+        exact ⟨hPV r hr i (by omega),N.interior r hr i hi hlt⟩
+    · refine ⟨by rw [h1,h2];exact literal_backward_full N hr,backward_nodup N hr,?_,?_⟩
+      · simp [routeInteriorBackward];omega
+      · intro z hz
+        obtain ⟨i,hi,hlt,rfl⟩:=route_backward_mem N hz
+        exact ⟨hPV r hr i (by omega),N.interior r hr i hi hlt⟩
+  · intro e f n m p q hp hq hne z hz hzz
+    obtain ⟨r,hr,hl,he⟩:=hp
+    obtain ⟨s,hs,hm,hf⟩:=hq
+    have hR : r≠s := by
+      intro h;subst s
+      rcases he with ⟨h1,h2,_⟩|⟨h1,h2,_⟩ <;> rcases hf with ⟨h3,h4,_⟩|⟨h3,h4,_⟩
+      all_goals exact hne (by simp [sameEdge,h1,h2,h3,h4])
+    have hI : ∃i,0<i ∧ i<N.len r ∧ z=N.pt r i := by
+      rcases he with ⟨_,_,rfl⟩|⟨_,_,rfl⟩
+      · exact route_forward_mem N hz
+      · exact route_backward_mem N hz
+    have hJ : ∃j,0<j ∧ j<N.len s ∧ z=N.pt s j := by
+      rcases hf with ⟨_,_,rfl⟩|⟨_,_,rfl⟩
+      · exact route_forward_mem N hzz
+      · exact route_backward_mem N hzz
+    obtain ⟨i,hi,hii,hei⟩:=hI
+    obtain ⟨j,hj,hjj,hej⟩:=hJ
+    exact hR (N.private_point r hr s hs i j hi hii hj hjj (hei.symm.trans hej))
+
+theorem exact_literal_geometry_only {A B : Adj} {V W : List Nat} {kind : Nat×Nat→Kind} {L : Nat}
+    (hL : Dyadic L) (N : LiteralNetwork A B V W kind L) (O : LiteralOptions N)
+    (hWV : W⊆V) (hPV : ∀r∈N.ids,∀i,i≤N.len r→N.pt r i∈V) :
+    (¬HasDyadic A V) ↔ CycleCondition B W kind :=
+  literal_network_characterization hL (literal_private_routing N O hWV hPV) N
+
 end EGScale
-#print axioms EGScale.literal_cycle_parsing
-#print axioms EGScale.literal_network_characterization
+#print axioms EGScale.exact_literal_geometry_only

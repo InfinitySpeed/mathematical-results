@@ -1,0 +1,1 @@
+'EGQuotient.complementary_paths_from_trail' depends on axioms: [propext, Quot.sound]

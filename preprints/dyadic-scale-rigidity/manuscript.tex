@@ -16,7 +16,7 @@
 \date{December 28, 2026}
 \begin{document}
 \begin{abstract}
-Let three graphs on a common branch set encode independently liftable paths of lengths $L,2L,4L$, where $L$ is a power of two. In a graph with no cycle of power-of-two length, every edge common to consecutive scales is a bridge of the graph of all overlaps. The remaining overlap cycles have length divisible by three. If $a$ edges occur in consecutive scales and $c$ only at the two extreme scales, then $3a+2c\leq 3(h-\kappa)$, where $h$ is the number of branch vertices and $\kappa$ the number of overlap components. This inequality is sharp in the private-path model, for which the structural condition is also sufficient. We obtain a four-scale forest theorem, a binary scale-gap criterion, and a signed quotient obstruction for two-scale projections. These are restrictions on simultaneous route systems; the general \EG\ conjecture remains open.
+Let three graphs on a common branch set encode independently liftable paths of lengths $L,2L,4L$, where $L$ is a power of two. In a graph with no cycle of power-of-two length, every edge common to consecutive scales is a bridge of the graph of all overlaps. The remaining overlap cycles have length divisible by three. If $a$ edges occur in consecutive scales and $c$ only at the two extreme scales, then $3a+2c\leq 3(h-\kappa)$, where $h$ is the number of branch vertices and $\kappa$ the number of overlap components. This inequality is sharp in the private-path model, for which the structural condition is also sufficient. We obtain a four-scale forest theorem, a binary scale-gap criterion, and a signed quotient obstruction for two-scale projections, and a stronger mixed-density obstruction obtained by contracting bridgeless extreme-overlap components. These are restrictions on simultaneous route systems; the general \EG\ conjecture remains open.
 \end{abstract}
 \maketitle
 
@@ -154,18 +154,62 @@ Since exactly $h-q$ forest edges were contracted, $e=h+q-\sigma$. The claimed bo
 
 The last estimate gives an explicit component-count obstruction of order $h^{2/3}$ when $\sigma=o(h)$, strengthening the bare overlap-forest restriction. It does not by itself give a new unconditional bound for minimal counterexamples.
 
+
+\section{Extreme-overlap contraction}\label{sec:extreme-quotient}
+The next theorem extends the overlap obstruction to edges available at a single scale. Put $F=P_0\cap P_2$ and remove all its bridges. Let $H_1,\ldots,H_q$ be the resulting connected components, including isolates, and let $c_*$ be the number of nonbridge edges of $F$. On contraction of the $H_i$, retain the cross edges of $P_0$ and $P_1$ in graphs $U,V$, respectively.
+
+\begin{theorem}[Induced blocks and mixed density]\label{thm:extremequotient}
+Under the hypotheses of Theorem~\ref{thm:three}, each $H_i$ is induced in $P_0\cup P_1\cup P_2$ and all its edges have exactly the options $\{L,4L\}$. Both $U$ and $V$ are simple, $U$ is $C_4$-free, and no edge of $V$ joins the endpoints of a two-edge path of $U$. For every quotient vertex $u$,
+\[
+ d_V(u)+\sum_{v\in N_U(u)}(d_U(v)-1)\leq q-1.
+\]
+Writing $e_0=|E(P_0)|-c_*$ and $e_1=|E(P_1)|$, we obtain
+\[
+\boxed{\frac{2e_0^2}{q}-e_0+e_1\leq\binom q2}
+\quad(q\geq1),\qquad c_*\leq\tfrac32(h-q).
+\]
+\end{theorem}
+\begin{proof}
+First, for integers $r\geq0$ and $1\leq w\leq4$, the progression
+\[
+r+w,\ r+w+3,\ \ldots,\ 4r+w
+\]
+contains a power of two if and only if $3\nmid r+w$ (allowing $1$ for this arithmetic statement). Put $m=r+w$ and take the least power $P\geq m$. If $m=P$, we are done. If $2P\leq4r+w$, one of $P,2P$ has the required nonzero residue modulo three. Otherwise
+\[
+m=P/2+t,\qquad 1\leq t<3w/4\leq3.
+\]
+For $t=1,2$, the residue of $m$ is either zero or that of $P$. In the latter case $P\leq4r+w$: this is immediate for $2r\geq w$ from $P<2m$, and for $r<w/2$ the only cases not already settled by divisibility or $P=m$ are $(r,w)=(1,4)$, with $P=8$. This proves the progression claim.
+
+Every cycle of $F$ has length divisible by three. Between any two vertices of a component $H_i$ there are two simple paths whose lengths sum to zero modulo three. For distinct ports, edge-Menger gives two edge-disjoint simple paths in the bridgeless component. Their concatenation (with one path reversed) is a closed trail, decomposable into edge-disjoint simple cycles of $F$. Hence its length is divisible by three. Equal ports use the zero-length path.
+
+Consider a simple quotient cycle with fixed cross-edge weights of total $w$, allowing a two-component cycle with two distinct cross edges. Expand its vertices through their $H_i$ using the preceding paths. For a total of $r$ internal edges the normalized lifts give the displayed progression. Two complementary choices produce $r,r'$ with $r+r'\equiv0\pmod3$. If $w=1,2,4$, then $r+w,r'+w$ cannot both vanish modulo three. One expanded cycle therefore has a dyadic lift. The same argument applies to an extra edge within a component, with its endpoints as the ports. The expanded branch cycles are simple; for two cross edges at least one connecting path is nonempty.
+
+An edge joining two vertices of $H_i$ but absent from $F$ is thus impossible. A triple-option edge of $F$ within $H_i$ lies on an $F$-cycle; choosing its middle option and the extreme options on the remaining $r$ edges gives $r+2\equiv1\pmod3$, again impossible. Hence the inducedness assertion follows. Two distinct short cross edges on the same component pair have total $w=2$, and two middle ones have $w=4$, proving simplicity. A short square or a triangle with two short edges and one middle edge likewise has $w=4$.
+
+For fixed $u$ the sets $N_U(v)\setminus\{u\}$ for $v\in N_U(u)$ are disjoint by square-freeness, and they avoid $N_V(u)$ by the mixed-triangle prohibition. They all lie among the $q-1$ other vertices. Sum the local inequality over $u$ and use $\sum d_U^2\geq4e_0^2/q$ and the handshaking identity. The last bound follows by summing the all-cycles-divisible-by-three bound over the $H_i$.
+\end{proof}
+
+\begin{corollary}[Exact three-unit port condition]
+For a cyclic chain of distinct $H_i$ with compatible cross-edge choices of total normalized length three, all lifts through these components avoid dyadic lengths if and only if every simple connecting path between its two ports in each $H_i$ has length divisible by three.
+\end{corollary}
+\begin{proof}
+The progression claim says that every choice of internal routes must have combined length zero modulo three. Vary one component at a time: each port-path residue is constant. The complementary pair shows that this constant is zero; the converse follows by summation.
+\end{proof}
+
+The new obstruction is strictly stronger than the overlap-only test. Take four disjoint extreme-option triangles connected by four short-only edges forming a quotient square, using the same port at three triangles and distinct ports at the fourth. Each projection separately avoids dyadic cycles (the short projection has cycles only of lengths three, five and six), and the overlap graph passes Theorem~\ref{thm:three}. Yet using the extreme edge of weight four between the distinct ports and the four cross edges gives a cycle of normalized length eight.
+
 \section{Recognition and verification}
 The characterization in Theorem~\ref{thm:three} gives a practical recognition test for the exact private-path model. Bridge testing is linear in the size of the branch graph. To test whether all cycles of the extreme-only subgraph have lengths divisible by three, take any binary fundamental-cycle basis and form its edge-signature columns (one bit per basis cycle). The condition is equivalent to the multiplicity of each nonzero column being divisible by three. Indeed every cycle-space word is an edge-disjoint union of cycles. The repetition theorem for divisible codes whose divisor is coprime to the field size \cite{Kurz} gives the column condition, or one may multiply the weight equations by the binary characters and use their orthogonality modulo three; $2^\beta$ is invertible modulo three, where $\beta$ is the cycle-space dimension. Zero columns correspond to bridges and are unrestricted. This known algebraic principle makes the recognition test polynomial in the branch graph's size rather than requiring enumeration of all simple cycles.
 
-The analytic proofs above apply to unbounded orders. The supplied independent checker exhausts $15{,}625$ labelled four-vertex and $1{,}048{,}576$ five-vertex three-scale option networks, $1{,}048{,}576$ five-vertex two-scale networks, and $50{,}000$ lists of binary denominations. No violation was found. These checks are not substitutes for the proofs.
+The analytic proofs above apply to unbounded orders. The supplied independent checker exhausts $15{,}625$ labelled four-vertex and $1{,}048{,}576$ five-vertex three-scale option networks, $1{,}048{,}576$ five-vertex two-scale networks, and $50{,}000$ lists of binary denominations. The extreme-overlap supplement additionally checks 10,277,769 option networks (158,908 dyadic-free), 4,000,004 arithmetic instances and 986,017 port configurations. No violation was found. These checks are not substitutes for the proofs.
 
-The Lean 4.19 companion checks the unbounded arithmetic lemma, the private path cycle-lift, the three-scale necessity theorem, the corresponding cycle-wise lifting theorem, and the four-scale cycle obstruction. A separate Lean module proves the signed triangle and square parity consequences, and rules out diamonds and $K_{2,3}$ under the explicit signed-cycle premise. The converse is also checked for a literal indexed private-path network: the cycle-parsing lemma is derived from the geometric route hypotheses, not assumed. The exact characterization is therefore machine-checked in this model. The extremal ear-counting step, sharp constructions, scale-gap criterion, signed quotient and algorithmic corollary are written proofs unless specifically identified as machine-checked in the accompanying verification manifest. No custom axioms or admitted proofs are used in the checked files.
+The Lean 4.19 companion checks the unbounded arithmetic lemma, the private path cycle-lift, the three-scale necessity theorem, the corresponding cycle-wise lifting theorem, and the four-scale cycle obstruction. A separate Lean module proves the signed triangle and square parity consequences, and rules out diamonds and $K_{2,3}$ under the explicit signed-cycle premise. The converse is also checked for a literal indexed private-path network: the cycle-parsing lemma is derived from the geometric route hypotheses, not assumed. The exact characterization is therefore machine-checked in this model, including the construction of private routing directly from the literal geometric data. The extreme-overlap module checks the progression lemma, closed-trail divisibility, complementary-route and three-unit implications, and the finite simple-graph local and global quotient bounds (including Cauchy's inequality and actual handshaking). The use of edge-Menger and passage from physical paths to the quotient conditions are the written proof above. The extremal ear-counting step, sharp constructions, scale-gap criterion, signed quotient and algorithmic corollary are written proofs unless specifically identified as machine-checked in the accompanying verification manifest. No custom axioms or admitted proofs are used in the checked files.
 
 \smallskip
 \noindent\textbf{Code and formal material.} \url{https://github.com/InfinitySpeed/mathematical-results/tree/main/preprints/dyadic-scale-rigidity}.
 
 \smallskip
-\noindent\textbf{Scope.} The \EG\ conjecture remains open. In particular these results neither prove the existence of three such projections in every hypothetical smallest counterexample, nor exclude all cubic graphs. The contribution is rigidity, sharpness and exact recognition for compatible multiscale route systems, together with signed restrictions on two-scale overlaps.
+\noindent\textbf{Scope.} The \EG\ conjecture remains open. In particular these results neither prove the existence of three such projections in every hypothetical smallest counterexample, nor exclude all cubic graphs. The contribution is rigidity, sharpness and exact recognition for compatible multiscale route systems, together with signed restrictions on two-scale overlaps and a second contraction theorem for extreme-overlap blocks.
 
 \smallskip
 \noindent\textbf{Research disclosure.} This work was developed using AI-assisted mathematical research and independent computational and formal checks; it has not undergone peer review.

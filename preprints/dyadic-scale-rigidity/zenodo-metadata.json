@@ -2,8 +2,12 @@
   "title": "1:2:4 Rigidity for Erdős–Gyárfás",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "creators": [{"name":"InfinitySpeed"}],
-  "description": "We prove a sharp structural theorem for three simultaneous dyadic path projections: every edge available at two adjacent scales is a bridge in the overlap graph, and every remaining overlap cycle has length divisible by three. This gives an exact necessary and sufficient characterization in the internally private path model and the optimal inequality 3a + 2c ≤ 3(h − κ). We obtain a four-scale forest obstruction, a binary scale-gap criterion and a signed quotient obstruction. The deposit contains a written mathematical proof, Lean 4 sources and an exact independent finite verifier. The unrestricted Erdős–Gyárfás conjecture remains open. AI-assisted preprint, not peer reviewed.",
+  "creators": [
+    {
+      "name": "InfinitySpeed"
+    }
+  ],
+  "description": "We prove a sharp structural theorem for three simultaneous dyadic path projections: every edge available at two adjacent scales is a bridge in the overlap graph, and every remaining overlap cycle has length divisible by three. This gives an exact necessary and sufficient characterization in the internally private path model and the optimal inequality 3a + 2c ≤ 3(h − κ). We obtain a four-scale forest obstruction, a binary scale-gap criterion, a signed quotient obstruction, and a new contraction theorem: bridgeless extreme-overlap blocks are induced, the contracted short graph is square-free, and short and middle quotient densities obey a coupled counting inequality. The deposit contains written mathematical proofs, Lean 4 sources and exact independent finite verifiers. The unrestricted Erdős–Gyárfás conjecture remains open. AI-assisted preprint, not peer reviewed.",
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "eng",
@@ -23,10 +27,30 @@
     "combinatorics"
   ],
   "related_identifiers": [
-    {"identifier":"https://github.com/InfinitySpeed/mathematical-results/tree/main/preprints/dyadic-scale-rigidity","relation":"isSupplementedBy","resource_type":"software"},
-    {"identifier":"10.48550/arXiv.2609.28594","relation":"references","resource_type":"publication-preprint"},
-    {"identifier":"https://github.com/1337isnot1337/solved-conjectures/blob/825d8f1ec69cfbe7a3cc6e887dadc264814c8a5a/research/erdos-gyarfas-conjecture/MIXED-LENGTH-SUBDIVISIONS.md","relation":"references","resource_type":"publication-report"},
-    {"identifier":"10.1007/s00026-023-00676-w","relation":"references","resource_type":"publication-article"},
-    {"identifier":"10.48550/arXiv.2311.01947","relation":"references","resource_type":"publication-preprint"}
+    {
+      "identifier": "https://github.com/InfinitySpeed/mathematical-results/tree/main/preprints/dyadic-scale-rigidity",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.28594",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/1337isnot1337/solved-conjectures/blob/825d8f1ec69cfbe7a3cc6e887dadc264814c8a5a/research/erdos-gyarfas-conjecture/MIXED-LENGTH-SUBDIVISIONS.md",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.1007/s00026-023-00676-w",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.48550/arXiv.2311.01947",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
   ]
 }

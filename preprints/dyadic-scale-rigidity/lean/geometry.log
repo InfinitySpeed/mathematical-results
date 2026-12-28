@@ -1,0 +1,9 @@
+EGLiteralGeometry.lean:579:40: warning: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+EGLiteralGeometry.lean:749:14: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+EGLiteralGeometry.lean:788:14: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+EGLiteralGeometry.lean:1003:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'EGScale.exact_literal_geometry_only' depends on axioms: [propext, Classical.choice, Quot.sound]

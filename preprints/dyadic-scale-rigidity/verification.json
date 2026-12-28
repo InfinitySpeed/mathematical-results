@@ -21,5 +21,29 @@
   },
   "gap": {
     "randomLists": 50000
+  },
+  "extreme_quotient": {
+    "networks": [
+      {
+        "n": 4,
+        "count": 262144,
+        "valid": 22330
+      },
+      {
+        "n": 5,
+        "count": 9765625,
+        "valid": 136570
+      },
+      {
+        "n": 6,
+        "count": 250000,
+        "valid": 8
+      }
+    ],
+    "total": 10277769,
+    "valid": 158908,
+    "arithmetic": 4000004,
+    "portCases": 986017,
+    "portTypes": 31
   }
 }
