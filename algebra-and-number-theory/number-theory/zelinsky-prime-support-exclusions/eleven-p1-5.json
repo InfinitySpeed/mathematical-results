@@ -1,0 +1,33 @@
+{
+  "start": [
+    5
+  ],
+  "k": 11,
+  "counts": [
+    0,
+    1,
+    5,
+    12,
+    24,
+    37,
+    63,
+    131,
+    797,
+    162854,
+    0,
+    0
+  ],
+  "prefixTests": 276136,
+  "tailRoots": 162784,
+  "boxes": 234416,
+  "excludedBoxes": 196042,
+  "excludedX": "291138485076",
+  "provedSingle": 160128,
+  "tailTests": 489398,
+  "divhits": 0,
+  "comphits": 0,
+  "surv": [],
+  "unknownCount": 0,
+  "unknown": [],
+  "truncated": false
+}
