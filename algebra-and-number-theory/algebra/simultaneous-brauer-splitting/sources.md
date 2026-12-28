@@ -1,0 +1,7 @@
+# Sources and verification
+
+Palaisti, [Fixed-period simultaneous splitting over iterated Laurent series fields](https://arxiv.org/html/2612.41098v1), §7, poses the intermediate-degree detector size and even-exponent odd-rank family-size questions explicitly. The source's lattice and detection criteria, Moore construction, and known degree-two detector size are credited. The degree-two Gow–Quinlan theorem and elementary near-top detector case are not claimed as new.
+
+Dependencies: [Fulton, coherent Frobenius trace](https://journals.msp.org/mscand/article/view/1901), [Mustaţă, Theorem 5.4](https://public.websites.umich.edu/~mmustata/zeta_book.pdf), [Brion–Kumar Frobenius splitting](https://www-fourier.univ-grenoble-alpes.fr/~mbrion/fbook.pdf), [Chen–Xu–Ye](https://arxiv.org/abs/2603.00715v2) (algebraically closed setting), Gow–Quinlan, Buhler–Gupta–Harris, and existing Brauer-dimension work by Chapman and McKinnie. Targeted searches of the current source record, arXiv, Zenodo and public GitHub did not locate an independent complete answer to the two questions. The search is not a certification of priority.
+
+The proofs are analytic, with independently replayed finite checks: 854,900 planes, 57,590 exterior moment congruences, 386,224 combined Hermite-normal-form checks, 448 rational common-isotropy tests, and 41,666 graph checks. The standalone Node.js scripts in [checks](checks/) reproduce these tests. No Lean formalization or peer-review claim.
