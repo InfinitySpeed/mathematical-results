@@ -10,6 +10,10 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Algebra
 
+- [Multiplicative-basis counts in Cⁿ](../algebra-and-number-theory/algebra/multiplicative-basis-counts/)
+
+- [Multiple tilings of symmetric groups](../algebra-and-number-theory/algebra/symmetric-group-tilings/)
+
 - [Faithful trace multiplicities](../algebra-and-number-theory/algebra/faithful-trace-multiplicities/)
 
 - [Image multiplication modules](../algebra-and-number-theory/algebra/image-multiplication-modules/)
@@ -26,6 +30,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Exact higher-rank word-matrix content in two cases](../algebra-and-number-theory/algebra/word-matrix-content/)
 
 ### Analysis
+
+- [Exact three-row odd permanent ratio](../algebra-and-number-theory/analysis/odd-permanent-ratio/)
 
 - [Quantitative double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/)
 
@@ -61,6 +67,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 [Combinatorics overview](../combinatorics/)
 
 ### Algebraic combinatorics
+
+- [Pattern-avoiding injective-word complexes](../combinatorics/algebraic-combinatorics/pattern-avoiding-injective-words/)
 
 - [Marked intervals in Dyck paths](../combinatorics/algebraic-combinatorics/dyck-marked-intervals/)
 
@@ -113,6 +121,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Social Golfer schedules](../combinatorics/designs/social-golfer/)
 
 ### Extremal combinatorics
+
+- [Sharp minimal vertex-cover weight by deficit](../combinatorics/extremal-combinatorics/minimal-vertex-cover-weights/)
 
 - [Five-row interlacing strips: exact arbitrary-defect repair through width nine](../combinatorics/extremal-combinatorics/alternating-interlacing-triangles/)
 - [The exact three-neighbour bootstrap percolation minimum on every cylinder](../combinatorics/extremal-combinatorics/cylinder-bootstrap-percolation/)
