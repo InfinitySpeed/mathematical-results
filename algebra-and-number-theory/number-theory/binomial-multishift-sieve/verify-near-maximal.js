@@ -1,0 +1,12 @@
+
+function primes(n){let a=[];for(let p=2;p<=n;p++)if(a.every(q=>q*q>p||p%q))a.push(p);return a}
+const P=primes(20000),testP=P.filter(p=>p<=997);function C(n,r){let v=1n;n=BigInt(n);for(let i=1;i<=r;i++)v=v*(n-BigInt(i)+1n)/BigInt(i);return v}function gcd(a,b){while(b)[a,b]=[b,a%b];return a}function lcm(a,b){return a/gcd(a,b)*b}
+function factor(x,f){if(x<0n)x=-x;if(!x)throw Error("zero");for(let p of P){let pp=BigInt(p);if(pp*pp>x)break;let a=0;while(x%pp===0n){x/=pp;a++}if(a)f.set(p,(f.get(p)||0)+a)}if(x>1n){if(x>BigInt(Number.MAX_SAFE_INTEGER))throw Error("large");let p=Number(x);f.set(p,(f.get(p)||0)+1)}}
+function noCarry(n,k,p){let z=BigInt(p);while(true){if(n%z<k%z)return false;if(z>=k)return true;z*=BigInt(p)}}
+function solve(rho,h,side){let eta=(rho+side)%2? -1n:1n,L=1n,Lf=new Map;for(let p of P){if(p>Math.max(rho,3))break;let a=0,z=1;while(z*p<=Math.max(rho,3)){z*=p;a++}if(a){Lf.set(p,a);L*=BigInt(z)}}let ts=[],best=null,len=Infinity,shift=0,jmax=Math.max(3,Math.min(rho,6));
+for(let j=2;j<=jmax;j++){let f=new Map(Lf),prod=L,zz=BigInt(j)*eta*C(rho+j,j),valid=true;for(let u=1;u<=j;u++){let v=zz-BigInt(h)*BigInt(rho+u);if(!v){valid=false;break}if(v<0n)v=-v;prod*=v;factor(v,f)}if(valid){ts.push([j,prod]);let d=[...f.values()].reduce((x,a)=>x*(a+1),1);if(d<len){len=d;best=f;shift=j}}}
+if(!best)throw Error("no shift");let counts={div:0,shift:0,small:0,deep:0,direct:0},hits=[],K=4*h+10;function candidate(k,direct){if(k<BigInt(2*rho+1))return;let r=side?k-1n-BigInt(rho):BigInt(rho);if(side&&r===BigInt(rho))return;if(direct)counts.direct++;else counts.div++;if(!direct){for(let [j,T] of ts)if(T%(k+BigInt(j)))return;}counts.shift++;let B=C(k-1n,rho),hh=BigInt(h);if(B%hh)return;let q=B/hh,n=q*k+r;if(n<=k*k)return;counts.small++;if(q>k&&(q-r-1n)%(k+1n))return;for(let p of testP){if(BigInt(p)>q)break;if(!noCarry(n,k,p))return;}counts.deep++;hits.push([String(k),String(r),String(n),String(h)])}
+for(let k=2*rho+1;k<K;k++)candidate(BigInt(k),true);
+let factors=[...best].map(([p,a])=>[BigInt(p),a]);function dfs(i,D){if(i===factors.length){let k=D-BigInt(shift);if(k>=BigInt(K))candidate(k,false);return;}let [p,a]=factors[i];for(let j=0;j<=a;j++,D*=p)dfs(i+1,D)}dfs(0,1n);
+return {rho,h,side,divisorBound:len,shift,counts,hits}}
+let rows=[];for(let rho=2;rho<=24;rho++)for(let h=2;h<=40;h++)for(let side=0;side<2;side++)rows.push(solve(rho,h,side));console.log(JSON.stringify(rows))
