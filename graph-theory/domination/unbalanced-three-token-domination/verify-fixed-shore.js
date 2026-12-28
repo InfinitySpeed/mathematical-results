@@ -1,0 +1,25 @@
+function assert(x,m){if(!x)throw Error(m)}
+function key(a,b,c){return [a,b,c].sort((x,y)=>x-y).join(",")}
+function choose2(n){return n*(n-1)/2}
+function target24(a,b){if(a<b)[a,b]=[b,a];return a<=2*b?11*(a*a+b*b)-8*a*b:6*a*a+12*a*b-9*b*b}
+function mixed(n,r,offset,labels){assert(r===labels.length&&r>=1,"labels");const np=4*Math.ceil(n/4),q=np/2,C=q-1, out=new Set(), covered=Array.from({length:r},()=>new Uint8Array(n));let padded=0,deleted=0,repairs=0;
+for(let j=0;j<Math.max(C,r);j++){const z=j%r,i=j%C;for(let g=0;g<2;g++){const base=g*q, add=(u,v)=>{padded++;u+=base;v+=base;if(u>=n||v>=n){deleted++;return}out.add(key(u+offset,v+offset,labels[z]));covered[z][u]=covered[z][v]=1};add(q-1,i);for(let d=1;d<q/2;d++)add((i+d)%C,(i-d+C)%C)}}
+for(let j=0;j<r;j++)for(let u=0;u<n;u++)if(!covered[j][u]){repairs++;let v=(u+1)%n;out.add(key(u+offset,v+offset,labels[j]));covered[j][u]=covered[j][v]=1}
+assert(repairs<=deleted&&out.size<=padded,"repair accounting "+[n,r,repairs,deleted]);return {out,padded,deleted,repairs};}
+function boseCover(vertices,all){let v=vertices.length, out=new Set(),marked=new Set();if(v<2)return {out,uncovered:0,ghost:0};if(v===2){const w=all.find(x=>!vertices.includes(x));assert(w!==undefined,"third");out.add(key(vertices[0],vertices[1],w));return {out,uncovered:1,ghost:1}}
+let q=Math.ceil(v/3);if(q%2===0)q++;const np=3*q,h=np-v,idx=(x,i)=>3*x+i,code=(u,v)=>Math.min(u,v)*np+Math.max(u,v);
+const add=(a,b,c)=>{if(a<v&&b<v&&c<v){for(const [u,w] of [[a,b],[b,c],[c,a]]){assert(!marked.has(code(u,w)),"STS duplicates");marked.add(code(u,w))}out.add(key(vertices[a],vertices[b],vertices[c]))}};
+for(let x=0;x<q;x++){add(idx(x,0),idx(x,1),idx(x,2));for(let y=x+1;y<q;y++)for(let i=0;i<3;i++)add(idx(x,i),idx(y,i),idx((x+y)*(q+1)/2%q,(i+1)%3))}
+let uncovered=0;for(let a=0;a<v;a++)for(let b=a+1;b<v;b++)if(!marked.has(code(a,b))){uncovered++;let c=0;while(c===a||c===b)c++;out.add(key(vertices[a],vertices[b],vertices[c]))}
+assert(2*uncovered<=h*v,"ghost matching");assert(6*out.size<=v*(v-1)+4*uncovered,"cover count");return {out,uncovered,ghost:h};}
+function construct(a,b){assert(a>=b&&b>=3,"sizes");const A=Array.from({length:a},(_,i)=>i),B=Array.from({length:b},(_,i)=>a+i),rB=Math.min(b,Math.ceil(a/2)),rA=Math.max(Math.ceil(b/2),Math.ceil(a-3*b/2)),parts=[mixed(a,rB,0,B.slice(0,rB)),mixed(b,rA,a,A.slice(0,rA)),boseCover(A.slice(rA),A),boseCover(B.slice(rB),B)],D=new Set(parts.flatMap(x=>[...x.out]));assert(24*D.size<=target24(a,b)+120*(a+b),"upper "+[a,b,D.size,target24(a,b)/24]);return {D,parts,rA,rB};}
+function verifyLiteral(a,b,D){let checked=0,probes=0;for(let i=0;i<a+b;i++)for(let j=i+1;j<a+b;j++)for(let k=j+1;k<a+b;k++){checked++;if(D.has(key(i,j,k)))continue;let arr=[i,j,k],ok=false;for(let t=0;t<3&&!ok;t++)for(let z=arr[t]<a?a:0;z<(arr[t]<a?a+b:a);z++){if(arr.includes(z))continue;probes++;let p=arr.slice();p[t]=z;if(D.has(key(...p))){ok=true;break}}assert(ok,"undominated "+[a,b,i,j,k]);}return{checked,probes}}
+function verifyFast(a,b,D){let pairA=new Set(),pairB=new Set(),pairC=new Set(),AA=new Set(),BB=new Set();const p=(x,y)=>Math.min(x,y)*(a+b)+Math.max(x,y);for(const s of D){const x=s.split(",").map(Number),h=x.filter(t=>t<a).length;if(h===3||h===0){const P=h===3?AA:BB;for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)P.add(p(x[i],x[j]))}else if(h===2){pairA.add(p(x[0],x[1]));pairC.add("a"+p(x[0],x[2]));pairC.add("a"+p(x[1],x[2]))}else{pairB.add(p(x[1],x[2]));pairC.add("b"+p(x[0],x[1]));pairC.add("b"+p(x[0],x[2]))}}
+let checked=0;for(let i=0;i<a+b;i++)for(let j=i+1;j<a+b;j++)for(let k=j+1;k<a+b;k++){checked++;const ok=D.has(key(i,j,k))||(k<a?pairA.has(p(i,j))||pairA.has(p(i,k))||pairA.has(p(j,k)):i>=a?pairB.has(p(i,j))||pairB.has(p(i,k))||pairB.has(p(j,k)):j<a?AA.has(p(i,j))||pairC.has("b"+p(i,k))||pairC.has("b"+p(j,k)):BB.has(p(j,k))||pairC.has("a"+p(i,j))||pairC.has("a"+p(i,k)));assert(ok,"undominated fast "+[a,b,i,j,k])}return checked}
+function fixed(a,b){const A=Array.from({length:a},(_,i)=>i),B=Array.from({length:b},(_,i)=>a+i),D=new Set(),mid=Math.floor(a/2);for(let i=0;i<a;i++)for(let j=i+1;j<a;j++)if((i<mid)===(j<mid))D.add(key(i,j,B[i<mid?0:1]));
+for(let u=0;u<a;u++){const label=u<mid?0:1;let pool=b%2?B.filter((_,i)=>i!==label):B;let q=pool.length,C=q-1,z=(u<mid?u:u-mid)%C;D.add(key(u,pool[q-1],pool[z]));for(let d=1;d<q/2;d++)D.add(key(u,pool[(z+d)%C],pool[(z-d+C)%C]));}
+if(b!==3)for(let x of boseCover(B,B).out)D.add(x);
+let T=Math.floor((a-1)**2/4);if(b===3)assert(D.size===T+a,"fixed3 size");else assert(6*D.size<=6*T+6*Math.floor(b/2)*a+b*b+9*b,"fixed bound");return D}
+let cases=0,checked=0,fast=0,probes=0,rows=[];for(let b=3;b<=13;b++)for(let a=2*b;a<=Math.min(4*b,45);a+=3){let D=fixed(a,b),r=verifyLiteral(a,b,D);checked+=r.checked;probes+=r.probes;fast+=verifyFast(a,b,D);cases++;rows.push([a,b,D.size])}
+for(let a=4;a<=20;a++){let D=fixed(a,3),r=verifyLiteral(a,3,D);checked+=r.checked;probes+=r.probes;fast+=verifyFast(a,3,D);cases++;rows.push([a,3,D.size])}
+console.log(JSON.stringify({cases,checked,fast,probes,rows}));
