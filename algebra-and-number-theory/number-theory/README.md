@@ -22,3 +22,7 @@
 - [Exact four-support Davenport constant in the three-dimensional integer box](spatial-box-davenport/)
 - [Uniform-density obstructions to large summands](syndetic-sumset-obstructions/)
 - [Exact zero-sum quadruple obstruction in finite abelian groups](zero-sum-quadruple-partition/)
+- [Fixed-parity continued fractions](fixed-parity-continued-fraction-products/)
+- [Binomial multishift sieve](binomial-multishift-sieve/)
+- [Zelinsky prime-support exclusions](zelinsky-prime-support-exclusions/)
+- [Practical divisor representation length](practical-divisor-representation-length/)
