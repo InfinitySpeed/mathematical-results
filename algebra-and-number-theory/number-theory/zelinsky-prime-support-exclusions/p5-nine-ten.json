@@ -1,0 +1,80 @@
+[
+  {
+    "start": [
+      5
+    ],
+    "k": 9,
+    "gFilter": null,
+    "counts": [
+      0,
+      1,
+      4,
+      8,
+      12,
+      10,
+      14,
+      28,
+      0,
+      0
+    ],
+    "maxs": [
+      0,
+      17,
+      22,
+      27,
+      36,
+      50,
+      116,
+      1793,
+      0
+    ],
+    "prefixTests": 114,
+    "tailTests": 956,
+    "divhits": 0,
+    "comphits": 0,
+    "surv": [],
+    "unknownCount": 0,
+    "unknown": [],
+    "truncated": false
+  },
+  {
+    "start": [
+      5
+    ],
+    "k": 10,
+    "gFilter": null,
+    "counts": [
+      0,
+      1,
+      5,
+      11,
+      14,
+      17,
+      28,
+      65,
+      427,
+      0,
+      0
+    ],
+    "maxs": [
+      0,
+      19,
+      25,
+      32,
+      43,
+      63,
+      155,
+      2689,
+      2146536,
+      0
+    ],
+    "prefixTests": 990,
+    "tailTests": 793045,
+    "divhits": 0,
+    "comphits": 0,
+    "surv": [],
+    "unknownCount": 0,
+    "unknown": [],
+    "truncated": false
+  }
+]
