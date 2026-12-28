@@ -15,3 +15,5 @@
 - [Rational realizations of bipartite penny graphs](rational-penny-realizations/)
 - [Arbitrary-width spherical zone–inradius bounds from signed Gram blocks](spherical-zone-inradius/)
 - [Unit-distance graphs](unit-distance/)
+- [Positive bases of size 2n−2](positive-bases-cosine-measure/)
+- [Spanned-plank bounds](spanned-plank-bounds/)
