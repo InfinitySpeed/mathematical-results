@@ -8,3 +8,4 @@
 - [Exact bounds for Euclidean graph colouring](euclidean-10-colouring/)
 - [Flower-snark complex flow infimum](flower-complex-flow/)
 - [Strong six-edge-colourings of generalized Petersen and other I-graph truncations](strong-igraph-truncations/)
+- [Stable hypergraph recolouring](hypergraph-stable-recolouring/)
