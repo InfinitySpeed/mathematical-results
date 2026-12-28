@@ -1,0 +1,14 @@
+const SIEVE=5000000,sv=new Uint8Array(SIEVE+1);for(let i=2;i*i<=SIEVE;i++)if(!sv[i])for(let j=i*i;j<=SIEVE;j+=i)sv[j]=1;let primes=[];for(let i=3;i<=SIEVE;i+=2)if(!sv[i])primes.push(i);
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+function powmod(a,d,n){let r=1n;for(a%=n;d;d>>=1n,a=a*a%n)if(d&1n)r=r*a%n;return r}
+function prime(n){if(n<2n)return false;if(n<=BigInt(SIEVE))return !sv[Number(n)];if(n%2n===0n)return false;let d=n-1n,s=0;while(d%2n===0n){d/=2n;s++}for(let a of [2n,3n,5n,7n,11n,13n,17n,19n,23n,29n,31n,37n]){if(a>=n)continue;let x=powmod(a,d,n);if(x===1n||x===n-1n)continue;let ok=false;for(let j=1;j<s;j++){x=x*x%n;if(x===n-1n){ok=true;break}}if(!ok)return false}if(n>=318665857834031151167461n)return null;return true}
+function bis(x){let l=0,h=primes.length;while(l<h){let m=(l+h)>>1;if(primes[m]<x)l=m+1;else h=m}return l}
+function upper(P,B,r){let A=B-P,hi=BigInt(r)*B/A+2n,lo=1n,rr=BigInt(r);while(hi-lo>1n){let m=(hi+lo)/2n;if(P*m**rr>B*(m-1n)**rr)lo=m;else hi=m}return lo}
+function run(start,k,tailCap=5000000,gFilter=null,limit=30000000){let counts=Array(k+1).fill(0),maxs=Array(k).fill(0),prefixTests=0,tailTests=0,divhits=0,comphits=0,unknown=[],unknownCount=0,surv=[],truncated=false;
+let pp=start.map(BigInt),P=pp.reduce((a,b)=>a*b,1n),B=pp.reduce((a,b)=>a*(b-1n),2n);let GS=[];for(let g=1n;2n*g<pp[0]+BigInt(k)-1n;g+=2n){if(g%gcd(P,B)===0n&&(gFilter===null||gFilter.includes(Number(g)))&&!(pp[0]===3n&&g===1n))GS.push(g)}
+function rec(pp,P,B,gs){if(!gs.length||B<=P)return;let j=pp.length,r=k-j,A=B-P;counts[j]++;let lo=B/A+1n;if(lo<=pp.at(-1))lo=pp.at(-1)+1n;let hi=upper(P,B,r);if(hi<lo)return;maxs[j]=Math.max(maxs[j],Math.min(Number(hi),Number.MAX_SAFE_INTEGER));if(j===k-2){if(hi-lo>BigInt(tailCap)){unknownCount++;if(unknown.length<50)unknown.push({pp:pp.map(String),lo:String(lo),hi:String(hi),gs:gs.map(String),reason:"tail"});return}let f=gs.map(g=>[g,B*P-A*g]);if(lo%2n===0n)lo++;for(let x=lo,u=A*lo-B;x<=hi;x+=2n,u+=2n*A){for(let [g,F] of f){tailTests++;if(F%u!==0n)continue;divhits++;let z=F/u+B;if(z%A!==0n)continue;let q=z/A;if(q<=x)continue;let p=prime(x),t=prime(q);if(p===false||t===false){comphits++;continue}let all=[...pp,x,q],R=P*x*q,phi=B*(x-1n)*(q-1n)/2n;if(R-2n*phi!==g)throw Error("gap");surv.push({pp:all.map(String),R:String(R),g:String(g),primeCert:p===true&&t===true})}}return}
+if(hi>BigInt(SIEVE)){unknownCount++;if(unknown.length<50)unknown.push({pp:pp.map(String),lo:String(lo),hi:String(hi),gs:gs.map(String),reason:"prefix"});return}
+for(let i=bis(Number(lo));i<primes.length&&primes[i]<=Number(hi);i++){let v=BigInt(primes[i]);prefixTests++;if(prefixTests>limit||tailTests>limit){truncated=true;return}let Q=P*v,D=B*(v-1n),d=gcd(Q,D),gg=gs.filter(g=>g%d===0n);if(gg.length)rec([...pp,v],Q,D,gg);if(truncated)return}}
+rec(pp,P,B,GS);return {start,k,gFilter,counts,maxs,prefixTests,tailTests,divhits,comphits,surv,unknownCount,unknown,truncated}}
+
+for(let k=9;k<=10;k++)text(run([5],k));
