@@ -1,0 +1,36 @@
+# Two principal answers to Palaisti §7
+
+## I. An arbitrary-characteristic finite-field Grassmannian congruence
+
+Let k=F_q of characteristic p, 1<=d<r, and X=Gr(d,r), embedded by its Plücker bundle L=O_X(1). For every m<r and every m sections s_i of L (zero, redundant, singular, nontransverse allowed),
+# {x in X(F_q): s_1(x)=...=s_m(x)=0} ≡ 1 (mod p).
+
+Proof. The split Grassmannian is Frobenius split after base extension to an algebraic closure (standard Mehta–Ramanathan / Brion–Kumar). The canonical bundle is L^{-r}: tangent bundle S^*⊗Q, det S^*=L, det Q=L, so det tangent=L^r. For 1<=j<r, L^{-j}=K_X⊗L^{r-j}, hence higher cohomology vanishes by Frobenius-split Kodaira vanishing (Brion–Kumar 1.2.9/1.2.10), and H^0 vanishes by anti-ampleness. Base change gives the same over F_q. Also H^i(O_X)=0 for i>0 by applying the same Kodaira vanishing to K_X⊗L^r, and H^0(O_X)=F_q.
+
+For a nonempty index subset J of size j, put s_J=⊗_{i∈J}s_i, a section of L^j. The line bundle L^{-j} has q-semilinear Frobenius action
+    z ↦ s_J^{q-1} z^{⊗q}.
+This is globally defined, equivalently an O_X-linear morphism L^{-j}→F_*L^{-j}. On a rational fibre, its F_q-linear trace is 1 if all s_i, i∈J are nonzero there, 0 otherwise (choose a local trivialization, coefficient s_J(x)^{q-1}). Fulton's trace formula for coherent F-modules on a projective scheme identifies sum of these fibre traces with alternating sum of traces on cohomology (William Fulton, A fixed point formula for varieties over finite fields, Math. Scand. 42 (1978), 189–196; also Mustaţă Zeta functions in algebraic geometry, Thm 5.4). All cohomology of L^{-j} vanishes, so every nonempty term sums to zero in F_q. The empty term is #X(F_q)≡1 mod p, either Gaussian binomial or trace on O_X. Inclusion–exclusion gives the asserted congruence. No regular sequence or smoothness of the intersection is needed; using ambient coherent F-modules bypasses singularity issues.
+
+More general: for any projective F_q scheme X and line bundles L_i with every inverse nonempty tensor product cohomologically acyclic, the same argument gives #common zeros ≡ #X(F_q) mod p. For smooth geometrically connected Frobenius-split Fano X, if each L_i is nef and nontrivial ample sum on nonempty subsets and K_X^{-1}⊗⊗L_i^{-1} ample, the acyclicity follows as above. For the Grassmannian, even sections of L^{b_i} with sum b_i<r are allowed. This is a stronger congruence than existence.
+
+Consequences for §7: Decomposable nonzero d-vectors correspond projectively to points of Gr(d,r). Each reduced alternating d-form gives one Plücker hyperplane. Fewer than r forms therefore have a common decomposable zero. The Moore determinant construction in Palaisti §4.1 gives r forms detecting all independent d-tuples; for d=r a single nonzero volume form suffices. Thus EXACT minimum detector size is r for all 1<=d<r, and 1 for d=r. Over F_q this also determines the general finite-field Gow–Quinlan number. Palaisti's arithmetic detection theorem 4.2 transfers it to every p^e and every cohomological degree. Existing d=2 Gow–Quinlan result and d=r-1 elementary case are credited. This solves first open question throughout intermediate degrees.
+
+## II. Exact minimum number attaining worst even-period Brauer splitting in odd rank
+
+Use Palaisti lattice criterion: coefficient alternating matrices B_i over Z/p^e, lift to alternating Z_p matrices; lattice P Z_p^r splits iff P^T B_i P≡0 mod p^e. Index degree p^{v_p det P}. For r>=3 and e=2h even, full group worst degree p^{rh}.
+
+Lemma: any two alternating forms on n-dimensional vector space over any field have a common totally isotropic subspace of dimension >=ceil(n/2). Induct on n. For n odd, choose nonzero v in radical of first form (alternating rank even); for n even choose any nonzero v. Let W be the common orthogonal to v under both forms; W contains v, dimension >=n-1 for odd n, >=n-2 for even. Both restricted forms descend to W/<v>. Apply induction (n=0,1 trivial), then lift. In odd n, quotient dimension >=n-2, ceil((n-2)/2)+1=ceil(n/2); in even n, quotient dimension >=max(0,n-3), giving n/2 or more. This gives a short self-contained proof of a classical two-skew-form isotropy bound; no pencil theorem invoked.
+
+Apply to two arbitrary lifts over Q_p. Intersect common isotropic space with T=Z_p^r, giving saturated direct summand U of rank >=ceil(r/2). Extend basis by W, and choose Λ=U⊕p^eW. Both forms vanish on U and every pair involving p^eW vanishes mod p^e. Therefore for ANY family of at most two classes of exponent p^e, common splitting degree <=p^{e floor(r/2)}. Sharp in every r,e by a single form with floor(r/2) unit alternating blocks, using the single-class formula (Palaisti Prop.6.1; or determinant on nondegenerate subspace). In odd r and even e, this is strictly below p^{rh}, so at least three classes necessary.
+
+For sufficiency choose skew unit matrices E_ij (entry +1 at ij, -1 at ji), B1=E12 plus the usual symplectic J on remaining r-3 even-dimensional subspace, B2=E13, B3=E23. Form 2r×2r matrix
+    M=B1⊗I2+B2⊗A+B3⊗C
+where A=[[0,1],[0,0]], C=[[0,0],[1,0]]. The 3×3 block on first three coordinates is [[0,I,A],[-I,0,C],[-A,-C,0]]. Its kernel (x,y,z) satisfies y=-Az, x=Cz, (CA-AC)z=0, and commutator diag(-1,1) invertible over every field including F2. Remaining block J⊗I invertible, so det M is a p-adic unit (indeed ±1). If P is any splitting lattice basis, (P^T⊗I)M(P⊗I) is entrywise divisible by p^e, hence its determinant has valuation >=2re. But its valuation is 4v_p det P, because det M unit. Therefore v_p det P>=ceil(re/2). At even e=2h, this is rh and p^hT attains, settling second open question for every prime, rank odd>=3, exponent even. Combined with known results: minimum number attaining full degree in Brauer group is r for odd e, 1 for e even/r even, 3 for e even/r odd (r>=3). r=2 case single class.
+
+The same explicit triple has EXACT splitting exponent ceil(re/2) for every e, not merely even: for e odd 2h+1, take on the initial three directions exponents h,h+1,h+1 and on each symplectic pair h,h+1. Every nonzero pairing gains >=e and total ceil(re/2); the determinant lower bound matches. Single/two versus this triple gap grows with e for odd r.
+
+## III. Further transfer
+
+For arbitrary d<r and e=dh+1, a detecting family is equivalent to attaining the full splitting exponent rh+r-d+1. Forward follows from Palaisti's detection theorem. If not detecting, some independent d-tuple is a common zero modulo p. Lift its basis; put exponents h on those d directions and h+1 on the rest. Every basis d-form then has exponent sum at least dh+1 except the unique tuple of d low directions, whose coefficients collectively vanish mod p. Index exponent rh+r-d, strictly smaller. Thus the newly exact detector answer gives r as the least number attaining the full splitting degree whenever e≡1 mod d, all d<r. At d=r one class suffices all e. Other residue classes in degree >=3 not yet settled.
+
+Sources for proof dependencies: https://journals.msp.org/mscand/article/view/1901 (Fulton original), https://public.websites.umich.edu/~mmustata/zeta_book.pdf Thm5.4, https://www-fourier.univ-grenoble-alpes.fr/~mbrion/fbook.pdf (Brion–Kumar Frobenius splitting and Kodaira); Palaisti current v1, Chen–Xu–Ye 2603.00715v2 algebraically closed case (different), Gow–Quinlan 2006 degree2 known. 
