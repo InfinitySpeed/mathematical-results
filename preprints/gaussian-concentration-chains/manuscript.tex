@@ -1,0 +1,483 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{verbatim}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\DeclareUnicodeCharacter{03B5}{\ensuremath{\varepsilon}}
+\DeclareUnicodeCharacter{03B2}{\ensuremath{\beta}}
+\DeclareUnicodeCharacter{03B1}{\ensuremath{\alpha}}
+\DeclareUnicodeCharacter{03C9}{\ensuremath{\omega}}
+\DeclareUnicodeCharacter{211D}{\ensuremath{\mathbb{R}}}
+\DeclareUnicodeCharacter{2115}{\ensuremath{\mathbb{N}}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2203}{\ensuremath{\exists}}
+\DeclareUnicodeCharacter{2200}{\ensuremath{\forall}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}
+\DeclareUnicodeCharacter{2211}{\ensuremath{\textstyle\sum}}
+\DeclareUnicodeCharacter{2208}{\ensuremath{\in}}
+\DeclareUnicodeCharacter{2227}{\ensuremath{\wedge}}
+\DeclareUnicodeCharacter{00AC}{\ensuremath{\neg}}
+\DeclareUnicodeCharacter{2260}{\ensuremath{\ne}}
+
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+
+\newcommand{\E}{\mathbb{E}}
+\renewcommand{\P}{\mathbb{P}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\bnd}[2]{\mathsf{G}_{#1}(#2)}
+
+\title[Gaussian concentration with non-summable memory]{Gaussian concentration for chains\\ with non-summable memory,\\ with an application to exact parallel sampling}
+\author{InfinitySpeed}
+\date{December 2026. Preprint, not peer reviewed.}
+\subjclass[2020]{60E15, 60G10, 68W10, 68Q87}
+\keywords{Gaussian concentration, chains of unbounded memory, $g$-functions, parallel sampling, speculative decoding, formal verification, Lean}
+
+\begin{document}
+
+\begin{abstract}
+We consider finite-alphabet processes whose next-symbol probabilities are bounded below and depend on the whole past, possibly in a time-dependent way, through a kernel whose variation at distance $k$ is $O((k+1)^{-\beta})$. We prove that every coordinatewise Lipschitz function of the first $n$ symbols satisfies a Gaussian concentration bound, uniformly in $n$ and in the initial history, for every $\beta>1/2$. No smallness of the dependence is assumed, and the variations need not be summable. The exponent $1/2$ cannot be improved; for time-dependent kernels this persists even for monotone kernels in which a single symbol at distance $d$ has influence $O(d^{-1-\beta})$. As an application, for binary chains whose single-symbol influence decays like $d^{-\alpha}$ with $\alpha>3/2$, we give an exact sampling algorithm that accesses the chain only through next-symbol probabilities of prefixes and uses $\exp(O(\log n/\log\log n))$ adaptive rounds of at most $n$ parallel queries, with high probability. This second result is asymptotic only. All statements of the three main theorems have been checked by the Lean~4 proof assistant.
+\end{abstract}
+
+\maketitle
+\tableofcontents
+
+\section{Introduction}
+
+\subsection{Setting}
+Let $A$ be a finite alphabet. A \emph{history} is a sequence $x=(x_0,x_1,\dots)\in A^{\mathbb N}$, with $x_0$ the most recent symbol, and $ax$ denotes the history obtained by appending the symbol $a$ to $x$. A \emph{kernel} is a family $p=(p_t)_{t\ge 0}$, where $p_t(a\mid x)$ is the probability that the symbol produced at time $t$ is $a$ when the history is $x$. Fix $\eps>0$ and a non-increasing sequence $v=(v_k)$. We say that $p$ belongs to the class $\cP(\eps,v)$ if for all $t,k,a$,
+\[
+p_t(a\mid x)\ge\eps,\qquad \sum_{b\in A}p_t(b\mid x)=1,\qquad |p_t(a\mid x)-p_t(a\mid y)|\le v_k
+\]
+whenever $x$ and $y$ agree on their $k$ most recent symbols. Time-homogeneous kernels are the classical $g$-functions, or chains with complete connections. We write $\P_x,\E_x$ for the law of the symbols produced from the initial history $x$.
+
+A function $f\colon A^n\to\R$ is \emph{$c$-Lipschitz}, $c\in\R_+^n$, if $|f(u)-f(w)|\le\sum_{i<n:\,u_i\ne w_i}c_i$.
+
+\begin{definition}
+$\bnd{n}{D}$ is the property: for every $p\in\cP(\eps,v)$, every history $x$, every $c\in\R^n_+$ and every $c$-Lipschitz $f\colon A^n\to\R$,
+\[
+\E_x\exp\bigl(f-\E_x f\bigr)\le\exp\Bigl(\frac D2\sum_{i<n}c_i^2\Bigr).
+\]
+\end{definition}
+
+\subsection{Results}
+
+\begin{mainthm}[Concentration]\label{thmA}
+Let $\eps>0$, $C>0$, $\beta>1/2$ and $v_k=C(k+1)^{-\beta}$. There is $D<\infty$ such that $\bnd{n}{D}$ holds for every $n$.
+\end{mainthm}
+
+\begin{remark}
+Since every symbol has probability at least $\eps$, we have $|A|\le 1/\eps$. Hence $D$ may be chosen to depend on $(\eps,C,\beta)$ only.
+\end{remark}
+
+Two consequences follow (Section~\ref{sec:cor}): the tail bound $\P_x(f-\E_xf\ge s)\le\exp\bigl(-s^2/(2D\sum c_i^2)\bigr)$, and, for time-homogeneous kernels, the same Gaussian bound for the limiting law of length-$n$ windows.
+
+\medskip
+For the second result, $A=\{0,1\}$ and the kernel is a function $p\colon\{0,1\}^*\to\R$, where $p(w)$ is the probability that the next symbol is $1$ after the finite word $w$ (oldest symbol first). Let $\cP_{\mathrm{inf}}(\eps,c,\alpha)$ be the class of such $p$ with $\eps\le p\le1-\eps$ and $|p(w)-p(w')|\le c\,d^{-\alpha}$ whenever $|w|=|w'|$ and $w,w'$ differ only in the symbol at distance $d$ from the end. Given independent uniform variables $U_0,\dots,U_{n-1}$ on $[0,1]$, the \emph{sequential sample} is defined by $X_j=\ind\{U_j<p(X_0\cdots X_{j-1})\}$; it has the law of the chain. An algorithm accesses $p$ through \emph{queries} $w\mapsto p(w)$ on arbitrary finite words. It proceeds in \emph{rounds}: the queries of one round are sent in parallel and may depend on the answers of earlier rounds. Computation between rounds is not counted.
+
+\begin{mainthm}[Parallel exact sampling]\label{thmB}
+Let $\eps>0$, $c\ge0$, $\alpha>3/2$ and $A\ge0$. There are $C'$ and $n_0$ such that for every $n\ge n_0$ there is an algorithm, using $(n+1)\times n$ independent uniforms and independent of $p$, such that for every $p\in\cP_{\mathrm{inf}}(\eps,c,\alpha)$:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item its output is, on every realisation, the sequential sample built from the first row of uniforms;
+\item every round contains at most $n$ queries;
+\item the number of rounds exceeds $\exp(C'\log n/\log\log n)$ with probability at most $n^{-A}$.
+\end{enumerate}
+\end{mainthm}
+
+Thus, with high probability, there are $n^{o(1)}$ rounds and $n^{1+o(1)}$ queries in total. We stress that this is a statement about query complexity for asymptotically large $n$ (Section~\ref{sec:lim}).
+
+\begin{mainthm}[The exponent $1/2$ is optimal]\label{thmC}
+Let $0<\beta<1/2$. There are constants $c,C$ and a kernel $p$ on $A=\{-1,+1\}$ such that:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $0.49\le p_t(a\mid x)\le 0.51$;
+\item if $x$ and $y$ differ only at position $r$, then $|p_t(a\mid x)-p_t(a\mid y)|\le c\,(r+1)^{-(1+\beta)}$;
+\item $p_t(+1\mid x)$ is non-decreasing in $x$;
+\item $p\in\cP(0.49,v)$ with $v_k=C(k+1)^{-\beta}$;
+\item for every $D$ and every history $x$ there are $n$, $w$ and a $w$-Lipschitz $f$ with $\E_x e^{f-\E_xf}>\exp\bigl(D\sum w_i^2/2\bigr)$.
+\end{enumerate}
+\end{mainthm}
+
+The kernel of Theorem~\ref{thmC} depends on time.
+
+\subsection{Relation to earlier work}
+Chazottes, Gallo and Takahashi \cite{CGT} proved Gaussian concentration bounds for chains of unbounded memory under either of two conditions: the oscillations of the kernel, which measure the influence of single symbols, sum to less than one, or its variations are summable. The first condition already covers some kernels with non-summable variations, when the total influence is weak. In \cite[Remark~3.2]{CGT} they point out that it is unknown whether summability is tight for strongly non-null kernels, while concentration fails in general beyond square-summable variations. Theorem~\ref{thmA} shows that for power-law variations neither summability nor weakness of the influence is needed: every $\beta>1/2$ suffices, with any constant $C$, including the non-summable range $\beta\le1$. We treat power-law decay only and say nothing about general square-summable variations.
+
+For stationary kernels, the fact that nothing comparable can hold for $\beta<1/2$ was already known: Berger, Hoffman and Sidoravicius \cite{BHS} constructed regular $g$-functions on four letters with variations in $\ell^p$, for any $p>2$, and several Gibbs measures, and \cite{CGT} explains why this is incompatible with a general Gaussian bound. Theorem~\ref{thmC} is therefore not the first proof that the exponent is sharp. What it adds is monotonicity and a single-symbol influence $O(d^{-1-\beta})$, at the price of time dependence.
+
+On the uniqueness side, square-summable variations imply uniqueness of the $g$-measure \cite{JO} (not read in full). Gallesco, Gallo and Takahashi \cite{GGT} proved that for continuous, strongly non-null kernels a weak square-summability condition is equivalent to dynamic uniqueness, that is, to the fact that the influence of the initial history on the remote future vanishes. So the qualitative form of the forgetting used below is known; Lemma~\ref{lem:forget} is a quantitative version for power-law decay, which also applies to time-dependent kernels. For $\beta\in(3/4,1]$ in our notation, Gallesco and Takahashi \cite{GT} obtained mixing rates and a stretched-exponential concentration bound for ergodic sums of one-coordinate functions. For stationary attractive kernels, Gallo and Takahashi \cite{GallT} relate uniqueness to concentration at exponential rate.
+
+On the algorithmic side, Anari, Gao and Rubinstein \cite{AGR} study parallel sampling from arbitrary distributions with a counting oracle and obtain $\widetilde O(n^{2/3})$ rounds; see also \cite{Auto}, which obtains about $\sqrt n$ rounds when conditionals can be queried in arbitrary order. Those results are much more general in the distributions they cover, and \cite{AGR} observes that with prefix conditioning alone one cannot expect a significant speed-up in general. Theorem~\ref{thmB} concerns a restricted class with decaying long-range influence. Liu and Yin \cite{LY} parallelise single-site dynamics under a Dobrushin condition using shared randomness, a different model with a related flavour.
+
+To our knowledge Theorems~\ref{thmA} and~\ref{thmB} have not appeared before. Our literature search, assisted by AI tools, was not exhaustive.
+
+\section{Proof of Theorem~\ref{thmA}}\label{sec:A}
+
+Throughout, $\gamma=\beta-\tfrac12>0$, $v_k=C(k+1)^{-\beta}$ and $T=C^2\bigl(1+\frac1{2\gamma}\bigr)$. Comparing the sum with an integral,
+\begin{equation}\label{eq:tail}
+S_h:=\sum_{j\ge0}v_{h+j}^2\le T\,(h+1)^{-2\gamma}.
+\end{equation}
+The class $\cP(\eps,v)$ is stable under time shifts, which is used repeatedly: after $t$ symbols the process is again a chain of the class, with a longer history.
+
+\subsection{Likelihood ratios}
+\begin{lemma}\label{lem:ratio}
+Suppose $x,y$ agree on their $h$ most recent symbols, let $W$ be the word formed by the first $n$ symbols and $L=\P_x(W)/\P_y(W)$ as a function of $W$. Then for every integer $m\ge1$,
+\[
+\E_y L^m\le\exp\Bigl(\frac{m^2}{2\eps^2}\sum_{j<n}v_{h+j}^2\Bigr).
+\]
+\end{lemma}
+\begin{proof}
+Let $q,r$ be probabilities on $A$ with all masses $\ge\eps$ and $\max_a|r(a)-q(a)|\le\delta$. Put $Z=\log(r/q)$. Then $|Z|\le\delta/\eps$ and $\E_qZ\le\log\E_q(r/q)=0$. Bounding $z\mapsto e^{mz}$ on $[-\delta/\eps,\delta/\eps]$ by its chord and taking expectations gives $\E_q(r/q)^m=\E_qe^{mZ}\le\cosh(m\delta/\eps)\le\exp(m^2\delta^2/(2\eps^2))$. After $j$ common symbols the two histories agree on $h+j$ symbols, so we may apply this with $\delta=v_{h+j}$ and iterate over $j$, conditioning successively.
+\end{proof}
+
+\subsection{Forgetting}
+For $H,m\ge0$ and $\varphi\colon A^m\to[0,1]$, let $F_x(H,\varphi)$ be the expectation of $\varphi$ applied to the block of length $m$ that follows the first $H$ symbols.
+
+\begin{lemma}\label{lem:agree}
+If $x,y$ agree on $h$ symbols, then $F_x(H,\varphi)-F_y(H,\varphi)\le\sqrt{e^{2S_h/\eps^2}-1}$.
+\end{lemma}
+\begin{proof}
+With $L$ the likelihood ratio of the first $H+m$ symbols, the difference is $\E_y[(L-1)\varphi]\le\E_y|L-1|\le\sqrt{\E_yL^2-1}$, and Lemma~\ref{lem:ratio} with $m=2$ applies.
+\end{proof}
+
+\begin{lemma}\label{lem:forget}
+Let $\kappa=2T/\eps^2$ and $c_1=(e^{\kappa}+1)^{-1}$. For all histories $x,y$, all $\ell\ge1$, $J\ge0$ and $\varphi$,
+\[
+F_x(J\ell,\varphi)-F_y(J\ell,\varphi)\le\sqrt{e^{2S_\ell/\eps^2}-1}+(1-c_1)^J.
+\]
+Consequently $F_x(\ell^2,\varphi)-F_y(\ell^2,\varphi)\le K_1\ell^{-\gamma}$ with $K_1=\sqrt{\kappa e^{\kappa}}+(\gamma/c_1)^{\gamma}$.
+\end{lemma}
+\begin{proof}
+Induction on $J$, simultaneously for all shifted kernels and histories; $J=0$ is clear. Let $P,Q$ be the laws of the first $\ell$ symbols from $x$ and $y$. With $L=P/Q$, Lemma~\ref{lem:ratio} gives $\E_QL^2\le e^{\kappa}$, and $\E_QL=1$. By Cauchy--Schwarz, $1\le\E_Q\bigl[\tfrac{L}{1+L}\bigr]\,\E_Q[L+L^2]$, so the overlap $s=\sum\min(P,Q)=\E_Q\min(1,L)$ is at least $(1+e^{\kappa})^{-1}=c_1$. Conditioning on the first $\ell$ symbols, we couple the two blocks so that they coincide with probability $s$. When they coincide (both equal $u$), the histories $ux,uy$ agree on $\ell$ symbols and Lemma~\ref{lem:agree} bounds the difference by $e:=\sqrt{e^{2S_\ell/\eps^2}-1}$. Otherwise the induction hypothesis bounds it by $e+(1-c_1)^J$. The total is at most $e+(1-s)(1-c_1)^J\le e+(1-c_1)^{J+1}$.
+
+For $J=\ell$, use $e^z-1\le ze^z$ together with \eqref{eq:tail}, and $(1-c_1)^\ell\le e^{-c_1\ell}\le(\gamma/c_1)^\gamma\ell^{-\gamma}$.
+\end{proof}
+
+\subsection{Block laws}
+Let $\mu_x$ be the law of the block of length $m$ that follows a gap of $h$ unobserved symbols, started from $x$.
+
+\begin{lemma}\label{lem:chi}
+For all $x,y$: $\sum_w\mu_x(w)^3/\mu_y(w)^2\le M_3:=e^{9T/(2\eps^2)}$. If moreover $F_x(h,\varphi)-F_y(h,\varphi)\le\delta$ for all $\varphi$, then $\sum_w\mu_x(w)^2/\mu_y(w)-1\le\sqrt{\delta M_3}$.
+\end{lemma}
+\begin{proof}
+Write $\mu_x(w)=\sum_g\P_x(gw)$ over gap words $g$. By H\"older's inequality, $\bigl(\sum_ga_g\bigr)^3/\bigl(\sum_gb_g\bigr)^2\le\sum_ga_g^3/b_g^2$, so the first sum is at most the third moment of the likelihood ratio of the whole word $gw$, and Lemma~\ref{lem:ratio} with $m=3$ applies. For the second claim put $L=\mu_x/\mu_y$ and $M=(L-1)_+$. Then $\sum\mu_x^2/\mu_y-1=\E_{\mu_y}[(L-1)L]\le\E_{\mu_y}[ML]\le\sqrt{\E_{\mu_y}M\cdot\E_{\mu_y}[ML^2]}$. Here $\E_{\mu_y}M=\sum(\mu_x-\mu_y)_+\le\delta$ and $\E_{\mu_y}[ML^2]\le\E_{\mu_y}L^3\le M_3$.
+\end{proof}
+
+\begin{lemma}\label{lem:meandiff}
+Let $P,Q$ be laws on a finite set with $Q>0$ and $\sum P^2/Q-1\le\chi$. Then $|\E_Pg-\E_Qg|\le\sqrt{\chi\Var_Q g}$. If moreover $\E_Qe^{t(g-\E_Qg)}\le e^{\sigma t^2/2}$ for all $t$, then $\Var_Qg\le\sigma$.
+\end{lemma}
+\begin{proof}
+Cauchy--Schwarz applied to $\sum(P-Q)(g-\E_Qg)$; for the second claim expand both sides at $t=0$.
+\end{proof}
+
+\subsection{Splitting a window}
+\begin{lemma}\label{lem:split}
+Assume $\bnd{a}{D}$ and $\bnd{h+m}{D}$, and that $\sum_w\mu_x(w)^2/\mu_y(w)-1\le\chi$ for all kernels of the class and all $x,y$ (gap $h$, block $m$). Let $n=a+h+m$, $f$ be $c$-Lipschitz on $A^n$, $\sigma=\sum_{i<n}c_i^2$ and $\Delta=\sum_{a\le i<a+h}c_i$. Then
+\[
+\E_x e^{f-\E_xf}\le\exp\Bigl(\frac{D\sigma}2+2\sqrt{\chi D\sigma}+2\Delta\Bigr).
+\]
+\end{lemma}
+\begin{proof}
+Replace the $h$ gap coordinates of $f$ by a fixed word; the new function $f_0$ satisfies $|f-f_0|\le\Delta$, so it suffices to bound $\E e^{f_0-\E f_0}$ and to pay a factor $e^{2\Delta}$. Let $u$ be the first $a$ symbols and $w$ the last $m$. Let $g(u)=\E[f_0\mid u]$, the average of $f_0(u,\cdot)$ under $\mu_{ux}$, and let $G(u)$ be its average under $\mu_{x}$, the block law from the fixed history $x$. Write $\sigma_a$ and $\sigma_B$ for the sums of $c_i^2$ over the first $a$ coordinates and the last $m$. Applying $\bnd{h+m}{D}$ conditionally on $u$ gives $\E[e^{f_0-g(u)}\mid u]\le e^{D\sigma_B/2}$. The same bound at the fixed history and Lemma~\ref{lem:meandiff} give $|g(u)-G(u)|\le\sqrt{\chi D\sigma_B}$. Finally $G$ is Lipschitz with the weights $c_0,\dots,c_{a-1}$, so $\bnd{a}{D}$ gives $\E e^{G-\E G}\le e^{D\sigma_a/2}$. Combining, $\E e^{f_0-\E f_0}\le\exp\bigl(D(\sigma_a+\sigma_B)/2+2\sqrt{\chi D\sigma}\bigr)$.
+\end{proof}
+
+\subsection{Removing a linear error}
+\begin{lemma}\label{lem:recentre}
+Let $\E Y=0$, $0\le V\le\frac12$, and suppose $\E e^{uY}\le\exp(u^2/2+V^4|u|)$ for all $u$. Then $\E e^{uY}\le\exp\bigl((1+400V)u^2/2\bigr)$ for all $u$.
+\end{lemma}
+\begin{proof}
+If $|u|\ge V$ then $V^4|u|\le V^3u^2$ and we are done. Let $|u|<V$. Since $\cosh z\ge1+z^2/2$ and $\E\cosh(VY)\le e^{V^2/2+V^5}$, we get $\E Y^2\le 2(e^{V^2/2+V^5}-1)/V^2\le1+2V$. Moreover $|Y|^3\le48e^{|Y|/2}$ and $\E e^{|Y|}\le2e^{1/2+1/16}$, so $\E[|Y|^3e^{|Y|/2}]\le192$. Taylor's formula $e^z\le1+z+\frac{z^2}2+\frac{|z|^3}6e^{|z|}$ with $z=uY$ yields $\E e^{uY}\le1+\frac{u^2}{2}(1+2V)+32|u|^3\le1+\frac{u^2}2(1+66V)$.
+\end{proof}
+
+\subsection{The recursion}
+\begin{proof}[Proof of Theorem~\ref{thmA}]
+Let $M_3$ be as in Lemma~\ref{lem:chi}, $Q=(K_1M_3)^{1/4}$, $K_2=2Q\,2^{\gamma/4}+6$, $\omega_0=\min(\gamma/32,1/4)$, $\omega=\omega_0/4$ and $R=K_2^{1/4}$. Choose $n_0\ge27$ such that $V_n:=Rn^{-\omega}\le\frac12$ for $n>n_0$. Set $b=400R/\bigl((4/3)^{\omega}-1\bigr)$ and $D_n=\exp\bigl(b+\log n_0-b\,n^{-\omega}\bigr)$. The sequence $D_n$ is bounded, so it suffices to prove $\bnd{n}{D_n}$ by strong induction on $n$.
+
+For $n\le n_0$ we have $D_n\ge n$ when $n\ge1$, and $\bnd{n}{n}$ holds by Hoeffding's lemma, since $|f-\E f|\le\sum c_i\le\sqrt{n\sum c_i^2}$.
+
+Let $n>n_0$, $\ell=\lfloor n^{1/8}\rfloor$, $h=\ell^2$ and $k=\lfloor n/(3h)\rfloor\ge1$. Among the $k$ disjoint blocks of length $h$ starting at position $\lfloor n/3\rfloor$, one, say starting at $a$, satisfies $\sum_{\text{block}}c_i^2\le\sigma/k$, where $\sigma=\sum_{i<n}c_i^2$. Put $m=n-a-h$. Then $a\le 3n/4$ and $h+m\le3n/4$. Set $D_*=\exp\bigl(b+\log n_0-b(3n/4)^{-\omega}\bigr)\ge1$. Since $D_{n'}\le D_*$ for all $1\le n'\le 3n/4$, the induction hypothesis gives $\bnd{a}{D_*}$ and $\bnd{h+m}{D_*}$. By Lemmas~\ref{lem:forget} and~\ref{lem:chi}, Lemma~\ref{lem:split} applies with $\chi=\sqrt{K_1\ell^{-\gamma}M_3}$.
+
+We may assume $\sigma>0$. Since $k\ge n/(6h)$ and $h^4\le n$, the gap weights satisfy $\Delta^2\le h\sigma/k\le6h^2\sigma/n$, whence $\Delta\le3n^{-1/4}\sqrt\sigma$. Also $\sqrt\chi=Q\ell^{-\gamma/4}\le Q\,2^{\gamma/4}n^{-\gamma/32}$, because $\ell\ge n^{1/8}/2$. Therefore
+\begin{equation}\label{eq:err}
+2\sqrt{\chi\sigma}+2\Delta\le K_2n^{-\omega_0}\sqrt\sigma=V_n^4\sqrt\sigma.
+\end{equation}
+Let $s=\sqrt{D_*\sigma}$ and $Y=(f-\E f)/s$. Applying Lemma~\ref{lem:split} to $(u/s)f$ and using \eqref{eq:err} and $s\ge\sqrt\sigma$ gives $\E e^{uY}\le\exp(u^2/2+V_n^4|u|)$. Lemma~\ref{lem:recentre} at $u=s$ gives
+\[
+\E e^{f-\E f}\le\exp\bigl((1+400V_n)D_*\sigma/2\bigr).
+\]
+Finally $(1+400V_n)D_*\le D_*e^{400Rn^{-\omega}}=D_n$ by the choice of $b$.
+\end{proof}
+
+\subsection{Consequences}\label{sec:cor}
+\begin{corollary}
+Under the assumptions of Theorem~\ref{thmA}, if $\sum c_i^2>0$, then $\P_x(f-\E_xf\ge s)\le\exp\bigl(-s^2/(2D\sum c_i^2)\bigr)$ for $s\ge0$.
+\end{corollary}
+\begin{proof}
+Markov's inequality applied to $e^{\lambda(f-\E f)}$, optimised in $\lambda$.
+\end{proof}
+\begin{corollary}
+Let $g$ be a time-homogeneous kernel of the class. For every $n$, the law of the window formed by the symbols at times $M,\dots,M+n-1$ converges as $M\to\infty$ to a limit $\nu_n$ that does not depend on the initial history, and $\nu_n$ satisfies the bound of Theorem~\ref{thmA} with the same $D$.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:forget} shows that the window laws form a Cauchy sequence with a limit independent of the history. A function of the window is a function of the first $M+n$ symbols with zero weights on the first $M$, so the bound holds at each $M$ and passes to the limit.
+\end{proof}
+
+\section{Exact sampling in few rounds: proof of Theorem~\ref{thmB}}\label{sec:B}
+
+It suffices to treat $3/2<\alpha\le2$, since the classes decrease with $\alpha$. Let $\alpha\in(3/2,2]$ and $b=\alpha-\frac12\in(1,\frac32]$. For $p\in\cP_{\mathrm{inf}}$, $\E_p^{w}$ denotes expectation over symbols generated after the past $w$. For $s\ge0$ let $p_s(w)=p(0^sw)$; then $p_s$ is in the same class. For $\ell\ge1$ the \emph{reset kernel} $p^{[\ell]}(w)$ is obtained by replacing by zeros the first $|w|-(|w|\bmod\ell)$ symbols of $w$, and applying $p$. It also belongs to the class.
+
+\subsection{Two facts about the class}
+\begin{lemma}\label{lem:var}
+If $|w|=|w'|$ and $w,w'$ agree on their last $k$ symbols then $|p(w)-p(w')|\le v_k:=C_v(k+1)^{-(\alpha-1)}$ with $C_v=c\bigl(1+\frac1{\alpha-1}\bigr)$.
+\end{lemma}
+\begin{proof}
+Change the differing symbols one at a time and sum $c\,d^{-\alpha}$ over $d>k$.
+\end{proof}
+Note that $\alpha-1>1/2$: Theorem~\ref{thmA} applies to the time-dependent kernel $p_t(1\mid x)=p(x_{t-1}\cdots x_0)$, and $S:=C_v^2\bigl(1+\frac{1}{2\alpha-3}\bigr)\ge\sum_kv_k^2$.
+
+\begin{lemma}\label{lem:change}
+Let $p$ take values in $[\eps,1-\eps]$, $q$ in $[0,1]$, and suppose $|q(w_2u)-p(w_1u)|\le\delta_{|u|}$ for all $|u|<n$. Then for every $F\ge0$ on words of length $n$,
+\[
+\bigl(\E_q^{w_2}F\bigr)^2\le\exp\Bigl(\sum_{i<n}2\delta_i^2/\eps\Bigr)\,\E_p^{w_1}F^2 .
+\]
+\end{lemma}
+\begin{proof}
+Induction on $n$: apply Cauchy--Schwarz to the first symbol and note that for two Bernoulli laws with parameters $y,z$, where $\eps\le z\le 1-\eps$ and $|y-z|\le\delta$, one has $y^2/z+(1-y)^2/(1-z)=1+(y-z)^2/(z(1-z))\le e^{2\delta^2/\eps}$.
+\end{proof}
+
+\subsection{The prediction lemma}
+\begin{lemma}\label{lem:pred}
+For every $B_0\ge0$ there is $C_s$ such that for all $p$ in the class, all $n\ge3$, $\ell\ge1$ and $d,j\ge0$: if $X$ is a sample of length $d+j$ from $p$, and $Z$ an independent sample of length $d+j$ from $p^{[\ell]}$, then
+\[
+\P\Bigl(\bigl|p(X)-p(Z_{<d}X_{\ge d})\bigr|>C_s\bigl(\sqrt{\log n}\,(j+1)^{-b}+\ell^{-b}\bigr)\Bigr)\le4(d+j)\,n^{-B_0/2}.
+\]
+\end{lemma}
+\begin{proof}
+Let $t=d+j$, $L=\log n$, $h_i=2^i(j+1)$ and $\tau_i=\max(t+1-h_i,0)$ for $0\le i\le t$. The hybrid words $H_i=Z_{<\tau_i}X_{\ge \tau_i}$ go from $H_0=Z_{<d}X_{\ge d}$ to $H_t=X$. Consecutive words differ only in the window $[\tau_{i+1},\tau_i)$, of length $\mathsf m\le h_i$, followed (when $\tau_i>0$; otherwise the two words are equal) by $\mathsf g=h_i-1$ symbols. Write $H_{i+1}=z_0\,y\,w$ and $H_i=z_0\,z\,w$, where $y$ is the window of $X$ and $z$ that of $Z$. Let $\mu(z_0,w)$ be the mean of $p(z_0yw)$ when $y$ is generated by $p$ after the past $0^{|z_0|}$, and
+\[
+I(z_0,y,w)=\ind\bigl\{|p(z_0yw)-\mu(z_0,w)|\ge\Delta_i/2\bigr\}.
+\]
+If $|p(H_{i+1})-p(H_i)|>\Delta_i$ then $I(z_0,y,w)=1$ or $I(z_0,z,w)=1$.
+
+\emph{The reference tail.} As a function of $y$, $p(z_0yw)$ is Lipschitz with weights at most $c\,\mathrm{dist}^{-\alpha}$, where $\mathrm{dist}\ge h_i$ is the distance to the end. The sum of the squared weights is at most $(c+1)^2h_i^{-2\alpha}\mathsf m\le\sigma_i:=(c+1)^2h_i^{-2b}$. By Theorem~\ref{thmA} (with constant $D\ge1$), for $y$ generated after $0^{|z_0|}$,
+\begin{equation}\label{eq:reftail}
+\P(I=1)\le\pi_i:=2\exp\bigl(-(\Delta_i/2)^2/(2D\sigma_i)\bigr).
+\end{equation}
+
+\emph{The true past.} Here $z_0$ is independent of $X=x'\,y\,w$, with $|x'|=|z_0|$. Apply Lemma~\ref{lem:change} twice: first to $w$, replacing the past $x'y$ by zeros, then to $y$, replacing the past $x'$ by zeros. The kernels compared agree on all symbols generated inside the respective stretch, so each step costs at most $e^{2S/\eps}$. Using \eqref{eq:reftail} for each fixed $w$, we get $\P(I(z_0,y,w)=1)\le e^{2S/\eps}\sqrt{\pi_i}$.
+
+\emph{The synthetic past.} Now $z$ is generated by $p^{[\ell]}$ after $z_0$, and $w$ is fixed. We compare with $p$ started from $0^{|z_0|}$. At the $k$-th symbol of the window, the two pasts agree on the last $\min\bigl(k,(|z_0|+k)\bmod\ell\bigr)$ symbols, and
+\[
+\sum_{k<\mathsf m}\Bigl(v_k^2+v^2_{(|z_0|+k)\bmod\ell}\Bigr)\le S\Bigl(\frac{\mathsf m}{\ell}+3\Bigr).
+\]
+Lemma~\ref{lem:change} and \eqref{eq:reftail} give $\P(I(z_0,z,w)=1)^2\le\exp(K'\mathsf m/\ell+6S/\eps)\,\pi_i$ with $K'=2S/\eps$.
+
+\emph{Choice of thresholds.} Let $e_i=\sqrt{h_i/\ell}$ if $\ell<h_i$ and $e_i=0$ otherwise, $\Delta_i=C_wh_i^{-b}(2\sqrt L+e_i)$ and $C_w^2=8D(c+1)^2\bigl(B_0+K'+10S/\eps+1\bigr)$. Since $\mathsf m/\ell\le e_i^2+1$, one checks $(\Delta_i/2)^2/(2D\sigma_i)\ge B_0L+K'\mathsf m/\ell+10S/\eps$. Hence each of the two probabilities above is at most $2n^{-B_0/2}$, and each window fails with probability at most $4n^{-B_0/2}$.
+
+\emph{Summation.} We have $\sum_ih_i^{-b}\le2(j+1)^{-b}$ and, by a dyadic sum using $b\ge1$, $\sum_ih_i^{-b}e_i\le5\ell^{-b}$. Hence $\sum_{i<t}\Delta_i\le5C_w\bigl(\sqrt L(j+1)^{-b}+\ell^{-b}\bigr)$. Take $C_s=5C_w$ and use a union bound over $i<t$.
+\end{proof}
+
+\subsection{The algorithm}
+Fix $A'=A+12$, $\kappa=4A'\log 2$, $T_n=\log n/\log\log n$, $M=\lceil e^{\kappa T_n}\rceil$ and let $C_s$ be given by Lemma~\ref{lem:pred} with $B_0=2A'$. For a block length $\mathsf m$ let $\mathsf L=\lfloor\mathsf m/M\rfloor$, $\ell=\lceil\mathsf L^{1/b}\rceil$, and $\theta_\ell(j)=C_s\bigl(\sqrt{\log n}(j+1)^{-b}+\ell^{-b}\bigr)$.
+
+The procedure $\textsc{Dec}(k,s,\mathsf m)$ returns the word $X^*$ of length $\mathsf m$ obtained by sequential sampling from $p_s$ with the uniforms $u_j=U_{k,s+j}$ of row $k$. The algorithm is $\textsc{Dec}(0,0,n)$.
+
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*]
+\item If $\mathsf m\le M^2$ (or if $\ell>\mathsf m/2$), sample sequentially, one query per round.
+\item \emph{Synthetic past.} Cut the block into pieces of length $\ell$ and call $\textsc{Dec}(k+1,\cdot,\cdot)$ on all of them in parallel. Their concatenation $Z$ is exactly the sequential sample of $p_s^{[\ell]}$ with row $k+1$.
+\item \emph{Candidates.} Cut the block into sub-blocks of length $\mathsf L$. A word $v$ starting at offset $a$ \emph{passes} if for all $j<|v|$: $u_{a+j}<p_s(Z_{<a}v_{<j})+\theta_\ell(j)$ when $v_j=1$, and $u_{a+j}\ge p_s(Z_{<a}v_{<j})-\theta_\ell(j)$ when $v_j=0$. For each sub-block build a list of passing words along a binary tree: the candidates of a node are the concatenations of the survivors of its two children; they are tested one after the other, the $|v|$ queries of one candidate being sent in one round; if more than $M$ survive, give up. Sibling nodes and different sub-blocks run in parallel.
+\item \emph{Validation.} Treat the sub-blocks from left to right. Knowing the correct prefix, test all candidates of the next sub-block exactly, in one parallel round: a candidate is correct if and only if $v_j=\ind\{u_{a+j}<p_s(\text{prefix}\,v_{<j})\}$ for all $j$.
+\item If some sub-block gave up or has no correct candidate, resample the whole block sequentially.
+\end{enumerate}
+
+\emph{Correctness and width.} Step~4 accepts only the true word and step~5 is the sequential sampler, so the output is always $X^*$; in step~2 this is applied recursively, and resetting the past at multiples of $\ell$ is the same as decoding each piece from a zero past. This proves (i). A direct count shows that a call on a block of length $\mathsf m$ sends at most $\mathsf m$ queries per round: in step~4 there are at most $M$ surviving candidates of length $\mathsf L$. This proves (ii). The recursion depth is less than $n$, so $n+1$ rows of uniforms suffice.
+
+\subsection{Good blocks}
+Call the block $(k,s,\mathsf m)$ \emph{good} if (a) for all $a+j<\mathsf m$, $|p_s(X^*_{<a+j})-p_s(Z_{<a}X^*_{[a,a+j)})|\le\theta_\ell(j)$; and (b) for all $a$ and all $1\le\mathsf{len}\le\mathsf L$ with $a+\mathsf{len}\le\mathsf m$, at most $M$ words of length $\mathsf{len}$ pass at offset $a$. In a good block, (a) implies that every sub-word of $X^*$ passes, and (b) that the algorithm never gives up; hence step~5 is not used.
+
+For $n$ large one has $1\le\ell\le\mathsf m/2$ whenever $\mathsf m>M^2$. If every block with $\mathsf m>M^2$ is good, then each recursion level uses at most $(\lceil\log_2n\rceil+1)M^2$ rounds for the trees and at most $M+2$ for validation, the calls of step~2 run in parallel, and the block length is at least halved at each level. So the number of rounds is at most
+\[
+M^2+(\log_2 n+1)\bigl((\lceil\log_2n\rceil+1)M^2+M+2\bigr)\le M^2(\log_2n+3)^2\le e^{(2\kappa+3)T_n}
+\]
+for $n$ large. It therefore suffices to show that some block is bad with probability at most $n^{-A}$, and (iii) then holds with $C'=2\kappa+3$.
+
+\subsection{Probability of a bad block}
+$X^*$ depends only on row $k$, and $Z$ only on row $k+1$; they are independent. There are at most $16n^5$ tuples $(k,s,\mathsf m,a,j)$ to consider. By Lemma~\ref{lem:pred}, (a) fails for a given tuple with probability at most $4n^{1-A'}$.
+
+For (b), fix $Z$, an offset $a$, and let $G_j$ be the set of passing words of length $j$. Each $w\in G_j$ has at least one passing extension, and two if and only if $u_{a+j}\in[f_w-\theta_\ell(j),f_w+\theta_\ell(j))$, where $f_w=p_s(Z_{<a}w)$. Thus $|G_{j+1}|=N+W$ with $N=|G_j|$ and $W\le N$ the number of doubled words. Conditionally on $u_a,\dots,u_{a+j-1}$, the variable $u_{a+j}$ is uniform, so $\E W\le 2\theta_\ell(j)N$. By convexity $(N+W)^r\le N^r+(2^r-1)N^{r-1}W$, hence
+\[
+\E|G_{\mathsf{len}}|^r\le\prod_{j<\mathsf{len}}\bigl(1+(2^r-1)\,2\theta_\ell(j)\bigr)\le\exp\Bigl(2^r\sum_{j<\mathsf{len}}2\theta_\ell(j)\Bigr).
+\]
+Since $\mathsf{len}\le\mathsf L$ and $\ell\ge\mathsf L^{1/b}$, the last sum is at most $\Lambda\sqrt{\log n}$ with $\Lambda=2C_s\bigl(2+\frac1{b-1}\bigr)$. Take $r=\lceil\log\log n/(4\log2)\rceil$, so that $2^r\le2(\log n)^{1/4}$. The moment is then at most $\exp\bigl(2\Lambda(\log n)^{3/4}\bigr)\le n$ for $n$ large, while $M^r\ge n^{A'}$. By Markov's inequality, $\P(|G_{\mathsf{len}}|>M)\le n^{1-A'}$. The union bound gives at most $128\,n^{6-A'}\le n^{-A}$. This completes the proof of Theorem~\ref{thmB}. \qed
+
+\section{Optimality of the exponent: proof of Theorem~\ref{thmC}}\label{sec:C}
+
+Symbols are $\pm1$. Choose an integer $B\ge50$ with $q:=(2B)^{\beta}\ge20$ and $q^2/B\le10^{-8}$, which is possible because $\beta<1/2$, and let $K=10^8$. Set $\rho=1/200$, $\tau_k=\rho^k/(20q)$, and $\psi_k(z)=\tau_k\tanh(z/\tau_k)$.
+
+\subsection{Blocks with an external field}
+We define random blocks of level $k$, of length $N_k=K(2B)^k$, with a field $h$. A level-$0$ block consists of $K$ independent symbols of mean $h$. A level-$(k+1)$ block consists of $B$ \emph{sensor} blocks followed by $B$ \emph{follower} blocks of level $k$. The sensors are independent with field $h$; let $\bar S$ be the average of their symbols. Given the sensors, the followers are independent with field $h+\mu_k\psi_{k+1}(\bar S)$. Let $M_k$ be the average of the symbols of a level-$k$ block, $\E_h$ the law with field $h$, $\chi_k=\partial_h\E_hM_k|_{h=0}$ and $\mu_k=2(q-1)/\chi_k$. These quantities are defined by induction on $k$, and $\chi_k>0$ by Proposition~\ref{prop:inv}.
+
+\subsection{The kernel}
+At time $t$ and for each level $j\ge1$, consider the level-$j$ block of the time axis containing $t$ (blocks are aligned at time $0$). If $t$ lies in its second half, let $A_j(t,x)$ be the average of the $N_j/2$ symbols of its first half, which belong to the past; otherwise the level contributes nothing. Let $\mathcal X_t(x)$ be the sum over $j$ of the contributions $\mu_{j-1}\psi_j(A_j(t,x))$, a finite sum, and set
+\[
+p_t(a\mid x)=\frac{1+a\,\mathcal X_t(x)}2 .
+\]
+By construction the first $N_n$ symbols, from any initial history, form a level-$n$ block with field $0$. Proposition~\ref{prop:inv} gives $\mu_j\le\frac{20}{9}(q-1)q^{-j}$, so $|\mathcal X_t|<0.02$, which is~(i). Monotonicity (iii) holds because every $\psi_j$ is increasing. A symbol at distance $r$ can enter $A_j$ only if $N_j>r$, and changes it by at most $2/(N_j/2)$; summing $\mu_{j-1}\cdot 4/N_j$ over these $j$ is a geometric series and gives (ii) with $c=5q^2K^{\beta}$. For (iv), if $x$ and $y$ agree on their $k$ most recent symbols, only the levels with $N_j>k$ can differ, each by at most $2\mu_{j-1}\tau_j$; since $q^{-j}=(2B)^{-j\beta}$, the sum over these levels gives $C=3q^2K^{\beta}$.
+
+\subsection{The induction}
+Let $w_k=0.202\,\rho^{k+1}q^{-k}$.
+
+\begin{proposition}\label{prop:inv}
+For every $k\ge0$ and $|h|\le w_k$, and for all $g$ with $|g'|\le\mathsf a$, $|g''|\le\mathsf b$:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $|\chi_k/q^k-1|\le(1-2^{-k})/10$;
+\item $|\partial_h\E_hg(M_k)|\le\frac65q^k\mathsf a$;
+\item $|\partial_h^2\E_hg(M_k)|\le\frac4q\,\frac{q^{2k}}{\tau_k}\,\mathsf a+3q^{2k}\mathsf b$;
+\item the Fisher information $I_k(h)$ of the block is at most $2K(2B)^k$;
+\item $\E_h e^{s(M_k-\E_hM_k)}\le e^{s^2v_k/2}$ for all $s$, with $v_k=2(9q^2/B)^k/K$;
+\item expectations of coordinatewise increasing functions of the block are non-decreasing in $h$;
+\item reversing all signs maps the law with field $h$ to the law with field $-h$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For $k=0$ (independent symbols) all items are direct computations. Assume them at level $k$ and let $|h|\le w_{k+1}$; write $\mu=\mu_k$, $\psi=\psi_{k+1}$, $\tau=\tau_{k+1}$, $\Lambda=\frac65q^k$, $H=\frac4q\frac{q^{2k}}{\tau_k}$ and $m=\mu\Lambda\le\frac83(q-1)$. The fields used at level $k$ satisfy $|h+\mu\psi(\bar S)|\le w_{k+1}+\mu\tau\le w_k$.
+
+\emph{Sensors.} Differentiating the product law, $|\partial_h\E_hg(\bar S)|\le\Lambda\mathsf a$ and $|\partial_h^2\E_hg(\bar S)|\le H\mathsf a+\Gamma\mathsf b$, where $\Gamma=3q^{2k}/B+\Lambda^2\le\frac32q^{2k}$.
+
+\emph{Second derivative.} Put $G(y,s)=\E_yg\bigl(\tfrac{s+\bar S'}2\bigr)$, $\bar S'$ being distributed as a sensor average with field $y$. Then $\E_hg(M_{k+1})=\E_h\bigl[G(h+\mu\psi(\bar S),\bar S)\bigr]$. The field $h$ enters twice, through the law of the sensors and through $G$. Differentiating twice and bounding the three resulting terms with the sensor estimates and the chain rule, using $0\le\psi'\le1$ and $|\psi''|\le1/\tau$, gives
+\[
+|\partial^2_h\E_hg(M_{k+1})|\le\Bigl[H\Bigl(1+\tfrac{3m}{2}\Bigr)+\Gamma\Bigl(\tfrac{m}{2\tau}+\tfrac{\mu^2H}2\Bigr)\Bigr]\mathsf a+\Bigl[\Gamma\Bigl(\tfrac12+m+\tfrac{\mu^2\Gamma}4\Bigr)+\tfrac{\Lambda^2}2\Bigr]\mathsf b .
+\]
+Since $H=\frac{4}{q}q^{2k}\rho/\tau$ and $q\ge20$, the two brackets are at most $\frac4q q^{2k+2}/\tau$ and $3q^{2k+2}$. This is (c).
+
+\emph{Slope.} Let $F(y)=\E_yM_k$ and $R(y)=F(y)-\chi_ky$, so $R(0)=0$ and $|R'(y)|\le H|y|$. Since $\mu\chi_k=2(q-1)$, differentiating $\E_h M_{k+1}=\tfrac12\E_h[\bar S+F(h+\mu\psi(\bar S))]$ at $0$ and writing $\psi(z)=z-\phi(z)$ gives
+\[
+\chi_{k+1}=q\chi_k+\tfrac12\Bigl(\E R'(\mu\psi(\bar S))-2(q-1)\,\partial\E\phi(\bar S)+\partial\E R(\mu\psi(\bar S))\Bigr),
+\]
+where $\partial$ differentiates the law of the sensors. Let $\sigma^2=v_k/B$. By (e) and (g), $\E\bar S=0$, $\E\bar S^2\le\sigma^2$, $\E\bar S^4\le96\sigma^4$ and $\E\bar S^6\le2880\sigma^6$. Also $|\phi(z)|\le|z|^3/\tau^2$, $|R(y)|\le Hy^2/2$ and $|\partial\E\,\mathsf T|\le\sqrt{\E\mathsf T^2\cdot BI_k}$. Hence the three terms in the parenthesis are bounded by
+\[
+H\mu\sigma,\qquad 2(q-1)\sqrt{\frac{2880\,\sigma^6}{\tau^4}\,2K(2B)^{k+1}},\qquad \sqrt{96\,H^2\mu^4\sigma^4\cdot 2K(2B)^{k+1}} .
+\]
+With $q^2/B\le10^{-8}$ and $K=10^8$, half their sum is at most $\frac1{20}2^{-k}q^{k+1}$. This gives (a) at level $k+1$.
+
+\emph{First derivative.} At $h=0$, $\chi_{k+1}\le1.1q^{k+1}$ by (a). Adding (c) times $w_{k+1}$ gives $\partial_h\E_hM_{k+1}\le1.2q^{k+1}$ on the window. By (f), $\mathsf aM_{k+1}\pm g(M_{k+1})$ is increasing, hence $|\partial_h\E_hg(M_{k+1})|\le\mathsf a\,\partial_h\E_hM_{k+1}$, which is (b).
+
+\emph{Fisher information.} The scores of the sensors and of the followers add, and $I_{k+1}(h)\le BI_k(h)+B\,\E\,I_k(h+\mu\psi(\bar S))\le2K(2B)^{k+1}$.
+
+\emph{Sub-Gaussianity.} $M_{k+1}=(\bar S+\bar R)/2$ with $\bar R$ the follower average. Conditionally on $\bar S$, $\bar R$ has mean $F(h+\mu\psi(\bar S))$ and variance proxy $v_k/B$. The map $z\mapsto z+F(h+\mu\psi(z))$ is $(1+m)$-Lipschitz, and an $\mathsf l$-Lipschitz image of a variable with proxy $\sigma^2$ satisfies $\E e^{s(\cdot-\E)}\le e^{s^2\mathsf l^2\sigma^2}$ (compare with an independent copy). Since $1+m\le3q$, this yields (e).
+
+Items (f) and (g) follow from the construction, since the follower field is an increasing odd function of the sensors shifted by $h$.
+\end{proof}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thmC}]
+Suppose the Gaussian bound holds with some $D$. Applying it to $f=s\sum_{i<N_n}x_i$, which is Lipschitz with constants $2|s|$, gives $\E e^{s(\Sigma-\E\Sigma)}\le e^{4DN_ns^2/2}$ for $\Sigma=N_nM_n$, hence $\Var M_n\le4D/N_n$. On the other hand, $\chi_n=\partial_h\E_hM_n\le\sqrt{\Var(M_n)\,I_n}\le\sqrt{\Var(M_n)\,2N_n}$. Therefore $\chi_n^2\le8D$. This is impossible for large $n$, because $\chi_n\ge0.9\,q^n$.
+\end{proof}
+
+\section{Formal verification}\label{sec:lean}
+
+The three theorems and the two corollaries of Section~\ref{sec:cor} are formalised in Lean~4 (version 4.37.1) with mathlib (tag \texttt{v4.37.1}). The development, about $8\,300$ lines, accompanies this paper. It builds without errors and contains no \texttt{sorry}, no \texttt{native\_decide} and no added axiom: \verb|#print axioms| reports only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound} for the theorems below.
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Statement & Lean name (namespace \texttt{AR}) & File\\
+\midrule
+Theorem~\ref{thmA} & \texttt{gaussian\_concentration} & \texttt{Main.lean}\\
+Tail bound & \texttt{tail\_bound} & \texttt{Corollaries.lean}\\
+Stationary windows & \texttt{stationary\_concentration} & \texttt{Corollaries.lean}\\
+Theorem~\ref{thmB} & \texttt{parallel\_decoding} & \texttt{TheoremB.lean}\\
+Law of the sequential sample & \texttt{output\_law} & \texttt{TheoremB.lean}\\
+Theorem~\ref{thmC} & \texttt{counterexample} & \texttt{TheoremC.lean}\\
+Failure of $\bnd{n}{D}$ & \texttt{exponent\_half\_optimal} & \texttt{TheoremC.lean}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+What a reader has to check by eye is that the definitions say what is claimed: \texttt{Good} (the class $\cP$), \texttt{E} (expectation along the chain), \texttt{Lip} and \texttt{Bound} for Theorems~\ref{thmA} and~\ref{thmC}; \texttt{Cls}, \texttt{seqFrom}, and the query programs \texttt{PA} with their \texttt{rounds} and \texttt{width} for Theorem~\ref{thmB}. The Lean statements are reproduced in Appendix~\ref{app:lean}. The formal proofs certify the statements, not the wording of this paper; the explicit constants quoted in the text are read off the proofs.
+
+\section{Limitations and open questions}\label{sec:lim}
+
+\begin{itemize}[leftmargin=*]
+\item Theorem~\ref{thmA} assumes a uniform lower bound $\eps$ on all transition probabilities and power-law variations. The constant $D$ produced by the recursion is extremely large.
+\item Theorem~\ref{thmB} has \emph{no practical value as it stands}. Here $M\ge e^{33\log n/\log\log n}$, and $M^2$ exceeds $n$ unless $\log\log n$ exceeds roughly $66$; for any realistic $n$ the algorithm simply samples sequentially. It also concerns binary alphabets, counts neither internal computation nor the cost of one evaluation of $p$ on a long prefix, and assumes a decay of influence that there is no reason to expect from, say, a language model.
+\item Theorem~\ref{thmC} uses a time-dependent kernel.
+\end{itemize}
+
+Open: the boundary case $\beta=1/2$; general square-summable variations; a stationary monotone example below $1/2$; Theorem~\ref{thmB} for $\alpha\le3/2$, with polylogarithmically many rounds, or with usable constants.
+
+\section*{Use of AI tools}
+The mathematical arguments, the Lean formalisation, the literature search and the text of this manuscript were produced with AI assistance (Claude, Anthropic) under the direction of the author; another AI system (ChatGPT, OpenAI) was used to audit intermediate research notes. The statements of Theorems~\ref{thmA}--\ref{thmC} were checked by the Lean kernel. No human mathematician has refereed the manuscript.
+
+\appendix
+\section{The Lean statements}\label{app:lean}
+{\small
+\begin{verbatim}
+theorem gaussian_concentration {ε C β : ℝ} (hε : 0 < ε) (hβ : 1 / 2 < β) :
+    ∃ D : ℝ, ∀ n, Bound A ε (fun k => C * ((k : ℝ) + 1) ^ (-β)) D n
+
+theorem parallel_decoding (ε c α A : ℝ) (hε : 0 < ε) (hc : 0 ≤ c)
+    (hα : 3 / 2 < α) (hA : 0 ≤ A) :
+    ∃ C : ℝ, ∃ n0 : ℕ, ∀ n ≥ n0, ∃ prog : Om n → PA (List Bool) ℝ (List Bool),
+      ∀ p, Cls ε c α p →
+        (∀ ω, (prog ω).run p = seqFrom p (uni ω 0) [] n) ∧
+        (∀ ω, (prog ω).width p ≤ n) ∧
+        prob n {ω | exp (C * log n / log (log n)) < ((prog ω).rounds p : ℝ)}
+          ≤ ENNReal.ofReal ((n:ℝ) ^ (-A))
+
+theorem counterexample {β : ℝ} (h0 : 0 < β) (h1 : β < 1 / 2) :
+    ∃ (p : Ker Bool) (c C : ℝ),
+      (∀ t x, ∑ a, p t x a = 1) ∧
+      (∀ t x a, 49 / 100 ≤ p t x a ∧ p t x a ≤ 51 / 100) ∧
+      (∀ t x y (r : ℕ), (∀ i, i ≠ r → x i = y i) →
+        ∀ a, |p t x a - p t y a| ≤ c * ((r:ℝ) + 1) ^ (-(1 + β))) ∧
+      (∀ t x y, x ≤ y → p t x true ≤ p t y true) ∧
+      Good (49 / 100) (fun k => C * ((k:ℝ) + 1) ^ (-β)) p ∧
+      (∀ (D : ℝ) (x : ℕ → Bool), ∃ (n : ℕ) (w : ℕ → ℝ) (f : List Bool → ℝ),
+        (∀ i, 0 ≤ w i) ∧ Lip n w f ∧
+          exp (D * (∑ i ∈ range n, w i ^ 2) / 2)
+            < E p x n (fun u => exp (f u - E p x n f)))
+\end{verbatim}
+}
+
+\begin{thebibliography}{9}
+
+\bibitem{AGR} N.~Anari, R.~Gao and A.~Rubinstein, \emph{Parallel sampling via counting}, Proc. 56th ACM Symposium on Theory of Computing (2024), 537--548. \href{https://doi.org/10.1145/3618260.3649744}{doi:10.1145/3618260.3649744}.
+
+\bibitem{Auto} N.~Anari, C.~Baronio, C.~J.~Chen, A.~Haqi, F.~Koehler, A.~Li and T.-D.~Vuong, \emph{Parallel sampling via autospeculation}, Proc.\ 58th ACM Symposium on Theory of Computing (2026), 1168--1179. \href{https://doi.org/10.1145/3798129.3800828}{doi:10.1145/3798129.3800828}.
+
+\bibitem{BHS} N.~Berger, C.~Hoffman and V.~Sidoravicius, \emph{Non-uniqueness for specifications in $\ell^{2+\varepsilon}$}, Ergodic Theory Dynam. Systems \textbf{38} (2018), 1342--1352. \href{https://doi.org/10.1017/etds.2016.101}{doi:10.1017/etds.2016.101}.
+
+\bibitem{CGT} J.-R.~Chazottes, S.~Gallo and D.~Y.~Takahashi, \emph{Gaussian concentration bounds for stochastic chains of unbounded memory}, Ann. Appl. Probab. \textbf{33} (2023), 3321--3350. \href{https://doi.org/10.1214/22-aap1893}{doi:10.1214/22-aap1893}.
+
+\bibitem{GGT} C.~Gallesco, S.~Gallo and D.~Y.~Takahashi, \emph{Dynamic uniqueness for stochastic chains with unbounded memory}, Stochastic Process. Appl. \textbf{128} (2018), 689--706. \href{https://doi.org/10.1016/j.spa.2017.06.004}{doi:10.1016/j.spa.2017.06.004}.
+
+\bibitem{GT} C.~Gallesco and D.~Y.~Takahashi, \emph{Mixing rates for potentials of non-summable variations}, Ergodic Theory Dynam. Systems \textbf{42} (2022), 2823--2840. \href{https://doi.org/10.1017/etds.2021.65}{doi:10.1017/etds.2021.65}.
+
+\bibitem{GallT} S.~Gallo and D.~Y.~Takahashi, \emph{Attractive regular stochastic chains: perfect simulation and phase transition}, Ergodic Theory Dynam. Systems \textbf{34} (2014), 1567--1586. \href{https://doi.org/10.1017/etds.2013.7}{doi:10.1017/etds.2013.7}.
+
+\bibitem{JO} A.~Johansson and A.~\"Oberg, \emph{Square summability of variations of $g$-functions and uniqueness of $g$-measures}, Math. Res. Lett. \textbf{10} (2003), 587--601. \href{https://doi.org/10.4310/mrl.2003.v10.n5.a3}{doi:10.4310/mrl.2003.v10.n5.a3}. (not read in full)
+
+\bibitem{LY} H.~Liu and Y.~Yin, \emph{Parallelize single-site dynamics up to Dobrushin criterion}, J. ACM \textbf{72} (2025), no.~1, 1--33. \href{https://doi.org/10.1145/3708558}{doi:10.1145/3708558}.
+
+\end{thebibliography}
+
+\end{document}
