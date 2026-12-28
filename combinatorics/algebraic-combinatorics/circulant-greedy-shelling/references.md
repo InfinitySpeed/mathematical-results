@@ -1,0 +1,6 @@
+# Prior work and verification
+
+- Lim, Potts-Rubin and Van Tuyl, [arXiv:2612.39649v1](https://arxiv.org/html/2612.39649v1), §4.1 Conjecture 4.3: source proves ordinary shellability, notes failure of its raw contextual order, and reports greedy verification through s=15. Those are not new here. The exact priority is (4.1) with terminal rank τ(x)=x+1 mod 4.
+- The original Vander Meulen–Van Tuyl shellability problem is already solved in the source; only greedy extension and the universal raw-order obstruction are considered here.
+
+Search by title, authors, paper identifier, greedy/twisted contextual order, GitHub and Zenodo found no matching universal obstruction or s=16 result in consulted sources. Priority provisional. Two independent archived C++ executions give matching s16 count and hash. Their exact tie rule, eligibility and trie logic were reviewed, but this pass did not rerun s16 natively. The complete finite-state certificate was independently replayed: s4 31,096 same-last witnesses +8 terminal-minimum failures, s5/s6 each 31,104 same-last witnesses. Common suffix amplification proves every s≥7. The adaptive greedy conjecture remains open.
