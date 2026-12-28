@@ -1,0 +1,8 @@
+# Prior work and verification
+
+- Artstein-Avidan, Chor and Ostrover, [arXiv:2612.40030v1](https://arxiv.org/html/2612.40030v1), Theorem 1.1 and §2 expressly leave complete equality characterization untreated. Their sharp inequality and product-space argument are prior.
+- Fryš, Kotrbatý, Mouamine and Wang, [arXiv:2610.06806v2](https://arxiv.org/html/2610.06806v2), Lemma 2.10, Corollary 2.8 and Proposition 4.3, gives the one-body Godbersen equality and essential support/projection facts. These are dependencies, not new claims. The distinct-body incidence specialization and endpoint and simple-polytope shape classification are the contributions.
+- Friedland et al., [arXiv:2610.04527v2](https://arxiv.org/abs/2610.04527v2), the other Godbersen proof, is credited as prior one-body work.
+- Classical mixed-volume monotonicity and equality in Minkowski/Alexandrov–Fenchel, Minkowski asymmetry bound and surface-area uniqueness are used as standard theorems.
+
+Search by all source identifiers, authors, three-body Godbersen equality, distinct-body, GitHub and Zenodo found no exact matching three-body equality theorem in consulted sources. Priority provisional. In this pass the archived exact planar checker was replayed on 1,685,159 triples (68 equality cases), 12,000 random cases and 500 forced examples. Higher-dimensional and polar-search replays were previously archived and are supplied; they are sanity checks, not the proof. The original one-body conjecture was already resolved and is not claimed.
