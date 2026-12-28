@@ -8,6 +8,9 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Exact three-row odd permanent ratio](../algebra-and-number-theory/analysis/odd-permanent-ratio/) | Unique optimizing orbit, with 2.69577193915 < C₃ < 2.69577193921. | Computer-assisted global certificate; Nguyen’s numerical candidate credited, general odd dimensions open. |
+| [Multiplicative-basis counts in Cⁿ](../algebra-and-number-theory/algebra/multiplicative-basis-counts/) | Exact all-n affine-diagram enumeration; N(C⁶)=267075; N(Cⁿ)=2^{Θ(n^{3/2})}. | Source semilattice description credited; equality with maximal M(n) remains open. |
+| [Multiple tilings of symmetric groups](../algebra-and-number-theory/algebra/symmetric-group-tilings/) | Complete classification of conjugacy-class/subgroup multiple tilings in Sₙ; exact full-cycle wreath-product enumeration. | Fang–Yang Problem 1.1; Problem 1.2 remains open, priority provisional. |
 | [Faithful trace multiplicities](../algebra-and-number-theory/algebra/faithful-trace-multiplicities/) | Exact linear growth for arbitrary singular CM cylinders; finite strict discrepancy for D_n in every even dimension. | Known one-dimensional and specific block examples credited. |
 | [Double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/) | Quadratic common modulus in TROs; full sharp scalar estimate for W*-TROs and complex von Neumann preduals. | Earlier matrix/trace and JB* uniformity results credited. |
 | [Image multiplication modules](../algebra-and-number-theory/algebra/image-multiplication-modules/) | Sharp all-dimensional square-zero spectrum and extremal classes, local localization counterexample and quotient counts. | Prior general counterexample and dimension-three classification credited. |
@@ -44,6 +47,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Pattern-avoiding injective-word complexes](../combinatorics/algebraic-combinatorics/pattern-avoiding-injective-words/) | All-length lexicographic shelling for 3142, full length-2/3 purity and rectangular direct/skew-sum families. | Elizalde–Hanlon–Hersh Q12.2 and scoped Q12.4; arbitrary patterns not classified. |
+| [Sharp minimal vertex-cover weight by deficit](../combinatorics/extremal-combinatorics/minimal-vertex-cover-weights/) | Exact sharp 2-uniform minimum 2^{−⌊δ/2⌋}(3/4)^{δ mod 2}, with equality characterization. | Conjecture 8.2 for s=2 only; previously published finite choice thresholds excluded. |
 | [Marked Dyck intervals](../combinatorics/algebraic-combinatorics/dyck-marked-intervals/) | Exact marked composition count in every flaw class; hypergeometric independence and continuous analogues. | Original interval simplification solved; wreath decomposition open. |
 | [Tooth-augmented hypergraphs](../combinatorics/algebraic-combinatorics/tooth-augmented-hypergraphs/) | Strict negative 60° zero sector and strict log-concavity for arbitrary hosts with heterogeneous tooth weights ≥4(Δ−1)/3. | Uniform hypercomb theorem credited to Knowledge Sense; general linear hypertree conjecture remains open. |
 | [Exact Jacobi–Stirling root and interlacing certificates through row 50](../combinatorics/algebraic-combinatorics/jacobi-stirling-real-roots/) | See the linked proof for the precise statement. | See dossier. |
