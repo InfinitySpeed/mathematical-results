@@ -28,6 +28,11 @@ A research catalogue of mathematical theorems, exact classifications, certified 
 | [Marked intervals in Dyck paths](combinatorics/algebraic-combinatorics/dyck-marked-intervals/) | Exact all-parameter interval counts in every flaw class; Brownian analogues. |
 | [Equal-gradient planar patches](graph-theory/graph-invariants/equal-gradient-planar-patches/) | Linear-size constructions with arbitrarily many universally equal gradients, answering Nie's Conjecture 2. |
 | [Constant-weight codes](combinatorics/codes-and-testing/constant-weight-a30-14-12/) | A verified **39-word** reproduction of Krenzke’s catalogue code for A(30,14,12); optimality is open. |
+| [Multiple tilings of symmetric groups](algebra-and-number-theory/algebra/symmetric-group-tilings/) | Classification for arbitrary subgroups, answering Fang–Yang Problem 1.1. |
+| [Hexagonal de Bruijn tori](combinatorics/codes-and-testing/hexagonal-de-bruijn/) | Construction for every prime power and every maximal hexagonal anticode. |
+| [Simultaneous Brauer splitting](algebra-and-number-theory/algebra/simultaneous-brauer-splitting/) | Exact alternating-form detector number r; three classes suffice and are necessary in odd rank. |
+| [Totally equimodular matrices](optimization/integer-programming/totally-equimodular-matrices/) | Strongly polynomial integer optimization for symmetric TE matrices, and sparse recognition classes. |
+| [Orthogonal-array existence threshold](combinatorics/designs/orthogonal-array-threshold/) | Uniform OA(3,5,v) sufficient threshold 160,677,359→153,848,699. |
 
 ## Publications and evidence
 
