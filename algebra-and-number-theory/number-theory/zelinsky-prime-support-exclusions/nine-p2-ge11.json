@@ -1,0 +1,162 @@
+[
+  {
+    "start": [
+      3,
+      11
+    ],
+    "k": 9,
+    "counts": [
+      0,
+      0,
+      1,
+      5,
+      22,
+      78,
+      386,
+      6342,
+      0,
+      0
+    ],
+    "prefixTests": 9190,
+    "tailRoots": 6282,
+    "boxes": 33984,
+    "excludedBoxes": 13736,
+    "excludedX": "65601840",
+    "provedSingle": 4241,
+    "tailTests": 1080719,
+    "divhits": 0,
+    "comphits": 0,
+    "surv": [],
+    "unknownCount": 0,
+    "unknown": [],
+    "truncated": false
+  },
+  {
+    "start": [
+      3,
+      13
+    ],
+    "k": 9,
+    "counts": [
+      0,
+      0,
+      1,
+      5,
+      14,
+      33,
+      74,
+      267,
+      0,
+      0
+    ],
+    "prefixTests": 535,
+    "tailRoots": 251,
+    "boxes": 275,
+    "excludedBoxes": 123,
+    "excludedX": "4612",
+    "provedSingle": 244,
+    "tailTests": 7516,
+    "divhits": 0,
+    "comphits": 0,
+    "surv": [],
+    "unknownCount": 0,
+    "unknown": [],
+    "truncated": false
+  },
+  {
+    "start": [
+      3,
+      17
+    ],
+    "k": 9,
+    "counts": [
+      0,
+      0,
+      1,
+      4,
+      6,
+      5,
+      7,
+      8,
+      0,
+      0
+    ],
+    "prefixTests": 31,
+    "tailRoots": 7,
+    "boxes": 7,
+    "excludedBoxes": 5,
+    "excludedX": "13",
+    "provedSingle": 7,
+    "tailTests": 18,
+    "divhits": 0,
+    "comphits": 0,
+    "surv": [],
+    "unknownCount": 0,
+    "unknown": [],
+    "truncated": false
+  },
+  {
+    "start": [
+      3,
+      19
+    ],
+    "k": 9,
+    "counts": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefixTests": 5,
+    "tailRoots": 0,
+    "boxes": 0,
+    "excludedBoxes": 0,
+    "excludedX": "0",
+    "provedSingle": 0,
+    "tailTests": 0,
+    "divhits": 0,
+    "comphits": 0,
+    "surv": [],
+    "unknownCount": 0,
+    "unknown": [],
+    "truncated": false
+  },
+  {
+    "start": [
+      3,
+      23
+    ],
+    "k": 9,
+    "counts": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefixTests": 1,
+    "tailRoots": 0,
+    "boxes": 0,
+    "excludedBoxes": 0,
+    "excludedX": "0",
+    "provedSingle": 0,
+    "tailTests": 0,
+    "divhits": 0,
+    "comphits": 0,
+    "surv": [],
+    "unknownCount": 0,
+    "unknown": [],
+    "truncated": false
+  }
+]
