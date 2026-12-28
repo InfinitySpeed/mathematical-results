@@ -1,0 +1,8 @@
+# Odd cyclically shifted transitive tournaments: literature gate
+
+Exact target: for odd n divisible by five, can an order of Z/nZ orient the complete graph so that its edges partition into five shifted directed subgraphs F_0,...,F_4 with shift F_j=F_(j+1) for j<4? General odd k≥5 also open by latest located primary paper. The conjecture asserting no partition for *any* odd k>1 was already refuted at k=3; do not re-claim that disproof.
+
+- Sali–Simonyi–Tardos, Order 38 (2021), DOI https://doi.org/10.1007/s11083-020-09535-2 and https://arxiv.org/abs/1806.00729, Conjectures 1,2 and Proposition 2 (no one-turn odd orders) / Proposition 3 (n=3,9 for k=3). k=2 results of Sali–Simonyi https://doi.org/10.1006/eujc.1998.0256 and Gyárfás https://doi.org/10.1002/jgt.1027.
+- Dylan Ireland, December 25, 2026, https://hexagonmath.org/pdf/2612.07618v1, Theorems 1,4: k=3 construction all odd multiples n≥141 (two minima and two maxima, no-jump word), reported SAT exclusions through 81, 87–135 unresolved. Explicitly states k≥5 remains open. Lemma 2 is reversal-residue equivalence, Lemma 3 interval intersections/containments. Source https://github.com/dylanireland/transitive-tournament-odd-partition; aiXiv mirror https://aixiv.online/abs/2612.10441. Exact-title and alternate queries and publicly indexed GitHub search found no subsequent solution to k=5 as of this check. This is not a comprehensive global proof of novelty.
+
+The original k=3 conjecture is already refuted by Ireland; his reported computational exclusions do not have an independent certified UNSAT replay, so the new exclusion bounds relying on his result are conditional. Current targeted web search and indexed code search did not reveal an equivalent k=5 result. Priority provisional.
