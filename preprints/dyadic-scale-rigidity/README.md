@@ -1,5 +1,7 @@
 # 1:2:4 Rigidity for Erdős–Gyárfás
 
+**Latest edition:** [Contraction Rigidity for Erdős–Gyárfás (v2)](v2/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25724459). The files at this directory level are the preserved first edition.
+
 AI-assisted mathematical preprint, strengthened edition. Not peer reviewed.
 
 [Manuscript (PDF)](manuscript.pdf) · [LaTeX source](manuscript.tex) · [Formal proofs](lean/) · [Verification scope](verification.md) · [Zenodo v1](https://doi.org/10.5281/zenodo.25722724)
