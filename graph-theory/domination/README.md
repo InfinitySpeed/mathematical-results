@@ -9,3 +9,4 @@
 - [Multiple domination on Cartesian tori](toroidal-multiple-domination/)
 - [Width-five toroidal paired domination](width-five-paired-domination/)
 - [Total domination of the width-six toroidal mesh: baseline](width-six-total-domination/)
+- [Unbalanced three-token domination](unbalanced-three-token-domination/)
