@@ -24,3 +24,6 @@
 - [Twin class reconstruction](twin-class-reconstruction/)
 - [Minimum pairwise distance preservers: the two-hub boundary](two-hub-distance-preservers/)
 - [Upper Matching Conjecture: finite coefficients and cubic orders](upper-matching-finite-coefficients/)
+- [Eulerian arborescence fluctuations](eulerian-arborescence-fluctuations/)
+- [Total clique isolation](total-clique-isolation/)
+- [Universal equal-gradient planar patches](equal-gradient-planar-patches/)
