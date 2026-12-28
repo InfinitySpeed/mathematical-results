@@ -19,3 +19,8 @@
 - [Tuza's conjecture: triangle packing and covers with irregular spokes](tuza-irregular-spokes/)
 - [Weak saturation](weak-saturation/)
 - [Zarankiewicz numbers](zarankiewicz/)
+- [Connected cubic edge partitions](connected-cubic-edge-partitions/)
+- [Balanced three-partitions of triangle-free graphs](balanced-three-partitions/)
+- [Linear-size connected edge partition obstructions](connected-edge-partitions/)
+- [Seven-cycle saturation](seven-cycle-saturation/)
+- [Saturation nonconvergence gap](saturation-gap-counterexample/)
