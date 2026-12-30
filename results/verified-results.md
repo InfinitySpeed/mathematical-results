@@ -8,6 +8,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Three-switch neighbourhood of Ryser's projective-plane permanent](../algebra-and-number-theory/algebra/ryser-permanent-three-switches/) | 7,118 minimum-distance-three classes, all permanents ≥3900; 7,082 outside prior low-energy census. | Finite switch neighbourhood only; conjectured global minimum 3852 remains open. |
+| [Prescribed spectral dilations of the middle-fourth Cantor measure](../algebra-and-number-theory/analysis/cantor-spectral-dilations/) | Any divisor-closed set of positive odd integers containing 1 is realizable; only ±1 is possible for a suitable spectrum. | Refutes general singular spectral-pair Conjecture 1.3, not canonical stationary-spectrum questions. |
 | [Convex Hausdorff hyperspaces](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Sharp universal retract constant lower bound √(8e) for infinite-affine-dimensional real convex sets; dual-type refinement. | Both bounded closed convex and compact convex hyperspaces; Hilbert sharpness uses Kovalev; individual constants not all known. |
 | [Fixed-parity continued fractions](../algebra-and-number-theory/number-theory/fixed-parity-continued-fraction-products/) | Explicit rational target families for products with even digits two | Unrestricted real problem open. |
 | [Bounded-class power equations](../algebra-and-number-theory/algebra/bounded-class-power-equation-gaps/) | Prime-sensitive gap D_p(c), sharp for stated p-power classes | Class/exponent conditions apply. |
@@ -164,6 +166,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Distance-magic Rose window graphs](../graph-theory/graph-invariants/rose-window-distance-magic/) | Ordinary distance-magic classification outside one explicit arithmetic family; all four zero-character types determined. | Remaining order-24 family unresolved; 1/37 of still-possible ordered tuples asymptotically, not isomorphism classes. |
 | [Signed homomorphism bounds for partial four-trees](../graph-theory/colouring/signed-partial-four-trees/) | Signed chromatic number of partial four-trees lies between 22 and 29. | New analytic lower obstruction; known width-three and Paley upper results credited; not arbitrary planar graphs. |
 | [Sharp exponential growth of reticulation-visible displays](../graph-theory/graph-invariants/reticulation-visible-display-growth/) | Exact asymptotic base 44^(1/4)≈2.57551 and two sharp exponential density bands. | Simple binary reticulation-visible networks; prior star-local estimates credited, fixed (n,r) generally open. |
 | [Odd-prime labellings of generalized Petersen graphs](../graph-theory/colouring/odd-prime-petersen/) | All admissible GP(n,3) and GP(n,4); density-one result for generalized Petersen and connected cubic I-graph parameter pairs. | Uses Chen–Li deletion theorem for k=3 and density result; general conjecture open. |

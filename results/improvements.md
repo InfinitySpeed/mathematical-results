@@ -8,6 +8,9 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Distance-magic Rose window graphs](../graph-theory/graph-invariants/rose-window-distance-magic/) | Explicit CRT sufficiency and exclusion of order-30 family for arbitrary valid Rose window parameters. | Prior self-reverse exclusion credited; ordinary existence in remaining family open. |
+| [Three-switch neighbourhood of Ryser's projective-plane permanent](../algebra-and-number-theory/algebra/ryser-permanent-three-switches/) | Certified non-design lower bound 3884 extends from switch radius two to three. | Prior low-energy minima credited; no global bound claim. |
+| [Prescribed spectral dilations of the middle-fourth Cantor measure](../algebra-and-number-theory/analysis/cantor-spectral-dilations/) | Programmable spectral dilation sets and infinite codimension for forbidden odd dilations. | Specific Cantor measure; default sign-tree lemma credited to Mao–Wu. |
 | [Signed homomorphism bounds for partial four-trees](../graph-theory/colouring/signed-partial-four-trees/) | No universal signed target of order 21; lower bound 22. | Exact width-four value and planar conjecture open. |
 | [Convex Hausdorff hyperspaces](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Conjectured universal lower ≥2 → optimal universal √(8e)≈4.663. | Uses finite representability and Kovalev's sharp Hilbert upper. |
 | [Sharp exponential growth of reticulation-visible displays](../graph-theory/graph-invariants/reticulation-visible-display-growth/) | Uniform upper base 18^(1/3)≈2.62074 → sharp 44^(1/4). | Maximum over reticulation count; matching lower family. |

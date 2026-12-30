@@ -10,6 +10,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Algebra
 
+- [Three-switch neighbourhood of Ryser's projective-plane permanent](../algebra-and-number-theory/algebra/ryser-permanent-three-switches/)
+
 - [Bounded-class power equations](../algebra-and-number-theory/algebra/bounded-class-power-equation-gaps/)
 - [Simultaneous Brauer splitting](../algebra-and-number-theory/algebra/simultaneous-brauer-splitting/)
 - [Rootless determinant spectra](../algebra-and-number-theory/algebra/rootless-determinant-spectra/)
@@ -34,6 +36,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Exact higher-rank word-matrix content in two cases](../algebra-and-number-theory/algebra/word-matrix-content/)
 
 ### Analysis
+
+- [Prescribed spectral dilations of the middle-fourth Cantor measure](../algebra-and-number-theory/analysis/cantor-spectral-dilations/)
 
 - [Convex Hausdorff hyperspaces](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/)
 
@@ -345,6 +349,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Zarankiewicz numbers](../graph-theory/extremal-graphs/zarankiewicz/)
 
 ### Graph invariants
+
+- [Distance-magic Rose window graphs](../graph-theory/graph-invariants/rose-window-distance-magic/)
 
 - [Sharp exponential growth of reticulation-visible displays](../graph-theory/graph-invariants/reticulation-visible-display-growth/)
 

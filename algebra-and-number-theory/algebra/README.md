@@ -19,3 +19,4 @@
 - [Rootless determinant spectra](rootless-determinant-spectra/)
 - [Faithful trace multiplicities](faithful-trace-multiplicities/)
 - [Image multiplication modules](image-multiplication-modules/)
+- [Three-switch neighbourhood of Ryser's projective-plane permanent](ryser-permanent-three-switches/)

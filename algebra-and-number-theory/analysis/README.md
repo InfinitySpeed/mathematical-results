@@ -8,3 +8,4 @@
 - [Exact three-row odd permanent ratio](odd-permanent-ratio/)
 - [Quantitative double-sphere moduli](double-sphere-moduli/)
 - [Convex Hausdorff hyperspaces](convex-hausdorff-hyperspaces/)
+- [Prescribed spectral dilations of the middle-fourth Cantor measure](cantor-spectral-dilations/)

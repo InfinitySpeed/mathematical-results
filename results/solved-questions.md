@@ -8,6 +8,7 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [He–Wu–Yin: Conjecture 1.3](../algebra-and-number-theory/analysis/cantor-spectral-dilations/) | Any divisor-closed set of positive odd integers containing 1 is realizable; only ±1 is possible for a suitable spectrum. | Refutes general singular spectral-pair Conjecture 1.3, not canonical stationary-spectrum questions. |
 | [Przesławski–Yost / Kovalev: Question (a)](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Sharp universal retract constant lower bound √(8e) for infinite-affine-dimensional real convex sets; dual-type refinement. | Both bounded closed convex and compact convex hyperspaces; Hilbert sharpness uses Kovalev; individual constants not all known. |
 | [Lu–Wang–Zhang: Conjecture 8.13](../combinatorics/matching/dense-multiset-transversals/) | Dense-support distinct sums in sufficiently large cyclic groups; sharp asymptotic prescribed-target threshold s+k=3n/2 in even cyclic groups. | Candidate proof of Lu–Wang–Zhang Conjecture 8.13 using their adapted absorber; asymptotic, not a finite threshold. |
 | [Kulamarva: six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. | All edge orders; dimensions 7 and 8 remain open. |
