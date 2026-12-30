@@ -9,3 +9,4 @@
 - [Flower-snark complex flow infimum](flower-complex-flow/)
 - [Strong six-edge-colourings of generalized Petersen and other I-graph truncations](strong-igraph-truncations/)
 - [Stable hypergraph recolouring](hypergraph-stable-recolouring/)
+- [Finite-horizon online colouring of unit intervals](unit-interval-finite-horizon/)

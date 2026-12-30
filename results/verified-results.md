@@ -54,6 +54,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Quartic generation for wheel matching polytopes](../combinatorics/matching/wheel-toric-degree/) | Exact degree 4 for odd-order wheels; completes the remaining case of Conjecture 6.7. | Arbitrary parallel multiplicities and palettes; even-order degree 2 credited to Kuroki–Ohsugi. |
 | [Hexagonal de Bruijn tori](../combinatorics/codes-and-testing/hexagonal-de-bruijn/) | Construction for every prime power and every maximal hexagonal anticode | Etzion–Chee §IX existence question. |
 | [Non-entropic matroid faces](../combinatorics/matroids/non-entropic-matroid-faces/) | Explicit two-dimensional face with non-entropic extreme rays and entropic interior segment | Both He–Chen existence questions; q≥291 construction. |
 | [Sequential Harper flow](../combinatorics/extremal-combinatorics/sequential-harper-flow/) | Sharp central edge asymptotic ((3/2)log n+O(1))/n | Sequential product flow, not halving flow. |
@@ -158,6 +159,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/) | Exact finite-order FirstFit law, shortest extremizer 3W−2, and known three-band value R₃(4)=6. | Closed unit intervals; unrestricted four-width online value remains 6–7. |
+| [Altitude of the six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. | All edge orders; dimensions 7 and 8 remain open. |
 | [Connected cubic edge partitions](../graph-theory/extremal-graphs/connected-cubic-edge-partitions/) | Every 3-edge-connected cubic graph admits connected 6-edge pieces with at most one remainder | Positive classes; unrestricted conjecture refuted elsewhere. |
 | [Shifted transitive tournament partitions](../graph-theory/tournaments/shifted-transitive-partitions/) | New odd-k exact exclusions and residue/divisor restrictions | No unrestricted closure. |
 | [Unbalanced three-token domination](../graph-theory/domination/unbalanced-three-token-domination/) | Exact fixed-shore size three, uniform second-order asymptotic | All-aspect leading term credited elsewhere. |

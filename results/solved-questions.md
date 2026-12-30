@@ -8,6 +8,8 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Kulamarva: six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. | All edge orders; dimensions 7 and 8 remain open. |
+| [Mori–Motomura–Ohsugi–Tsuchiya: Conjecture 6.7](../combinatorics/matching/wheel-toric-degree/) | Exact degree 4 for odd-order wheels; completes the remaining case of Conjecture 6.7. | Arbitrary parallel multiplicities and palettes; even-order degree 2 credited to Kuroki–Ohsugi. |
 | [Fang–Yang: Problem 1.1](../algebra-and-number-theory/algebra/symmetric-group-tilings/) | Complete multiple-tiling classification for arbitrary subgroups. | Problem 1.2 remains open. |
 | [Etzion–Chee: §IX](../combinatorics/codes-and-testing/hexagonal-de-bruijn/) | Every maximal hexagonal anticode admits the stated punctured torus over every prime-power alphabet. | Other torus window models not claimed. |
 | [Palaisti: §7](../algebra-and-number-theory/algebra/simultaneous-brauer-splitting/) | Exact detector size and exact number of Brauer classes in the stated odd-rank regime. | Other rank and exponent regimes as stated in the dossier. |

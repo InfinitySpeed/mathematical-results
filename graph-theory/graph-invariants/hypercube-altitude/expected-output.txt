@@ -1,0 +1,16 @@
+Q4 upper-order path counts: [16, 64, 96, 64, 0]
+Q5 upper-order path counts: [32, 160, 320, 320, 128, 0]
+Q6 upper-order path counts: [64, 384, 960, 1280, 896, 256, 0]
+Explicit Q6 order: 192 distinct edges, CSV verified
+Abstract 5-edge walks: 52; admissible trails: 3; no simple five-edge window: 2
+Abstract 6-edge walks: 203; admissible trails: 5; no simple five-edge window: 1
+Abstract 7-edge walks: 877; admissible trails: 11; no simple five-edge window: 0
+Q3 literal trail counts (lengths 5,6,7): [42, 72, 96]
+Q4 literal trail counts (lengths 5,6,7): [312, 888, 2424]
+Q5 literal trail counts (lengths 5,6,7): [1260, 4920, 18960]
+Q6 literal trail counts (lengths 5,6,7): [3720, 18360, 90120]
+Q7 literal trail counts (lengths 5,6,7): [9030, 53760, 319200]
+Q8 literal trail counts (lengths 5,6,7): [19152, 133392, 927696]
+Total literal cube trails: 1603404
+Potential recurrence: 425 orders, 168968 cut cells, 66249 literal trail visits
+All finite checks passed.

@@ -8,6 +8,9 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/) | Extremal witness W(2W−1) → 3W−2; strengthened finite random-order guarantee. | Not a new limiting competitive-ratio bound. |
+| [Altitude of the six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/) | f(Q₆): 4–5 → 5; lower bounds increase in dimensions 6–16. | Existing upper bounds credited; no higher-dimensional exactness claim. |
+| [Quartic generation for wheel matching polytopes](../combinatorics/matching/wheel-toric-degree/) | Odd-order case open beyond verified small wheels → exact degree 4 for every odd order. | Existing sharp lower bound and even-order theorem credited. |
 | [Connected edge partitions](../graph-theory/extremal-graphs/connected-edge-partitions/) | Quadratic construction size → linear (5s or 6s edges). | Specific obstruction-construction upper bounds, not global minima. |
 | [Tooth-augmented hypergraphs](../combinatorics/algebraic-combinatorics/tooth-augmented-hypergraphs/) | Uniform path sector theorem → arbitrary bounded-degree host graphs, heterogeneous weights. | Not a claim of optimal threshold. |
 | [Double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/) | Quartic → quadratic guaranteed modulus in TROs. | Exact optimum in W*-TROs; not all JB*-triples. |

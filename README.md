@@ -18,6 +18,8 @@ A research catalogue of mathematical theorems, exact classifications, certified 
 
 | Result | Established contribution |
 | :--- | :--- |
+| [Altitude of the six-dimensional hypercube](graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. |
+| [Quartic generation for wheel matching polytopes](combinatorics/matching/wheel-toric-degree/) | Exact degree 4 for odd-order wheels; completes the remaining case of Conjecture 6.7. |
 | [Nowhere-zero group sum colouring](preprints/nowhere-zero-group-sum-colorings/) | Planar bound reduced from **140 to 8**; proof of the stated Conjecture 4.3. [Preprint](https://doi.org/10.5281/zenodo.25538070) |
 | [Binary orientable sequences](combinatorics/codes-and-testing/binary-orientable-sequences/) | **23 exact maximum periods**, orders 21–43, with matching certificates. [Preprint](https://doi.org/10.5281/zenodo.25087704) |
 | [Alternating Tverberg partitions](geometry/discrete-geometry/alternating-tverberg-linear-bound/) | Joint threshold of order **O(dr)**, answering Question 3. |

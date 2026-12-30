@@ -172,6 +172,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Matching
 
+- [Quartic generation for wheel matching polytopes](../combinatorics/matching/wheel-toric-degree/)
+
 - [Cyclic three-sided matching: exact systems of tops and size-six robustness](../combinatorics/matching/cyclic-stable-matching-six/)
 
 ### Matroid theory
@@ -272,6 +274,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Graph colouring and flows
 
+- [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/)
+
 - [Stable hypergraph recolouring](../graph-theory/colouring/hypergraph-stable-recolouring/)
 
 - [Archdeacon jaeger](../graph-theory/colouring/archdeacon-jaeger/)
@@ -327,6 +331,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Zarankiewicz numbers](../graph-theory/extremal-graphs/zarankiewicz/)
 
 ### Graph invariants
+
+- [Altitude of the six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/)
 
 - [Eulerian arborescence fluctuations](../graph-theory/graph-invariants/eulerian-arborescence-fluctuations/)
 

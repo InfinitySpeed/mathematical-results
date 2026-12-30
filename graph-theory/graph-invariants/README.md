@@ -27,3 +27,4 @@
 - [Eulerian arborescence fluctuations](eulerian-arborescence-fluctuations/)
 - [Total clique isolation](total-clique-isolation/)
 - [Universal equal-gradient planar patches](equal-gradient-planar-patches/)
+- [Altitude of the six-dimensional hypercube](hypercube-altitude/)
