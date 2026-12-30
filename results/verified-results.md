@@ -54,6 +54,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Optimality of equi-difference conflict-avoiding codes](../combinatorics/codes-and-testing/odd-conflict-avoiding-codes/) | Arithmetic criterion for equality of unrestricted and equi-difference optima at all odd lengths, weight three; exact gains for same-sign prime-power family. | Prior five-orbit and opposite-class solutions credited to Stone; not exact all positive gains. |
+| [Dense multiset transversals in finite abelian groups](../combinatorics/matching/dense-multiset-transversals/) | Dense-support distinct sums in sufficiently large cyclic groups; sharp asymptotic prescribed-target threshold s+k=3n/2 in even cyclic groups. | Candidate proof of Lu–Wang–Zhang Conjecture 8.13 using their adapted absorber; asymptotic, not a finite threshold. |
 | [Quartic generation for wheel matching polytopes](../combinatorics/matching/wheel-toric-degree/) | Exact degree 4 for odd-order wheels; completes the remaining case of Conjecture 6.7. | Arbitrary parallel multiplicities and palettes; even-order degree 2 credited to Kuroki–Ohsugi. |
 | [Hexagonal de Bruijn tori](../combinatorics/codes-and-testing/hexagonal-de-bruijn/) | Construction for every prime power and every maximal hexagonal anticode | Etzion–Chee §IX existence question. |
 | [Non-entropic matroid faces](../combinatorics/matroids/non-entropic-matroid-faces/) | Explicit two-dimensional face with non-entropic extreme rays and entropic interior segment | Both He–Chen existence questions; q≥291 construction. |
@@ -159,6 +161,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Odd-prime labellings of generalized Petersen graphs](../graph-theory/colouring/odd-prime-petersen/) | All admissible GP(n,3) and GP(n,4); density-one result for generalized Petersen and connected cubic I-graph parameter pairs. | Uses Chen–Li deletion theorem for k=3 and density result; general conjecture open. |
 | [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/) | Exact finite-order FirstFit law, shortest extremizer 3W−2, and known three-band value R₃(4)=6. | Closed unit intervals; unrestricted four-width online value remains 6–7. |
 | [Altitude of the six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. | All edge orders; dimensions 7 and 8 remain open. |
 | [Connected cubic edge partitions](../graph-theory/extremal-graphs/connected-cubic-edge-partitions/) | Every 3-edge-connected cubic graph admits connected 6-edge pieces with at most one remainder | Positive classes; unrestricted conjecture refuted elsewhere. |

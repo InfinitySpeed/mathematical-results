@@ -8,6 +8,9 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Optimality of equi-difference conflict-avoiding codes](../combinatorics/codes-and-testing/odd-conflict-avoiding-codes/) | All odd lengths classified for zero versus positive gain; exact gain r in stated same-sign pqʳ family. | Earlier prime-power and five-orbit work credited. |
+| [Odd-prime labellings of generalized Petersen graphs](../graph-theory/colouring/odd-prime-petersen/) | Bipartite and fixed steps 1–2 → all fixed steps 3–4; at most O(log² n) exceptional GP parameters. | Existing bipartite cases credited; exceptions not counterexamples. |
+| [Dense multiset transversals in finite abelian groups](../combinatorics/matching/dense-multiset-transversals/) | Support threshold beyond n/2 suffices for arbitrary distinct Y; prescribed targets when s+k>(3/2+γ)n and the charge holds. | Asymptotic margins fixed; prior absorption machinery credited. |
 | [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/) | Extremal witness W(2W−1) → 3W−2; strengthened finite random-order guarantee. | Not a new limiting competitive-ratio bound. |
 | [Altitude of the six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/) | f(Q₆): 4–5 → 5; lower bounds increase in dimensions 6–16. | Existing upper bounds credited; no higher-dimensional exactness claim. |
 | [Quartic generation for wheel matching polytopes](../combinatorics/matching/wheel-toric-degree/) | Odd-order case open beyond verified small wheels → exact degree 4 for every odd order. | Existing sharp lower bound and even-order theorem credited. |

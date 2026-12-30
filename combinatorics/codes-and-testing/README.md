@@ -15,3 +15,4 @@
 - [Hexagonal de Bruijn tori](hexagonal-de-bruijn/)
 - [Ternary separating codes](ternary-separating-codes/)
 - [Fix-free Kraft extensions](fix-free-kraft-extensions/)
+- [Optimality of equi-difference conflict-avoiding codes](odd-conflict-avoiding-codes/)

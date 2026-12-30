@@ -109,6 +109,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Coding theory and testing
 
+- [Optimality of equi-difference conflict-avoiding codes](../combinatorics/codes-and-testing/odd-conflict-avoiding-codes/)
+
 - [Hexagonal de Bruijn tori](../combinatorics/codes-and-testing/hexagonal-de-bruijn/)
 - [Ternary separating codes](../combinatorics/codes-and-testing/ternary-separating-codes/)
 - [Fix-free Kraft extensions](../combinatorics/codes-and-testing/fix-free-kraft-extensions/)
@@ -171,6 +173,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [The two exceptional families in Zhang's Remark 7](../combinatorics/games/zhang-four-move-bipartite/)
 
 ### Matching
+
+- [Dense multiset transversals in finite abelian groups](../combinatorics/matching/dense-multiset-transversals/)
 
 - [Quartic generation for wheel matching polytopes](../combinatorics/matching/wheel-toric-degree/)
 
@@ -273,6 +277,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 [Graph theory overview](../graph-theory/)
 
 ### Graph colouring and flows
+
+- [Odd-prime labellings of generalized Petersen graphs](../graph-theory/colouring/odd-prime-petersen/)
 
 - [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/)
 

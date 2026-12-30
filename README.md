@@ -18,6 +18,8 @@ A research catalogue of mathematical theorems, exact classifications, certified 
 
 | Result | Established contribution |
 | :--- | :--- |
+| [Odd-prime labellings of generalized Petersen graphs](graph-theory/colouring/odd-prime-petersen/) | All admissible GP(n,3) and GP(n,4); density-one result for generalized Petersen and connected cubic I-graph parameter pairs. |
+| [Dense multiset transversals in finite abelian groups](combinatorics/matching/dense-multiset-transversals/) | Dense-support distinct sums in sufficiently large cyclic groups; sharp asymptotic prescribed-target threshold s+k=3n/2 in even cyclic groups. |
 | [Altitude of the six-dimensional hypercube](graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. |
 | [Quartic generation for wheel matching polytopes](combinatorics/matching/wheel-toric-degree/) | Exact degree 4 for odd-order wheels; completes the remaining case of Conjecture 6.7. |
 | [Nowhere-zero group sum colouring](preprints/nowhere-zero-group-sum-colorings/) | Planar bound reduced from **140 to 8**; proof of the stated Conjecture 4.3. [Preprint](https://doi.org/10.5281/zenodo.25538070) |
