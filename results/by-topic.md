@@ -10,6 +10,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Algebra
 
+- [Local v-numbers of binomial edge ideals](../algebra-and-number-theory/algebra/binomial-edge-ideal-local-v-numbers/)
+
 - [Three-switch neighbourhood of Ryser's projective-plane permanent](../algebra-and-number-theory/algebra/ryser-permanent-three-switches/)
 
 - [Bounded-class power equations](../algebra-and-number-theory/algebra/bounded-class-power-equation-gaps/)
@@ -253,6 +255,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 [Geometry overview](../geometry/)
 
 ### Discrete geometry
+
+- [Uniform counting measures on lattices](../geometry/discrete-geometry/uniform-counting-measures/)
 
 - [Positive bases of size 2n−2](../geometry/discrete-geometry/positive-bases-cosine-measure/)
 - [Spanned-plank bounds](../geometry/discrete-geometry/spanned-plank-bounds/)

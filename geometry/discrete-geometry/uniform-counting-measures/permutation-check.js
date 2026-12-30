@@ -1,0 +1,8 @@
+function mod(x,n){return (x%n+n)%n}
+function absmod(x,n){x=mod(x,n);return Math.min(x,n-x)}
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+function direct(P){let n=P.length;for(let a=1;a<=Math.floor(n/2);a++){let u=absmod(P[a]-P[0],n),v=absmod(P[n-a]-P[0],n);if(u>v)[u,v]=[v,u];for(let x=1;x<n;x++){let q=absmod(P[(x+a)%n]-P[x],n),r=absmod(P[(x-a+n)%n]-P[x],n);if(q>r)[q,r]=[r,q];if(q!==u||r!==v)return false}}return true}
+function predicted(P){let n=P.length,D=P.map((x,i)=>mod(P[(i+1)%n]-x,n));if(D.every(x=>x===D[0])&&gcd(D[0],n)===1)return true;if(n%2)return false;let b=D[0],c=D[1];if(b%2&&c%2&&gcd(b+c,n)===2&&D.every((x,i)=>x===(i%2?c:b)))return true;if(n===4){for(let j=0;j<2;j++){let d=D.slice(j).concat(D.slice(0,j));if(d[0]===2&&d[2]===2&&(d[1]&1)&&mod(d[1]+d[3],n)===0)return true}}if(n===8){for(let j=0;j<2;j++){let d=D.slice(j).concat(D.slice(0,j));if(d[0]%2&&[2,6].includes(d[1])&&d[2]===mod(-d[0],n)&&d[3]===d[1]&&d.every((x,i)=>x===d[i%4]))return true}}return false}
+function homog(P){let n=P.length;for(let x=0;x<n;x++){let ok=false;for(let e of [-1,1])for(let f of [-1,1]){let good=true;for(let i=0;i<n;i++)if(P[mod(x+e*i,n)]!==mod(P[x]+f*P[i],n)){good=false;break}if(good)ok=true}if(!ok)return false}return true}
+let out=[];for(let n=2;n<=11;n++){let P=[0],checks=0,pass=0,hom=0;function rec(mask){if(P.length===n){checks++;let d=direct(P);if(d!==predicted(P))throw Error(JSON.stringify({P,d}));if(d){pass++;if(homog(P))hom++}return}for(let i=1;i<n;i++)if(!(mask>>i&1)){P.push(i);rec(mask|1<<i);P.pop()}}rec(1);let r={n,checks,pass:pass*n,hom:hom*n};out.push(r);console.log(r)}
+

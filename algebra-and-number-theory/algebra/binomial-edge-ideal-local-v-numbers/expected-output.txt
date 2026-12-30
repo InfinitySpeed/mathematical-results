@@ -1,0 +1,104 @@
+==== graph-check.js
+[
+  { n: 1, Gct: 1, Sct: 1, Act: 2, eq: 1, bad: 0 },
+  { n: 2, Gct: 1, Sct: 1, Act: 4, eq: 1, bad: 0 },
+  { n: 3, Gct: 4, Sct: 7, Act: 44, eq: 4, bad: 3 },
+  { n: 4, Gct: 38, Sct: 90, Act: 976, eq: 38, bad: 52 },
+  { n: 5, Gct: 728, Sct: 2398, Act: 42656, eq: 788, bad: 1610 },
+  {
+    n: 6,
+    Gct: 26704,
+    Sct: 122390,
+    Act: 3443808,
+    eq: 35704,
+    bad: 86686
+  }
+]
+==== rank-check.js
+[
+  { n: 1, ct: 1, feas: 1, cases: 1, mincases: 1, vDiff: 0, strict: [] },
+  { n: 2, ct: 1, feas: 1, cases: 1, mincases: 1, vDiff: 0, strict: [] },
+  {
+    n: 3,
+    ct: 31,
+    feas: 7,
+    cases: 7,
+    mincases: 7,
+    vDiff: 0,
+    strict: []
+  },
+  {
+    n: 4,
+    ct: 808,
+    feas: 125,
+    cases: 90,
+    mincases: 90,
+    vDiff: 0,
+    strict: []
+  },
+  {
+    n: 5,
+    ct: 42093,
+    feas: 3576,
+    cases: 2398,
+    mincases: 2398,
+    vDiff: 0,
+    strict: []
+  }
+]
+==== crown-check.js
+[
+  { n: 4, count: 291, representatives: 4, witnesses: 4 },
+  { n: 5, count: 461, representatives: 4, witnesses: 4 },
+  { n: 6, count: 694, representatives: 4, witnesses: 4 },
+  { n: 7, count: 1000, representatives: 4, witnesses: 4 },
+  { n: 8, count: 1389, representatives: 4, witnesses: 4 },
+  { n: 9, count: 1871, representatives: 4, witnesses: 4 },
+  { n: 10, count: 2456, representatives: 4, witnesses: 4 },
+  { n: 11, count: 3154, representatives: 4, witnesses: 4 },
+  { n: 12, count: 3975, representatives: 4, witnesses: 4 }
+]
+==== hypergraph-five-check.js
+{
+  classes: 34,
+  labelled: 1024,
+  nonzero: 17,
+  match: 16,
+  strict: [
+    {
+      m: 54,
+      E: [Array],
+      q: 30,
+      f2: 30,
+      f3: 30,
+      match: false,
+      nonzero: true
+    }
+  ],
+  chars: []
+}
+==== gap-graph-check.js
+{ n: 19, cutsets: 114, nontrivialPrimeRows: 110, targetNonzero: 6 }
+==== generalized-check.js
+{
+  out: [
+    { dim: 3, n: 1, ct: 1, cases: 1 },
+    { dim: 3, n: 2, ct: 1, cases: 1 },
+    { dim: 3, n: 3, ct: 31, cases: 7 },
+    { dim: 3, n: 4, ct: 808, cases: 90 },
+    { dim: 4, n: 1, ct: 1, cases: 1 },
+    { dim: 4, n: 2, ct: 1, cases: 1 },
+    { dim: 4, n: 3, ct: 31, cases: 7 },
+    { dim: 4, n: 4, ct: 808, cases: 90 }
+  ],
+  results: [
+    { dim: 3, n: 4, ct: 271, witnesses: 4 },
+    { dim: 3, n: 5, ct: 426, witnesses: 4 },
+    { dim: 3, n: 6, ct: 638, witnesses: 4 },
+    { dim: 4, n: 4, ct: 271, witnesses: 4 },
+    { dim: 4, n: 5, ct: 426, witnesses: 4 },
+    { dim: 4, n: 6, ct: 638, witnesses: 4 }
+  ]
+}
+==== characteristic-screen.js
+{ trial: 780, found: [] }

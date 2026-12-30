@@ -18,6 +18,7 @@ A research catalogue of mathematical theorems, exact classifications, certified 
 
 | Result | Established contribution |
 | :--- | :--- |
+| [Local v-numbers of binomial edge ideals](algebra-and-number-theory/algebra/binomial-edge-ideal-local-v-numbers/) | Exact diagonal-kernel criterion for all graphs and fields, generalized to any row dimension; crown local v=4. |
 | [Distance-magic Rose window graphs](graph-theory/graph-invariants/rose-window-distance-magic/) | Ordinary distance-magic classification outside one explicit arithmetic family; all four zero-character types determined. |
 | [Prescribed spectral dilations of the middle-fourth Cantor measure](algebra-and-number-theory/analysis/cantor-spectral-dilations/) | Any divisor-closed set of positive odd integers containing 1 is realizable; only ±1 is possible for a suitable spectrum. |
 | [Convex Hausdorff hyperspaces](algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Sharp universal retract constant lower bound √(8e) for infinite-affine-dimensional real convex sets; dual-type refinement. |

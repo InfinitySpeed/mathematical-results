@@ -8,6 +8,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Local v-numbers of binomial edge ideals](../algebra-and-number-theory/algebra/binomial-edge-ideal-local-v-numbers/) | Exact diagonal-kernel criterion for all graphs and fields, generalized to any row dimension; crown local v=4. | Candidate proof of crown Conjecture 5.6; existing empty/mixed cases credited; no polynomial runtime or global general formula. |
 | [Three-switch neighbourhood of Ryser's projective-plane permanent](../algebra-and-number-theory/algebra/ryser-permanent-three-switches/) | 7,118 minimum-distance-three classes, all permanents ≥3900; 7,082 outside prior low-energy census. | Finite switch neighbourhood only; conjectured global minimum 3852 remains open. |
 | [Prescribed spectral dilations of the middle-fourth Cantor measure](../algebra-and-number-theory/analysis/cantor-spectral-dilations/) | Any divisor-closed set of positive odd integers containing 1 is realizable; only ±1 is possible for a suitable spectrum. | Refutes general singular spectral-pair Conjecture 1.3, not canonical stationary-spectrum questions. |
 | [Convex Hausdorff hyperspaces](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Sharp universal retract constant lower bound √(8e) for infinite-affine-dimensional real convex sets; dual-type refinement. | Both bounded closed convex and compact convex hyperspaces; Hilbert sharpness uses Kovalev; individual constants not all known. |
@@ -148,6 +149,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Uniform counting measures on lattices](../geometry/discrete-geometry/uniform-counting-measures/) | Signed-shift rigidity for every abelian group; generic Gram, prime-index square-lattice and irrational rectangular permutation classifications. | No general classification claim; existing index-five nonhomogeneous example credited. |
 | [Positive bases of size 2n−2](../geometry/discrete-geometry/positive-bases-cosine-measure/) | Exact optimal cosine measure 1/√(n+4) and equality classification | n≥5 extension; n=4 classical. |
 | [Spanned-plank bounds](../geometry/discrete-geometry/spanned-plank-bounds/) | Stronger explicit lower bounds in all dimensions and refined low-dimensional constants | Asymptotic π/2 and four-point conjectures open. |
 | [Three-body Godbersen equality](../geometry/convexity/three-body-godbersen-equality/) | Exact facial incidence, endpoints and simple-polytope classification | Nonsimple intermediate shape classification open. |

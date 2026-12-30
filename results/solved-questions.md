@@ -8,6 +8,7 @@
 
 | Question and proof | What is settled | What is not claimed |
 | :--- | :--- | :--- |
+| [Kumar–Pomeroy–Tran: crown graph Conjecture 5.6](../algebra-and-number-theory/algebra/binomial-edge-ideal-local-v-numbers/) | Exact diagonal-kernel criterion for all graphs and fields, generalized to any row dimension; crown local v=4. | Candidate proof of crown Conjecture 5.6; existing empty/mixed cases credited; no polynomial runtime or global general formula. |
 | [He–Wu–Yin: Conjecture 1.3](../algebra-and-number-theory/analysis/cantor-spectral-dilations/) | Any divisor-closed set of positive odd integers containing 1 is realizable; only ±1 is possible for a suitable spectrum. | Refutes general singular spectral-pair Conjecture 1.3, not canonical stationary-spectrum questions. |
 | [Przesławski–Yost / Kovalev: Question (a)](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Sharp universal retract constant lower bound √(8e) for infinite-affine-dimensional real convex sets; dual-type refinement. | Both bounded closed convex and compact convex hyperspaces; Hilbert sharpness uses Kovalev; individual constants not all known. |
 | [Lu–Wang–Zhang: Conjecture 8.13](../combinatorics/matching/dense-multiset-transversals/) | Dense-support distinct sums in sufficiently large cyclic groups; sharp asymptotic prescribed-target threshold s+k=3n/2 in even cyclic groups. | Candidate proof of Lu–Wang–Zhang Conjecture 8.13 using their adapted absorber; asymptotic, not a finite threshold. |

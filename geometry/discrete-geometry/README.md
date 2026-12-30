@@ -17,3 +17,4 @@
 - [Unit-distance graphs](unit-distance/)
 - [Positive bases of size 2n−2](positive-bases-cosine-measure/)
 - [Spanned-plank bounds](spanned-plank-bounds/)
+- [Uniform counting measures on lattices](uniform-counting-measures/)

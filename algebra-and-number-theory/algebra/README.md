@@ -20,3 +20,4 @@
 - [Faithful trace multiplicities](faithful-trace-multiplicities/)
 - [Image multiplication modules](image-multiplication-modules/)
 - [Three-switch neighbourhood of Ryser's projective-plane permanent](ryser-permanent-three-switches/)
+- [Local v-numbers of binomial edge ideals](binomial-edge-ideal-local-v-numbers/)
