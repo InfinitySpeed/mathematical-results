@@ -17,3 +17,4 @@
 - [Sequential Harper flow](sequential-harper-flow/)
 - [Hypercube bootstrap tree census](hypercube-bootstrap-tree-census/)
 - [Nonmixed gap periodicity](nonmixed-gap-periodicity/)
+- [Induced N-plus saturation](nplus-induced-saturation/)

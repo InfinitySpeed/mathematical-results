@@ -1,0 +1,43 @@
+3 0 n=12 size=26 analytic=26 lower=0 high=0/0 checked=4070
+3 1 n=13 size=32 analytic=32 lower=3 high=3/3 checked=8160
+3 2 n=14 size=38 analytic=38 lower=6 high=6/6 checked=16346
+3 3 n=15 size=44 analytic=44 lower=9 high=9/9 checked=32724
+3 4 n=16 size=41 analytic=41 lower=6 high=7/7 checked=65495
+3 5 n=17 size=48 analytic=48 lower=9 high=11/11 checked=131024
+3 6 n=18 size=55 analytic=55 lower=12 high=15/15 checked=262089
+4 0 n=19 size=32 analytic=32 lower=0 high=0/0 checked=524256
+4 1 n=20 size=38 analytic=38 lower=3 high=3/3 checked=1048538
+4 2 n=21 size=44 analytic=44 lower=6 high=6/6 checked=2097108
+4 3 n=22 size=50 analytic=50 lower=9 high=9/9 checked=4194254
+4 4 n=23 size=57 analytic=57 lower=12 high=13/13 checked=10000
+4 5 n=24 size=49 analytic=49 lower=7 high=8/8 checked=10000
+4 6 n=25 size=56 analytic=56 lower=10 high=12/12 checked=10000
+4 7 n=26 size=63 analytic=63 lower=13 high=16/16 checked=10000
+4 8 n=27 size=70 analytic=70 lower=16 high=20/20 checked=10000
+5 0 n=28 size=38 analytic=38 lower=0 high=0/0 checked=10000
+5 1 n=29 size=44 analytic=44 lower=3 high=3/3 checked=10000
+5 2 n=30 size=50 analytic=50 lower=6 high=6/6 checked=10000
+5 3 n=31 size=56 analytic=56 lower=9 high=9/9 checked=10000
+5 4 n=32 size=62 analytic=62 lower=12 high=12/12 checked=10000
+5 5 n=33 size=68 analytic=68 lower=15 high=15/15 checked=10000
+5 6 n=34 size=57 analytic=57 lower=8 high=9/9 checked=10000
+5 7 n=35 size=64 analytic=64 lower=11 high=13/13 checked=10000
+5 8 n=36 size=71 analytic=71 lower=14 high=17/17 checked=10000
+5 9 n=37 size=78 analytic=78 lower=17 high=21/21 checked=10000
+5 10 n=38 size=85 analytic=85 lower=20 high=25/25 checked=10000
+6 0 n=39 size=44 analytic=44 lower=0 high=0/0 checked=10000
+6 1 n=40 size=50 analytic=50 lower=3 high=3/3 checked=10000
+6 2 n=41 size=56 analytic=56 lower=6 high=6/6 checked=10000
+6 3 n=42 size=62 analytic=62 lower=9 high=9/9 checked=10000
+6 4 n=43 size=68 analytic=68 lower=12 high=12/12 checked=10000
+6 5 n=44 size=74 analytic=74 lower=15 high=15/15 checked=10000
+6 6 n=45 size=81 analytic=81 lower=18 high=19/19 checked=10000
+6 7 n=46 size=65 analytic=65 lower=9 high=10/10 checked=10000
+6 8 n=47 size=72 analytic=72 lower=12 high=14/14 checked=10000
+6 9 n=48 size=79 analytic=79 lower=15 high=18/18 checked=10000
+6 10 n=49 size=86 analytic=86 lower=18 high=22/22 checked=10000
+6 11 n=50 size=93 analytic=93 lower=21 high=26/26 checked=10000
+6 12 n=51 size=100 analytic=100 lower=24 high=30/30 checked=10000
+TOTAL configs=40 exhaustive_new_sets=8384064 sampled_new_sets=290000 low_repairs=398 upper_candidates=452 upper_repairs=452
+TOTAL 775368 configurations 91 sum_family_sizes 7080 cases {'empty-tags': 96420, 'single-tag-empty': 21, 'single-tag-partial-cross': 818, 'single-tag-no-whole': 248816, 'single-tag-whole-two': 1060, 'single-tag-whole-third': 38472, 'multi-tag-two-absent-two': 9509, 'multi-tag-two-absent-third': 375461, 'multi-tag-one-absent-cross': 819, 'multi-tag-full-grid': 21, 'all-tags-only': 7, 'all-tags-one-absent': 364, 'lower-chain-exception': 1875, 'upper-forced-point-exception': 1705}
+

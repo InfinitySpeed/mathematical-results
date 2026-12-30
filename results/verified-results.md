@@ -8,6 +8,7 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Convex Hausdorff hyperspaces](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Sharp universal retract constant lower bound √(8e) for infinite-affine-dimensional real convex sets; dual-type refinement. | Both bounded closed convex and compact convex hyperspaces; Hilbert sharpness uses Kovalev; individual constants not all known. |
 | [Fixed-parity continued fractions](../algebra-and-number-theory/number-theory/fixed-parity-continued-fraction-products/) | Explicit rational target families for products with even digits two | Unrestricted real problem open. |
 | [Bounded-class power equations](../algebra-and-number-theory/algebra/bounded-class-power-equation-gaps/) | Prime-sensitive gap D_p(c), sharp for stated p-power classes | Class/exponent conditions apply. |
 | [Binomial multishift sieve](../algebra-and-number-theory/number-theory/binomial-multishift-sieve/) | Stronger complementary-divisor restrictions and certified finite rectangle | Erdős #1094 remains open. |
@@ -54,6 +55,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Real-rooted Ehrhart numerators of prism slices](../combinatorics/algebraic-combinatorics/prism-slice-ehrhart-roots/) | Simple negative roots for every capacity vector and rank or corank 7–13, all dimensions. | Exact computer-assisted proof; prior rank≤6 and unit capacities credited; general rank open. |
+| [Induced N-plus saturation](../combinatorics/extremal-combinatorics/nplus-induced-saturation/) | Uniform upper bound 15√(n−3) for n≥12 via explicit partition construction. | Original order of growth and lower bound credited to Ivan–Jaffe; sharp coefficient open. |
 | [Optimality of equi-difference conflict-avoiding codes](../combinatorics/codes-and-testing/odd-conflict-avoiding-codes/) | Arithmetic criterion for equality of unrestricted and equi-difference optima at all odd lengths, weight three; exact gains for same-sign prime-power family. | Prior five-orbit and opposite-class solutions credited to Stone; not exact all positive gains. |
 | [Dense multiset transversals in finite abelian groups](../combinatorics/matching/dense-multiset-transversals/) | Dense-support distinct sums in sufficiently large cyclic groups; sharp asymptotic prescribed-target threshold s+k=3n/2 in even cyclic groups. | Candidate proof of Lu–Wang–Zhang Conjecture 8.13 using their adapted absorber; asymptotic, not a finite threshold. |
 | [Quartic generation for wheel matching polytopes](../combinatorics/matching/wheel-toric-degree/) | Exact degree 4 for odd-order wheels; completes the remaining case of Conjecture 6.7. | Arbitrary parallel multiplicities and palettes; even-order degree 2 credited to Kuroki–Ohsugi. |
@@ -161,6 +164,8 @@ The catalogue distinguishes proved statements, exact finite certificates and sco
 
 | Result | Established conclusion | Scope and qualifications |
 | :--- | :--- | :--- |
+| [Signed homomorphism bounds for partial four-trees](../graph-theory/colouring/signed-partial-four-trees/) | Signed chromatic number of partial four-trees lies between 22 and 29. | New analytic lower obstruction; known width-three and Paley upper results credited; not arbitrary planar graphs. |
+| [Sharp exponential growth of reticulation-visible displays](../graph-theory/graph-invariants/reticulation-visible-display-growth/) | Exact asymptotic base 44^(1/4)≈2.57551 and two sharp exponential density bands. | Simple binary reticulation-visible networks; prior star-local estimates credited, fixed (n,r) generally open. |
 | [Odd-prime labellings of generalized Petersen graphs](../graph-theory/colouring/odd-prime-petersen/) | All admissible GP(n,3) and GP(n,4); density-one result for generalized Petersen and connected cubic I-graph parameter pairs. | Uses Chen–Li deletion theorem for k=3 and density result; general conjecture open. |
 | [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/) | Exact finite-order FirstFit law, shortest extremizer 3W−2, and known three-band value R₃(4)=6. | Closed unit intervals; unrestricted four-width online value remains 6–7. |
 | [Altitude of the six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. | All edge orders; dimensions 7 and 8 remain open. |

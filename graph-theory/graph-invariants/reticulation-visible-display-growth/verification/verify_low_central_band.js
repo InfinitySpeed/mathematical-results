@@ -1,0 +1,38 @@
+function ok(x,msg){if(!x)throw Error(msg)}
+function C(n,k){if(k<0||k>n)return 0n;let v=1n;for(let i=0;i<k;i++)v=v*BigInt(n-i)/BigInt(i+1);return v}
+function pow(x,n){return x**BigInt(n)}
+function mul(a,b){return[a[0]*b[0],a[1]*b[1]]}
+function power(a,k){if(k<0)return power([a[1],a[0]],-k);return[pow(a[0],k),pow(a[1],k)]}
+function le(a,b){return a[0]*b[1]<=b[0]*a[1]}
+function equal(a,b){return le(a,b)&&le(b,a)}
+// theta_a^20, phi^20, lambda^2
+let T={3:power([123n,125n],20),4:power([704n,729n],5),5:power([832n,841n],4),6:power([1009n,1000n],20)},PH=power([143n,144n],10),L=[pow(44n,5),pow(104n,4)];
+function g2(i){return i===0?2n:i===1?3n:4n}
+let tab={'33':[[1n,49n],[1n,41n],[1n,17n]],'34':[[3n,203n],[1n,57n],[1n,39n]],'35':[[1n,105n],[1n,89n],[1n,85n]],'36':[[5n,861n],[5n,733n],[1n,179n]],'44':[[9n,841n],[1n,93n],[1n,89n]],'45':[[1n,145n],[5n,789n],[1n,193n]],'55':[[1n,225n],[1n,281n],[1n,417n]]};
+let tabChecks=0,edgeChecks=0;for(let [ab,row]of Object.entries(tab)){let[a,b]=ab.split('').map(Number);for(let s=0;s<row.length;s++){let r=a-1-s,t=b-1-s,best=null;for(let[u,v]of s===1?[[1n,2n],[1n,1n],[2n,1n]]:[[1n,1n]]){let num=0n,den=0n;for(let i=0;i<=r;i++)for(let j=0;j<=t;j++){let w=s===0?2n**BigInt(Number(i===0)+Number(j===0)):s===1?i===0&&j===0?2n*(u<v?u:v):i===0?u:j===0?v:(u<v?u:v):1n;for(let k=0;k<=s;k++){let mass=C(r,i)*C(t,j)*C(s,k)*w;if(i+k===1&&j+s-k===1)num+=mass;den+=mass*g2(i+k)*g2(j+s-k)}}if(!best||le([num,den],best))best=[num,den];tabChecks++}ok(equal(best,row[s]),'table '+ab+'/'+s)}
+if(ab==='45'){let prod=[1n,1n];for(let s=0;s<3;s++){let[p,q]=row[s];prod=mul(prod,[q-p,q]);ok(le(power(prod,40),power(mul(T[a],T[b]),s+1)),'parallel45');edgeChecks++}}else{let[p,q]=row.reduce((x,y)=>le(x,y)?x:y);ok(le(power([q-p,q],40),mul(T[a],T[b])),'edge '+ab);edgeChecks++}}
+for(let a of[4,5,6])ok(le([1n,1n],mul(T[a],T[6])),'type6');
+for(let a=3;a<=6;a++)ok(le(T[3],T[a]),'minimum theta');ok(le(T[3],power(PH,2)),'PH minimum');
+let sup=0;for(let a=3;a<=6;a++){let n=a-1,den=24*(2**a-n/2);let p=BigInt(n),q=BigInt(den);ok(le(power([q-p,q],40),mul(power(PH,2),T[a])),'supervertex '+a);sup++}
+function f(x){return x>=2?2n:1n}let rows=[];for(let y=0;y<=1;y++)for(let z=0;z<=1;z++){let N=0n,U=0n,V=0n;for(let k=0;k<=4;k++){N+=C(4,k)*f(k+y)*f(4-k+z);U+=C(4,k)*f(k+y);V+=C(4,k)*f(k+z)}rows.push({N,D:U*V,R:[16n*N,U*V]})}ok(rows.map(x=>Number(x.N)).join(',')==='44,52,52,60','bundle count');ok(le(rows[0].R,rows[1].R)&&le(rows[0].R,rows[2].R)&&le(rows[1].R,rows[3].R)&&le(rows[2].R,rows[3].R),'monotone ratios');ok(equal([16n*rows.reduce((s,x)=>s+x.N,0n),rows.reduce((s,x)=>s+x.D,0n)],[832n,841n]),'55 weighted bundle');ok(equal([2n*44n*52n,1n],[4576n,1n]),'supervertex double');
+// Raise local comparisons to 40, so all theta powers integral multiples of 20 for active types except odd a. Use 80 instead.
+let active=0,finite=0,large=0;function mean(a,b,j){let sum=0n;for(let s=0;s<=a;s++){let cap=pow(2n,j),p=1n;for(let i=2;i<b+s;i++)p*=BigInt(2*i-1);if(p<cap)cap=p;if(s===0&&j===b&&b<=6){let v=[0n,1n,1n,3n,14n,30n,63n][b];if(v<cap)cap=v}sum+=C(a,s)*cap}return[sum,pow(2n,a)]}
+for(let b=1;b<=25;b++)for(let a=Math.max(0,2-b);a<=25;a++)for(let j=0;j<=b;j++){let act=b===1&&j===1&&a>=3&&a<=6;let mu=mean(a,b,j),p=40*a;let left=mul(mul([pow(2n,p),1n],power(act?T[a]:T[3],act?2*a:-2*a)),power(mu,80)),right=mul([pow(104n,8*a+16*(b-1)),1n],power(L,40*j-8*a-56*(b-1)));ok(le(left,right),'local '+a+','+b+','+j);if(act){if(a===4||a===5)ok(equal(left,right),'equality');active++}else if(a+2*(b-1)<7)finite++;else large++}
+// q=2 lambda^(2/5)/(theta3 C5); q^10=2^10*(lambda^2)^2/(theta3^10*104^2).
+ok(le(mul([pow(2n,20),1n],power(L,4)),mul(T[3],[pow(104n,4),1n])),'tail base');
+ok(le(mul([pow(2n,90),1n],power(L,4)),mul(power([123n,125n],70),[pow(104n,14),1n])),'tail cutoff');
+let mixtures=0;for(let m=48;m<=2000;m++)for(let r=Math.ceil(7*m/5);r<=Math.floor(3*m/2);r++){let d=(5*r-7*m+7)%2;if(d<0)d+=2;let c=Math.max(0,Math.ceil((3+3*d-3*m+2*r)/3)),a=(5*r-7*m+7-8*c+7*d)/2,b=3*m-2*r-3+3*c-3*d;ok([a,b,c,d].every(x=>Number.isInteger(x)&&x>=0)&&c<=2&&d<=1&&4*a+5*b+c+d===m-1&&6*a+7*b+3*c===r,'mixture');mixtures++}
+ok(equal(mul([pow(104n,4),1n],L),[pow(44n,5),1n]),'lambda'); // verifies relation lambda^2*104^4=44^5
+// Independently enumerate fully coupled multigraphs of degree 3..6 on up to 4 vertices; exact effective output count.
+let graphs=0;for(let n=2;n<=4;n++){let ps=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)ps.push([i,j]);function types(deg){if(deg.length<n){for(let a=3;a<=6;a++)types([...deg,a]);return}let remain=deg.slice(),edges=[];function dfs(k){if(k===ps.length){if(remain.some(x=>x))return;let sums=Array(n).fill(0),N=0n;function orientations(i){if(i===edges.length){N+=pow(2n,sums.filter(x=>x>=2).length);return}let[a,b]=edges[i];sums[a]++;orientations(i+1);sums[a]--;sums[b]++;orientations(i+1);sums[b]--}orientations(0);let m=edges.length,r=m+n;ok(le([pow(N,10),1n],mul([pow(104n,2*m),1n],power(L,5*r-7*m))),'global graph');graphs++;return}let[a,b]=ps[k],lim=Math.min(remain[a],remain[b]);for(let t=0;t<=lim;t++){remain[a]-=t;remain[b]-=t;for(let j=0;j<t;j++)edges.push([a,b]);dfs(k+1);edges.length-=t;remain[a]+=t;remain[b]+=t}}dfs(0)}types([])}
+// Build a 5-edge pair actual RV network, then mixed pairs 4+5, validate all switching outputs.
+function network(word){let V=[];function node(label=null){V.push({label,out:[],ins:[]});return V.length-1}function link(a,b){V[a].out.push(b);V[b].ins.push(a)}
+let root=node(),x=node('x'),y=node('y');link(root,x);link(root,y);let expected=1,countL=2,countR=0;
+for(let [step,ch]of [...word].entries()){if(ch==='D'){let old=x;V[old].label=null;x=node('x');let l=node('d'+step);link(old,x);link(old,l);countL++;continue}let a=Number(ch),Z=Array.from({length:a},(_,j)=>{let r=node(),l=node('z'+step+'_'+j);link(r,l);return r});function graft(old){let label=V[old].label;V[old].label=null;let R=node(),leaf=node(label);link(R,leaf);link(old,R);let cur=old;for(let i=a-1;i>=0;i--){let p=node();link(cur,p);link(p,Z[i]);cur=p}link(cur,R);return leaf}x=graft(x);y=graft(y);countL+=a;countR+=a+2;expected*=a===4?44:a===5?104:2}
+for(let i=0;i<V.length;i++){let {label,out,ins}=V[i];ok(i===root?ins.length===0&&out.length===2:label!==null?ins.length===1&&out.length===0:ins.length===2?out.length===1:ins.length===1&&out.length===2,'binary')}
+function reach(skip=-1){let seen=new Set(),stack=[root];while(stack.length){let v=stack.pop();if(v===skip||seen.has(v))continue;seen.add(v);stack.push(...V[v].out)}return seen}
+ok(reach().size===V.length,'reach');let indeg=V.map(v=>v.ins.length),q=[root],count=0;while(q.length){let v=q.pop();count++;for(let c of V[v].out)if(--indeg[c]===0)q.push(c)}ok(count===V.length,'acyclic');
+let ret=V.flatMap((v,i)=>v.ins.length===2?[i]:[]),leafs=V.flatMap((v,i)=>v.label!==null?[i]:[]);ok(ret.length===countR&&leafs.length===countL,'counts');for(let v of ret){let s=reach(v);ok(leafs.some(l=>!s.has(l)),'visibility')}
+let index=new Map(ret.map((v,i)=>[v,i])),seen=new Set();for(let mask=0;mask<2**ret.length;mask++){function tree(v){if(V[v].label!==null)return V[v].label;let parts=[];for(let c of V[v].out){if(index.has(c)){let j=index.get(c);if(V[c].ins[(mask>>j)&1]!==v)continue}let p=tree(c);if(p!==null)parts.push(p)}if(!parts.length)return null;if(parts.length===1)return parts[0];return '('+parts.sort().join(',')+')'}seen.add(tree(root))}ok(seen.size===expected,'outputs '+word+' '+seen.size);return{word,n:countL,r:countR,outputs:seen.size,switchings:2**ret.length}}
+let networks=['5','45','54','55','451D','D15'].map(network);
+console.log({tabChecks,edgeChecks,sup,active,finite,large,mixtures,graphs,networks});

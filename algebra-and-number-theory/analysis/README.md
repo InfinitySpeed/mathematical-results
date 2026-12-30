@@ -7,3 +7,4 @@
 - [Révész strict descent through degree 430](revesz-strict-descent/)
 - [Exact three-row odd permanent ratio](odd-permanent-ratio/)
 - [Quantitative double-sphere moduli](double-sphere-moduli/)
+- [Convex Hausdorff hyperspaces](convex-hausdorff-hyperspaces/)

@@ -1,0 +1,33 @@
+{
+  complete: 13,
+  NN: 250,
+  stats: {
+    orders: 260,
+    visited: 250547,
+    checks: 1785265,
+    hermiteLeaves: 183,
+    failed: 0
+  }
+}
+{
+  complete: 12,
+  NN: 205,
+  stats: {
+    orders: 214,
+    visited: 133600,
+    checks: 908882,
+    hermiteLeaves: 77,
+    failed: 0
+  }
+}
+{
+  complete: 11,
+  NN: 165,
+  stats: {
+    orders: 173,
+    visited: 69667,
+    checks: 456307,
+    hermiteLeaves: 45,
+    failed: 0
+  }
+}

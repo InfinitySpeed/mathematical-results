@@ -12,3 +12,4 @@
 - [Circulant greedy shelling](circulant-greedy-shelling/)
 - [Marked intervals in Dyck paths](dyck-marked-intervals/)
 - [Tooth-augmented hypergraph sector theorem](tooth-augmented-hypergraphs/)
+- [Real-rooted Ehrhart numerators of prism slices](prism-slice-ehrhart-roots/)

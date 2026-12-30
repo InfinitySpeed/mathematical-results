@@ -18,6 +18,10 @@ A research catalogue of mathematical theorems, exact classifications, certified 
 
 | Result | Established contribution |
 | :--- | :--- |
+| [Convex Hausdorff hyperspaces](algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Sharp universal retract constant lower bound √(8e) for infinite-affine-dimensional real convex sets; dual-type refinement. |
+| [Sharp exponential growth of reticulation-visible displays](graph-theory/graph-invariants/reticulation-visible-display-growth/) | Exact asymptotic base 44^(1/4)≈2.57551 and two sharp exponential density bands. |
+| [Real-rooted Ehrhart numerators of prism slices](combinatorics/algebraic-combinatorics/prism-slice-ehrhart-roots/) | Simple negative roots for every capacity vector and rank or corank 7–13, all dimensions. |
+| [Induced N-plus saturation](combinatorics/extremal-combinatorics/nplus-induced-saturation/) | Uniform upper bound 15√(n−3) for n≥12 via explicit partition construction. |
 | [Odd-prime labellings of generalized Petersen graphs](graph-theory/colouring/odd-prime-petersen/) | All admissible GP(n,3) and GP(n,4); density-one result for generalized Petersen and connected cubic I-graph parameter pairs. |
 | [Dense multiset transversals in finite abelian groups](combinatorics/matching/dense-multiset-transversals/) | Dense-support distinct sums in sufficiently large cyclic groups; sharp asymptotic prescribed-target threshold s+k=3n/2 in even cyclic groups. |
 | [Altitude of the six-dimensional hypercube](graph-theory/graph-invariants/hypercube-altitude/) | Exact f(Q₆)=5; every graph of average degree ≥6 without C₃, C₅ or K₂,₃ has altitude ≥5. |

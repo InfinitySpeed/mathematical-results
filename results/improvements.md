@@ -8,6 +8,11 @@ Values below compare the **same scope or instance**. If the competing value is a
 
 | Dossier | Comparison | Limit of the claim |
 | :--- | :--- | :--- |
+| [Signed homomorphism bounds for partial four-trees](../graph-theory/colouring/signed-partial-four-trees/) | No universal signed target of order 21; lower bound 22. | Exact width-four value and planar conjecture open. |
+| [Convex Hausdorff hyperspaces](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/) | Conjectured universal lower ≥2 → optimal universal √(8e)≈4.663. | Uses finite representability and Kovalev's sharp Hilbert upper. |
+| [Sharp exponential growth of reticulation-visible displays](../graph-theory/graph-invariants/reticulation-visible-display-growth/) | Uniform upper base 18^(1/3)≈2.62074 → sharp 44^(1/4). | Maximum over reticulation count; matching lower family. |
+| [Real-rooted Ehrhart numerators of prism slices](../combinatorics/algebraic-combinatorics/prism-slice-ehrhart-roots/) | Arbitrary-capacity all-dimension rank/corank range 3–6 → 3–13. | Not an all-rank or unit-capacity novelty claim. |
+| [Induced N-plus saturation](../combinatorics/extremal-combinatorics/nplus-induced-saturation/) | 300√(n−3)+8 → 15√(n−3). | 20-fold improvement of uniform coefficient; square case unchanged. |
 | [Optimality of equi-difference conflict-avoiding codes](../combinatorics/codes-and-testing/odd-conflict-avoiding-codes/) | All odd lengths classified for zero versus positive gain; exact gain r in stated same-sign pqʳ family. | Earlier prime-power and five-orbit work credited. |
 | [Odd-prime labellings of generalized Petersen graphs](../graph-theory/colouring/odd-prime-petersen/) | Bipartite and fixed steps 1–2 → all fixed steps 3–4; at most O(log² n) exceptional GP parameters. | Existing bipartite cases credited; exceptions not counterexamples. |
 | [Dense multiset transversals in finite abelian groups](../combinatorics/matching/dense-multiset-transversals/) | Support threshold beyond n/2 suffices for arbitrary distinct Y; prescribed targets when s+k>(3/2+γ)n and the charge holds. | Asymptotic margins fixed; prior absorption machinery credited. |

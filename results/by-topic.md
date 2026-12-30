@@ -35,6 +35,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Analysis
 
+- [Convex Hausdorff hyperspaces](../algebra-and-number-theory/analysis/convex-hausdorff-hyperspaces/)
+
 - [Exact three-row odd permanent ratio](../algebra-and-number-theory/analysis/odd-permanent-ratio/)
 
 - [Quantitative double-sphere moduli](../algebra-and-number-theory/analysis/double-sphere-moduli/)
@@ -76,6 +78,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 [Combinatorics overview](../combinatorics/)
 
 ### Algebraic combinatorics
+
+- [Real-rooted Ehrhart numerators of prism slices](../combinatorics/algebraic-combinatorics/prism-slice-ehrhart-roots/)
 
 - [Circulant greedy shelling](../combinatorics/algebraic-combinatorics/circulant-greedy-shelling/)
 
@@ -140,6 +144,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Social Golfer schedules](../combinatorics/designs/social-golfer/)
 
 ### Extremal combinatorics
+
+- [Induced N-plus saturation](../combinatorics/extremal-combinatorics/nplus-induced-saturation/)
 
 - [Sequential Harper flow](../combinatorics/extremal-combinatorics/sequential-harper-flow/)
 - [Hypercube bootstrap tree census](../combinatorics/extremal-combinatorics/hypercube-bootstrap-tree-census/)
@@ -278,6 +284,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 
 ### Graph colouring and flows
 
+- [Signed homomorphism bounds for partial four-trees](../graph-theory/colouring/signed-partial-four-trees/)
+
 - [Odd-prime labellings of generalized Petersen graphs](../graph-theory/colouring/odd-prime-petersen/)
 
 - [Finite-horizon online colouring of unit intervals](../graph-theory/colouring/unit-interval-finite-horizon/)
@@ -337,6 +345,8 @@ Browse the research dossiers by mathematical discipline. Each entry links to its
 - [Zarankiewicz numbers](../graph-theory/extremal-graphs/zarankiewicz/)
 
 ### Graph invariants
+
+- [Sharp exponential growth of reticulation-visible displays](../graph-theory/graph-invariants/reticulation-visible-display-growth/)
 
 - [Altitude of the six-dimensional hypercube](../graph-theory/graph-invariants/hypercube-altitude/)
 

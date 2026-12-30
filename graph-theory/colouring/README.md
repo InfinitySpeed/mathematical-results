@@ -11,3 +11,4 @@
 - [Stable hypergraph recolouring](hypergraph-stable-recolouring/)
 - [Finite-horizon online colouring of unit intervals](unit-interval-finite-horizon/)
 - [Odd-prime labellings of generalized Petersen graphs](odd-prime-petersen/)
+- [Signed homomorphism bounds for partial four-trees](signed-partial-four-trees/)

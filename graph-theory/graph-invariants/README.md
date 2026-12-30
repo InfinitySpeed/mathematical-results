@@ -28,3 +28,4 @@
 - [Total clique isolation](total-clique-isolation/)
 - [Universal equal-gradient planar patches](equal-gradient-planar-patches/)
 - [Altitude of the six-dimensional hypercube](hypercube-altitude/)
+- [Sharp exponential growth of reticulation-visible displays](reticulation-visible-display-growth/)
